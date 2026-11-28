@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.66.3 — 28 November 2026: home-page headline, Irish Sea slide replaced
+
+*Robert, 28 November 2026 (Master List chat): yes to replacing the Irish Sea carbon bill slide before it expires on 2 December.*
+
+- `_posts/2026-11-27-the-irish-sea-nuclear-fish-and-power.md`: `hero_eyebrow`, `hero_title`, `hero_lead` and `hero_until` (11 December 2026, 07:30) added, so the newest piece takes a "recent piece" slot. The home page shows the two newest unexpired pieces, so this replaces "The Irish Sea carbon bill" (24 November) now; "Carbon borders as industrial policy" keeps the other slot to 7 December. Lead wording taken from the post. No price button (not a CBAM post).
+
 ### v0.66.2 — 27 November 2026: X @RJPConsultingNI across the site
 
 - `_config.yml`: `twitter.username` and `social.links` so jekyll-seo-tag emits twitter:site and sameAs for LinkedIn and X (the footer, contact page and home-page schema already carried X).
