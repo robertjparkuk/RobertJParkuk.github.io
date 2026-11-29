@@ -25,11 +25,35 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.69.1 — 29 November 2026: summit line on the three CBAM Desk sub-pages
+### v0.70.2 — 29 November 2026: summit line on the three CBAM Desk sub-pages
 
 - `cbam-desk/checklist.md`, `cbam-desk/is-it-a-cbam-good.md`, `cbam-desk/sample-review.md`: a dated note under the opening paragraph. The UK intends to exempt EU, EEA and Swiss-origin goods from 1 January 2027 (HMRC draft legislation, 23 November 2026, checked on GOV.UK 29 November 2026); not law until enacted; Republic-to-NI loads flagged as a customs question. The sample review's 12-month plan row is updated to match, and the sample notes that its Dutch fertiliser line would fall away if the exemption is enacted as drafted.
 - `rules_checked` dates left as they were: only the exemption line was rechecked.
 
+### v0.70.1 — 29 November 2026: "Site index" link beside the search box
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): on each page, next to the search box, add a link to the Site index.*
+
+- **Header:** `_layouts/default.html` now shows a "Site index" link straight after the Search button, on every page that uses the site layout.
+- **Styles:** `assets/style.css`, class `.site-index-link`.
+- **Not changed:** the self-contained tool, puzzle and dashboard pages, which have their own headers and no search box. The footer links to the Site index and Search remain.
+
+### v0.70.0 — 29 November 2026: electricity prices since 1986
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a tracker of pence per kWh for NI and GB from 1986 in real terms, with grid usage; check Hansard for 1986–1997; show 1986–89 as dashed estimates; make clear the prices are in today's money.*
+
+- **New dashboard:** `tools/dashboards/electricity-prices.html`. Typical household price per kWh, standing charge included, for Northern Ireland, England and Wales, and Scotland, 1986–2025.
+  - Shown in today's money (2026 prices) by default, with a switch to cash at the time.
+  - Also shows UK electricity use (DUKES 5.1.2), a table of every figure, and a dated sources and method note.
+  - Deflator: GDP deflator at market prices, HM Treasury October 2026 (ONS outturn to 2025, OBR forecast for 2026). The page explains why this measure was chosen over CPI or RPI.
+- **Data:** `data/dashboards/electricity-prices/series.json`, built by `_scripts/dashboards/electricity_prices_build.py`. Every input in the script is copied from a named source.
+  - 1990–2025: DESNZ QEP table 2.2.2 bills, divided by the assumed consumption.
+  - 1986–1989: estimates from Hansard (written answers of 27 February 1987, 17 October 1989, 13 March 1990 and 3 November 1994), shown dashed.
+- **Images:**
+  - Thumbnail `assets/dashboards/electricity-prices.jpg`, from `_scripts/creatives/electricity_chart_image.py`.
+  - The dashboard is listed under Climate now in `_data/dashboards.yml`.
+- **Short link:** `go/power` redirects to the dashboard with UTM `postcard-power`. The postcard (1080x1350 and 1200x627, with the brand QR) is on the Mac in Creatives - Claude/Postcards.
+- **Not yet sourced:** a Northern Ireland electricity-use series back to 1986.
 ### v0.69.0 — 29 November 2026: COP31 in plain English (post, briefing PDF, four infographics)
 
 *Robert, 29 November 2026 (WORK chat): apply all 16 COP31 review panels, rebuild tonight, one PR; Robert merges. Master List card x-cop31-plain-english (panels x-cop31-panel-01 to -16).*
