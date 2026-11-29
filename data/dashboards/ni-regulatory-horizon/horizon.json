@@ -2,8 +2,8 @@
  {
   "id": "H001",
   "date": "2026-11-10",
-  "title": "Withdrawal Agreement Joint Committee meets",
-  "detail": "The UK has said it intends to agree at this meeting to add the EU Forced Labour Regulation (EU) 2024/3015 to the Windsor Framework, so that it would apply in Northern Ireland from 14 December 2027 (Article 36 excluded), subject to the Assembly's democratic scrutiny safeguards.",
+  "title": "Withdrawal Agreement Joint Committee meets (held)",
+  "detail": "The Joint Committee adopted three decisions: social security coordination, and two adding new EU acts to the Windsor Framework, on artificial intelligence (Decision 3/2026) and forced labour (Decision 4/2026). They entered into force on 11 November 2026. A joint declaration treats the EU parcel handling fee like a customs duty, not charged on goods staying in the UK.",
   "topic": "Windsor Framework",
   "sectors": [
    "Importers",
@@ -13,9 +13,9 @@
   "jurisdiction": "UK–EU",
   "status": "confirmed",
   "kind": "Decision",
-  "action": "Watch for the decision text. If the regulation is added, start mapping forced-labour risk in the supply chains behind goods you place on the NI market.",
-  "source_title": "Explanatory memorandum on Regulation (EU) 2024/3015 (UK Government, 4 November 2026)",
-  "source_url": "https://assets.publishing.service.gov.uk/media/6aec60d7d548048bba0e7db3/2026-11-04_-_EU_EM_Regulation__EU__2024.3015.pdf",
+  "action": "If you place goods on the NI market, start mapping forced-labour risk in the supply chains behind them: the regulation applies in NI from 14 December 2027.",
+  "source_title": "Joint Statement on the Withdrawal Agreement Joint Committee, 10 November 2026 (GOV.UK)",
+  "source_url": "https://gov.uk/government/news/joint-statement-on-the-withdrawal-agreement-joint-committee-10-november-2026",
   "related": "/tools/dashboards/eu-law-windsor-framework.html",
   "related_title": "EU Law and the Windsor Framework dashboard",
   "note": ""
@@ -62,7 +62,7 @@
   "source_url": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents",
   "related": "/go/deal/",
   "related_title": "The carbon deal: what changes, and when",
-  "note": "The Joint Statement is a political declaration and the explainers are government guides. The legal texts were not published on 20 November 2026."
+  "note": "The Joint Statement is a political declaration and the explainers are government guides. The House of Commons Library reports that the SPS and ETS agreement texts were published on 26 November 2026; the youth scheme text had not been. Each still needs signature, ratification and legislation."
  },
  {
   "id": "H004",
@@ -875,8 +875,8 @@
  {
   "id": "H043",
   "date": "2027-12-14",
-  "title": "EU Forced Labour Regulation would apply in NI",
-  "detail": "If the Joint Committee adds Regulation (EU) 2024/3015 to the Windsor Framework, products made with forced labour could not be placed on the NI market or exported from it from 14 December 2027. GB would have its own regime for businesses with turnover over £350 million.",
+  "title": "EU Forced Labour Regulation applies in NI",
+  "detail": "Joint Committee Decision 4/2026 of 10 November 2026 added Regulation (EU) 2024/3015 (Article 36 excluded) to the Windsor Framework. From 14 December 2027 products made with forced labour cannot be placed on the NI market or exported from it. GB will have its own regime for businesses with turnover over £350 million.",
   "topic": "Windsor Framework",
   "sectors": [
    "Importers",
@@ -884,14 +884,14 @@
    "Retail and hospitality"
   ],
   "jurisdiction": "NI",
-  "status": "proposed",
+  "status": "confirmed",
   "kind": "Rule change",
   "action": "Map high-risk inputs (cotton, solar components, electronics, seafood) and supplier audits now.",
-  "source_title": "Explanatory memorandum on Regulation (EU) 2024/3015 (UK Government, 4 November 2026)",
-  "source_url": "https://assets.publishing.service.gov.uk/media/6aec60d7d548048bba0e7db3/2026-11-04_-_EU_EM_Regulation__EU__2024.3015.pdf",
+  "source_title": "Joint Statement on the Withdrawal Agreement Joint Committee, 10 November 2026 (GOV.UK); explanatory memorandum on Regulation (EU) 2024/3015 (4 November 2026)",
+  "source_url": "https://gov.uk/government/news/joint-statement-on-the-withdrawal-agreement-joint-committee-10-november-2026",
   "related": "/tools/dashboards/eu-law-windsor-framework.html",
   "related_title": "EU Law and the Windsor Framework dashboard",
-  "note": "Depends on the Joint Committee decision expected on 10 November 2026."
+  "note": "The 14 December 2027 date is the regulation's own application date, as set out in the UK explanatory memorandum."
  },
  {
   "id": "H044",
@@ -1329,8 +1329,8 @@
  {
   "id": "H065",
   "date": "2026-12",
-  "title": "Commission due to adopt CBAM acts on certificate sales and carbon prices paid abroad",
-  "detail": "Two EU acts were consulted on in 2026 and are not yet adopted: the rules for selling and repurchasing CBAM certificates on the common central platform, and the rules for deducting a carbon price paid in a third country. The Commission says the carbon price act will be adopted in 2026, in time for declarations due by 30 September 2027.",
+  "title": "Commission due to adopt the CBAM act on certificate sales",
+  "detail": "The rules for deducting a carbon price paid in a third country are now law: Implementing Regulation (EU) 2026/2498, adopted 5 November and published 16 November 2026, applying from 1 January 2026. Still to come: the delegated act on selling and repurchasing CBAM certificates on the common central platform, consulted on from 9 July to 6 August 2026, needed before certificate sales open on 1 February 2027.",
   "topic": "Trade, customs and CBAM",
   "sectors": [
    "Exporters to the EU",
@@ -1340,11 +1340,11 @@
   "status": "expected",
   "kind": "Rule change",
   "action": "If you sell from Great Britain to EU customers, keep evidence of UK ETS costs your plant actually pays, net of free allowances.",
-  "source_title": "CBAM legislation and guidance (European Commission)",
-  "source_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en",
+  "source_title": "Commission Implementing Regulation (EU) 2026/2498 (EUR-Lex, OJ L 16 November 2026)",
+  "source_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2498/oj",
   "related": "/tools/dashboards/cbam-exposure-tracker.html",
   "related_title": "CBAM Exposure Tracker",
-  "note": "Neither act was on the Commission’s list of adopted acts at 11 November 2026. The December timing for the certificate act comes from secondary reports. Goods made in NI are outside the EU CBAM."
+  "note": "The certificate-sales act was not on the Commission's list of adopted acts at 29 November 2026; its December timing comes from secondary reports. Goods made in NI are outside the EU CBAM."
  },
  {
   "id": "H066",
@@ -1412,7 +1412,7 @@
   "id": "H069",
   "date": "2027-01-01",
   "title": "UK CBAM: intended exemption for EU, EEA and Swiss-origin goods",
-  "detail": "The government said on 20 November 2026 that it intends to exempt goods originating in the EU, the EEA and Switzerland from UK CBAM from the day it starts. That needs Treasury regulations under the Finance Act 2026, which had not been made or published by 21 November 2026. Until they are, EU-origin goods entering NI are in scope.",
+  "detail": "The government said on 20 November 2026 that it intends to exempt goods originating in the EU, the EEA and Switzerland from UK CBAM from the day it starts. HMRC published the draft regulations on 23 November 2026. They are not yet law: until they are made, EU-origin goods entering NI are in scope.",
   "topic": "Trade, customs and CBAM",
   "sectors": [
    "Importers",
@@ -1423,8 +1423,8 @@
   "status": "proposed",
   "kind": "Rule change",
   "action": "Treat the exemption as likely, not as law. Keep origin evidence for every line, because goods of other origins stay charged.",
-  "source_title": "UK-EU linking agreement: explainer (DESNZ, 20 November 2026)",
-  "source_url": "https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer",
+  "source_title": "Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM (HMRC, 23 November 2026)",
+  "source_url": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
   "related": "/go/deal/",
   "related_title": "The carbon deal: what changes, and when",
   "note": "Origin means non-preferential origin under UK customs rules. The exempting regulations may set their own test."

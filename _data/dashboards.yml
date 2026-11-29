@@ -10,21 +10,21 @@
       page: /tools/dashboards/ni-regulatory-horizon.html
       thumb: /assets/dashboards/ni-regulatory-horizon.jpg
       summary: "Every dated rule change, deadline and consultation close that matters to NI businesses and councils, from November 2026 to December 2028. Who it affects, where it applies, how firm it is and what to do, each with its official source."
-      as_at: "Dates checked 11 November 2026"
+      as_at: "Dates checked 29 November 2026"
       related_title: "Two-Regime Readiness Review"
       related: /cbam-desk/
     - title: "CBAM Exposure Tracker"
       page: /tools/dashboards/cbam-exposure-tracker.html
       thumb: /assets/dashboards/cbam-exposure-tracker.jpg
       summary: "Who in Northern Ireland pays a carbon border charge, from when and at what price. The EU and UK CBAMs side by side, quarterly EU certificate prices, NI goods trade with the EU, and goods arriving in NI from Ireland."
-      as_at: "Rules checked 11 November 2026; trade figures as at 22 October 2026"
+      as_at: "UK rules checked 24 November, EU rules 29 November 2026; trade figures as at 22 October 2026"
       related_title: "CBAM and CSRD: what NI manufacturers need to know"
       related: /blog/2026/10/cbam-and-csrd-for-ni-manufacturers/
     - title: "EU Law and the Windsor Framework"
       page: /tools/dashboards/eu-law-windsor-framework.html
       thumb: /assets/dashboards/eu-law-windsor-framework.jpg
       summary: "Which EU laws apply in Northern Ireland, every Stormont Brake case and new EU act added since 2024, how NI rules reach businesses in Great Britain, and open UK, Commission and Irish government consultations."
-      as_at: "Checked 11 November 2026"
+      as_at: "Checked 20 November 2026; agreement texts noted 29 November 2026"
     - title: "NI emissions against its carbon budgets"
       page: /tools/dashboards/ni-carbon-budgets.html
       thumb: /assets/dashboards/ni-carbon-budgets.jpg

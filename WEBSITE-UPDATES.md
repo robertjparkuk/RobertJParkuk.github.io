@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.68.1 — 29 November 2026: rules dashboards rechecked
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): check the rules dashboards first.*
+
+- **NI Regulatory Horizon** rebuilt as at 29 November 2026. The Joint Committee of 10 November is marked held. Decision 4/2026 confirms the EU Forced Labour Regulation applies in NI from 14 December 2027, and that row is now confirmed. The EU act on carbon prices paid abroad is law (Implementing Regulation (EU) 2026/2498, OJ 16 November 2026); only the certificate-sales act is still awaited. The UK CBAM exemption for EU, EEA and Swiss goods row cites HMRC's draft regulations of 23 November (not yet law). The summit row notes that the SPS and ETS texts were published on 26 November (House of Commons Library).
+- **CBAM Exposure Tracker**: EU rules check dated 29 November 2026; the linking agreement texts noted as published on 26 November.
+- **EU law and the Windsor Framework**: SPS and ETS texts noted as published on 26 November.
+- `_data/dashboards.yml` "as at" lines updated for all three.
+
 ### v0.68.0 — 29 November 2026: Site index and search
 
 *Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): asked for a Site Index showing the whole structure, and a search box.*
