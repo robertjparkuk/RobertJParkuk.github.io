@@ -25,6 +25,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.69.1 — 29 November 2026: summit line on the three CBAM Desk sub-pages
+
+- `cbam-desk/checklist.md`, `cbam-desk/is-it-a-cbam-good.md`, `cbam-desk/sample-review.md`: a dated note under the opening paragraph. The UK intends to exempt EU, EEA and Swiss-origin goods from 1 January 2027 (HMRC draft legislation, 23 November 2026, checked on GOV.UK 29 November 2026); not law until enacted; Republic-to-NI loads flagged as a customs question. The sample review's 12-month plan row is updated to match, and the sample notes that its Dutch fertiliser line would fall away if the exemption is enacted as drafted.
+- `rules_checked` dates left as they were: only the exemption line was rechecked.
+
 ### v0.69.0 — 29 November 2026: COP31 in plain English (post, briefing PDF, four infographics)
 
 *Robert, 29 November 2026 (WORK chat): apply all 16 COP31 review panels, rebuild tonight, one PR; Robert merges. Master List card x-cop31-plain-english (panels x-cop31-panel-01 to -16).*
