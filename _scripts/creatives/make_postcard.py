@@ -6,10 +6,13 @@
       --sub "The 2027 CBAM horizon: what changes for Northern Ireland's goods" \
       --link robertjpark.co.uk/go/cbam2027 --credit "Image: AI-generated (Figma)" --out assets/postcards/cbam-2027
 
+Each postcard carries the branded circular QR code (brand_qr.py) for the link, checked before saving.
 Writes <out>-1080x1350.jpg (portrait feed) and <out>-1200x627.jpg (landscape / link share).
 Added 29 November 2026 (Marketing, Branding and Creatives chat).
 """
-import argparse, os, textwrap
+import argparse, os, sys, textwrap
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brand_qr
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -61,13 +64,15 @@ def panel(c, box, a):
     logo = Image.open(os.path.join(ROOT, "assets/brand/logo-reverse.png")).convert("RGBA")
     logo.thumbnail((300, 82), Image.LANCZOS)
     c.paste(logo, (tx, y1 - logo.height - 40), logo)
-    lf = font(28, 700)
-    lw = lf.getlength(a.link)
-    if tx + logo.width + 30 + lw <= x1 - pad:   # room beside the logo
-        d.text((x1 - pad - lw, y1 - 40 - logo.height // 2 - 18), a.link, font=lf, fill=WHITE)
-    else:                                       # narrow panel: link on its own line above the logo
-        lf = font(26, 700)
-        d.text((tx, y1 - 40 - logo.height - 46), a.link, font=lf, fill=WHITE)
+    # link on its own line above the logo; branded circular QR to the right, in line with the logo
+    lf = font(26 if (x1 - x0) < 800 else 28, 700)
+    d.text((tx, y1 - 40 - logo.height - 46), a.link, font=lf, fill=WHITE)
+    qsize = 210 if (x1 - x0) > 800 else 170
+    qr = brand_qr.render(a.url, qsize, on_dark=True)
+    if not brand_qr.check(qr, a.url):
+        raise SystemExit("QR check failed for " + a.url)
+    qy = min(y1 - 40 - logo.height // 2 - qsize // 2, y1 - qsize - 22)
+    c.paste(qr, (x1 - pad - qsize + 10, qy), qr)
 
 
 def make(a):
@@ -95,6 +100,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     for k in ("image", "kicker", "headline", "sub", "link", "out"):
         ap.add_argument("--" + k, required=True)
+    ap.add_argument("--url", help="full address for the QR code (default: https:// + --link)")
     ap.add_argument("--credit", default="Image: AI-generated (Figma)")
     ap.add_argument("--focus", type=float, default=0.5, help="vertical crop centre, 0 top to 1 bottom")
-    make(ap.parse_args())
+    args = ap.parse_args()
+    args.url = args.url or "https://" + args.link
+    make(args)
