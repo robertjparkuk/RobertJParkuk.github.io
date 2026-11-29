@@ -4,7 +4,7 @@ date: 2026-11-30 12:00:00 +0000
 tags: ["Climate", "COP31", "CBAM", "UK ETS", "Northern Ireland", "Briefing"]
 image: /assets/creatives/2026-11-cop31-in-plain-english-briefing/card-1200x627.jpg
 card: /assets/creatives/2026-11-cop31-in-plain-english-briefing/card-1200x627.jpg
-description: "COP31 ended without its main deal. Nothing in UK or EU law changes, but 2027 brings both carbon border charges to Northern Ireland firms. What happened, and what to do."
+description: "COP31 ended without its main deal. Nothing in UK or EU law changes, but the UK carbon border charge still starts on 1 January 2027 for Northern Ireland firms. What happened, and what to do."
 ---
 
 *Status as at 29 November 2026, checked against UNFCCC, GOV.UK, HMRC, DESNZ, WMO and the OECD. General information, not legal, tax or customs advice.*
