@@ -60,6 +60,12 @@ Northern Ireland data on one page, from official statistics, with every table do
 
 [Open the CBAM Exposure Tracker →]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) · [EU Law and the Windsor Framework →]({{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }}) · [All dashboards →]({{ '/dashboards/' | relative_url }})
 
+<h2 class="tool-h"><img src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="48" height="48">Quarry Restoration Chooser</h2>
+
+**New.** Five questions about a worked-out or worked-down quarry in Northern Ireland, then six after-uses ranked best fit first: nature, water, farming, woodland, solar, infill and built development. Each lists the consents and NI law that apply, the carbon and money angle, and what to ask first. Law checked 28 November 2026.
+
+[Open the Quarry Restoration Chooser →]({{ '/tools/quarry-restoration.html' | relative_url }})
+
 <h2 class="tool-h"><img src="{{ '/assets/icons/land-repair-helix.svg' | relative_url }}" alt="" width="48" height="48">The Land Repair Helix</h2>
 
 A design tool for healthier land, now with 22 base pairs. Each base pair links a problem (compacted soil, fertiliser overuse, flooding, blue-green algae, contamination, forever chemicals, oil spills, mown-out verges, flailed hedges) to the low-cost or nature-based fix that answers it. Choose your type of site and it builds a starter plan.
