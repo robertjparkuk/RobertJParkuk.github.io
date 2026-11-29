@@ -1,6 +1,6 @@
 ---
 title: "COP31 in plain English: what happened in Antalya, and what comes next"
-date: 2026-11-30 12:00:00 +0000
+date: 2026-11-29 22:30:00 +0000
 tags: ["Climate", "COP31", "CBAM", "UK ETS", "Northern Ireland", "Briefing"]
 image: /assets/creatives/2026-11-cop31-in-plain-english-briefing/card-1200x627.jpg
 card: /assets/creatives/2026-11-cop31-in-plain-english-briefing/card-1200x627.jpg
