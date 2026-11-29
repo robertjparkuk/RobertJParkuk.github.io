@@ -295,6 +295,8 @@ h3 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; }
   background: var(--red); color: #fff; cursor: pointer;
 }
 .site-search button:hover, .search-inline button:hover { background: var(--red-dark); }
+.site-index-link { font-size: 0.9rem; font-weight: 600; white-space: nowrap; margin-left: 0.35rem; color: var(--red); text-decoration: none; }
+.site-index-link:hover, .site-index-link:focus { text-decoration: underline; }
 @media (max-width: 40rem) { .site-search { width: 100%; } .site-search input { flex: 1; width: auto; } }
 .search-inline { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0 0 1.25rem; }
 .search-inline label { width: 100%; font-weight: 600; }
