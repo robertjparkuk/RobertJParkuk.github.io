@@ -39,6 +39,13 @@
       as_at: "Refreshed every night at 1am; budget and tax totals checked 29 November 2026"
       related_title: "NI emissions against its carbon budgets"
       related: /tools/dashboards/ni-carbon-budgets.html
+    - title: "Electricity prices since 1986"
+      page: /tools/dashboards/electricity-prices.html
+      thumb: /assets/dashboards/electricity-prices.jpg
+      summary: "What a typical household has paid per unit of electricity in Northern Ireland, England and Wales, and Scotland every year since 1986, all in today's money, with UK electricity use. From Hansard and DESNZ."
+      as_at: "Prices to 2025 in 2026 money; checked 29 November 2026"
+      related_title: "Climate now"
+      related: /tools/dashboards/climate-now.html
     - title: "NI Consultations Monitor"
       page: /tools/dashboards/ni-consultations-monitor.html
       thumb: /assets/dashboards/ni-consultations-monitor.jpg

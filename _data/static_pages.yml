@@ -76,7 +76,7 @@
   title: CBAM Exposure Tracker for Northern Ireland
   url: /tools/dashboards/cbam-exposure-tracker.html
   description: 'Who in Northern Ireland pays a carbon border charge, from when, and at what price: EU CBAM certificate prices, the UK CBAM from 1 January 2027, NI trade and the EU and UK rules side by side.
-    Figures as at 22 October 2026; UK rules checked 24 November 2026; EU rules checked 11 November 2026.'
+    Figures as at 22 October 2026; UK rules checked 24 November 2026; EU rules checked 29 November 2026.'
 - section: Dashboards
   title: 'Christmas decorations: rules, costs and carbon in Northern Ireland'
   url: /tools/dashboards/christmas-decorations.html
@@ -86,6 +86,11 @@
   url: /tools/dashboards/climate-now.html
   description: Northern Ireland and Great Britain electricity carbon intensity, atmospheric CO2, global temperature, the NI, UK and world carbon budgets, and UK environmental tax receipts, refreshed every
     night.
+- section: Dashboards
+  title: 'Electricity prices since 1986: Northern Ireland and Great Britain in today''s money'
+  url: /tools/dashboards/electricity-prices.html
+  description: What a typical household has paid per unit of electricity in Northern Ireland, England and Wales, and Scotland every year since 1986, in today's money, with UK electricity use. From Hansard
+    and DESNZ.
 - section: Dashboards
   title: EU law and the Windsor Framework dashboard
   url: /tools/dashboards/eu-law-windsor-framework.html
@@ -132,7 +137,7 @@
   title: NI Regulatory Horizon
   url: /tools/dashboards/ni-regulatory-horizon.html
   description: Every dated rule change, deadline and consultation close for Northern Ireland businesses and councils on carbon, energy, environment, waste and packaging, chemicals, products, trade, CBAM
-    and the Windsor Framework, November 2026 to December 2028, with official sources. As at 11 November 2026.
+    and the Windsor Framework, November 2026 to December 2028, with official sources. As at 29 November 2026.
 - section: Dashboards
   title: Northern Ireland Screen Industry dashboard
   url: /tools/dashboards/ni-screen-industry.html
