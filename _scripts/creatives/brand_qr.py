@@ -4,7 +4,7 @@ split circle from the brand mark (red left half, black right half, thin red divi
 
   python3 _scripts/creatives/brand_qr.py https://robertjpark.co.uk/go/climatenow out.png [--size 400] [--on-dark]
 
---on-dark draws the right half of the ring in white, as the reversed logo does, for use
+--on-dark draws the ring in the reverse colours (red #e0484a and white), as the reversed logo does, for use
 on the black panel. Error correction is Medium (the smallest code for the URL); decorative dots outside the QR are pale
 grey and kept two modules clear of it, so phones read the code itself, not the pattern.
 Every code made is checked with OpenCV's QR detector before it is saved.
@@ -15,6 +15,7 @@ import segno
 from PIL import Image, ImageDraw
 
 RED, INK, WHITE, PALE = (166, 28, 28, 255), (26, 26, 26, 255), (255, 255, 255, 255), (214, 208, 205, 255)
+RED_REVERSE = (224, 72, 74, 255)   # the brand manual's reverse red, for ink grounds
 
 
 def render(url, size=400, on_dark=False, ss=4, ec="m"):
@@ -27,12 +28,13 @@ def render(url, size=400, on_dark=False, ss=4, ec="m"):
     g = S * 0.012                    # horizontal offset between the halves, as in the mark
     R2 = R * 0.93                    # the right half is a little smaller, as in the mark
     right = WHITE if on_dark else INK
+    ring_red = RED_REVERSE if on_dark else RED
 
     # thin red divider, above and below the ring (as in the mark)
     bw = max(2, S * 0.008)
-    d.rectangle([cx - bw / 2, cy - R - S * 0.025, cx + bw / 2, cy + R + S * 0.025], fill=RED)
+    d.rectangle([cx - bw / 2, cy - R - S * 0.025, cx + bw / 2, cy + R + S * 0.025], fill=ring_red)
     # red left half ring
-    d.pieslice([cx - g - R, cy - R, cx - g + R, cy + R], 90, 270, fill=RED)
+    d.pieslice([cx - g - R, cy - R, cx - g + R, cy + R], 90, 270, fill=ring_red)
     # right half ring
     d.pieslice([cx + g - R2, cy - R2, cx + g + R2, cy + R2], 270, 90, fill=right)
     # hollow out both halves so each is a ring, with a dark gap before the disc
@@ -40,8 +42,8 @@ def render(url, size=400, on_dark=False, ss=4, ec="m"):
     d.pieslice([cx - g - (R - t), cy - (R - t), cx - g + (R - t), cy + (R - t)], 90, 270, fill=clear)
     d.pieslice([cx + g - (R2 - t), cy - (R2 - t), cx + g + (R2 - t), cy + (R2 - t)], 270, 90, fill=clear)
     d.rectangle([cx - g, cy - (R2 - t), cx + g, cy + (R2 - t)], fill=clear)
-    d.rectangle([cx - bw / 2, cy - R - S * 0.025, cx + bw / 2, cy - (R2 - t)], fill=RED)
-    d.rectangle([cx - bw / 2, cy + (R2 - t), cx + bw / 2, cy + R + S * 0.025], fill=RED)
+    d.rectangle([cx - bw / 2, cy - R - S * 0.025, cx + bw / 2, cy - (R2 - t)], fill=ring_red)
+    d.rectangle([cx - bw / 2, cy + (R2 - t), cx + bw / 2, cy + R + S * 0.025], fill=ring_red)
     # white disc
     Rw = R2 - t - S * 0.03
     d.ellipse([cx - Rw, cy - Rw, cx + Rw, cy + Rw], fill=WHITE)
