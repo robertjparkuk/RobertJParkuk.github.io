@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.70.1 — 29 November 2026: "Site index" link beside the search box
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): on each page, next to the search box, add a link to the Site index.*
+
+- **Header:** `_layouts/default.html` now shows a "Site index" link straight after the Search button, on every page that uses the site layout.
+- **Styles:** `assets/style.css`, class `.site-index-link`.
+- **Not changed:** the self-contained tool, puzzle and dashboard pages, which have their own headers and no search box. The footer links to the Site index and Search remain.
+
 ### v0.70.0 — 29 November 2026: electricity prices since 1986
 
 *Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a tracker of pence per kWh for NI and GB from 1986 in real terms, with grid usage; check Hansard for 1986–1997; show 1986–89 as dashed estimates; make clear the prices are in today's money.*
