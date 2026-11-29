@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Climate now: the grid, the air and the budgets | Robert J. Park</title>
+<meta name="description" content="Northern Ireland and Great Britain electricity carbon intensity, atmospheric CO2, global temperature, the NI, UK and world carbon budgets, and UK environmental tax receipts, refreshed every night.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/dashboards/climate-now.html">
+<meta property="og:title" content="Climate now: the grid, the air and the budgets | Robert J. Park">
+<meta property="og:description" content="Northern Ireland and Great Britain electricity carbon intensity, atmospheric CO2, global temperature, the NI, UK and world carbon budgets, and UK environmental tax receipts, refreshed every night.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/dashboards/climate-now.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+/* Site wrapper and tokens. The dashboard body below keeps its original classes; these tokens map them to the Robert J. Park brand. */
+:root{
+  --color-bg:#FFFFFF; --color-fg:#1B1817; --color-fg-muted:#5F5856; --color-panel:#F6F4F2; --color-border-line:#DDD6D2;
+  --color-ok:#2F7A3B; --color-warn:#B5650F; --color-bad:#B3121B;
+  --cds-chart-grid:#ECE7E4; --cds-chart-muted:#5E6E80; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#B3121B;
+  --font-anthropic-serif:'Fraunces',Georgia,'Times New Roman',serif; --font-anthropic-sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --cds-font-size-caption:14px; --cds-font-size-body:17px; --cds-font-size-heading:20px; --cds-font-size-title:clamp(28px,4vw,40px); --cds-font-weight-medium:600;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:36px;
+  --cds-pad-xs:5px; --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:16px; --cds-radius:8px; --cds-dur-slow:.3s;
+  --red:#B3121B; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:16px;line-height:1.45;
+  padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.site-top{max-width:72rem;margin:0 auto 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.site-top nav a{color:var(--color-fg-muted);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+a{color:var(--red)}
+.k-h2{font-family:var(--font-anthropic-serif);font-weight:600}
+.dash-skeleton{color:var(--color-fg-muted)}
+.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
+.src-list .k-card p{margin:var(--cds-gap-xs) 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.src-list ul{margin:var(--cds-gap-xs) 0 var(--cds-gap-sm);padding-left:1.1em;font-size:var(--cds-font-size-caption)}
+.src-list button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.src-list button:hover{border-color:var(--red)}
+.site-foot{max-width:72rem;margin:var(--cds-gap-xl) auto 0;border-top:1px solid var(--color-border-line);padding-top:14px;font-size:14px;color:var(--color-fg-muted)}
+@media print{.site-top nav,.src-list button{display:none}}
+</style>
+<style>.k-wrap { max-width: 72rem; margin-inline: auto; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.k-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.k-head p { color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg); font-size: var(--cds-font-size-body); max-width: 60rem; }
+.k-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+.k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+.k-tile, .k-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.k-tile .k-lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-tile .k-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0; min-height: 1.3em; }
+.k-tile .k-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-good { color: var(--color-ok); } .k-bad { color: var(--color-bad); }
+.k-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.k-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.k-card .k-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+.k-bars { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 4rem; }
+.k-bar-row { display: grid; grid-template-columns: minmax(6rem, 38%) 1fr auto; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.k-bar-label { color: var(--color-fg); overflow-wrap: anywhere; }
+.k-bar-track { height: 14px; background: var(--cds-chart-grid); border-radius: 7px; overflow: hidden; }
+.k-bar { display: block; height: 100%; background: var(--cds-chart-muted); border-radius: 7px; }
+.k-bar.k-accent { background: var(--cds-chart-status-critical); }
+.k-bars.k-blue .k-bar { background: var(--cds-chart-muted); }
+.k-bar-val { font-variant-numeric: tabular-nums; min-width: 4.5rem; text-align: right; color: var(--color-fg); }
+.k-tablebox { max-height: 34rem; overflow: auto; }
+.k-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+.k-table th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.k-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.k-table td.k-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.k-fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: 4rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.k-dot { width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+.k-callout { border-left: 3px solid var(--cds-chart-reference); padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-md); }
+.k-foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xl); }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+
+
+.k-bar-row.k-hi .k-bar-label{font-weight:600}
+.k-div{position:relative;height:14px;background:var(--cds-chart-grid);border-radius:7px}
+.k-div .k-mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.k-div .k-bar{position:absolute;top:0;height:100%}
+.k-bar.k-pos{background:var(--color-bad)} .k-bar.k-neg{background:var(--color-ok)}
+.k-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--cds-gap-md);font-size:13px}
+.k-src{font-size:13px;color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.k-wide{grid-column:1/-1}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.k-pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}.k-big.k-bad{color:var(--color-bad)}</style>
+<style>
+.cn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:var(--cds-gap-md)}
+.cn-stale{color:var(--color-warn);font-size:var(--cds-font-size-caption)}
+.cn-mix{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0;background:var(--color-border-line)}
+.cn-mix span{display:block;height:100%}
+.cn-spark{display:flex;align-items:flex-end;gap:2px;height:44px;margin:6px 0}
+.cn-spark span{flex:1;background:var(--color-fg-muted);min-height:1px}
+.cn-spark span:last-child{background:var(--red)}
+.k-tile .k-big{font-size:clamp(26px,3.4vw,36px)}
+.cn-row{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--color-border-line);padding:6px 0;font-size:var(--cds-font-size-body)}
+.cn-row b{font-variant-numeric:tabular-nums;font-weight:600}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><img src="/assets/tools-mark.svg" alt="" width="30" height="30">Robert J. <b>Park</b> · Dashboards</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+<main id="dash-root">
+<div class="k-wrap">
+<header class="k-head"><h1>Climate now</h1>
+<p>The grid, the air and the budgets. Electricity carbon in Northern Ireland and Great Britain, carbon dioxide in the atmosphere, the world's temperature, how much carbon budget is left, and what Treasury collects in environmental taxes. Refreshed every night at 1am.</p>
+<p class="k-note" id="cn-gen">Loading the latest figures…</p></header>
+
+<h2 class="k-h2">Right now</h2>
+<div class="k-tiles" id="cn-now" aria-live="polite">
+ <div class="k-tile" id="t-ni"><div class="k-lab">Northern Ireland grid</div><div class="k-big">–</div><div class="k-sub">gCO2 per kWh</div></div>
+ <div class="k-tile" id="t-gb"><div class="k-lab">Great Britain grid</div><div class="k-big">–</div><div class="k-sub">gCO2 per kWh</div></div>
+ <div class="k-tile" id="t-co2"><div class="k-lab">CO2 in the air, Mauna Loa</div><div class="k-big">–</div><div class="k-sub">parts per million</div></div>
+ <div class="k-tile" id="t-temp"><div class="k-lab">World air temperature</div><div class="k-big">–</div><div class="k-sub">daily global average</div></div>
+</div>
+<p class="k-note">NI is on the all-island Single Electricity Market, not the GB grid, so the two figures differ. That is why an NI firm should not use a GB grid factor for its electricity.</p>
+
+<h2 class="k-h2">The budgets</h2>
+<div class="cn-grid" id="cn-budgets"></div>
+
+<h2 class="k-h2">What Treasury collects</h2>
+<p class="k-note">Monthly HMRC cash receipts for the environmental taxes and fuel duties, last twelve months, £ million. From 1 January 2027 UK CBAM receipts will appear here once HMRC reports them.</p>
+<div class="cn-grid" id="cn-tax"></div>
+<div class="k-card" style="margin-top:var(--cds-gap-md)"><h3>Annual totals</h3><div id="cn-tax-annual"></div><p class="k-note" id="cn-vat"></p></div>
+
+<section class="k-card" style="margin-top:var(--cds-gap-xl)"><h3>Sources and method</h3>
+<p class="k-note">Figures are fetched once a night when the site is built and labelled with the time they refer to. If a source is down, the last good figure is shown and marked as not refreshed. The NI grid figures come from the data behind SONI's public Smart Grid Dashboard, which is not a documented API. Budget and tax totals are checked by hand; the date is shown under each panel.</p>
+<ul class="k-note" id="cn-src"></ul></section>
+<p class="k-foot">More: <a href="/tools/dashboards/ni-carbon-budgets.html">NI emissions against its carbon budgets</a> · <a href="/dashboards/">all dashboards</a> · <a href="/contact/">Book a free first call</a></p>
+</div>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. General information, not legal or tax advice. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<script>
+(function(){
+const $=s=>document.querySelector(s), esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=(n,d=0)=>n==null||isNaN(n)?'–':Number(n).toLocaleString('en-GB',{maximumFractionDigits:d,minimumFractionDigits:d});
+const when=s=>{if(!s)return'';const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})};
+const day=s=>{if(!s)return'';const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})};
+const srcs=new Map();
+function tile(id,big,sub,b){const el=$(id);if(!b||b.status==='unavailable'){el.querySelector('.k-big').textContent='–';el.querySelector('.k-sub').innerHTML='Not available yet';return}
+ el.querySelector('.k-big').textContent=big;el.querySelector('.k-sub').innerHTML=sub+(b.status==='stale'?' <span class="cn-stale">· not refreshed last night</span>':'');
+ if(b.source)srcs.set(b.source,b.source_url)}
+const FUELC={gas:'#8A817D',coal:'#1B1817',biomass:'#7a5c3e',nuclear:'#5E6E80',hydro:'#3b7ea1',imports:'#c9c2be',other:'#bbb',oil:'#555',solar:'#e0b23a',wind:'#2F7A3B'};
+function live(j){const b=j.blocks||{};
+ $('#cn-gen').textContent=j.generated?('Figures fetched '+when(j.generated)+'.'):'The first nightly fetch has not run yet.';
+ const ni=b.ni_grid;if(ni&&ni.status!=='unavailable')tile('#t-ni',fmt(ni.intensity_g_per_kwh),'gCO2/kWh at '+when(ni.as_at)+(ni.yesterday_avg_g_per_kwh!=null?'. Yesterday\'s average '+fmt(ni.yesterday_avg_g_per_kwh):'')+(ni.wind_share_of_demand_yesterday_pct!=null?'. Wind met '+fmt(ni.wind_share_of_demand_yesterday_pct)+'% of demand yesterday':''),ni);else tile('#t-ni','','',null);
+ const gb=b.gb_grid;if(gb&&gb.status!=='unavailable'){tile('#t-gb',fmt(gb.intensity_g_per_kwh),'gCO2/kWh at '+when(gb.as_at)+(gb.yesterday_avg_g_per_kwh!=null?'. Yesterday\'s average '+fmt(gb.yesterday_avg_g_per_kwh):'')+'. Wind, solar and hydro '+fmt(gb.wind_solar_hydro_pct)+'%',gb);
+  if(gb.mix_pct){const m=document.createElement('div');m.className='cn-mix';m.setAttribute('role','img');m.setAttribute('aria-label','GB generation mix: '+Object.entries(gb.mix_pct).filter(e=>e[1]>0).map(e=>e[0]+' '+e[1]+'%').join(', '));
+   Object.entries(gb.mix_pct).forEach(([f,p])=>{if(p>0){const s=document.createElement('span');s.style.width=p+'%';s.style.background=FUELC[f]||'#999';s.title=f+' '+p+'%';m.appendChild(s)}});$('#t-gb').appendChild(m)}}else tile('#t-gb','','',null);
+ const c=b.co2;if(c&&c.status!=='unavailable')tile('#t-co2',fmt(c.daily_ppm,1),'ppm on '+day(c.daily_date)+'. Monthly mean '+fmt(c.monthly_ppm,2)+' ('+esc(c.month)+')'+(c.monthly_ppm_year_before?', up '+fmt(c.monthly_ppm-c.monthly_ppm_year_before,2)+' on a year before':''),c);else tile('#t-co2','','',null);
+ const t=b.temperature;if(t&&t.status!=='unavailable')tile('#t-temp',fmt(t.global_air_temp_c,2)+'°C',day(t.date)+(t.anomaly_vs_preindustrial_c!=null?'. '+(t.anomaly_vs_preindustrial_c>=0?'+':'')+fmt(t.anomaly_vs_preindustrial_c,2)+'°C on pre-industrial (1850–1900)':'')+(t.anomaly_vs_1991_2020_c!=null?'. '+(t.anomaly_vs_1991_2020_c>=0?'+':'')+fmt(t.anomaly_vs_1991_2020_c,2)+'°C on 1991–2020':'')+(t.era5_status&&String(t.era5_status).toLowerCase().startsWith('prelim')?' (preliminary)':''),t);else tile('#t-temp','','',null);
+ const tx=b.tax, box=$('#cn-tax'), names={climate_change_levy:'Climate Change Levy',landfill_tax:'Landfill Tax',aggregates_levy:'Aggregates Levy',plastic_packaging_tax:'Plastic Packaging Tax',fuel_duties:'Fuel duties',cbam:'Carbon border adjustment'};
+ if(tx&&tx.last_12_months){if(tx.source)srcs.set(tx.source,tx.source_url);Object.entries(tx.last_12_months).forEach(([k,s])=>{const v=s.map(x=>x.gbp_m).filter(x=>x!=null);if(!v.length)return;const max=Math.max(...v.map(Math.abs))||1,last=s[s.length-1],tot=v.reduce((a,b)=>a+b,0);
+  box.insertAdjacentHTML('beforeend','<div class="k-card"><h3>'+esc(names[k]||k)+'</h3><div class="cn-spark" role="img" aria-label="Monthly receipts, last twelve months">'+s.map(x=>'<span style="height:'+(x.gbp_m==null?0:Math.max(2,100*Math.abs(x.gbp_m)/max))+'%" title="'+esc(x.month)+': £'+fmt(x.gbp_m)+'m"></span>').join('')+'</div><div class="cn-row"><span>'+esc(last.month)+'</span><b>£'+fmt(last.gbp_m)+'m</b></div><div class="cn-row"><span>Twelve months</span><b>£'+fmt(tot)+'m</b></div>'+(tx.status==='stale'?'<p class="cn-stale">Not refreshed last night</p>':'')+'</div>')})}
+ else box.innerHTML='<p class="k-note">Monthly receipts will appear after the first nightly fetch.</p>';
+}
+function kpis(k){const g=$('#cn-budgets');
+ g.insertAdjacentHTML('beforeend','<div class="k-card"><h3>Northern Ireland</h3><div class="cn-row"><span>Net emissions, 2024</span><b>'+fmt(k.ni.emissions_2024_mt,1)+' Mt</b></div><div class="cn-row"><span>Below the base year</span><b>'+fmt(k.ni.below_base_year_pct,1)+'%</b></div>'+k.ni.budgets.map(b=>'<div class="cn-row"><span>Budget '+esc(b.period)+'</span><b>−'+b.cut_pct+'%</b></div>').join('')+'<div class="cn-row"><span>2040 target</span><b>−'+k.ni.target_2040_pct+'%</b></div><p class="k-note">'+esc(k.ni.note)+' NI is '+k.ni.share_of_uk_emissions_pct+'% of UK emissions and '+k.ni.share_of_uk_population_pct+'% of its people.</p></div>');
+ g.insertAdjacentHTML('beforeend','<div class="k-card"><h3>United Kingdom</h3>'+k.uk.budgets.map(b=>'<div class="cn-row"><span>Carbon budget '+b.n+', '+esc(b.period)+'</span><b>'+fmt(b.mt)+' Mt'+(b.cut_vs_1990_pct?' (−'+b.cut_vs_1990_pct+'%)':'')+'</b></div>').join('')+'<p class="k-note">'+esc(k.uk.note)+'</p></div>');
+ g.insertAdjacentHTML('beforeend','<div class="k-card"><h3>The world</h3>'+k.world.remaining_gt.map(r=>'<div class="cn-row"><span>Left for '+esc(r.limit)+'</span><b>'+fmt(r.gt)+' Gt · ~'+r.years+' yrs</b></div>').join('')+'<div class="cn-row"><span>Fossil CO2, 2025</span><b>'+fmt(k.world.fossil_co2_2025_gt,1)+' Gt</b></div><p class="k-note">'+esc(k.world.note)+' '+esc(k.paris.note)+'</p></div>');
+ $('#cn-tax-annual').innerHTML=k.tax_annual.map(t=>'<div class="cn-row"><span>'+esc(t.item)+' <a href="'+esc(t.u)+'" rel="noopener">'+esc(t.src)+'</a></span><b>£'+fmt(t.gbp_m/1000,1)+'bn</b></div>').join('');
+ $('#cn-vat').textContent=k.vat_on_fuel+' Totals checked '+k.checked+'.';
+ [k.ni,k.uk,k.world].forEach(x=>(x.sources||[]).forEach(s=>srcs.set(s.t,s.u)))}
+function sources(){$('#cn-src').innerHTML=[...srcs].map(([t,u])=>'<li><a href="'+esc(u)+'" rel="noopener">'+esc(t)+'</a></li>').join('')}
+Promise.allSettled([fetch('/data/live/kpis.json').then(r=>r.json()).then(kpis),fetch('/data/live/latest.json',{cache:'no-cache'}).then(r=>r.json()).then(live)]).then(sources);
+})();
+</script>
+</body>
+</html>

@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.67.0 — 29 November 2026: share cards for every PDF, Climate now dashboard, nightly data feed, the Library
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): yes to the thumbnail look and sizes, the 1am data refresh, a GB grid figure alongside NI, Treasury environmental tax receipts, and the sweep for a register.*
+
+- **Share cards.** `_scripts/creatives/make_cards.py` renders page 1 of each of the 46 published PDFs into three branded JPEG cards (1200×627 for LinkedIn link previews and og:image; 1080×1080; 1080×1350) in `assets/creatives/<slug>/`, listed in `_data/creatives.yml`. Each post that links a PDF gains `card:`. Its `image:` (the share image) now points to the card where it was a generic photo, missing, or an SVG (LinkedIn does not show SVG); bespoke share cards and charts are kept (26 posts).
+- **Climate now** (`tools/dashboards/climate-now.html`): NI and GB grid carbon intensity, Mauna Loa CO2, ERA5 global temperature, NI/UK/world carbon budgets, HMRC monthly environmental tax receipts and annual totals. Hand-checked figures in `data/live/kpis.json` (checked 29 Nov 2026); nightly figures in `data/live/latest.json`. Added to `_data/dashboards.yml`.
+- **Deployment moves to GitHub Actions** (`.github/workflows/deploy.yml`): the site is built and deployed by Actions, with `_scripts/live/fetch_live.py` run before each build (nightly at 01:00 UTC and at the old scheduled-post times). No commits are made by the refresh. `publish-scheduled-posts.yml` is removed; its times are in the new workflow. **After merging, set Settings › Pages › Source to "GitHub Actions" and run "Deploy site" once.**
+- **PR check** now reports (never fails on) whether each live feed answers.
+- **The Library** (`_data/library.yml`): draft register of 105 items (posts, PDFs without a post, dashboards) with suggested sectors and regimes, for checking. Not yet shown on any page.
+
 ### v0.66.3 — 28 November 2026: home-page headline, Irish Sea slide replaced
 
 *Robert, 28 November 2026 (Master List chat): yes to replacing the Irish Sea carbon bill slide before it expires on 2 December.*

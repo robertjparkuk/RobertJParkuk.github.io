@@ -2,8 +2,9 @@
 title: "Larne already has taken carbon out of the atmosphere"
 date: 2026-11-21 20:00:00 +0000
 tags: [Carbon, Direct air capture, Larne, Innovation, Energy, Northern Ireland, Thought piece]
-image: /assets/photos/east-antrim-towards-the-coast.jpg
+image: /assets/creatives/2026-11-larne-already-has-taken-carbon-out-of-the-atmosphere/card-1200x627.jpg
 description: "A wind-driven direct air capture trial ran above the Port of Larne from 2023 to 2025. What it did, what it cost, what it did not do, and who decides what comes next."
+card: /assets/creatives/2026-11-larne-already-has-taken-carbon-out-of-the-atmosphere/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/east-antrim-towards-the-coast.jpg' | relative_url }}" alt="Green fields and hedges in east Antrim under a clear blue sky, looking down towards the coast, with industrial buildings and the sea in the distance" loading="lazy"><figcaption>East Antrim, looking towards the coast. Photo: Robert J. Park.</figcaption></figure>

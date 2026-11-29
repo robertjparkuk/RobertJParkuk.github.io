@@ -135,3 +135,9 @@ jobs:
           nodate=$(grep -E 'class="hero-slide[ "]' _site/index.html | grep -vc 'data-until=' || true)
           test "$nodate" -eq 0 || { echo "::error::Every hero slide needs an expiry date (data-until)"; exit 1; }
           echo "Latest thinking items: $(grep -o 'class="post-list latest-list"' -c _site/index.html)"
+
+      - name: Try the Climate now feeds (report only, never fails the check)
+        continue-on-error: true
+        run: |
+          pip install --quiet pandas odfpy
+          python3 _scripts/live/fetch_live.py --check

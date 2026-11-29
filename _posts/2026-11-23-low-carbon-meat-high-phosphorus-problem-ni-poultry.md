@@ -4,6 +4,7 @@ date: 2026-11-23 10:00:00 +0000
 image: /assets/poultry/2026-11/poultry-life-cycle-card.png
 tags: [Agriculture, Poultry, Eggs, Carbon, Lough Neagh, Windsor Framework, Northern Ireland, Thought piece]
 description: "Northern Ireland's poultry sector, from imported soy to eggshells: feed and carbon, phosphorus and Lough Neagh, bird flu, egg health advice and the EU deforestation rule that starts on 30 December 2026."
+card: /assets/creatives/poultry-life-cycle-ni-briefing/card-1200x627.jpg
 ---
 
 Chicken is the low-carbon meat. In Northern Ireland it is also bought with imported soy, ammonia and a phosphorus surplus concentrated in one catchment. Push diets toward poultry for climate reasons without fixing where the feed comes from and where the litter goes, and the problem moves from the atmosphere to the water.
