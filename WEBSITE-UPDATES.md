@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.67.0 — 29 November 2026: Focus on Engineering & Fabrication (goes live 3 December)
+
+*Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 3 December: the full page, PDF and dashboard are static files and go live as soon as they are merged; the post stub is future-dated to 3 Dec 08:00.*
+
+- New post `_posts/2026-12-03-focus-on-engineering-fabrication-december-2026.md` (issue 7), full briefing `blog/focus-on-engineering-fabrication-december-2026/index.html`, PDF and chart in `assets/focus-on-engineering/2026-12/`. Built by `/home/claude/focus/build` scripts (focuslib); figures checked to 29 November 2026 against NISRA BRES 2024, NIETS 2025, HMRC Regional Trade Statistics and HMRC CBAM guidance.
+- New dashboard `tools/dashboards/ni-engineering-fabrication.html`, card in `_data/dashboards.yml`, thumbnail `assets/dashboards/ni-engineering-fabrication.jpg`.
+- Short link `/go/engineering/` for the LinkedIn and X posts (Master List card x-li-fabricator-20261203).
+- Firms named only from public records (government, regulator or contract notice), neutral wording, at Robert's instruction of 29 November.
+- Backup before this batch: full-history git bundle made 29 November 2026 (431 commits).
+
 ### v0.66.3 — 28 November 2026: home-page headline, Irish Sea slide replaced
 
 *Robert, 28 November 2026 (Master List chat): yes to replacing the Irish Sea carbon bill slide before it expires on 2 December.*
