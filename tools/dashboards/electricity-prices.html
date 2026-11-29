@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Electricity prices since 1986: Northern Ireland and Great Britain in today's money | Robert J. Park</title>
+<meta name="description" content="What a typical household has paid per unit of electricity in Northern Ireland, England and Wales, and Scotland every year since 1986, in today's money, with UK electricity use. From Hansard and DESNZ.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/dashboards/electricity-prices.html">
+<meta property="og:title" content="Electricity prices since 1986: Northern Ireland and Great Britain in today's money | Robert J. Park">
+<meta property="og:description" content="What a typical household has paid per unit of electricity in Northern Ireland, England and Wales, and Scotland every year since 1986, in today's money, with UK electricity use. From Hansard and DESNZ.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/dashboards/electricity-prices.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/dashboards/electricity-prices.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+/* Site wrapper and tokens. The dashboard body below keeps its original classes; these tokens map them to the Robert J. Park brand. */
+:root{
+  --color-bg:#FFFFFF; --color-fg:#1B1817; --color-fg-muted:#5F5856; --color-panel:#F6F4F2; --color-border-line:#DDD6D2;
+  --color-ok:#2F7A3B; --color-warn:#B5650F; --color-bad:#B3121B;
+  --cds-chart-grid:#ECE7E4; --cds-chart-muted:#5E6E80; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#B3121B;
+  --font-anthropic-serif:'Fraunces',Georgia,'Times New Roman',serif; --font-anthropic-sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --cds-font-size-caption:14px; --cds-font-size-body:17px; --cds-font-size-heading:20px; --cds-font-size-title:clamp(28px,4vw,40px); --cds-font-weight-medium:600;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:36px;
+  --cds-pad-xs:5px; --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:16px; --cds-radius:8px; --cds-dur-slow:.3s;
+  --red:#B3121B; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:16px;line-height:1.45;
+  padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.site-top{max-width:72rem;margin:0 auto 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.site-top nav a{color:var(--color-fg-muted);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+a{color:var(--red)}
+.k-h2{font-family:var(--font-anthropic-serif);font-weight:600}
+.dash-skeleton{color:var(--color-fg-muted)}
+.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
+.src-list .k-card p{margin:var(--cds-gap-xs) 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.src-list ul{margin:var(--cds-gap-xs) 0 var(--cds-gap-sm);padding-left:1.1em;font-size:var(--cds-font-size-caption)}
+.src-list button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.src-list button:hover{border-color:var(--red)}
+.site-foot{max-width:72rem;margin:var(--cds-gap-xl) auto 0;border-top:1px solid var(--color-border-line);padding-top:14px;font-size:14px;color:var(--color-fg-muted)}
+@media print{.site-top nav,.src-list button{display:none}}
+</style>
+<style>.k-wrap { max-width: 72rem; margin-inline: auto; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.k-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.k-head p { color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg); font-size: var(--cds-font-size-body); max-width: 60rem; }
+.k-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+.k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+.k-tile, .k-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.k-tile .k-lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-tile .k-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0; min-height: 1.3em; }
+.k-tile .k-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-good { color: var(--color-ok); } .k-bad { color: var(--color-bad); }
+.k-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.k-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.k-card .k-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+.k-bars { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 4rem; }
+.k-bar-row { display: grid; grid-template-columns: minmax(6rem, 38%) 1fr auto; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.k-bar-label { color: var(--color-fg); overflow-wrap: anywhere; }
+.k-bar-track { height: 14px; background: var(--cds-chart-grid); border-radius: 7px; overflow: hidden; }
+.k-bar { display: block; height: 100%; background: var(--cds-chart-muted); border-radius: 7px; }
+.k-bar.k-accent { background: var(--cds-chart-status-critical); }
+.k-bars.k-blue .k-bar { background: var(--cds-chart-muted); }
+.k-bar-val { font-variant-numeric: tabular-nums; min-width: 4.5rem; text-align: right; color: var(--color-fg); }
+.k-tablebox { max-height: 34rem; overflow: auto; }
+.k-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+.k-table th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.k-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.k-table td.k-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.k-fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: 4rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.k-dot { width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+.k-callout { border-left: 3px solid var(--cds-chart-reference); padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-md); }
+.k-foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xl); }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+
+
+.k-bar-row.k-hi .k-bar-label{font-weight:600}
+.k-div{position:relative;height:14px;background:var(--cds-chart-grid);border-radius:7px}
+.k-div .k-mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.k-div .k-bar{position:absolute;top:0;height:100%}
+.k-bar.k-pos{background:var(--color-bad)} .k-bar.k-neg{background:var(--color-ok)}
+.k-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--cds-gap-md);font-size:13px}
+.k-src{font-size:13px;color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.k-wide{grid-column:1/-1}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.k-pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}.k-big.k-bad{color:var(--color-bad)}</style>
+<style>
+.cn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:var(--cds-gap-md)}
+.cn-stale{color:var(--color-warn);font-size:var(--cds-font-size-caption)}
+.cn-mix{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0;background:var(--color-border-line)}
+.cn-mix span{display:block;height:100%}
+.cn-spark{display:flex;align-items:flex-end;gap:2px;height:44px;margin:6px 0}
+.cn-spark span{flex:1;background:var(--color-fg-muted);min-height:1px}
+.cn-spark span:last-child{background:var(--red)}
+.k-tile .k-big{font-size:clamp(26px,3.4vw,36px)}
+.cn-row{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--color-border-line);padding:6px 0;font-size:var(--cds-font-size-body)}
+.cn-row b{font-variant-numeric:tabular-nums;font-weight:600}
+</style>
+<style>
+.ep-chart{width:100%;height:auto;display:block}
+.ep-chart text{fill:var(--color-fg-muted);font-size:12px;font-family:var(--font-anthropic-sans)}
+.ep-chart .ep-grid line{stroke:var(--cds-chart-grid)}
+.ep-chart .ep-axis{stroke:var(--color-border-line)}
+.ep-legend{display:flex;flex-wrap:wrap;gap:16px;font-size:var(--cds-font-size-caption);margin:8px 0}
+.ep-legend span{display:inline-flex;align-items:center;gap:6px}
+.ep-legend i{display:inline-block;width:22px;height:0;border-top:3px solid}
+.ep-toggle{display:inline-flex;border:1px solid var(--color-border-line);border-radius:8px;overflow:hidden;margin:6px 0}
+.ep-toggle button{font:inherit;font-size:14px;padding:6px 12px;border:0;background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.ep-toggle button[aria-pressed=true]{background:var(--red);color:#fff}
+.ep-tip{position:absolute;pointer-events:none;background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:6px;padding:6px 8px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.12);display:none;white-space:nowrap}
+.ep-wrap{position:relative}
+.k-table th.k-num{text-align:right}
+.ep-today{border:2px solid var(--red);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg);margin:0 0 var(--cds-gap-lg);font-size:var(--cds-font-size-body)}
+.ep-today b{color:var(--red)}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><img src="/assets/tools-mark.svg" alt="" width="30" height="30">Robert J. <b>Park</b> · Dashboards</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+<main id="dash-root">
+<div class="k-wrap">
+<header class="k-head"><h1>Electricity prices since 1986</h1>
+<p>What a typical household has paid for each unit of electricity in Northern Ireland, England and Wales, and Scotland, every year since 1986. Standing charge included. Figures from Hansard and the Department for Energy Security and Net Zero.</p>
+<p class="ep-today"><b>All prices are in today's money.</b> Every past year is converted to 2026 prices, so 20p in 1990 means what 20p buys now, not what it bought then. That is the fairest way to compare a bill from 1986 with one from 2025. The cash figures are one click away.</p></header>
+
+<div class="k-tiles" id="ep-tiles" aria-live="polite"></div>
+
+<h2 class="k-h2">Pence per kWh, typical household</h2>
+<div class="ep-toggle" role="group" aria-label="Price basis">
+ <button type="button" id="b-real" aria-pressed="true">Today's money (2026 prices)</button>
+ <button type="button" id="b-cash" aria-pressed="false">Cash at the time</button>
+</div>
+<div class="ep-legend" aria-hidden="true">
+ <span><i style="border-color:var(--red)"></i>Northern Ireland</span>
+ <span><i style="border-color:var(--color-fg)"></i>England and Wales</span>
+ <span><i style="border-color:var(--cds-chart-muted)"></i>Scotland</span>
+ <span><i style="border-color:var(--color-fg-muted);border-top-style:dashed"></i>Estimate, 1986–1989</span>
+</div>
+<div class="k-card ep-wrap"><svg class="ep-chart" id="ep-price" viewBox="0 0 900 420" role="img" aria-labelledby="ep-price-t ep-price-d"><title id="ep-price-t">Household electricity price, pence per kWh, 1986 to 2025</title><desc id="ep-price-d">Line chart for Northern Ireland, England and Wales, and Scotland. The full figures are in the table below.</desc></svg><div class="ep-tip" id="ep-tip"></div></div>
+<p class="k-note" id="ep-basis"></p>
+
+<div class="k-grid" style="margin-top:var(--cds-gap-lg)">
+ <div class="k-card"><h3>What changed, and when</h3>
+ <ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+  <li><b>1982–1990: the tariff link.</b> Government held NI tariffs to the highest in England and Wales and paid NIE the difference. It ended on 1 April 1990.</li>
+  <li><b>1990–1993: privatisation.</b> The England and Wales area boards were sold in 1990 and NIE in 1993.</li>
+  <li><b>April 1994: VAT on domestic fuel.</b> 8%, cut to 5% from September 1997. DESNZ bills include it from 1994; earlier years have none to include.</li>
+  <li><b>1996–2004: the long fall.</b> In real terms bills fell for a decade. NI fell less, and stayed dearer than England and Wales until 2007.</li>
+  <li><b>2008 onwards: gas.</b> Higher wholesale gas prices pushed bills up across the UK. NI joined the all-island Single Electricity Market in November 2007.</li>
+  <li><b>2016–2021: NI cheaper than GB.</b> On this measure NI bills sat below both England and Wales and Scotland.</li>
+  <li><b>2022–2023: the gas crisis.</b> GB bills jumped by about two fifths in real terms in 2022. On this measure NI rose later and less sharply, and by 2025 the gap was under 2p.</li>
+ </ul></div>
+ <div class="k-card"><h3>How much electricity the UK uses</h3>
+ <p class="k-note">UK consumption by final users and by households, terawatt hours a year. DUKES 2026, table 5.1.2. Use peaked in 2005 and has fallen by about a fifth since.</p>
+ <svg class="ep-chart" id="ep-use" viewBox="0 0 440 300" role="img" aria-labelledby="ep-use-t"><title id="ep-use-t">UK electricity consumption, TWh, 1986 to 2025</title></svg>
+ <div class="ep-legend" aria-hidden="true"><span><i style="border-color:var(--cds-chart-muted);border-top-width:8px"></i>All final users</span><span><i style="border-color:var(--red);border-top-width:8px"></i>Households</span></div>
+ <p class="k-note">A Northern Ireland series back to 1986 is not yet sourced. DfE's metered figures put NI consumption at about 7,300 GWh in 2023; the measure changed in 2025.</p></div>
+</div>
+
+<h2 class="k-h2">The figures</h2>
+<div class="k-card k-tablebox"><table class="k-table" id="ep-table"><caption class="k-note" style="text-align:left">Pence per kWh. “Today's money” is 2026 prices. E = estimate.</caption><thead><tr><th scope="col">Year</th><th scope="col" class="k-num">NI, today's money</th><th scope="col" class="k-num">E&amp;W, today's money</th><th scope="col" class="k-num">Scotland, today's money</th><th scope="col" class="k-num">NI, cash</th><th scope="col" class="k-num">E&amp;W, cash</th><th scope="col" class="k-num">Scotland, cash</th><th scope="col" class="k-num">UK use, TWh</th></tr></thead><tbody></tbody></table></div>
+<p class="k-actions"><a href="/data/dashboards/electricity-prices/series.json" download>Download the data (JSON)</a></p>
+
+<section class="k-card" style="margin-top:var(--cds-gap-xl)"><h3>Sources and method</h3>
+<p class="k-note"><b>Why today's money, and why the GDP deflator.</b> There is more than one way to measure inflation. CPI and RPI track what households buy, and the official CPI series only goes back to 1988. The GDP deflator tracks prices across the whole economy. It is the measure HM Treasury publishes for converting past figures to today's prices, and the one DESNZ uses in its own real-terms bill tables, so this chart follows that convention. A CPI-based series would show a similar shape but a somewhat different level, mainly in the late 1980s. "Today's money" means 2026 prices: the ONS deflator for 2025, uplifted by the Office for Budget Responsibility's forecast of 2.96% for 2026. When ONS publishes the 2026 outturn, the figures will move slightly.</p>
+<p class="k-note"><b>The price measure.</b> Each figure is the DESNZ average annual bill for a standard credit customer, divided by the consumption DESNZ assumed: 3,800 kWh to 2019, 3,600 kWh in 2020–21 and 3,400 kWh from 2022. It includes the standing charge, and VAT from April 1994. A household using less pays more per unit, because the standing charge is spread over fewer units. DESNZ revised its 2022 figures sharply when it moved to 3,400 kWh, so the 2022 peak here is lower than in older versions of the table. Before 2007, a year's bill covers roughly the fourth quarter of the year before to the third quarter of the year named.</p>
+<p class="k-note"><b>1986–1989 are estimates, shown dashed.</b> England and Wales: average area-board bills at 3,300 kWh (Hansard, 3 November 1994), scaled to the DESNZ basis using 1990, the year both sources cover. Northern Ireland: the NIE unit rate in October 1986 (5.68p) grossed up for the standing charge, then carried forward with the published overall NIE tariff rises of 9% (April 1988) and 6.1% (April 1989) and the roughly 8% intended for April 1990. That leaves a fall of about 3.6% in 1987, in line with the cuts in England and Wales that year, which the tariff link followed. Scotland has no comparable source before 1990.</p>
+<p class="k-note"><b>Not verified against a primary source:</b> the NI standing charge in 1986–1989 (estimated) and the exact April 1990 NI rise (Government said "around 8 per cent").</p>
+<ul class="k-note">
+ <li>DESNZ, <a href="https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics">Quarterly Energy Prices table 2.2.2</a>, average annual domestic electricity bills for UK countries (downloaded 29 November 2026).</li>
+ <li>HM Treasury, <a href="https://www.gov.uk/government/statistics/gdp-deflators-at-market-prices-and-money-gdp-october-2026-budget">GDP deflators at market prices, and money GDP, October 2026 (Budget)</a>. ONS outturn; OBR forecast for 2026.</li>
+ <li>DESNZ, <a href="https://www.gov.uk/government/statistics/electricity-chapter-5-digest-of-united-kingdom-energy-statistics-dukes">DUKES 2026 chapter 5, table 5.1.2</a> (30 July 2026).</li>
+ <li>Hansard, HC Deb 27 February 1987 vol 111 cc423-4W, <a href="https://api.parliament.uk/historic-hansard/written-answers/1987/feb/27/fuel-costs">regional domestic tariffs, October 1986</a>.</li>
+ <li>Hansard, HC Deb 17 October 1989 vol 158 cc66-7W, <a href="https://api.parliament.uk/historic-hansard/written-answers/1989/oct/17/electricity-charges">NIE tariff increases 1988 and 1989</a>.</li>
+ <li>Hansard, HC Deb 13 March 1990 vol 169 cc139-40W, <a href="https://api.parliament.uk/historic-hansard/written-answers/1990/mar/13/electricity-tariffs">end of the tariff link</a>.</li>
+ <li>Hansard, HC Deb 3 November 1994, <a href="https://publications.parliament.uk/pa/cm199394/cmhansrd/1994-11-03/Writtens-2.html">average household bills by regional electricity company, 1985–1993</a>.</li>
+ <li>Hansard, HC Deb 15 December 1994 vol 251 c737W, <a href="https://api.parliament.uk/historic-hansard/written-answers/1994/dec/15/electricity-charges">NI standard domestic tariff 1990–1994</a> (used as a cross-check).</li>
+</ul>
+<p class="k-note">Checked 29 November 2026. Rebuild: <code>python3 _scripts/dashboards/electricity_prices_build.py .</code></p></section>
+<p class="k-foot">More: <a href="/tools/dashboards/climate-now.html">Climate now</a> · <a href="/dashboards/">all dashboards</a> · <a href="/contact/">Book a free first call</a></p>
+</div>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. General information, not legal or tax advice. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<script>
+(async function(){
+const NS="http://www.w3.org/2000/svg";
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+let data;
+try{data=await (await fetch("/data/dashboards/electricity-prices/series.json")).json();}catch(e){document.getElementById("ep-basis").textContent="The data file could not be loaded.";return}
+const S=data.series, last=S[S.length-1];
+const fmt=v=>v==null?"–":v.toFixed(1);
+const lines=[["ni","--red"],["ew","--color-fg"],["sc","--cds-chart-muted"]];
+let mode="real";
+// tiles
+const peakNI=S.reduce((a,b)=>b.ni_real>a.ni_real?b:a), y1990=S.find(r=>r.year===1990);
+document.getElementById("ep-tiles").innerHTML=
+ `<div class="k-tile"><div class="k-lab">Northern Ireland, ${last.year}</div><div class="k-big">${fmt(last.ni_real)}p</div><div class="k-sub">per kWh in today's money (${fmt(last.ni_cash)}p cash)</div></div>`+
+ `<div class="k-tile"><div class="k-lab">England and Wales, ${last.year}</div><div class="k-big">${fmt(last.ew_real)}p</div><div class="k-sub">per kWh in today's money (${fmt(last.ew_cash)}p cash)</div></div>`+
+ `<div class="k-tile"><div class="k-lab">NI against 1990, real terms</div><div class="k-big">${last.ni_real>=y1990.ni_real?"+":""}${Math.round((last.ni_real/y1990.ni_real-1)*100)}%</div><div class="k-sub">from ${fmt(y1990.ni_real)}p to ${fmt(last.ni_real)}p, both in today's money</div></div>`+
+ `<div class="k-tile"><div class="k-lab">NI highest year, real terms</div><div class="k-big">${peakNI.year}</div><div class="k-sub">${fmt(peakNI.ni_real)}p per kWh in today's money</div></div>`;
+// table
+document.querySelector("#ep-table tbody").innerHTML=S.map(r=>`<tr><th scope="row">${r.year}${r.estimate?" E":""}</th>${["ni_real","ew_real","sc_real","ni_cash","ew_cash","sc_cash"].map(k=>`<td class="k-num">${fmt(r[k])}</td>`).join("")}<td class="k-num">${r.uk_final_twh.toFixed(0)}</td></tr>`).join("");
+const tip=document.getElementById("ep-tip");
+function drawPrice(){
+ const svg=document.getElementById("ep-price");[...svg.querySelectorAll("g,path,circle,rect.hit")].forEach(n=>n.remove());
+ const W=900,H=420,m={l:48,r:16,t:16,b:34};
+ const vals=S.flatMap(r=>lines.map(([k])=>r[k+"_"+mode])).filter(v=>v!=null);
+ const ymax=Math.ceil(Math.max(...vals)/5)*5;
+ const x=y=>m.l+(y-1986)/(2025-1986)*(W-m.l-m.r), yy=v=>H-m.b-(v/ymax)*(H-m.t-m.b);
+ const g=el("g",{class:"ep-grid"},svg);
+ for(let v=0;v<=ymax;v+=5){el("line",{x1:m.l,x2:W-m.r,y1:yy(v),y2:yy(v)},g);const t=el("text",{x:m.l-8,y:yy(v)+4,"text-anchor":"end"},g);t.textContent=v+"p"}
+ for(let y=1990;y<=2025;y+=5){const t=el("text",{x:x(y),y:H-m.b+20,"text-anchor":"middle"},g);t.textContent=y}
+ for(const [k,c] of lines){
+  const col=css(c)||"#000";
+  const pts=S.filter(r=>r[k+"_"+mode]!=null).map(r=>[x(r.year),yy(r[k+"_"+mode]),r.estimate]);
+  const est=pts.filter((p,i)=>p[2]||(pts[i-1]&&pts[i-1][2]));
+  const act=pts.filter(p=>!p[2]);
+  const d=a=>a.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("");
+  if(est.length>1) el("path",{d:d(est),fill:"none",stroke:col,"stroke-width":2.5,"stroke-dasharray":"6 5"},svg);
+  el("path",{d:d(act),fill:"none",stroke:col,"stroke-width":k==="ni"?3.5:2.5},svg);
+ }
+ const hit=el("rect",{class:"hit",x:m.l,y:m.t,width:W-m.l-m.r,height:H-m.t-m.b,fill:"transparent"},svg);
+ const guide=el("path",{d:"",stroke:css("--color-fg-muted"),"stroke-dasharray":"2 3"},svg);
+ hit.addEventListener("pointermove",ev=>{const b=svg.getBoundingClientRect();const px=(ev.clientX-b.left)*W/b.width;
+  const yr=Math.max(1986,Math.min(2025,Math.round(1986+(px-m.l)/(W-m.l-m.r)*39)));const r=S.find(s=>s.year===yr);
+  guide.setAttribute("d",`M${x(yr)} ${m.t}V${H-m.b}`);
+  tip.innerHTML=`<b>${yr}${r.estimate?" (estimate)":""}</b><br>NI ${fmt(r["ni_"+mode])}p · E&amp;W ${fmt(r["ew_"+mode])}p · Scotland ${fmt(r["sc_"+mode])}p`;
+  tip.style.display="block";const L=(x(yr)/W)*b.width;tip.style.left=Math.min(L+12,b.width-230)+"px";tip.style.top="20px"});
+ hit.addEventListener("pointerleave",()=>{tip.style.display="none";guide.setAttribute("d","")});
+ document.getElementById("ep-basis").textContent=mode==="real"
+  ?"Shown in today's money: every year converted to 2026 prices with the GDP deflator. The method is under Sources and method."
+  :"Shown in cash at the time. These are not comparable across years because of inflation; switch back to today's money to compare.";
+}
+function drawUse(){
+ const svg=document.getElementById("ep-use"),W=440,H=300,m={l:40,r:8,t:10,b:28},ymax=400;
+ const bw=(W-m.l-m.r)/S.length, yy=v=>H-m.b-(v/ymax)*(H-m.t-m.b);
+ const g=el("g",{class:"ep-grid"},svg);
+ for(let v=0;v<=ymax;v+=100){el("line",{x1:m.l,x2:W-m.r,y1:yy(v),y2:yy(v)},g);el("text",{x:m.l-6,y:yy(v)+4,"text-anchor":"end"},g).textContent=v}
+ S.forEach((r,i)=>{const X=m.l+i*bw;
+  el("rect",{x:X+.5,y:yy(r.uk_final_twh),width:bw-1,height:yy(0)-yy(r.uk_final_twh),fill:css("--cds-chart-muted")},svg);
+  el("rect",{x:X+.5,y:yy(r.uk_domestic_twh),width:bw-1,height:yy(0)-yy(r.uk_domestic_twh),fill:css("--red")},svg);
+  if(r.year%10===0||r.year===1986) el("text",{x:X+bw/2,y:H-m.b+16,"text-anchor":"middle"},g).textContent=r.year;});
+}
+const bR=document.getElementById("b-real"),bC=document.getElementById("b-cash");
+bR.onclick=()=>{mode="real";bR.setAttribute("aria-pressed","true");bC.setAttribute("aria-pressed","false");drawPrice()};
+bC.onclick=()=>{mode="cash";bC.setAttribute("aria-pressed","true");bR.setAttribute("aria-pressed","false");drawPrice()};
+drawPrice();drawUse();
+})();
+</script>
+</body>
+</html>
