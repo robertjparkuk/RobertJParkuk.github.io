@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.68.0 — 29 November 2026: Site index and search
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): asked for a Site Index showing the whole structure, and a search box.*
+
+- **Site index** at `/site-index/` (`site-index.md`): main pages; every briefing and paper PDF, grouped by type; Focus On issues; dashboards; tools; puzzles and guides; Learn explainers by theme; the elements; every blog post by month. It is built from the site's own data, so new content appears without editing the page.
+- **Search** at `/search/` (`search.md`, `search.json`): searches titles, summaries and text of posts, Learn explainers, pages, elements, tools, dashboards and PDFs, entirely in the browser (no outside service, no tracking). There is a search box in the header on every page, and "Site index" and "Search" are in the footer.
+- `_scripts/site_index/build.py` lists the self-contained HTML pages (tools, puzzles, dashboards, guides, Focus On issues) in `_data/static_pages.yml`; the deploy workflow reruns it before each build.
+- PR check: confirms `search.json` is valid and the site index has content.
+
 ### v0.67.0 — 29 November 2026: share cards for every PDF, Climate now dashboard, nightly data feed, the Library
 
 *Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): yes to the thumbnail look and sizes, the 1am data refresh, a GB grid figure alongside NI, Treasury environmental tax receipts, and the sweep for a register.*

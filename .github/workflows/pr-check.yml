@@ -136,6 +136,11 @@ jobs:
           test "$nodate" -eq 0 || { echo "::error::Every hero slide needs an expiry date (data-until)"; exit 1; }
           echo "Latest thinking items: $(grep -o 'class="post-list latest-list"' -c _site/index.html)"
 
+      - name: Check the search index and site index
+        run: |
+          python3 -c "import json; d=json.load(open('_site/search.json')); print(len(d), 'search entries'); assert len(d) > 100"
+          test -s _site/site-index/index.html && grep -c '<li>' _site/site-index/index.html
+
       - name: Try the Climate now feeds (report only, never fails the check)
         continue-on-error: true
         run: |
