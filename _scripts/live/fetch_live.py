@@ -82,34 +82,44 @@ def _rows(obj):
     return []
 
 
-def _soni(area, day):
-    d = day.strftime("%d-%b-%Y")
-    url = ("https://www.smartgriddashboard.com/api/chart/?region=NI&chartType=default&dateRange=day"
-           f"&dateFrom={d}&dateTo={d}&areas={area}")
-    rows = _rows(get_json(url, {"Eirgrid-Content-Request": "Nextjs", "Accept": "application/json"}))
-    out = []
-    for r in rows:
-        k = {kk.lower(): vv for kk, vv in r.items()}
-        if k.get("value") is not None:
-            out.append((k.get("effectivetime"), float(k["value"])))
-    return out
+def _soni(area, d_from, d_to):
+    """Rows for one area between two dates, as (UTC datetime, value). Retries once:
+    the dashboard sometimes returns no rows and then a full set a minute later."""
+    from zoneinfo import ZoneInfo
+    url = ("https://www.smartgriddashboard.com/api/chart/?region=NI&chartType=default&dateRange=week"
+           f"&dateFrom={d_from:%d-%b-%Y}&dateTo={d_to:%d-%b-%Y}&areas={area}")
+    hdr = {"Eirgrid-Content-Request": "Nextjs", "Accept": "application/json"}
+    for attempt in range(2):
+        rows = _rows(get_json(url, hdr))
+        out = []
+        for r in rows:
+            k = {kk.lower(): vv for kk, vv in r.items()}
+            if k.get("value") is None or not k.get("effectivetime"):
+                continue
+            t = dt.datetime.strptime(k["effectivetime"], "%d-%b-%Y %H:%M:%S").replace(tzinfo=ZoneInfo("Europe/London"))
+            out.append((t.astimezone(dt.timezone.utc), float(k["value"])))
+        if out:
+            return sorted(out)
+        import time; time.sleep(20)
+    return []
 
 
 def ni_grid():
-    today, yest = NOW.date(), NOW.date() - dt.timedelta(days=1)
-    co2 = _soni("co2intensity", today) or _soni("co2intensity", yest)
-    co2_y = _soni("co2intensity", yest)
-    wind_y, dem_y = _soni("windactual", yest), _soni("demandactual", yest)
-    if not co2 and not co2_y:
+    from zoneinfo import ZoneInfo
+    local = NOW.astimezone(ZoneInfo("Europe/London")).date()
+    yest = local - dt.timedelta(days=1)
+    on = lambda rows, day: [v for t, v in rows if t.astimezone(ZoneInfo("Europe/London")).date() == day]
+    co2 = _soni("co2intensity", yest, local)
+    if not co2:
         raise RuntimeError("no NI rows returned")
-    share = None
-    if wind_y and dem_y and sum(v for _, v in dem_y):
-        share = round(100 * sum(v for _, v in wind_y) / sum(v for _, v in dem_y), 1)
-    latest = co2[-1] if co2 else co2_y[-1]
+    wind, dem = _soni("windactual", yest, local), _soni("demandactual", yest, local)
+    co2_y, wind_y, dem_y = on(co2, yest), on(wind, yest), on(dem, yest)
+    share = round(100 * sum(wind_y) / sum(dem_y), 1) if wind_y and dem_y and len(wind_y) == len(dem_y) and sum(dem_y) else None
+    latest = co2[-1]
     return {
         "intensity_g_per_kwh": round(latest[1]),
-        "as_at": latest[0],
-        "yesterday_avg_g_per_kwh": round(sum(v for _, v in co2_y) / len(co2_y)) if co2_y else None,
+        "as_at": iso(latest[0]),
+        "yesterday_avg_g_per_kwh": round(sum(co2_y) / len(co2_y)) if len(co2_y) >= 90 else None,
         "yesterday": yest.isoformat(),
         "wind_share_of_demand_yesterday_pct": share,
         "source": "SONI/EirGrid Smart Grid Dashboard (dashboard data, not a documented API)",
@@ -226,7 +236,7 @@ def main():
                 out["blocks"][key] = {"status": "unavailable"}
             print(f"FAIL  {key}: {type(e).__name__}: {e}")
     if a.check:
-        print(json.dumps(out, indent=1)[:6000])
+        print(json.dumps({k: {kk: vv for kk, vv in v.items() if kk != "last_12_months"} for k, v in out["blocks"].items()}, indent=1))
         return 0
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as fh:
