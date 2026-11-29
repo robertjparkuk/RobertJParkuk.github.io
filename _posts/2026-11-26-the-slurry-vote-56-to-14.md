@@ -4,6 +4,7 @@ date: 2026-11-26 00:30:00 +0000
 tags: [Agriculture, Slurry, Phosphorus, Lough Neagh, Water, Stormont, Northern Ireland, Focus on Agriculture]
 image: /assets/focus-on-agriculture/2026-11-slurry-vote/slurry-vote-card.png
 description: "Stormont voted 56 to 14 for flexibility on the slurry closed period and the Minister said no. What the motion asked, what the evidence says, how Wales, Ireland and the EU handle it, and a better way."
+card: /assets/creatives/the-slurry-vote-56-to-14-briefing/card-1200x627.jpg
 ---
 
 Stormont has voted, by four to one, to ask for more give in the slurry rules. The Minister has said no. Each side is partly right. The Assembly is right that a criminal defence is a poor substitute for a rule. The Minister is right that a dry day in November is not a growing day. Our neighbours have built something between the two, and Northern Ireland has not.

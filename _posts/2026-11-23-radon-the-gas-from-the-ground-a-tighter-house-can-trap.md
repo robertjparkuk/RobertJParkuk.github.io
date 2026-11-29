@@ -4,6 +4,7 @@ date: 2026-11-23 10:00:00 +0000
 tags: ["Elements", "Learn", "Radon", "Buildings", "Health", "Geology", "Northern Ireland"]
 image: /assets/learn/periodic-table-rn.png
 description: "Radon in climate, soil, land and the air: where it comes from, why energy retrofits can raise it, the action levels and building rules in Northern Ireland, and how it is regulated at work."
+card: /assets/creatives/radon-briefing/card-1200x627.jpg
 ---
 
 *Element 86 seeps out of the rocks under our feet. It cannot be seen, smelt or tasted, and the only way to know the level in a building is to measure it.*

@@ -2,8 +2,9 @@
 title: "Who cuts the hedge? Roads, verges and ditches in Northern Ireland"
 date: 2026-11-21 06:30:00 +0000
 tags: ["Public realm", "Roads", "Land", "Hedges", "Drainage", "Northern Ireland"]
-image: /assets/photos/boundary-hedge-east-antrim.jpg
+image: /assets/creatives/2026-11-who-cuts-the-hedge-briefing/card-1200x627.jpg
 description: "Who is responsible for roadside hedges, verges and ditches in Northern Ireland, who pays, and where the rules leave a gap. A plain guide for landowners, councils and farmers."
+card: /assets/creatives/2026-11-who-cuts-the-hedge-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/boundary-hedge-east-antrim.jpg' | relative_url }}" alt="An overgrown boundary hedge with old fence posts and a bare tree, a grazed field behind it and a power station on the coast in the distance" loading="lazy"><figcaption>A boundary hedge in east Antrim: thorn, bramble, a tree and the remains of a fence. The law has no definition for any of it.</figcaption></figure>

@@ -32,6 +32,13 @@
       as_at: "Emissions to 2024 (DAERA, 9 June 2026); status checked 23 November 2026"
       related_title: "The Act that outran its plan"
       related: /blog/2026/11/the-act-that-outran-its-plan/
+    - title: "Climate now"
+      page: /tools/dashboards/climate-now.html
+      thumb: /assets/dashboards/climate-now.jpg
+      summary: "The grid, the air and the budgets. Electricity carbon in Northern Ireland and Great Britain, CO2 at Mauna Loa, the world's temperature, the NI, UK and world carbon budgets, and HMRC's monthly environmental tax receipts."
+      as_at: "Refreshed every night at 1am; budget and tax totals checked 29 November 2026"
+      related_title: "NI emissions against its carbon budgets"
+      related: /tools/dashboards/ni-carbon-budgets.html
     - title: "NI Consultations Monitor"
       page: /tools/dashboards/ni-consultations-monitor.html
       thumb: /assets/dashboards/ni-consultations-monitor.jpg

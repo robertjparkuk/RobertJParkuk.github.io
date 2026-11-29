@@ -2,13 +2,14 @@
 title: "Northern Ireland Screen is fantastic. So how do we grow it?"
 date: 2026-11-02 00:40:00 +0000
 tags: [Creative industries, Economy, Public affairs, Carbon, Northern Ireland, Thought piece]
-image: /assets/photos/giants-causeway.jpg
+image: /assets/creatives/2026-11-ni-screen-how-do-we-grow-it-briefing/card-1200x627.jpg
 description: "NI Screen turned £73m of public money into £477m of local spend. Three scenarios for what comes next, and five practical ways to grow the screen industry in Northern Ireland."
 hero_eyebrow: "Screen · Skills · Northern Ireland"
 hero_title: "Northern Ireland Screen is fantastic. <em>How do we grow it?</em>"
 hero_lead: "£73m of public money brought £477m of production spend into NI in four years. With budgets tightening and Dublin raising its incentives, standing still is the riskiest option. Here are three scenarios and five ways to grow."
 hero_button: "Read the piece"
 hero_button2: ["Talk about public affairs", "/contact/"]
+card: /assets/creatives/2026-11-ni-screen-how-do-we-grow-it-briefing/card-1200x627.jpg
 ---
 
 *Few public bodies in Northern Ireland can show a return like NI Screen's. That is exactly why its next four years shouldn't be left to a year-by-year budget.*

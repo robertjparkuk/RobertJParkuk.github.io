@@ -2,8 +2,9 @@
 title: "Overseas Territories and carbon: Gibraltar, the Falklands and the rest under the UK ETS and CBAM"
 date: 2026-11-25 00:30:00 +0000
 tags: ["Carbon", "UK ETS", "EU ETS", "CBAM", "Gibraltar", "Briefing"]
-image: /assets/photos/shipping-containers.jpg
+image: /assets/creatives/2026-11-overseas-territories-and-carbon-briefing/card-1200x627.jpg
 description: "How the UK ETS, the EU ETS and UK CBAM treat ships, flights and goods moving between the UK and the British Overseas Territories, what the 2028 linking terms would change, and where Gibraltar's new treaty fits."
+card: /assets/creatives/2026-11-overseas-territories-and-carbon-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/shipping-containers.jpg' | relative_url }}" alt="Stacked shipping containers at a port" loading="lazy"><figcaption>For carbon pricing, a territory port is a port outside the UK.</figcaption></figure>

@@ -4,6 +4,7 @@ date: 2026-11-30 07:30:00 +0000
 tags: ["Elements", "Learn", "Carbon", "Climate", "Soil", "Peat", "Northern Ireland"]
 image: /assets/learn/periodic-table-c.png
 description: "Carbon in climate, soil, land, agri-food and the air: CO₂ and methane, soil and peat carbon, Northern Ireland's emissions and carbon budgets, and how to handle carbon gases and dusts safely."
+card: /assets/creatives/carbon-briefing/card-1200x627.jpg
 ---
 
 *Element 6 is in every living thing, every fuel and every limestone hill. Climate policy is mostly the business of counting where it goes.*

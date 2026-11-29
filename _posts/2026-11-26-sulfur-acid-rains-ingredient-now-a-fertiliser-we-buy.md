@@ -4,6 +4,7 @@ date: 2026-11-26 07:30:00 +0000
 tags: ["Elements", "Learn", "Sulfur", "Air quality", "Slurry", "Agriculture", "Northern Ireland"]
 image: /assets/learn/periodic-table-s.png
 description: "Sulfur in climate, soil, land, agri-food and the air: from acid rain to crop nutrient, slurry gas safety, SF₆ in switchgear, and the rules that apply in Northern Ireland."
+card: /assets/creatives/sulfur-briefing/card-1200x627.jpg
 ---
 
 *Element 16 used to fall on our fields for free, as pollution. We cleaned the air, and now farmers buy it in a bag.*

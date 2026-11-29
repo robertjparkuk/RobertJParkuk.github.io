@@ -8,6 +8,7 @@ hero_eyebrow: "Christmas · Product safety · Public realm"
 hero_title: "Deck the halls, check the rules. <em>Twelve ways to a better Christmas.</em>"
 hero_lead: "Loose plastic glitter is restricted in Larne and legal in Stranraer. Belfast has swapped its real tree for a £77,500 artificial one. Your turkey foil is a carbon border good. Here is the history, the rules and what to do. Nollaig Shona daoibh."
 hero_until: 2026-12-24
+card: /assets/creatives/2026-11-christmas-decorations-briefing/card-1200x627.jpg
 ---
 
 *Update, 21 November 2026: the food and farm-goods (SPS) agreement was concluded at the UK–EU summit on 20 November and is aimed at 1 March 2028, not 2027. It is not yet law. See [what the summit agreed]({% post_url 2026-11-21-the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take %}).*
