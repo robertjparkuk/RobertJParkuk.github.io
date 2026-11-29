@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.69.0 — 29 November 2026: electricity prices since 1986
+### v0.70.0 — 29 November 2026: electricity prices since 1986
 
 *Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a tracker of pence per kWh for NI and GB from 1986 in real terms, with grid usage; check Hansard for 1986–1997; show 1986–89 as dashed estimates; make clear the prices are in today's money.*
 
@@ -41,6 +41,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
   - The dashboard is listed under Climate now in `_data/dashboards.yml`.
 - **Short link:** `go/power` redirects to the dashboard with UTM `postcard-power`. The postcard (1080x1350 and 1200x627, with the brand QR) is on the Mac in Creatives - Claude/Postcards.
 - **Not yet sourced:** a Northern Ireland electricity-use series back to 1986.
+### v0.69.0 — 29 November 2026: COP31 in plain English (post, briefing PDF, four infographics)
+
+*Robert, 29 November 2026 (WORK chat): apply all 16 COP31 review panels, rebuild tonight, one PR; Robert merges. Master List card x-cop31-plain-english (panels x-cop31-panel-01 to -16).*
+
+- **Post** `_posts/2026-11-29-cop31-in-plain-english.md`, published Sunday 29 November 2026 22:30 on Robert's instruction in chat (was due with Monday's noon rebuild). Free first call and CBAM Desk only (launch gates closed); no prices. "Book a free first call" button near the top; links to the CBAM Desk, Is it a CBAM good?, the UK CBAM Countdown and Learn; infographics open full size when tapped. No home-page hero fields, so the current slides are not displaced.
+- **Briefing PDF** `assets/briefings/2026-11-cop31-in-plain-english-briefing.pdf` (6 pages, A4), built from the post by `_scripts/briefings/cop31/build_pdf.py`. "Talk it through" box sits before the Sources.
+- **Infographics** in `assets/briefings/cop31/`, drawn by `_scripts/briefings/cop31/graphics.py`: then and now (Paris 2015 v Antalya 2026); timeline 1992–2028 (Belém 2025 shown as agreement reached; Copenhagen 2009 and Antalya 2026 as no deal); four scenarios ("Rules change" label, rule 42 caveat); road to COP33 (UK and EU CBAM dates above the line, UN talks below).
+- **Share cards** for the PDF in `assets/creatives/2026-11-cop31-in-plain-english-briefing/`; `_data/creatives.yml` updated by `make_cards.py`.
+- **Checked 29 November 2026:** decision 1/CMA.7 overshoot wording (UNFCCC); US exit from the UNFCCC on 27 February 2027 (C.N.102.2026); HMRC household-impact line (TIIN); DESNZ £3.8bn linking gain and price convergence (methodology note, 19 May 2025); OECD US$115.9bn for 2022; WMO 1.44°C and 1.48°C. EU CBAM dates (certificates 1 February 2027, first declaration 30 September 2027, 50-tonne threshold) from ICAP and law-firm summaries of Regulation (EU) 2025/2083; the EUR-Lex text itself was not opened.
 
 ### v0.68.1 — 29 November 2026: rules dashboards rechecked
 

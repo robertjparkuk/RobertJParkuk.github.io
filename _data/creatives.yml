@@ -45,6 +45,15 @@
     1200x627: /assets/creatives/2026-11-christmas-decorations-briefing/card-1200x627.jpg
     1080x1080: /assets/creatives/2026-11-christmas-decorations-briefing/card-1080x1080.jpg
     1080x1350: /assets/creatives/2026-11-christmas-decorations-briefing/card-1080x1350.jpg
+- slug: 2026-11-cop31-in-plain-english-briefing
+  title: 'COP31 in plain English: what happened in Antalya, and what comes next'
+  kicker: Briefing
+  pdf: /assets/briefings/2026-11-cop31-in-plain-english-briefing.pdf
+  post: _posts/2026-11-29-cop31-in-plain-english.md
+  cards:
+    1200x627: /assets/creatives/2026-11-cop31-in-plain-english-briefing/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-11-cop31-in-plain-english-briefing/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-11-cop31-in-plain-english-briefing/card-1080x1350.jpg
 - slug: 2026-11-crown-dependencies-ferries-and-carbon-briefing
   title: 'Crown Dependencies, ferries and carbon: the Isle of Man, Jersey and Guernsey under the UK ETS and CBAM'
   kicker: Briefing
