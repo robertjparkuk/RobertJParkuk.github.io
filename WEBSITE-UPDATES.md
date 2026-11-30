@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.70.5 — 30 November 2026: "Site index" link on the standalone tool, dashboard and puzzle pages
+
+*Robert, 30 November 2026 (WORK chat), answering whether the Site index link should go on the pages with their own headers: "Yes".*
+
+- **Dashboards (20) and the Carbon Ready Reckoner:** "Site index" added at the end of the main navigation, after Contact.
+- **Standalone tools and puzzles (13), whose headers have no navigation:** a small underlined "Site index" link sits under the brand mark. It uses the page's own text colour, so it reads in light and dark themes.
+- **Christmas decorations dashboard:** added to its breadcrumb line.
+- Every self-contained page under `tools/`, `tools/dashboards/` and `puzzles/` now links to the Site index.
+
 ### v0.70.4 — 30 November 2026: who emitted the world's CO2, on Climate now
 
 *Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a dynamic, colourful graphic on Climate now showing each country's share of global emissions from 1750 to today, with the total growing over time. Draft approved 29 Nov ("add it").*
