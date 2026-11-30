@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.70.6 — 30 November 2026: Services page brought into line with the price gate and the CBAM wording rule
+
+*Found by the Site Index panel review, 30 November 2026 (WORK chat).*
+
+- **`services.md`, public affairs:** the £1,100 a day guide rate was shown although `pi_cover` and `aml_supervised` are both false. It is now behind the same test as every other price; until both are true the line says only that disbursements are charged at cost.
+- **`services.md`, CBAM:** "goods arriving in Northern Ireland from Ireland or the rest of the EU count as UK CBAM imports" was stated as fact. It now says "may count", gives it as Robert's reading of Finance Act 2026 s.144, not yet confirmed by HMRC, and says a customs adviser should confirm it, matching the CBAM Desk and "Who I work with" pages.
+
 ### v0.70.4 — 30 November 2026: who emitted the world's CO2, on Climate now
 
 *Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a dynamic, colourful graphic on Climate now showing each country's share of global emissions from 1750 to today, with the total growing over time. Draft approved 29 Nov ("add it").*
