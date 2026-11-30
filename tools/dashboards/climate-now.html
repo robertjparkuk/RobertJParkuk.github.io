@@ -157,7 +157,7 @@ a{color:var(--red)}
   <div class="ge-fig" id="ge-potFig"><svg id="ge-potSvg" role="img" aria-label="Circle sized to total emissions, split by country"></svg></div>
   <ul class="ge-leg" id="ge-leg"></ul></div>
 </div>
-<p class="ge-cap" id="ge-cap" aria-live="polite"></p>
+<p class="ge-cap"><span id="ge-cap" aria-live="polite"></span><span id="ge-why" hidden> <a href="/learn/was-it-the-sun/#fossil-fingerprint">Why?</a> See also <a href="/learn/co2e-and-global-warming-potential/">how long each gas lasts</a>.</span></p>
 <div class="ge-ctrl">
  <button id="ge-play" aria-pressed="false">Play</button>
  <input type="range" id="ge-slide" min="1750" max="2025" value="1750" aria-label="Year">
@@ -268,7 +268,7 @@ function render(){
  const t=tot(idx);$("ge-tot").textContent=(mode==="annual"?"emitted that year: ":"emitted since 1750: ")+fmt(t);
  const L=leader(idx);
  $("ge-leg").innerHTML=[...K].sort((p,q)=>val(q,idx)-val(p,idx)).map(k=>{const sh=t?100*val(k,idx)/t:0;return `<li class="${k===L?"lead":""}"><i style="background:${COL[k]}"></i><span>${esc(k)}${k===L?" (largest)":""}</span><span class="n">${sh<1&&sh>0?"<1":Math.round(sh)}%</span></li>`}).join("");
- $("ge-cap").textContent=caption(y);drawStream();drawPot();
+ $("ge-cap").textContent=caption(y);$("ge-why").hidden=(y<2025);drawStream();drawPot();
 }
 function stop(){playing=false;clearInterval(timer);$("ge-play").textContent="Play";$("ge-play").setAttribute("aria-pressed","false")}
 $("ge-play").addEventListener("click",()=>{if(playing)return stop();if(idx>=N-1)idx=0;playing=true;$("ge-play").textContent="Pause";$("ge-play").setAttribute("aria-pressed","true");
