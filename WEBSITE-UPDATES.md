@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.70.3 — 29 November 2026: CBAM Desk prices hidden until both launch gates clear
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): "yes hide the price ladder on CBAM desk" (Master List card x-cbam-desk-prices-gate-20261129).*
+
+- **`cbam-desk.md`:** the five service headings, the unit sentence and the £550 credit line now show figures only when `pi_cover` and `aml_supervised` are both true in `_config.yml`. Until then the headings carry no price, the "Opening for booking shortly" note says fixed prices will be published when booking opens, and the free first call stays bookable. The descriptions of each service are unchanged.
+- **`services.md`:** the carbon inventory price line (Project and Carbon Journey) was gated on `pi_cover` alone; it now needs both gates, like every other price on the site.
+- **Not changed:** the worked liability examples (HMRC illustrative rates and default values) and the £50,000 UK threshold, which are regulatory figures, not prices. When both gates are set to true, the full price ladder returns with no further edit.
+
 ### v0.70.2 — 29 November 2026: summit line on the three CBAM Desk sub-pages
 
 - `cbam-desk/checklist.md`, `cbam-desk/is-it-a-cbam-good.md`, `cbam-desk/sample-review.md`: a dated note under the opening paragraph. The UK intends to exempt EU, EEA and Swiss-origin goods from 1 January 2027 (HMRC draft legislation, 23 November 2026, checked on GOV.UK 29 November 2026); not law until enacted; Republic-to-NI loads flagged as a customs question. The sample review's 12-month plan row is updated to match, and the sample notes that its Dutch fertiliser line would fall away if the exemption is enacted as drafted.

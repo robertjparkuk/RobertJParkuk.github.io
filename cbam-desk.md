@@ -48,17 +48,18 @@ Check your exact code on the [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-go
 
 Invest NI publishes a free CBAM toolkit, and HMRC has a free registration checker: use them. What I add is a written, product-by-product answer for both the UK and EU regimes, written for your MD, customer or accountant, including the cases the free tools miss, such as goods from Ireland and the EU and movements from NI to Great Britain.
 
-{% unless site.aml_supervised and site.pi_cover %}
-> **Opening for booking shortly.** Answers, Checks, the Readiness Review, Projects and the CBAM Desk subscription open once my HMRC registration for this kind of advice is complete and my professional indemnity cover is in place. You can book the free first call now, and I'll let you know the day the rest opens. The prices below are the prices that will apply.
+{% assign prices_open = false %}{% if site.aml_supervised and site.pi_cover %}{% assign prices_open = true %}{% endif %}
+{% unless prices_open %}
+> **Opening for booking shortly.** Answers, Checks, the Readiness Review, Projects and the CBAM Desk subscription open once my HMRC registration for this kind of advice is complete and my professional indemnity cover is in place. You can book the free first call now, and I'll let you know the day the rest opens. Fixed prices will be published here when booking opens.
 {% endunless %}
 
-Every price comes from one unit, so you can see how they relate: an Answer is one unit, a Check is two, a Review four and a Project ten.
+{% if prices_open %}Every price comes from one unit, so you can see how they relate: an Answer is one unit, a Check is two, a Review four and a Project ten.{% else %}The services step up in size, so you can see how they relate: a Check is twice an Answer, a Review four times and a Project ten times.{% endif %}
 
 ### First call: free
 
 30 minutes to talk through your products and trade, and whether you need anything at all.
 
-### Answer: £550
+### Answer{% if prices_open %}: £550{% endif %}
 
 One written answer on one line. A line is one four-digit commodity heading from one supplier or one supply route. Typical Answers:
 
@@ -66,17 +67,17 @@ One written answer on one line. A line is one four-digit commodity heading from 
 - **Default or actual?** Tell me the tonnes, commodity code, origin and destination. You get one page comparing the bill on default values (with the mark-up) against a plausible actual value, the saving, and what verification would cost, so you know whether to chase supplier data at all.
 - <span id="ni-cbam-status-letter"></span>**NI CBAM status letter, bespoke.** Send me the CBAM questionnaire your EU customer sent you. You get a one-page reply to send on. It quotes the Commission's Q&A, says your goods are produced in NI and not subject to CBAM, and lists the customs-status evidence to attach. If your customer wants a figure for its own carbon reporting, the letter gives one. Any origin question is flagged for a customs adviser. A free template version is being prepared.
 
-### Check: £1,100
+### Check{% if prices_open %}: £1,100{% endif %}
 
 Up to five lines, or one topic. The usual one is the **Fertiliser and Packaging CBAM Check**, for merchants, co-ops, drinks firms and food processors. Your fertiliser, can, keg, drum and foil purchases are mapped to the UK and EU lists (in, out, or ask your customs agent). It covers who is the importer on your supply routes, including from Ireland, a £50,000 test on last year's invoices, a liability estimate from HMRC's default values, and a paragraph to send suppliers asking for origin and emissions data.
 
-### Two-Regime Readiness Review: £2,200
+### Two-Regime Readiness Review{% if prices_open %}: £2,200{% endif %}
 
 Up to 15 lines. It starts with one question: who is the importer, you, your supplier or your customer? Then a short questionnaire and a 90-minute call. Your products and trade are mapped against the UK and EU carbon border rules by commodity code, including what is proposed for 2028, and against the other UK and EU rules that reach you in Northern Ireland. You get a 6–8 page written review with a 12-month plan: what applies, from when, and roughly what it could cost under current law and under the Commission's July 2026 proposal to slow the EU phase-in. A 30-minute follow-up call is included. See a [fictional sample review]({{ '/cbam-desk/sample-review/' | relative_url }}).
 
 If you import into the UK, the Review also covers the £50,000 threshold and registration, data requests written for up to five non-UK suppliers, and a carbon price relief check: whether each supplier's carbon pricing scheme qualifies, requests for the verifier-completed form HMRC needs from each producing installation, and a supplier-by-supplier view of whether claiming is worth the paperwork. It is unlikely to be worth it for goods bought through stockholders or from plants that get most of their allowances free, because free allowances count as zero price. You also get a 2027 liability estimate under central and high carbon prices. I will not structure your imports to stay under the £50,000 threshold.
 
-### Project: £5,500
+### Project{% if prices_open %}: £5,500{% endif %}
 
 One site or one programme. The usual one is the **Supplier Data Pack (verification-ready)**, for GB and non-UK producers whose EU or UK customers want actual embedded-emissions data. You get a monitoring plan in English, calendar-year emissions attributed to up to three CBAM goods at one site, the Commission's operator template (and the HMRC equivalent) completed, and a method statement, ready for the accredited verifier you appoint. I get quotes for you; the verifier's fee is passed on at cost and named. One verified 2026 dataset can serve your EU customers' 2026 declarations, due by 30 September 2027, and your UK customers' 2027 returns.
 
@@ -90,7 +91,7 @@ Made in Northern Ireland? You don't need this pack for EU customers. The [NI CBA
 
 The first returns are due by 31 May 2028. Preparing them is offered from 2028, priced on the same scale. Registration and the return are in your name, and you remain the liable person: a tax agent can submit returns but cannot register for you and carries no liability.
 
-### CBAM Desk: £550 a month
+### CBAM Desk{% if prices_open %}: £550 a month{% else %}: monthly subscription{% endif %}
 
 Customer data requests answered as they arrive. Each quarter you get a liability update as carbon prices move, plus one page on what would move your bill: precursor sourcing, fuel, and whether actual data now beats the default. It suits suppliers fielding EU questionnaires and importers through 2027. Up to four hours of my time a month, with more by agreement. **Cancel on one month's notice.**
 
@@ -98,7 +99,7 @@ Customer data requests answered as they arrive. Each quarter you get a liability
 
 - **Scope is counted in lines, not by material.** Alloy or stainless steel, NPK blends, mixed-material goods and special customs procedures count as two lines. If a job is too big for its level, it moves up one level.
 - **A hard deadline moves the job up one level.** There is no percentage surcharge.
-- **Credit:** £550 comes off the next level you book within three months.
+- **Credit:** {% if prices_open %}£550{% else %}the price of an Answer{% endif %} comes off the next level you book within three months.
 - Prices are fixed and quoted in writing before any work starts, and a quote holds for 90 days. {% if site.vat_registered %}All prices exclude VAT, which is charged at the prevailing rate.{% else %}Prices exclude VAT. VAT registration is in process.{% endif %} The delivery date goes in a one-page letter of engagement setting the scope and the information you supply. Prices change once a year, in January.
 
 If a UK–EU agreement exempts your goods from either CBAM, I will tell you in writing what still applies: goods from other countries, records, and your customers' data requests. You can end the monthly desk on one month's notice.

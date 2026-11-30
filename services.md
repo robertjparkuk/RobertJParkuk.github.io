@@ -48,7 +48,7 @@ A carbon inventory measures your organisation's greenhouse gas emissions across 
 
 I lead the work, with carbon accountants where the volume needs them. If you need the figures verified, that is done independently by a UKAS-accredited verifier, who reaches their own opinion.
 
-{% if site.pi_cover %}A carbon inventory for one site or organisation is a fixed-price Project at £5,500. Or take it as the **Carbon Journey**: £1,100 a month for 12 months, with the scope agreed in writing at the start. Both work alongside the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}) subscription.{% endif %}
+{% if site.aml_supervised and site.pi_cover %}A carbon inventory for one site or organisation is a fixed-price Project at £5,500. Or take it as the **Carbon Journey**: £1,100 a month for 12 months, with the scope agreed in writing at the start. Both work alongside the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}) subscription.{% endif %}
 
 **Free tools:** [Carbon Ready Reckoner]({{ '/tools/carbon-ready-reckoner.html' | relative_url }}), a first estimate from a year of bills · [The Carbon Jigsaw]({{ '/tools/carbon-jigsaw.html' | relative_url }}) · [The Scopes Map]({{ '/tools/scopes-map.html' | relative_url }})
 
