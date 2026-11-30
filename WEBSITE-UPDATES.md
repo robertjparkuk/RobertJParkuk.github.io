@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.69.0 — 30 November 2026: Focus on schedule page
+
+*Robert, 30 November 2026 (WORK, Focus On chat): extend the Focus on run to June 2027, add Horticulture, and publish the schedule.*
+
+- New page `/focus-on/` (`focus-on.md`) listing every Focus on issue and the forward schedule to June 2027, grouped by month. An issue shows "Out now" with a link once its date has passed and it has a `link`; otherwise "Coming". The page updates itself at each site build.
+- New data file `_data/focus_on.yml` (68 entries: 9 published, 59 scheduled). Edit this file to move or add issues.
+- Not yet in the site index: add it when `_scripts/site_index/build.py` is next run.
+
 ### v0.70.6 — 30 November 2026: Services page brought into line with the price gate and the CBAM wording rule
 
 *Found by the Site Index panel review, 30 November 2026 (WORK chat).*
