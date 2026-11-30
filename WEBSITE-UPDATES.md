@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.70.4 — 30 November 2026: who emitted the world's CO2, on Climate now
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a dynamic, colourful graphic on Climate now showing each country's share of global emissions from 1750 to today, with the total growing over time. Draft approved 29 Nov ("add it").*
+
+- **`tools/dashboards/climate-now.html`:** new section "Who emitted the world's CO2, 1750 to 2025", placed before "What Treasury collects". It has an animated stacked chart of fossil CO2 by country, a circle drawn to scale with the year's total and split by country, a ranked legend, and captions at the turning points (US overtakes the UK 1888–90; China overtakes the US 2006). Controls: Play/Pause, a year slider, "Each year" or "Total since 1750", and "Tonnes" or "Share". Motion is slower when reduced motion is set.
+- **Data:** `data/dashboards/global-emissions/series.json`, built by `_scripts/dashboards/global_emissions_build.py` from Our World in Data's co2-data file (Global Carbon Budget 2026). Checked on 29 Nov 2026 against the Global Carbon Project's own "National fossil carbon emissions v2026" file: 18 spot checks from 1850 to 2025 match. 1750–1849 come from OWID's extension of the series and are labelled as such.
+- **"Why?" link** (Robert, 30 Nov 00:02): when the chart reaches 2025, the caption ending "Britain's early start still counts in the running total" gets a "Why?" link to a new section, and a second link to the CO₂e and GWP explainer, which covers how long each gas lasts and how strongly it warms.
+- **`_learn/was-it-the-sun.md`:** new section "The fingerprint in the carbon itself" (`#fossil-fingerprint`). Covers the carbon-14 dilution (Suess effect), the fall in carbon-13 and the fall in oxygen, the IPCC AR6 "unequivocal" finding, and why the running total matters. Sources: IPCC AR6 WG1 Ch. 5 and Graven, Keeling and Rogelj 2020. Suess 1955 is cited from memory and flagged to verify. Checked date moved to 30 Nov.
+- Not yet on the site: a thumbnail or postcard for this chart.
+
 ### v0.70.3 — 29 November 2026: CBAM Desk prices hidden until both launch gates clear
 
 *Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): "yes hide the price ladder on CBAM desk" (Master List card x-cbam-desk-prices-gate-20261129).*
