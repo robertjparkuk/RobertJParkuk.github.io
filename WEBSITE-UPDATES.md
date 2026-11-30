@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.71.0 — 30 November 2026: Terra Firma publishing schedule
+
+*Robert, 30 November 2026 (WORK chat): "a schedule that we will publish to website readers can see what's coming up and when" for the Terra Firma land briefings.*
+
+- **New page:** `terra-firma.md` at `/terra-firma/`. It introduces the series and the Young Explorer packs, then lists the coming issues in a table (date, title, what it covers). Published issues move to a "Published" list with links.
+- **Data:** `_data/terra_firma.yml` holds the schedule, with 19 entries: the Learn explainer, five briefings before Christmas, then one every other Monday from 11 January to 28 June 2027. To publish an issue, set `status: published` and add `url` (and `young_explorer_url`).
+- **`learn.md`:** a short "Terra Firma: briefings on land" section at the top links to the schedule.
+- No prices or priced products; launch gates unaffected.
+
 ### v0.70.6 — 30 November 2026: Services page brought into line with the price gate and the CBAM wording rule
 
 *Found by the Site Index panel review, 30 November 2026 (WORK chat).*

@@ -6,6 +6,10 @@ lead: Plain-English explainers on carbon, from the terms people mix up to the ru
 description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, offsets, the rules behind them, an interactive periodic table of every element and a map of 169 future technologies."
 ---
 
+## Terra Firma: briefings on land
+
+A briefing on land in Northern Ireland every fortnight, from peat and soil to mud, rocks and beaches, each with a free Young Explorer pack for schools and community groups. [See what is coming up and when]({{ '/terra-firma/' | relative_url }}).
+
 ## The elements
 
 <figure class="learn-figure"><a href="{{ '/tools/periodic-table.html' | relative_url }}"><img src="{{ '/assets/learn/periodic-table.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type, with phosphorus, nitrogen, sulfur, fluorine, antimony, magnesium, carbon and radon outlined in red" loading="lazy"></a><figcaption>Click the table to open the interactive version.</figcaption></figure>

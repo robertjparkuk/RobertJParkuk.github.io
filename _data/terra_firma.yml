@@ -1,0 +1,101 @@
+# Terra Firma: A Briefing on Land. Publishing schedule shown at /terra-firma/.
+# Each issue has a Young Explorer supplement for parents, schools and community groups.
+# status: planned | published. When an issue goes live, set status: published and add url (and young_explorer_url if separate).
+# Dates are targets and may move; keep this file and the WORK series plan in step.
+issues:
+  - no: "00"
+    date: 2026-12-02
+    title: The Language of Land
+    kind: Learn explainer
+    summary: Townlands to wards, the Land Registry and Registry of Deeds, conacre and fee farm grants, and the designations that decide what you can do with land.
+    status: planned
+  - no: "01"
+    date: 2026-12-02
+    title: Peat and the Bog
+    summary: Northern Ireland's biggest land carbon store, why most of it is leaking, fire and water on the Garron Plateau, and the peat-compost question.
+    status: planned
+  - no: "02"
+    date: 2026-12-04
+    title: The Living Skin
+    summary: Soil health, compaction, nutrients and soil carbon, out for World Soil Day.
+    status: planned
+  - no: "03"
+    date: 2026-12-09
+    title: What Lies Beneath
+    summary: Contaminated and brownfield land, and the clean-up law Northern Ireland never switched on.
+    status: planned
+  - no: "04"
+    date: 2026-12-14
+    title: Burns, Sheughs and Rivers
+    summary: Watercourses, drains, culverts and flooding, and who is responsible for the ditch.
+    status: planned
+  - no: "05"
+    date: 2026-12-18
+    title: Woods, Hedges and the Christmas Tree
+    summary: Woodland cover, hedgerows, beech and ash, deer, and planting targets.
+    status: planned
+  - no: "06"
+    date: 2027-01-11
+    title: Mud
+    summary: Mudflats, estuaries, silt and dredging, from Larne Lough to Belfast Lough.
+    status: planned
+  - no: "07"
+    date: 2027-01-25
+    title: Loughs, Fens and Wetlands
+    summary: Lough Neagh, fens and Ramsar sites, ahead of World Wetlands Day.
+    status: planned
+  - no: "08"
+    date: 2027-02-08
+    title: Who Decides?
+    summary: Planning and land, covering local development plans, permitted development, enforcement and land value.
+    status: planned
+  - no: "09"
+    date: 2027-02-22
+    title: Fire on the Hill
+    summary: Wildfire on the hills, the law and policing, and what it costs in peat, water and air, before the spring fire season.
+    status: planned
+  - no: "10"
+    date: 2027-03-08
+    title: Land on the Ballot
+    summary: Ten land decisions for the next Executive and Assembly.
+    status: planned
+  - no: "11"
+    date: 2027-03-22
+    title: Seeing Underground
+    summary: Ground-penetrating radar, LiDAR, satellite radar, drones and airborne surveys, and what they reveal.
+    status: planned
+  - no: "12"
+    date: 2027-04-05
+    title: Out and About
+    summary: Access, rights of way, outdoor pursuits, erosion and leaving no trace.
+    status: planned
+  - no: "13"
+    date: 2027-04-19
+    title: Rot Well
+    summary: Composting at home and at scale, covering food and green waste, digestate and peat-free growing.
+    status: planned
+  - no: "14"
+    date: 2027-05-03
+    title: The Rocks Beneath
+    summary: The Geological Survey of Northern Ireland, Tellus, radon, groundwater, minerals, quarries and geothermal energy.
+    status: planned
+  - no: "15"
+    date: 2027-05-17
+    title: Putting It Right
+    summary: How damaged and contaminated land is cleaned up, what it costs and how it is checked.
+    status: planned
+  - no: "16"
+    date: 2027-05-31
+    title: Beaches
+    summary: Sand, dunes, erosion, bathing water and litter, as the bathing season opens.
+    status: planned
+  - no: "17"
+    date: 2027-06-14
+    title: Worn Out
+    summary: Land degradation, covering erosion, compaction, nutrient overload, invasive species and sealed ground.
+    status: planned
+  - no: "18"
+    date: 2027-06-28
+    title: Old Ground
+    summary: Legacy military, communications and industrial sites, and what to do with them.
+    status: planned
