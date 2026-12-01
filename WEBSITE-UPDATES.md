@@ -33,7 +33,6 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New tool `tools/quarry-restoration.html` and entry on `/tools/`.
 - Short link `/go/quarrying/` for the LinkedIn and X posts (Master List card x-li-quarrying-20261204).
 
-### v0.67.0 — 29 November 2026: Focus on Engineering & Fabrication (goes live 3 December)
 ### v0.74.0 — 29 November 2026: Focus on Engineering & Fabrication (goes live 3 December)
 
 *Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 3 December: the full page, PDF and dashboard are static files and go live as soon as they are merged; the post stub is future-dated to 3 Dec 08:00.*
@@ -43,6 +42,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Short link `/go/engineering/` for the LinkedIn and X posts (Master List card x-li-fabricator-20261203).
 - Firms named only from public records (government, regulator or contract notice), neutral wording, at Robert's instruction of 29 November.
 - Backup before this batch: full-history git bundle made 29 November 2026 (431 commits).
+
 ### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
 
 - **New post:** `_posts/2026-12-01-terra-firma-peat-and-the-bog.md` at `/terra-firma/peat-and-the-bog/`. The full briefing with five figures (peat by the numbers, the peat cycle, the share of land, carbon and emissions, wet versus drained peat, the policy timeline).
