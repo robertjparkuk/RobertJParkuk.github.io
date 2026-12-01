@@ -29,6 +29,8 @@ SIZES = [(1200, 627), (1080, 1080), (1080, 1350)]
 KICKERS = [
     ("assets/consultations/", "Consultation response"),
     ("assets/focus-on-", "Focus On"),
+    ("assets/terra-firma/2026-12-young-explorer", "Young Explorer"),
+    ("assets/terra-firma/", "Terra Firma"),
     ("assets/briefings/elements/", "Element briefing"),
     ("assets/beef/", "Life cycle"), ("assets/pork/", "Life cycle"), ("assets/poultry/", "Life cycle"),
     ("assets/sheep/", "Life cycle"), ("assets/game/", "Life cycle"), ("assets/seafood/", "Life cycle"),

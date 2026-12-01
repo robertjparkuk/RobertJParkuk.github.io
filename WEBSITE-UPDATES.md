@@ -25,6 +25,21 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
+
+Builds on v0.71.0 (the schedule page, PR #158): merge that first.
+
+- **New post:** `_posts/2026-12-01-terra-firma-peat-and-the-bog.md` at `/terra-firma/peat-and-the-bog/`. The full briefing with five figures (peat by the numbers, the peat cycle, the share of land, carbon and emissions, wet versus drained peat, the policy timeline).
+- **New post:** `_posts/2026-12-01-terra-firma-the-language-of-land.md` at `/terra-firma/the-language-of-land/`. Learn explainer with four figures and an expanded section 7, "Find your own: tools and links", which lists official look-up tools checked on 1 December 2026.
+- **New section:** `young-explorer.md` at `/young-explorer/` lists every pack from `_data/terra_firma.yml`, and gives teachers hello@robertjpark.co.uk as their contact. **New page:** `young-explorer/peat-and-the-bog.md`, the first pack, with four figures.
+- **PDFs:** `assets/terra-firma/`: the briefing, the Young Explorer pack and The Language of Land, built to the brand manual (ink cover, Fraunces masthead, mark at 12 mm, 20 mm margins, ink/red/grey figures with sources).
+- **Figures:** `assets/terra-firma/2026-12/*.png` (2x), with alt text on every use.
+- **Schedule data:** issues 00 and 01 marked published, with `url`, `pdf`, `young_explorer_url` and `young_explorer_pdf`. `/terra-firma/` now shows "Read online", "Briefing (PDF)" and "Young Explorer pack" buttons for published issues, and links to Young Explorer and the Peat Checker.
+- **Learn:** the Terra Firma block now links to both issues and the pack.
+- **Share cards:** `assets/creatives/2026-12-*` (made with `make_cards.py`, which now has "Terra Firma" and "Young Explorer" kickers). `_data/creatives.yml` updated.
+- **Postcards:** `assets/postcards/terra-firma-peat-*`, `terra-firma-landwords-*` and `young-explorer-peat-*` (1080×1350 and 1200×627), each with the circular QR code. **Short links:** `/go/peat/`, `/go/landwords/`, `/go/youngexplorer/`.
+- The Peat Checker link (`/tools/peat-checker.html`) goes live with PR #161 (v0.72.0).
+
 ### v0.71.0 — 30 November 2026: Terra Firma publishing schedule
 
 *Robert, 30 November 2026 (WORK chat): "a schedule that we will publish to website readers can see what's coming up and when" for the Terra Firma land briefings.*

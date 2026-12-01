@@ -8,7 +8,7 @@ description: "Plain-English carbon explainers for Northern Ireland businesses, c
 
 ## Terra Firma: briefings on land
 
-A briefing on land in Northern Ireland every fortnight, from peat and soil to mud, rocks and beaches, each with a free Young Explorer pack for schools and community groups. [See what is coming up and when]({{ '/terra-firma/' | relative_url }}).
+A briefing on land in Northern Ireland every fortnight, from peat and soil to mud, rocks and beaches, each with a free Young Explorer pack for schools and community groups. Start with [The Language of Land]({{ '/terra-firma/the-language-of-land/' | relative_url }}): townlands, titles and the free tools to look up your own place. Then [Peat and the Bog]({{ '/terra-firma/peat-and-the-bog/' | relative_url }}), with its [Young Explorer pack]({{ '/young-explorer/peat-and-the-bog/' | relative_url }}). [See what is coming up and when]({{ '/terra-firma/' | relative_url }}).
 
 ## The elements
 

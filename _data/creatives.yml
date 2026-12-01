@@ -423,3 +423,30 @@
     1200x627: /assets/creatives/sheep-lamb-shearing-goats-ni-briefing/card-1200x627.jpg
     1080x1080: /assets/creatives/sheep-lamb-shearing-goats-ni-briefing/card-1080x1080.jpg
     1080x1350: /assets/creatives/sheep-lamb-shearing-goats-ni-briefing/card-1080x1350.jpg
+- slug: 2026-12-terra-firma-00-the-language-of-land
+  title: 'Terra Firma — The Language of Land: townlands, titles and the words that shape Northern Ireland'
+  kicker: Terra Firma
+  pdf: /assets/terra-firma/2026-12-terra-firma-00-the-language-of-land.pdf
+  post: _posts/2026-12-01-terra-firma-the-language-of-land.md
+  cards:
+    1200x627: /assets/creatives/2026-12-terra-firma-00-the-language-of-land/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-terra-firma-00-the-language-of-land/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-terra-firma-00-the-language-of-land/card-1080x1350.jpg
+- slug: 2026-12-terra-firma-01-peat-and-the-bog
+  title: Terra Firma — Peat and the Bog
+  kicker: Terra Firma
+  pdf: /assets/terra-firma/2026-12-terra-firma-01-peat-and-the-bog.pdf
+  post: _posts/2026-12-01-terra-firma-peat-and-the-bog.md
+  cards:
+    1200x627: /assets/creatives/2026-12-terra-firma-01-peat-and-the-bog/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-terra-firma-01-peat-and-the-bog/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-terra-firma-01-peat-and-the-bog/card-1080x1350.jpg
+- slug: 2026-12-young-explorer-01-peat-and-the-bog
+  title: Young Explorer — Peat and the Bog
+  kicker: Young Explorer
+  pdf: /assets/terra-firma/2026-12-young-explorer-01-peat-and-the-bog.pdf
+  post: young-explorer/peat-and-the-bog.md
+  cards:
+    1200x627: /assets/creatives/2026-12-young-explorer-01-peat-and-the-bog/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-young-explorer-01-peat-and-the-bog/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-young-explorer-01-peat-and-the-bog/card-1080x1350.jpg
