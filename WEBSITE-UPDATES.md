@@ -32,6 +32,23 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New page `/focus-on/` (`focus-on.md`) listing every Focus on issue and the forward schedule to June 2027, grouped by month. An issue shows "Out now" with a link once its date has passed and it has a `link`; otherwise "Coming". The page updates itself at each site build.
 - New data file `_data/focus_on.yml` (68 entries: 9 published, 59 scheduled). Edit this file to move or add issues.
 - Not yet in the site index: add it when `_scripts/site_index/build.py` is next run.
+### v0.75.0 — 29 November 2026: Focus on Quarrying, Cement & Minerals (goes live 4 December) and the Quarry Restoration Chooser
+
+*Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 4 December, after v0.74.0: the full page, PDF and tool are static files and go live as soon as they are merged; the post stub is future-dated to 4 Dec 08:00.*
+
+- New post `_posts/2026-12-04-focus-on-quarrying-cement-minerals-december-2026.md` (issue 8), full briefing `blog/focus-on-quarrying-cement-minerals-december-2026/index.html`, PDF and chart in `assets/focus-on-quarrying/2026-12/`. Figures checked to 29 November 2026 (DfE Annual Mineral Statement 2024, NISRA, HMRC CBAM rates and default values, UK ETS Registry, HMRC Aggregates Levy rates).
+- New tool `tools/quarry-restoration.html` and entry on `/tools/`.
+- Short link `/go/quarrying/` for the LinkedIn and X posts (Master List card x-li-quarrying-20261204).
+
+### v0.74.0 — 29 November 2026: Focus on Engineering & Fabrication (goes live 3 December)
+
+*Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 3 December: the full page, PDF and dashboard are static files and go live as soon as they are merged; the post stub is future-dated to 3 Dec 08:00.*
+
+- New post `_posts/2026-12-03-focus-on-engineering-fabrication-december-2026.md` (issue 7), full briefing `blog/focus-on-engineering-fabrication-december-2026/index.html`, PDF and chart in `assets/focus-on-engineering/2026-12/`. Built by `/home/claude/focus/build` scripts (focuslib); figures checked to 29 November 2026 against NISRA BRES 2024, NIETS 2025, HMRC Regional Trade Statistics and HMRC CBAM guidance.
+- New dashboard `tools/dashboards/ni-engineering-fabrication.html`, card in `_data/dashboards.yml`, thumbnail `assets/dashboards/ni-engineering-fabrication.jpg`.
+- Short link `/go/engineering/` for the LinkedIn and X posts (Master List card x-li-fabricator-20261203).
+- Firms named only from public records (government, regulator or contract notice), neutral wording, at Robert's instruction of 29 November.
+- Backup before this batch: full-history git bundle made 29 November 2026 (431 commits).
 
 ### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
 

@@ -60,6 +60,12 @@ Northern Ireland data on one page, from official statistics, with every table do
 
 [Open the CBAM Exposure Tracker →]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) · [EU Law and the Windsor Framework →]({{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }}) · [All dashboards →]({{ '/dashboards/' | relative_url }})
 
+<h2 class="tool-h"><img src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="48" height="48">Quarry Restoration Chooser</h2>
+
+**New.** Five questions about a worked-out or worked-down quarry in Northern Ireland, then six after-uses ranked best fit first: nature, water, farming, woodland, solar, infill and built development. Each lists the consents and NI law that apply, the carbon and money angle, and what to ask first. Law checked 28 November 2026.
+
+[Open the Quarry Restoration Chooser →]({{ '/tools/quarry-restoration.html' | relative_url }})
+
 <h2 class="tool-h"><img src="{{ '/assets/tools-mark.svg' | relative_url }}" alt="" width="48" height="48">Peat Checker</h2>
 
 Is there peat on this land, and what state is it in? A heat map shows where peatland is most likely across Northern Ireland, from DAERA's peatland map. Check a place by postcode, your location or a click on the map, then tick what you can see on the ground to place it in the peat cycle: forming, holding, drying out, cut over, converted to farmland or forestry, losing ground, or recovering. The map loads data from DAERA and OpenStreetMap only when you ask it to.
