@@ -76,9 +76,10 @@ a{color:var(--red)}
     <span><i class="sw" style="background:#e3615a"></i>10–25%</span>
     <span><i class="sw" style="background:#b3121b"></i>25–50%</span>
     <span><i class="sw" style="background:#6b0a10"></i>over 50%</span>
-    <label><input type="checkbox" id="outlines"> Show bog and fen outlines</label>
+    <label><input type="checkbox" id="outlines"> Show peatland outlines</label>
   </div>
-  <p class="note" id="mapnote" hidden>The heat map shows <em>mapped peatland habitat</em> (blanket bog, raised bog, fen and wet woodland on peat) from the NI Peatland Survey, drawn from 1970s and 1980s aerial photographs. It does not show peat soils that were drained long ago for grass, crops or forestry, so lowland farmland on peat can look empty here. Zoom in and switch on the outlines to see individual sites.</p>
+  <p class="note" id="mapnote" hidden>The heat map shows <em>mapped peatland habitat</em> (blanket bog, raised bog, fen and wet woodland on peat) from the NI Peatland Survey (all of it labelled simply "Peatland"), drawn from 1970s and 1980s aerial photographs. It does not show peat soils that were drained long ago for grass, crops or forestry, so lowland farmland on peat can look empty here. Zoom in and switch on the outlines to see individual sites; the squares fade as you zoom.</p>
+  <p class="note" id="total" hidden></p>
 </section>
 
 <section class="sec" aria-labelledby="h-check">
@@ -135,11 +136,11 @@ a{color:var(--red)}
 'use strict';
 var SVC='https://services-eu1.arcgis.com/kswen6BYexuc1SUk/arcgis/rest/services/PriorityHabitatsPeatland/FeatureServer/0/query';
 var CELL_LAT=0.045, CELL_LON=0.075; // about 5 km by 5 km at NI's latitude
-var map=null, outlineLayer=null, features=[], cells={};
+var map=null, outlineLayer=null, heatLayer=null, features=[], cells={};
 var $=function(id){return document.getElementById(id)};
 
 function colour(p){return p>=50?'#6b0a10':p>=25?'#b3121b':p>=10?'#e3615a':p>=2?'#f4a6a0':'#fbe3e1'}
-function habColour(t){t=(t||'').toLowerCase();return t.indexOf('blanket')>=0?'#7a3e1d':t.indexOf('raised')>=0?'#b3121b':t.indexOf('fen')>=0?'#2d6ca3':t.indexOf('wood')>=0?'#4f7f2a':'#6b5e58'}
+function heatOpacity(){var z=map?map.getZoom():8;return z<=9?.62:z===10?.42:z===11?.25:.12}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
 function q(params){
@@ -169,7 +170,7 @@ function buildHeat(){
   var layer=L.layerGroup();
   Object.keys(cells).forEach(function(k){var c=cells[k];var s=c.i*CELL_LAT,w=c.j*CELL_LON,n=s+CELL_LAT,e=w+CELL_LON;
     var km2=(CELL_LAT*111.32)*(CELL_LON*111.32*Math.cos((s+CELL_LAT/2)*Math.PI/180));var pct=Math.min(100,c.ha/(km2*100)*100);c.pct=pct;
-    L.rectangle([[s,w],[n,e]],{stroke:false,fillColor:colour(pct),fillOpacity:.62,interactive:true})
+    L.rectangle([[s,w],[n,e]],{stroke:false,fillColor:colour(pct),fillOpacity:heatOpacity(),interactive:true})
       .bindTooltip('About '+(pct<1?pct.toFixed(1):Math.round(pct))+'% of this square is mapped peatland ('+Math.round(c.ha).toLocaleString('en-GB')+' ha in '+c.n+' areas)').addTo(layer);});
   return layer;
 }
@@ -182,7 +183,10 @@ $('load').addEventListener('click',function(){
   map=L.map('map',{preferCanvas:true}).setView([54.62,-6.75],8);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Peatland © DAERA/NIEA, OGL'}).addTo(map);
   map.on('click',function(e){check(e.latlng.lat,e.latlng.lng)});
-  loadAll().then(function(f){features=f;buildHeat().addTo(map);
+  loadAll().then(function(f){features=f;heatLayer=buildHeat().addTo(map);
+    var tot=features.reduce(function(a,x){return a+(+((x.properties||{}).Area_Hectares)||0)},0);
+    $('total').textContent='DAERA\'s map holds '+features.length.toLocaleString('en-GB')+' peatland areas covering about '+Math.round(tot/1000).toLocaleString('en-GB')+',000 hectares, roughly '+Math.round(tot/1413000*100)+'% of Northern Ireland\'s land area.';$('total').hidden=false;
+    map.on('zoomend',function(){var o=heatOpacity();heatLayer.eachLayer(function(l){l.setStyle({fillOpacity:o})})});
     $('consent').hidden=true;$('legend').hidden=false;$('mapnote').hidden=false;$('needmap').hidden=true;
     ['pcgo','here'].forEach(function(id){$(id).disabled=false});
   }).catch(function(err){$('loadmsg').textContent='The peatland map could not be loaded ('+err.message+'). The DAERA service may be busy; try again later. Part 3 still works.';$('load').disabled=false;});
@@ -190,8 +194,8 @@ $('load').addEventListener('click',function(){
 
 $('outlines').addEventListener('change',function(){
   if(!map)return;
-  if(this.checked){if(!outlineLayer)outlineLayer=L.geoJSON({type:'FeatureCollection',features:features},{style:function(f){var c=habColour(f.properties&&f.properties.Hab_Type);return{color:c,weight:1,fillColor:c,fillOpacity:.35}},
-      onEachFeature:function(f,l){var p=f.properties||{};l.bindTooltip(esc(p.Hab_Type||'Peatland')+(p.Area_Hectares?' · '+(+p.Area_Hectares).toFixed(1)+' ha':''))}});outlineLayer.addTo(map);}
+  if(this.checked){if(!outlineLayer)outlineLayer=L.geoJSON({type:'FeatureCollection',features:features},{style:function(){return{color:'#7a3e1d',weight:1.2,fillColor:'#c98a5a',fillOpacity:.35}},
+      onEachFeature:function(f,l){var p=f.properties||{};l.bindTooltip('Mapped peatland'+(p.Area_Hectares?' · '+(+p.Area_Hectares).toFixed(1)+' ha':''))}});outlineLayer.addTo(map);}
   else if(outlineLayer)map.removeLayer(outlineLayer);
 });
 
@@ -206,8 +210,8 @@ function check(lat,lon){
     var cell=cellAt(lat,lon),pct=cell?cell.pct:0;
     var around=cell?'About '+(pct<1?pct.toFixed(1):Math.round(pct))+'% of the surrounding 5 km square is mapped peatland.':'No mapped peatland in the surrounding 5 km square.';
     if(on.features&&on.features.length){var a=on.features[0].attributes||{};
-      show('<p><strong>Yes: this point is on mapped peatland.</strong></p><p>Habitat: <strong>'+esc(a.Hab_Type||'peatland')+'</strong>'+(a.Area_Hectares?', part of an area of about '+(+a.Area_Hectares).toFixed(1)+' ha':'')+'.</p><p>'+around+'</p><p class="small">Mapped from aerial photographs of the 1970s and 1980s. Go to step 3 to judge what state it is in now. If it is a designated site, works need NIEA consent.</p>');
-      hint(a.Hab_Type);return;}
+      show('<p><strong>Yes: this point is on mapped peatland.</strong></p><p>'+(a.Area_Hectares?'It is part of a mapped peatland area of about '+(+a.Area_Hectares).toFixed(1)+' ha. ':'')+'The map does not say whether it is blanket bog, raised bog, fen or wet woodland on peat.</p><p>'+around+'</p><p class="small">Mapped from aerial photographs of the 1970s and 1980s. Go to step 3 to judge what state it is in now. If it is a designated site, works need NIEA consent.</p>');
+      hint();return;}
     return q(Object.assign({},base,{distance:1000,units:'esriSRUnit_Meter',returnCountOnly:true})).then(function(n){
       var c=n.count||0;
       show('<p><strong>'+(c?'Not on mapped peatland, but there '+(c===1?'is 1 mapped peatland area':'are '+c+' mapped peatland areas')+' within 1 km.':'No mapped peatland at this point or within 1 km.')+'</strong></p><p>'+around+'</p><p class="small">That does not rule out peat. Lowland bogs drained long ago for grass, crops or forestry are often missing from this map. Dark, spongy or crumbly black soil, or a field that sinks and stays wet, can mean peat underneath: use step 3, and ask for a peat-depth probe before any works.</p>');
@@ -215,7 +219,7 @@ function check(lat,lon){
   }).catch(function(err){show('<p>The check could not be completed ('+esc(err.message)+'). Try again shortly.</p>')});
 }
 function show(h){var r=$('result');r.hidden=false;r.innerHTML=h}
-function hint(t){var s=$('stage');if(!s.dataset.touched){s.innerHTML='<p class="note">Mapped as <strong>'+esc(t||'peatland')+'</strong>. Tick what you see on the ground below to place it in the cycle.</p>'}}
+function hint(){var s=$('stage');if(!s.dataset.touched){s.innerHTML='<p class="note">This point is on mapped peatland. Tick what you see on the ground below to place it in the cycle.</p>'}}
 
 $('pcgo').addEventListener('click',function(){
   var pc=$('pc').value.trim();if(!pc)return;show('<p>Finding '+esc(pc)+'…</p>');
