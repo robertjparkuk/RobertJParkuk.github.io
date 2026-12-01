@@ -18,6 +18,12 @@ New to carbon? Start with the plain-English explainers in [Learn]({{ '/learn/' |
 
 [Open the Carbon Ready Reckoner →]({{ '/tools/carbon-ready-reckoner.html' | relative_url }})
 
+<h2 class="tool-h"><img src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="48" height="48">F-gas checker for refrigeration</h2>
+
+**New.** Pick a fridge, freezer, chiller or refrigeration plant, its refrigerant and a date. The checker tells you whether it can be sold or installed new, and whether it can still be topped up, under the EU F-gas Regulation (EU) 2024/573, which applies in Northern Ireland. It works out the refrigerant's GWP from the Regulation's own figures and shows every date that applies. General information, not legal advice.
+
+[Open the F-gas checker →]({{ '/tools/fgas-checker.html' | relative_url }})
+
 <h2 class="tool-h"><img src="{{ '/assets/icons/carbon-jigsaw.svg' | relative_url }}" alt="" width="48" height="48">The Carbon Jigsaw</h2>
 
 A rough carbon checker for Northern Ireland businesses. Fill in each piece of the jigsaw from your bills and records: electricity, gas, oil, vehicles, refrigerants, water, waste, travel and commuting. You'll get a rough Scope 1, 2 and partial Scope 3 footprint, and the pieces you can't fill show what a full inventory would add. Your figures stay in your browser. Practise first with the sample bills.

@@ -25,6 +25,18 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.77.0 — 2 December 2026: cold chain post, fruit and veg dashboard, F-gas checker, refrigerant leaks
+
+*Robert, 1–2 December 2026 (WORK, cold chain chat): approved for publication.*
+
+- **New post** `_posts/2026-12-03-the-cold-chain-energy-carbon-and-cyber-risk.md` (dated 3 December 2026, 07:30), with social image `assets/social/cold-chain.jpg`.
+- **New dashboard** `/tools/dashboards/fruit-veg-footprint-nutrition.html`: 36 NI crops, with carbon, run-off, land, water, phosphate and potash offtake, and nutrition raw and cooked. Adds the section "What Northern Ireland could, and should, be growing" (Defra Family Food NI trends, hospitality and home kitchen). Data in `data/dashboards/fruit-veg/crops.json`, built by `_scripts/dashboards/fruit_veg_build.py` from the CSVs in `_scripts/dashboards/fruit_veg/`. Card added to `_data/dashboards.yml`; thumbnail `assets/dashboards/fruit-veg-footprint-nutrition.jpg`.
+- **New tool** `/tools/fgas-checker.html`: F-gas checker for NI (Regulation (EU) 2024/573, Annex IV points 2–7 and Article 13), with a GB note. Listed in `tools.md`.
+- **New Learn page** `/learn/refrigerant-leaks/` with three diagrams in `assets/learn/`.
+- **Social preview images** (1200×630) in `assets/social/` for the post, dashboard, checker and Learn page.
+- **Short links** `/go/coldchain/`, `/go/coldchain-x/`, `/go/fruitveg/`, `/go/fruitveg-x/` (UTM-tagged).
+- Both new HTML pages use the split-circle mark with the dark-mode reverse, as in v0.76.1.
+
 ### v0.76.1 — 2 December 2026: split-circle mark on tools, dashboards and puzzles
 
 - **`assets/tools-mark.svg`:** redrawn as the brand split circle (from `assets/brand/mark.svg`, centred in a square), replacing the jigsaw piece. The tool tiles on the home page and Tools page, favicons, puzzles, guides and the 21 Nov post pick it up without edits.
