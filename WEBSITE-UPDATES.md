@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.75.0 — 29 November 2026: Focus on Quarrying, Cement & Minerals (goes live 4 December) and the Quarry Restoration Chooser
+
+*Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 4 December, after v0.74.0: the full page, PDF and tool are static files and go live as soon as they are merged; the post stub is future-dated to 4 Dec 08:00.*
+
+- New post `_posts/2026-12-04-focus-on-quarrying-cement-minerals-december-2026.md` (issue 8), full briefing `blog/focus-on-quarrying-cement-minerals-december-2026/index.html`, PDF and chart in `assets/focus-on-quarrying/2026-12/`. Figures checked to 29 November 2026 (DfE Annual Mineral Statement 2024, NISRA, HMRC CBAM rates and default values, UK ETS Registry, HMRC Aggregates Levy rates).
+- New tool `tools/quarry-restoration.html` and entry on `/tools/`.
+- Short link `/go/quarrying/` for the LinkedIn and X posts (Master List card x-li-quarrying-20261204).
+
 ### v0.74.0 — 29 November 2026: Focus on Engineering & Fabrication (goes live 3 December)
 
 *Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 3 December: the full page, PDF and dashboard are static files and go live as soon as they are merged; the post stub is future-dated to 3 Dec 08:00.*
