@@ -34,6 +34,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Short link `/go/engineering/` for the LinkedIn and X posts (Master List card x-li-fabricator-20261203).
 - Firms named only from public records (government, regulator or contract notice), neutral wording, at Robert's instruction of 29 November.
 - Backup before this batch: full-history git bundle made 29 November 2026 (431 commits).
+
 ### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
 
 - **New post:** `_posts/2026-12-01-terra-firma-peat-and-the-bog.md` at `/terra-firma/peat-and-the-bog/`. The full briefing with five figures (peat by the numbers, the peat cycle, the share of land, carbon and emissions, wet versus drained peat, the policy timeline).
