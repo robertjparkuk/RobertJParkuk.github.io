@@ -38,14 +38,6 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Postcards:** `assets/postcards/terra-firma-peat-*`, `terra-firma-landwords-*` and `young-explorer-peat-*` (1080×1350 and 1200×627), each with the circular QR code. The peat and Young Explorer cards use soft illustrations in the brand greys with one red accent (a bog landscape with cotton grass; a dig through time to 1912); the Language of Land card uses Robert's own east Antrim photo. **Short links:** `/go/peat/`, `/go/landwords/`, `/go/youngexplorer/`.
 - The Peat Checker link (`/tools/peat-checker.html`) goes live with PR #161 (v0.72.0).
 
-### v0.71.0 — 30 November 2026: Terra Firma publishing schedule
-
-*Robert, 30 November 2026 (WORK chat): "a schedule that we will publish to website readers can see what's coming up and when" for the Terra Firma land briefings.*
-
-- **New page:** `terra-firma.md` at `/terra-firma/`. It introduces the series and the Young Explorer packs, then lists the coming issues in a table (date, title, what it covers). Published issues move to a "Published" list with links.
-- **Data:** `_data/terra_firma.yml` holds the schedule, with 19 entries: the Learn explainer, five briefings before Christmas, then one every other Monday from 11 January to 28 June 2027. To publish an issue, set `status: published` and add `url` (and `young_explorer_url`).
-- **`learn.md`:** a short "Terra Firma: briefings on land" section at the top links to the schedule.
-- No prices or priced products; launch gates unaffected.
 ### v0.72.0 — 1 December 2026: Peat Checker
 
 *Robert, 1 December 2026 (WORK chat, Terra Firma): "a peat checker to see if a land has peat on it and if it does what part of the cycle it's in, and a land map of where are most likely as a heat map".*
@@ -57,6 +49,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **`tools.md`:** new entry before the Land Repair Helix.
 - **Tested** with mocked service responses (map, heat squares, postcode, outlines, stage checklist; no script errors). Not yet tested against the live DAERA service from a browser: check on the PR before merging.
 
+### v0.71.0 — 30 November 2026: Terra Firma publishing schedule
+
+*Robert, 30 November 2026 (WORK chat): "a schedule that we will publish to website readers can see what's coming up and when" for the Terra Firma land briefings.*
+
+- **New page:** `terra-firma.md` at `/terra-firma/`. It introduces the series and the Young Explorer packs, then lists the coming issues in a table (date, title, what it covers). Published issues move to a "Published" list with links.
+- **Data:** `_data/terra_firma.yml` holds the schedule, with 19 entries: the Learn explainer, five briefings before Christmas, then one every other Monday from 11 January to 28 June 2027. To publish an issue, set `status: published` and add `url` (and `young_explorer_url`).
+- **`learn.md`:** a short "Terra Firma: briefings on land" section at the top links to the schedule.
+- No prices or priced products; launch gates unaffected.
 ### v0.70.6 — 30 November 2026: Services page brought into line with the price gate and the CBAM wording rule
 
 *Found by the Site Index panel review, 30 November 2026 (WORK chat).*
