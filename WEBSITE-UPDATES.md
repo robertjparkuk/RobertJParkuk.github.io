@@ -27,8 +27,6 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
 
-Builds on v0.71.0 (the schedule page, PR #158): merge that first.
-
 - **New post:** `_posts/2026-12-01-terra-firma-peat-and-the-bog.md` at `/terra-firma/peat-and-the-bog/`. The full briefing with five figures (peat by the numbers, the peat cycle, the share of land, carbon and emissions, wet versus drained peat, the policy timeline).
 - **New post:** `_posts/2026-12-01-terra-firma-the-language-of-land.md` at `/terra-firma/the-language-of-land/`. Learn explainer with four figures and an expanded section 7, "Find your own: tools and links", which lists official look-up tools checked on 1 December 2026.
 - **New section:** `young-explorer.md` at `/young-explorer/` lists every pack from `_data/terra_firma.yml`, and gives teachers hello@robertjpark.co.uk as their contact. **New page:** `young-explorer/peat-and-the-bog.md`, the first pack, with four figures.
