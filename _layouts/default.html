@@ -36,6 +36,12 @@
         <a href="{{ '/blog/' | relative_url }}" {% if p contains '/blog' %}aria-current="page"{% endif %}>Blog</a>
         <a href="{{ '/contact/' | relative_url }}" {% if p contains '/contact' %}aria-current="page"{% endif %}>Contact</a>
       </nav>
+      <form class="site-search" role="search" action="{{ '/search/' | relative_url }}" method="get">
+        <label for="site-q" class="sr-only">Search the site</label>
+        <input id="site-q" type="search" name="q" placeholder="Search" autocomplete="off">
+        <button type="submit" aria-label="Search">Search</button>
+        <a class="site-index-link" href="{{ '/site-index/' | relative_url }}">Site index</a>
+      </form>
     </div>
   </header>
 
@@ -54,6 +60,8 @@
           {% if site.linkedin != "" %} · <a href="{{ site.linkedin }}" rel="me">LinkedIn</a>{% endif %}
           {% if site.x and site.x != "" %} · <a href="{{ site.x }}" rel="me">X {{ site.x_handle }}</a>{% endif %}
           {% if site.whatsapp != "" %} · WhatsApp {{ site.whatsapp }}{% endif %}
+          · <a href="{{ '/site-index/' | relative_url }}">Site index</a>
+          · <a href="{{ '/search/' | relative_url }}">Search</a>
           · <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
           · <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
         </p>

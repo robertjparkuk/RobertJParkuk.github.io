@@ -282,3 +282,32 @@ h3 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; }
 .timeline-key { font-size: 0.85rem; color: var(--muted); margin: 0 0 2rem; }
 .example .tool-link { font-size: 0.95rem; border-top: 1px solid var(--rule); padding-top: 0.5rem; }
 .example .page-photo { margin: 0.75rem 0 0.5rem; }
+
+/* Search box (header), search page and site index — added 29 Nov 2026 */
+.site-search { display: flex; gap: 0.35rem; align-items: center; }
+.site-search input, .search-inline input {
+  font: inherit; font-size: 0.95rem; padding: 0.35rem 0.6rem; border: 1px solid var(--rule);
+  border-radius: 4px; background: var(--bg); color: var(--ink); min-width: 0; width: 11rem;
+}
+.site-search input:focus, .search-inline input:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: var(--red); }
+.site-search button, .search-inline button {
+  font: inherit; font-size: 0.9rem; font-weight: 600; padding: 0.35rem 0.75rem; border: 0; border-radius: 4px;
+  background: var(--red); color: #fff; cursor: pointer;
+}
+.site-search button:hover, .search-inline button:hover { background: var(--red-dark); }
+.site-index-link { font-size: 0.9rem; font-weight: 600; white-space: nowrap; margin-left: 0.35rem; color: var(--red); text-decoration: none; }
+.site-index-link:hover, .site-index-link:focus { text-decoration: underline; }
+@media (max-width: 40rem) { .site-search { width: 100%; } .site-search input { flex: 1; width: auto; } }
+.search-inline { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0 0 1.25rem; }
+.search-inline label { width: 100%; font-weight: 600; }
+.search-inline input { flex: 1; width: auto; min-width: 12rem; font-size: 1.05rem; padding: 0.5rem 0.75rem; }
+.search-results { padding-left: 1.25rem; }
+.search-results li { margin: 0 0 1.1rem; }
+.search-results li a { font-weight: 600; }
+.search-results p { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.95rem; }
+.search-results mark { background: var(--red-tint); color: var(--ink); padding: 0 1px; }
+.search-type, .si-note { color: var(--muted); font-size: 0.875rem; }
+.si-jump { margin: 0 0 1.5rem; line-height: 1.9; }
+.si-list { padding-left: 1.1rem; }
+.si-list li { margin: 0.2rem 0; }
+.si-inline { line-height: 1.9; }

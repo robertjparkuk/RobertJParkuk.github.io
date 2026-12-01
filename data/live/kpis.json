@@ -1,0 +1,36 @@
+{
+ "checked": "29 November 2026",
+ "ni": {
+  "emissions_2024_mt": 18.4, "below_base_year_pct": 29.4, "share_of_uk_emissions_pct": 4.9, "share_of_uk_population_pct": 2.8,
+  "budgets": [
+   {"period": "2023–27", "cut_pct": 33}, {"period": "2028–32", "cut_pct": 48}, {"period": "2033–37", "cut_pct": 62}
+  ],
+  "target_2040_pct": 77,
+  "note": "Average annual cut on the baseline. Climate Change (Carbon Budgets 2023-2037) Regulations (NI) 2024, approved by the Assembly December 2024. Fourth budget (2038–42): consulted, regulations not yet made (checked 29 November 2026).",
+  "sources": [
+   {"t": "NI greenhouse gas inventory 1990–2024 (DAERA/NISRA)", "u": "https://datavis.nisra.gov.uk/daera/northern-ireland-greenhouse-gas-inventory-1990-2024-statistical-bulletin.html"},
+   {"t": "Climate Change (Carbon Budgets 2023-2037) Regulations (NI) 2024", "u": "https://www.legislation.gov.uk/nidsr/2024/9780338023834"}
+  ]
+ },
+ "uk": {
+  "budgets": [{"n": 5, "period": "2028–32", "mt": 1725}, {"n": 7, "period": "2038–42", "mt": 535, "cut_vs_1990_pct": 87}],
+  "note": "Carbon budget 7 approved by Parliament on 24 June 2026; check the made Order on legislation.gov.uk. Budgets 1 to 3 were met.",
+  "sources": [
+   {"t": "Carbon budgets (GOV.UK)", "u": "https://www.gov.uk/guidance/carbon-budgets"},
+   {"t": "Setting the seventh carbon budget, written statement, 2 June 2026", "u": "https://www.gov.uk/government/news/energy-security-jobs-and-investment-boost-through-climate-action"}
+  ]
+ },
+ "world": {
+  "remaining_gt": [{"limit": "1.5°C", "gt": 170, "years": 4}, {"limit": "1.7°C", "gt": 525, "years": 12}, {"limit": "2°C", "gt": 1055, "years": 25}],
+  "fossil_co2_2025_gt": 38.1,
+  "note": "50% chance, from the start of 2026, at 2025 emission rates. Global Carbon Budget 2025 (13 November 2025); updated each November.",
+  "sources": [{"t": "Global Carbon Budget 2025 FAQs (Global Carbon Project)", "u": "https://globalcarbonbudget.org/the-global-carbon-budget-faqs-2025/"}]
+ },
+ "paris": {"note": "Paris Agreement: hold warming well below 2°C and pursue 1.5°C above pre-industrial levels."},
+ "tax_annual": [
+  {"item": "Climate Change Levy and Carbon Price Floor, 2024-25", "gbp_m": 1792, "src": "HMRC Environmental Taxes Bulletin (March 2026)", "u": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin"},
+  {"item": "UK ETS auction revenue, 2021 to 2025 in total", "gbp_m": 17800, "src": "National Audit Office", "u": "https://www.nao.org.uk/press-releases/incentives-for-future-decarbonisation-from-flagship-scheme-uncertain/"},
+  {"item": "Fuel duties, 2025-26 (OBR forecast)", "gbp_m": 24000, "src": "Office for Budget Responsibility", "u": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/fuel-duties/"}
+ ],
+ "vat_on_fuel": "VAT on road fuel is not published separately. HM Treasury has said it holds no figure for VAT paid by motorists (FOI 2018/07265); estimates come from bodies such as the RAC Foundation and are not official statistics."
+}

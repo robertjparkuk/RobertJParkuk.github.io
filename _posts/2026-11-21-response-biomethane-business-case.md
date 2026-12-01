@@ -10,8 +10,9 @@ still_open: true
 submitted: 2026-11-19
 outcome: awaited
 pdf: /assets/consultations/2026-11-dfe-biomethane-business-case-rfi-response.pdf
-image: /assets/photos/plant-room.jpg
+image: /assets/creatives/2026-11-dfe-biomethane-business-case-rfi-response/card-1200x627.jpg
 description: "My response to the Department for the Economy's request for information on a biomethane support scheme for industry, 2028 to 2035. Demand will follow recognition, not only price: a manufacturer will sign a long contract only if the certified gas counts in its reporting."
+card: /assets/creatives/2026-11-dfe-biomethane-business-case-rfi-response/card-1200x627.jpg
 ---
 The Department for the Economy is building a business case for a scheme to subsidise biomethane in industrial heat from 2028 to 2035, and has asked producers and users what they would supply and buy. My response answers the user questions as an adviser to manufacturers, and makes one argument: demand will follow recognition, not only price. A firm will sign a long purchase agreement for certified gas only if that gas counts where the firm reports.
 

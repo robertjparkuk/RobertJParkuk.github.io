@@ -4,6 +4,7 @@ date: 2026-11-24 07:30:00 +0000
 tags: ["Elements", "Learn", "Phosphorus", "Water", "Soil", "Agriculture", "Northern Ireland"]
 image: /assets/learn/periodic-table-p.png
 description: "Phosphorus in climate, soil, land, agri-food and the air: why it drives Lough Neagh's algal blooms, where it comes from, how to handle it safely and the rules that apply in Northern Ireland."
+card: /assets/creatives/phosphorus-briefing/card-1200x627.jpg
 ---
 
 *Element 15 grows our grass and our crops. Spread too much, and it grows algae instead.*

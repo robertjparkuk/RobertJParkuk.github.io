@@ -4,6 +4,7 @@ date: 2026-11-27 07:30:00 +0000
 tags: ["Elements", "Learn", "Fluorine", "F-gas", "PFAS", "Water", "Northern Ireland"]
 image: /assets/learn/periodic-table-f.png
 description: "Fluorine in climate, soil, land, agri-food and the air: F-gases, PFAS and fluoride, how to handle fluorine compounds safely, and why Northern Ireland follows different rules from Great Britain."
+card: /assets/creatives/fluorine-briefing/card-1200x627.jpg
 ---
 
 *Element 9 is the most reactive element there is. Bond it to carbon and it becomes almost indestructible, which is both the use and the problem.*

@@ -45,6 +45,7 @@ Even a site that collects nothing has to be hosted somewhere:
 
 - **Hosting (GitHub Pages).** The site is hosted by GitHub. When any GitHub Pages site is visited, GitHub logs the visitor's IP address for security purposes. I don't receive or have access to these logs. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **No other third parties.** Fonts, images and scripts are all served from this site itself. Your browser doesn't contact Google, social networks, advertisers or any other outside service when you read a page or use a tool.
+- **One exception, only when you ask: the [Peat Checker]({{ '/tools/peat-checker.html' | relative_url }}).** Its map loads nothing from outside until you press "Load the map". Then your browser fetches DAERA's peatland map through Esri's ArcGIS Online service and map tiles from OpenStreetMap, and, if you look up a postcode, sends that postcode to postcodes.io to find its location. Those services see your IP address and the area or postcode you ask about, as any website would. Nothing is sent to me. "Use my location" uses your browser's own location setting and only ever sends map coordinates to DAERA's service to check for peat.
 
 Links to LinkedIn, WhatsApp and other websites take you to services with their own privacy policies.
 

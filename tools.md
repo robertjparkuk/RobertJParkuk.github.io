@@ -66,6 +66,12 @@ Northern Ireland data on one page, from official statistics, with every table do
 
 [Open the Quarry Restoration Chooser →]({{ '/tools/quarry-restoration.html' | relative_url }})
 
+<h2 class="tool-h"><img src="{{ '/assets/tools-mark.svg' | relative_url }}" alt="" width="48" height="48">Peat Checker</h2>
+
+Is there peat on this land, and what state is it in? A heat map shows where peatland is most likely across Northern Ireland, from DAERA's peatland map. Check a place by postcode, your location or a click on the map, then tick what you can see on the ground to place it in the peat cycle: forming, holding, drying out, cut over, converted to farmland or forestry, losing ground, or recovering. The map loads data from DAERA and OpenStreetMap only when you ask it to.
+
+[Open the Peat Checker →]({{ '/tools/peat-checker.html' | relative_url }}) · Read with [Terra Firma — Peat and the Bog]({{ '/terra-firma/' | relative_url }})
+
 <h2 class="tool-h"><img src="{{ '/assets/icons/land-repair-helix.svg' | relative_url }}" alt="" width="48" height="48">The Land Repair Helix</h2>
 
 A design tool for healthier land, now with 22 base pairs. Each base pair links a problem (compacted soil, fertiliser overuse, flooding, blue-green algae, contamination, forever chemicals, oil spills, mown-out verges, flailed hedges) to the low-cost or nature-based fix that answers it. Choose your type of site and it builds a starter plan.

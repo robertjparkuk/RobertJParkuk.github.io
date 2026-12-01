@@ -4,6 +4,7 @@ date: 2026-11-25 07:30:00 +0000
 tags: ["Elements", "Learn", "Nitrogen", "Ammonia", "Air quality", "Agriculture", "Northern Ireland"]
 image: /assets/learn/periodic-table-n.png
 description: "Nitrogen in climate, soil, land, agri-food and the air: ammonia, nitrate and nitrous oxide, how to handle nitrogen safely, and the rules that apply in Northern Ireland."
+card: /assets/creatives/nitrogen-briefing/card-1200x627.jpg
 ---
 
 *Element 7 is most of the air we breathe and does nothing. Change its form and it feeds the world, kills bogs and warms the planet.*

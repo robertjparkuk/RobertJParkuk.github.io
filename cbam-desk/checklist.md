@@ -9,6 +9,8 @@ lead: What to start gathering now, whether you make CBAM goods or import them. F
 
 Under both the EU and UK CBAM, embedded emissions are counted inside fixed system boundaries and over a calendar year. A product carbon footprint or an Environmental Product Declaration (EPD) is not CBAM data: it uses different boundaries and is not verified the CBAM way. The source data is often the same, though, so this list is a good place to start.
 
+> **Update, 29 November 2026.** On 20 November 2026 the UK government said it intends to exempt CBAM goods of EU, EEA and Swiss origin from UK CBAM from 1 January 2027. HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) on 23 November 2026. It is not law yet: it goes through Parliament, may change, and would apply back to 1 January 2027 once enacted. Until then, keep the records the current law requires, including evidence of origin. Goods made anywhere else stay in. Whether a load from the Republic of Ireland into Northern Ireland is a UK CBAM import is a customs question: check it with a customs specialist.
+
 ## If you make CBAM goods (producers and processors)
 
 - **Site boundary and processes.** Which processes at your site make each CBAM good, set against the system boundaries in the rules.
