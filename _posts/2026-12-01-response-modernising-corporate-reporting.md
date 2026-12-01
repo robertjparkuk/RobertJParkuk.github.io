@@ -9,8 +9,9 @@ closed: 2026-11-30
 submitted: 2026-11-27
 outcome: awaited
 pdf: /assets/consultations/2026-11-dbist-modernising-corporate-reporting-response.pdf
-image: /assets/photos/boardroom.jpg
+image: /assets/creatives/2026-11-dbist-modernising-corporate-reporting-response/card-1200x627.jpg
 description: "My response to the Government's Modernising Corporate Reporting consultation: sequence the energy, carbon and sustainability changes behind the UK–EU carbon deal, not before 2029, and give smaller suppliers a safe harbour from duplicated data requests."
+card: /assets/creatives/2026-11-dbist-modernising-corporate-reporting-response/card-1200x627.jpg
 ---
 The Government wants to modernise corporate reporting. For Northern Ireland manufacturers, I asked it not to change energy, carbon and sustainability reporting while the UK–EU carbon framework is still settling. In 2026 the rules are known. In 2027 we know what is changing but not the detail. 2028 is unknown for both CBAM and carbon reporting. Changing Companies Act reporting in the same window would make smaller suppliers rebuild their data systems twice.
 

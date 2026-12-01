@@ -4,6 +4,7 @@ date: 2026-11-21 13:00:00 +0000
 image: /assets/game/2026-11/whos-a-pheasant-plucker-card.png
 tags: [Game, Venison, Food, Wildlife law, Carbon, Windsor Framework, Northern Ireland]
 description: "Game meat in Northern Ireland, field to plate: deer culls, licensing, lead shot, carbon, curing and the case against. As at 21 Nov 2026."
+card: /assets/creatives/whos-a-pheasant-plucker-game-meat-ni/card-1200x627.jpg
 ---
 
 Northern Ireland has no deer census, no cull return and, as far as I can confirm, no approved game-handling plant. Yet its venison is lean, wild and in demand, and most of the venison the UK eats is imported. This piece follows game from the hill to the plate and on to the skins and feathers. It covers who may shoot, sell and process it, what changes for lead shot and cured meat, and why NI sits under EU food law while GB does not. It weighs venison's carbon case, including the deer's own methane, and the part deer control plays in NI's tree-planting plan. It also sets out the case against released-bird shooting.

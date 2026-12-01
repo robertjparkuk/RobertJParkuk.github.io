@@ -2,12 +2,13 @@
 title: "Carved, binned and smashed: the full cost of Halloween pumpkins in Northern Ireland"
 date: 2026-11-01 20:58:00 +0000
 tags: [Food waste, Public realm, Wildlife, Councils, Northern Ireland, Briefing]
-image: /assets/photos/bins-collection.jpg
+image: /assets/creatives/2026-11-halloween-pumpkins-full-cost-briefing/card-1200x627.jpg
 description: "About 425,000 Halloween pumpkins go uneaten in Northern Ireland each year, along with 900 tonnes of food, tens of tonnes of seed, easy meals for rats and pulp on the pavements. The answer is not a no-fun council. It is to design the after-party."
 hero_eyebrow: "Halloween · Food waste · Public realm"
 hero_title: "Carved, binned and smashed. <em>Design the after-party, not the ban.</em>"
 hero_lead: "Northern Ireland bins about 425,000 uneaten Halloween pumpkins a year, plus tens of tonnes of seed. Then come the rats, the hedgehogs and the pulp on the pavements. Here is what it costs, and a better way to end the season."
 hero_button: "Read the briefing"
+card: /assets/creatives/2026-11-halloween-pumpkins-full-cost-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/bins-collection.jpg' | relative_url }}" alt="A refuse collection crew emptying wheelie bins on a street" loading="lazy"><figcaption>This week, around 900 tonnes of Halloween pumpkin will head for Northern Ireland's bins, caddies, parks and woods.</figcaption></figure>

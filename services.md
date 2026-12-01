@@ -28,7 +28,7 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 Northern Ireland manufacturers often trade into both the UK and EU markets, which means navigating two sets of carbon rules at once: the UK CBAM applies across the UK, including Northern Ireland, from 1 January 2027, while goods made in Northern Ireland are outside the EU CBAM. I help you work out:
 
 - whether the UK and EU Carbon Border Adjustment Mechanisms (CBAM) and the Corporate Sustainability Reporting Directive (CSRD) affect you, directly or through your customers
-- whether you are the importer at all: goods arriving in Northern Ireland from Ireland or the rest of the EU count as UK CBAM imports under the Finance Act 2026, and bolts, brackets, tanks, drums, cans, kegs and foil are CBAM goods, not just raw steel and aluminium
+- whether you are the importer at all: goods arriving in Northern Ireland from Ireland or the rest of the EU may count as UK CBAM imports (my reading of Finance Act 2026, section 144, not yet confirmed by HMRC; a customs adviser should confirm it for your goods), and bolts, brackets, tanks, drums, cans, kegs and foil are CBAM goods, not just raw steel and aluminium
 - what emissions and supply-chain data you'll need, and where to get it
 - how to prepare without building a reporting burden you don't need
 
@@ -48,7 +48,7 @@ A carbon inventory measures your organisation's greenhouse gas emissions across 
 
 I lead the work, with carbon accountants where the volume needs them. If you need the figures verified, that is done independently by a UKAS-accredited verifier, who reaches their own opinion.
 
-{% if site.pi_cover %}A carbon inventory for one site or organisation is a fixed-price Project at £5,500. Or take it as the **Carbon Journey**: £1,100 a month for 12 months, with the scope agreed in writing at the start. Both work alongside the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}) subscription.{% endif %}
+{% if site.aml_supervised and site.pi_cover %}A carbon inventory for one site or organisation is a fixed-price Project at £5,500. Or take it as the **Carbon Journey**: £1,100 a month for 12 months, with the scope agreed in writing at the start. Both work alongside the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}) subscription.{% endif %}
 
 **Free tools:** [Carbon Ready Reckoner]({{ '/tools/carbon-ready-reckoner.html' | relative_url }}), a first estimate from a year of bills · [The Carbon Jigsaw]({{ '/tools/carbon-jigsaw.html' | relative_url }}) · [The Scopes Map]({{ '/tools/scopes-map.html' | relative_url }})
 
@@ -118,7 +118,7 @@ As a member of the Chartered Institute of Public Relations, I support organisati
 - communicating environmental commitments credibly — without greenwash
 - lobbying, where the job needs it
 
-Where the law requires it, I will be on the Register of Consultant Lobbyists before any paid contact with UK Ministers or permanent secretaries on a client's behalf (the register applies to VAT-registered consultants). Policy and public affairs work, including lobbying, is priced per job and quoted case by case. As a guide, it is £1,100 a day (£550 a half day), plus disbursements and out-of-pocket expenses, including travel and subscriptions.
+Where the law requires it, I will be on the Register of Consultant Lobbyists before any paid contact with UK Ministers or permanent secretaries on a client's behalf (the register applies to VAT-registered consultants). Policy and public affairs work, including lobbying, is priced per job and quoted case by case.{% if site.aml_supervised and site.pi_cover %} As a guide, it is £1,100 a day (£550 a half day), plus disbursements and out-of-pocket expenses, including travel and subscriptions.{% else %} Disbursements and out-of-pocket expenses, including travel and subscriptions, are charged at cost.{% endif %}
 
 **Free tools:** [NI Consultations Monitor]({{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}) · [EU Law and the Windsor Framework]({{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }}) · [Policy series]({{ '/policy-series/' | relative_url }}) · [Policy and law reform]({{ '/policy-and-law-reform/' | relative_url }}) (my own, unfunded work) · [Consultation responses]({{ '/public-sector/consultation-responses/' | relative_url }})
 

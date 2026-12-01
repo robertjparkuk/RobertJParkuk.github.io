@@ -4,6 +4,7 @@ date: 2026-11-29 07:30:00 +0000
 tags: ["Elements", "Learn", "Magnesium", "Livestock", "Soil", "Critical minerals", "Northern Ireland"]
 image: /assets/learn/periodic-table-mg.png
 description: "Magnesium in climate, soil, land, agri-food and the air: chlorophyll, grass tetany, Antrim basalt and rock weathering, light metals, fire safety and critical-mineral supply."
+card: /assets/creatives/magnesium-briefing/card-1200x627.jpg
 ---
 
 *Element 12 sits at the centre of every chlorophyll molecule. A cow short of it on lush spring grass can be dead by morning.*

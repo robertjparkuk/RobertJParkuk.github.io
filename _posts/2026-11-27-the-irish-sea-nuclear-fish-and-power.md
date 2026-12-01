@@ -2,12 +2,13 @@
 title: "The Irish Sea: nuclear, fish and power"
 date: 2026-11-27 02:00:00 +0000
 tags: ["Nuclear", "Seafood", "Radon", "Energy", "Windsor Framework", "Northern Ireland", "Briefing"]
-image: /assets/photos/foyle-fishing-boat.jpg
+image: /assets/creatives/2026-11-the-irish-sea-nuclear-fish-and-power-briefing/card-1200x627.jpg
 description: "What Sellafield has left in the Irish Sea, what is safe and good to eat, where Northern Ireland's real radiation dose comes from, and why we should plan for small and advanced modular reactors, north and south."
 hero_eyebrow: "Nuclear · Fish · Energy"
 hero_title: "The Irish Sea: <em>nuclear, fish and power</em>."
 hero_lead: "Sellafield adds about 7 µSv a year for Northern Ireland seafood eaters; radon from the ground is the bigger dose. Prepare now for small reactors, north and south, and commit only with a price, a waste site and a grid case."
 hero_until: 2026-12-11T07:30:00Z
+card: /assets/creatives/2026-11-the-irish-sea-nuclear-fish-and-power-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/foyle-fishing-boat.jpg' | relative_url }}" alt="An old fishing boat resting on the mudflats of the River Foyle" loading="lazy"><figcaption>A fishing boat on the River Foyle, Derry. Photo: K. Mitch Hodge, <a href="https://unsplash.com/photos/a-boat-on-the-beach-7ppxcwFsUqQ">Unsplash</a>.</figcaption></figure>

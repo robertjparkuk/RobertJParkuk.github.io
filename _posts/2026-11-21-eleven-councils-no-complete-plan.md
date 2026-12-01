@@ -3,6 +3,8 @@ title: "Eleven councils, no complete plan: Northern Ireland's Local Development 
 date: 2026-11-21 19:50:00 +0000
 tags: [Planning, Public realm, Infrastructure, Housing, Land, Carbon, Councils, Northern Ireland, Thought piece]
 description: "Eleven years after planning moved to councils, six of Northern Ireland's eleven councils have an adopted Plan Strategy and none has a complete Local Development Plan. What has been delivered, what is on the way, and where the system is falling short."
+card: /assets/creatives/2026-11-eleven-councils-no-complete-plan-briefing/card-1200x627.jpg
+image: /assets/creatives/2026-11-eleven-councils-no-complete-plan-briefing/card-1200x627.jpg
 ---
 
 *Status as at 21 November 2026. General information, not legal or planning advice.*

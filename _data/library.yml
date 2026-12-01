@@ -1,0 +1,1612 @@
+# The Library: one record per published piece (posts, PDFs, dashboards).
+# The "bibliothèque" behind the Network of Knowledge. DRAFT, 29 November 2026:
+# sectors (DAERA inventory sectors) and regimes were suggested by keyword and need checking;
+# audiences, related and postcard are to fill in. Learn pages, tools and puzzles are still to add,
+# as are items held outside the repo (Project docs, artifacts, the Mac).
+- id: the-report-is-the-by-product
+  title: 'The report is the by-product: what a carbon inventory is really for'
+  type: post
+  date: '2026-10-15'
+  url: /blog/2026/10/the-report-is-the-by-product/
+  pdf: null
+  card: null
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: board-level-insight-from-environmental-data
+  title: 'Board-level insight: turning environmental data into decisions'
+  type: post
+  date: '2026-10-16'
+  url: /blog/2026/10/board-level-insight-from-environmental-data/
+  pdf: null
+  card: null
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: carbon-inventories-explained
+  title: 'Carbon inventories without the jargon: scopes, boundaries and why the process matters'
+  type: post
+  date: '2026-10-16'
+  url: /blog/2026/10/carbon-inventories-explained/
+  pdf: null
+  card: null
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: cbam-and-csrd-for-ni-manufacturers
+  title: 'CBAM and CSRD: what Northern Ireland manufacturers actually need to know'
+  type: post
+  date: '2026-10-16'
+  url: /blog/2026/10/cbam-and-csrd-for-ni-manufacturers/
+  pdf: null
+  card: null
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - CSRD/reporting
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: contaminated-land-in-northern-ireland
+  title: 'Contaminated land in Northern Ireland: the regime that never started'
+  type: post
+  date: '2026-10-16'
+  url: /blog/2026/10/contaminated-land-in-northern-ireland/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: esos-phase-4-more-than-compliance
+  title: 'ESOS Phase 4: making it more than a compliance exercise'
+  type: post
+  date: '2026-10-16'
+  url: /blog/2026/10/esos-phase-4-more-than-compliance/
+  pdf: null
+  card: null
+  sectors:
+  - electricity
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: public-affairs-for-environmental-policy
+  title: 'Public affairs for environmental policy: being heard before the rules are written'
+  type: post
+  date: '2026-10-16'
+  url: /blog/2026/10/public-affairs-for-environmental-policy/
+  pdf: null
+  card: null
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: improving-the-public-realm
+  title: 'Improving the public realm: guardianship, not just maintenance'
+  type: post
+  date: '2026-10-17'
+  url: /blog/2026/10/improving-the-public-realm/
+  pdf: null
+  card: null
+  sectors:
+  - buildings
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: offsets-are-a-scam
+  title: Offsets don't cancel your emissions. Here's what to do instead.
+  type: post
+  date: '2026-10-17'
+  url: /blog/2026/10/offsets-are-a-scam/
+  pdf: null
+  card: null
+  sectors:
+  - industry
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: focus-on-agriculture-october-2026
+  title: 'Focus on Agriculture: October 2026'
+  type: focus on
+  date: '2026-10-18'
+  url: /blog/2026/10/focus-on-agriculture-october-2026/
+  pdf: /assets/focus-on-agriculture/2026-10/Focus-on-Agriculture-October-2026.pdf
+  card: /assets/creatives/focus-on-agriculture-october-2026/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: fewer-cows-in-antrim-more-beef-from-brazil
+  title: Fewer cows in Antrim, more beef from Brazil?
+  type: post
+  date: '2026-10-24'
+  url: /blog/2026/10/fewer-cows-in-antrim-more-beef-from-brazil/
+  pdf: null
+  card: null
+  sectors:
+  - agriculture
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: focus-on-food-and-drink-processing-october-2026
+  title: 'Focus on Food & Drink Processing: 24 October 2026'
+  type: focus on
+  date: '2026-10-24'
+  url: /blog/2026/10/focus-on-food-and-drink-processing-october-2026/
+  pdf: /assets/focus-on-food-drink/2026-10/Focus-on-Food-and-Drink-Processing-24-October-2026.pdf
+  card: /assets/creatives/focus-on-food-and-drink-processing-24-october-2026/card-1200x627.jpg
+  sectors:
+  - industry
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: publishing-my-consultation-responses
+  title: Why I'm publishing my consultation responses
+  type: post
+  date: '2026-10-24'
+  url: /blog/2026/10/publishing-my-consultation-responses/
+  pdf: null
+  card: null
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: response-historic-environment-policy
+  title: 'Response: a Historic Environment Policy for Northern Ireland'
+  type: consultation response
+  date: '2026-10-24'
+  url: /public-sector/consultation-responses/historic-environment-policy/
+  pdf: /assets/consultations/2026-10-dfc-historic-environment-policy-response.pdf
+  card: /assets/creatives/2026-10-dfc-historic-environment-policy-response/card-1200x627.jpg
+  sectors:
+  - buildings
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: a-dashboard-for-eu-law-and-the-windsor-framework
+  title: A dashboard for EU law and the Windsor Framework
+  type: post
+  date: '2026-10-25'
+  url: /blog/2026/10/a-dashboard-for-eu-law-and-the-windsor-framework/
+  pdf: null
+  card: null
+  sectors:
+  - electricity
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: largs-flooded-nobody-to-blame
+  title: Largs flooded this morning. Nobody is to blame. That is the problem.
+  type: briefing
+  date: '2026-10-26'
+  url: /blog/2026/10/largs-flooded-nobody-to-blame/
+  pdf: /assets/briefings/2026-10-built-for-yesterdays-weather-briefing.pdf
+  card: /assets/creatives/2026-10-built-for-yesterdays-weather-briefing/card-1200x627.jpg
+  sectors:
+  - buildings
+  - electricity
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: crystals-in-confinement
+  title: 'Crystals in Confinement: from sea urchins to soil'
+  type: post
+  date: '2026-10-27'
+  url: /research/crystals-in-confinement/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: budget-2026-what-it-means-for-northern-ireland-businesses
+  title: 'Budget 2026: what it means for Northern Ireland businesses on energy, carbon and CBAM'
+  type: briefing
+  date: '2026-10-30'
+  url: /blog/2026/10/budget-2026-what-it-means-for-northern-ireland-businesses/
+  pdf: /assets/briefings/2026-10-budget-2026-northern-ireland-business-briefing.pdf
+  card: /assets/creatives/2026-10-budget-2026-northern-ireland-business-briefing/card-1200x627.jpg
+  sectors:
+  - electricity
+  - industry
+  - waste
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: focus-on-hospitality-retail-leisure-october-2026
+  title: 'Focus on Hospitality, Retail & Leisure: 30 October 2026'
+  type: focus on
+  date: '2026-10-30'
+  url: /blog/2026/10/focus-on-hospitality-retail-leisure-october-2026/
+  pdf: /assets/focus-on-hospitality/2026-10/Focus-on-Hospitality-Retail-and-Leisure-30-October-2026.pdf
+  card: /assets/creatives/focus-on-hospitality-retail-and-leisure-30-october-2026/card-1200x627.jpg
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: carved-binned-and-smashed-the-full-cost-of-halloween-pumpkins
+  title: 'Carved, binned and smashed: the full cost of Halloween pumpkins in Northern Ireland'
+  type: briefing
+  date: '2026-11-01'
+  url: /blog/2026/11/carved-binned-and-smashed-the-full-cost-of-halloween-pumpkins/
+  pdf: /assets/briefings/2026-11-halloween-pumpkins-full-cost-briefing.pdf
+  card: /assets/creatives/2026-11-halloween-pumpkins-full-cost-briefing/card-1200x627.jpg
+  sectors:
+  - buildings
+  - industry
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: brown-bins-black-holes-who-pays-for-northern-irelands-organic-waste
+  title: 'Brown bins, black holes: who pays for Northern Ireland''s organic waste'
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/brown-bins-black-holes-who-pays-for-northern-irelands-organic-waste/
+  pdf: null
+  card: null
+  sectors:
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: closed-for-booking-how-restricting-the-tip-pushes-rubbish-into-lay-bys-and-lanes
+  title: 'Closed for booking: how restricting the tip pushes rubbish into lay-bys and lanes'
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/closed-for-booking-how-restricting-the-tip-pushes-rubbish-into-lay-bys-and-lanes/
+  pdf: null
+  card: null
+  sectors:
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: esos-and-the-audit-that-pays-only-if-you-act
+  title: ESOS and the audit that pays only if you act
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/esos-and-the-audit-that-pays-only-if-you-act/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: focus-on-agriculture-november-2026
+  title: 'Focus on Agriculture: November 2026'
+  type: focus on
+  date: '2026-11-02'
+  url: /blog/focus-on-agriculture-november-2026/
+  pdf: null
+  card: null
+  sectors:
+  - agriculture
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: forever-chemicals-two-rulebooks
+  title: Forever chemicals, two rulebooks
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/forever-chemicals-two-rulebooks/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: gold-in-the-bin
+  title: Gold in the bin
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/gold-in-the-bin/
+  pdf: null
+  card: null
+  sectors:
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: green-money-fewer-rules-what-sustainable-finance-now-asks-of-northern-ireland
+  title: 'Green money, fewer rules: what sustainable finance now asks of Northern Ireland'
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/green-money-fewer-rules-what-sustainable-finance-now-asks-of-northern-ireland/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: lough-neagh-and-the-price-of-clean-water
+  title: Lough Neagh and the price of clean water
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/lough-neagh-and-the-price-of-clean-water/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: northern-ireland-screen-how-do-we-grow-it
+  title: Northern Ireland Screen is fantastic. So how do we grow it?
+  type: briefing
+  date: '2026-11-02'
+  url: /blog/2026/11/northern-ireland-screen-how-do-we-grow-it/
+  pdf: /assets/briefings/2026-11-ni-screen-how-do-we-grow-it-briefing.pdf
+  card: /assets/creatives/2026-11-ni-screen-how-do-we-grow-it-briefing/card-1200x627.jpg
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: northern-irelands-waste-bill
+  title: Northern Ireland's waste bill
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/northern-irelands-waste-bill/
+  pdf: null
+  card: null
+  sectors:
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: one-data-set-many-requests
+  title: One data set, many requests
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/one-data-set-many-requests/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: save-local-agriculture-stop-offshoring-our-food
+  title: If we want to save local agriculture, stop the regulations that offshore our food
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/save-local-agriculture-stop-offshoring-our-food/
+  pdf: null
+  card: null
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-end-of-the-paper-trail-digital-waste-tracking
+  title: 'The end of the paper trail: digital waste tracking'
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/the-end-of-the-paper-trail-digital-waste-tracking/
+  pdf: null
+  card: null
+  sectors:
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-land-law-stormont-never-switched-on
+  title: The land law Stormont never switched on
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/the-land-law-stormont-never-switched-on/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-price-of-a-separate-grid
+  title: The price of a separate grid
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/the-price-of-a-separate-grid/
+  pdf: null
+  card: null
+  sectors:
+  - electricity
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: two-refrigerant-rulebooks-one-small-market
+  title: Two refrigerant rulebooks, one small market
+  type: post
+  date: '2026-11-02'
+  url: /blog/2026/11/two-refrigerant-rulebooks-one-small-market/
+  pdf: null
+  card: null
+  sectors:
+  - electricity
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: we-dont-fund-the-drains-then-we-pay-for-the-flood
+  title: We don't fund the drains. Then we pay for the flood. Who pays to fix it?
+  type: briefing
+  date: '2026-11-02'
+  url: /blog/2026/11/we-dont-fund-the-drains-then-we-pay-for-the-flood/
+  pdf: /assets/briefings/2026-11-who-pays-for-the-public-realm-briefing.pdf
+  card: /assets/creatives/2026-11-who-pays-for-the-public-realm-briefing/card-1200x627.jpg
+  sectors:
+  - buildings
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: focus-on-metals-manufacturing-november-2026
+  title: 'Focus on Metals & Manufacturing: 5 November 2026'
+  type: focus on
+  date: '2026-11-05'
+  url: /blog/2026/11/focus-on-metals-manufacturing-november-2026/
+  pdf: /assets/focus-on-metals/2026-11/Focus-on-Metals-and-Manufacturing-5-November-2026.pdf
+  card: /assets/creatives/focus-on-metals-and-manufacturing-5-november-2026/card-1200x627.jpg
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: when-did-your-voice-on-a-consultation-last-get-heard
+  title: When did you last have your voice on a Stormont or EU consultation heard?
+  type: post
+  date: '2026-11-05'
+  url: /blog/2026/11/when-did-your-voice-on-a-consultation-last-get-heard/
+  pdf: null
+  card: null
+  sectors:
+  - electricity
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: response-planning-classes-and-thresholds
+  title: 'Response: 224, 100, 59, 67. Who answers Northern Ireland''s consultations, and who decides what counts as major development?'
+  type: consultation response
+  date: '2026-11-06'
+  url: /public-sector/consultation-responses/planning-classes-and-thresholds/
+  pdf: /assets/consultations/2026-11-dfi-development-management-classes-thresholds-response.pdf
+  card: /assets/creatives/2026-11-dfi-development-management-classes-thresholds-response/card-1200x627.jpg
+  sectors:
+  - buildings
+  - electricity
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: fertiliser-a-small-tax-a-big-bill-and-a-lough
+  title: 'Fertiliser: a small tax, a big bill and a lough'
+  type: post
+  date: '2026-11-09'
+  url: /blog/2026/11/fertiliser-a-small-tax-a-big-bill-and-a-lough/
+  pdf: null
+  card: null
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: focus-on-construction-building-november-2026
+  title: 'Focus on Construction & Building: 9 November 2026'
+  type: focus on
+  date: '2026-11-09'
+  url: /blog/2026/11/focus-on-construction-building-november-2026/
+  pdf: /assets/focus-on-construction/2026-11/Focus-on-Construction-and-Building-9-November-2026.pdf
+  card: /assets/creatives/focus-on-construction-and-building-9-november-2026/card-1200x627.jpg
+  sectors:
+  - buildings
+  - industry
+  - waste
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: focus-on-transport-fleet-november-2026
+  title: 'Focus on Transport & Fleet: 9 November 2026'
+  type: focus on
+  date: '2026-11-09'
+  url: /blog/2026/11/focus-on-transport-fleet-november-2026/
+  pdf: /assets/focus-on-transport/2026-11/Focus-on-Transport-and-Fleet-9-November-2026.pdf
+  card: /assets/creatives/focus-on-transport-and-fleet-9-november-2026/card-1200x627.jpg
+  sectors:
+  - transport
+  - electricity
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ireland-europes-weak-flank
+  title: Ireland is Europe's weak flank, and the cables, cash and freight all land there
+  type: post
+  date: '2026-11-09'
+  url: /blog/2026/11/ireland-europes-weak-flank/
+  pdf: null
+  card: null
+  sectors:
+  - electricity
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-act-that-outran-its-plan
+  title: The Act that outran its plan
+  type: post
+  date: '2026-11-09'
+  url: /blog/2026/11/the-act-that-outran-its-plan/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes:
+  - Climate Change Act (NI)
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: catholic-church-science-business-environment
+  title: 'Faith, reason and the common home: the Catholic Church in science, business and the environment'
+  type: briefing
+  date: '2026-11-10'
+  url: /blog/2026/11/catholic-church-science-business-environment/
+  pdf: /assets/briefings/2026-11-catholic-church-science-business-environment-briefing.pdf
+  card: /assets/creatives/2026-11-catholic-church-science-business-environment-briefing/card-1200x627.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: twelve-dates-to-easter
+  title: 'Twelve dates to Easter: what Northern Ireland firms need to do before April 2027'
+  type: post
+  date: '2026-11-11'
+  url: /blog/2026/11/twelve-dates-to-easter/
+  pdf: null
+  card: null
+  sectors:
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: deck-the-halls-check-the-rules
+  title: 'Deck the halls, check the rules: Christmas decorations from Nuremberg tinsel to the carbon tax on your turkey foil'
+  type: briefing
+  date: '2026-11-16'
+  url: /blog/2026/11/deck-the-halls-check-the-rules/
+  pdf: /assets/briefings/2026-11-christmas-decorations-briefing.pdf
+  card: /assets/creatives/2026-11-christmas-decorations-briefing/card-1200x627.jpg
+  sectors:
+  - buildings
+  - electricity
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: friends-with-benefits
+  title: Friends with benefits? Britain gets its sausage back and hands Brussels the pen
+  type: briefing
+  date: '2026-11-16'
+  url: /blog/2026/11/friends-with-benefits/
+  pdf: /assets/briefings/2026-11-friends-with-benefits-briefing.pdf
+  card: /assets/creatives/2026-11-friends-with-benefits-briefing/card-1200x627.jpg
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: a-briefing-on-every-element
+  title: 'A briefing on every element: the interactive periodic table'
+  type: post
+  date: '2026-11-21'
+  url: /blog/2026/11/a-briefing-on-every-element/
+  pdf: null
+  card: null
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: beef-life-cycle-northern-ireland
+  title: What’s the beef with Northern Ireland?
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/beef-life-cycle-northern-ireland/
+  pdf: /assets/beef/2026-11/beef-life-cycle-ni-briefing.pdf
+  card: /assets/creatives/beef-life-cycle-ni-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: caught-here-landed-elsewhere-ni-seafood
+  title: 'Caught here, landed elsewhere: where Northern Ireland''s seafood goes'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/caught-here-landed-elsewhere-ni-seafood/
+  pdf: /assets/seafood/2026-11/ni-seafood-where-it-goes.pdf
+  card: /assets/creatives/ni-seafood-where-it-goes/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: eleven-councils-no-complete-plan
+  title: 'Eleven councils, no complete plan: Northern Ireland''s Local Development Plans compared'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/eleven-councils-no-complete-plan/
+  pdf: /assets/briefings/2026-11-eleven-councils-no-complete-plan-briefing.pdf
+  card: /assets/creatives/2026-11-eleven-councils-no-complete-plan-briefing/card-1200x627.jpg
+  sectors:
+  - buildings
+  - waste
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: fewer-sheep-dearer-lamb-northern-ireland
+  title: 'Fewer sheep, dearer lamb: what Northern Ireland is missing'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/fewer-sheep-dearer-lamb-northern-ireland/
+  pdf: /assets/sheep/2026-11/sheep-lamb-shearing-goats-ni-briefing.pdf
+  card: /assets/creatives/sheep-lamb-shearing-goats-ni-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: game-meat-northern-ireland-field-to-plate
+  title: Who’s a pheasant plucker? Game meat in Northern Ireland, from field to plate
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/game-meat-northern-ireland-field-to-plate/
+  pdf: /assets/game/2026-11/whos-a-pheasant-plucker-game-meat-ni.pdf
+  card: /assets/creatives/whos-a-pheasant-plucker-game-meat-ni/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: larne-already-has-taken-carbon-out-of-the-atmosphere
+  title: Larne already has taken carbon out of the atmosphere
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/larne-already-has-taken-carbon-out-of-the-atmosphere/
+  pdf: /assets/briefings/2026-11-larne-already-has-taken-carbon-out-of-the-atmosphere.pdf
+  card: /assets/creatives/2026-11-larne-already-has-taken-carbon-out-of-the-atmosphere/card-1200x627.jpg
+  sectors:
+  - electricity
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: pork-life-cycle-northern-ireland
+  title: 'More pigs, lower prices, fewer contracts: where Northern Ireland''s pig farms stand'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/pork-life-cycle-northern-ireland/
+  pdf: /assets/pork/2026-11/pork-life-cycle-ni-briefing.pdf
+  card: /assets/creatives/pork-life-cycle-ni-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: potatoes-in-northern-ireland-seed-soil-and-the-sps-deal
+  title: 'Potatoes in Northern Ireland: seed, soil and the SPS deal'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/potatoes-in-northern-ireland-seed-soil-and-the-sps-deal/
+  pdf: /assets/briefings/2026-11-potatoes-ni-briefing.pdf
+  card: /assets/creatives/2026-11-potatoes-ni-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: response-biomethane-business-case
+  title: 'Response: will Northern Ireland''s manufacturers buy biomethane? Only if it counts where they report'
+  type: consultation response
+  date: '2026-11-21'
+  url: /public-sector/consultation-responses/biomethane-business-case/
+  pdf: /assets/consultations/2026-11-dfe-biomethane-business-case-rfi-response.pdf
+  card: /assets/creatives/2026-11-dfe-biomethane-business-case-rfi-response/card-1200x627.jpg
+  sectors:
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - EU ETS
+  - UK ETS
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-2027-cbam-horizon
+  title: 'The 2027 CBAM horizon: the transition for Northern Ireland''s goods'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/the-2027-cbam-horizon/
+  pdf: /assets/briefings/2026-11-the-2027-cbam-horizon-briefing.pdf
+  card: /assets/creatives/2026-11-the-2027-cbam-horizon-briefing/card-1200x627.jpg
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-2028-ets-horizon
+  title: 'The 2028 ETS horizon: what linking the UK and EU carbon markets means for Northern Ireland'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/the-2028-ets-horizon/
+  pdf: /assets/briefings/2026-11-the-2028-ets-horizon-briefing.pdf
+  card: /assets/creatives/2026-11-the-2028-ets-horizon-briefing/card-1200x627.jpg
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU ETS
+  - UK ETS
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-carbon-deal-what-changes-for-northern-ireland-and-great-britain
+  title: 'The carbon deal: who pays, who gains, and what Northern Ireland loses'
+  type: post
+  date: '2026-11-21'
+  url: /blog/2026/11/the-carbon-deal-what-changes-for-northern-ireland-and-great-britain/
+  pdf: null
+  card: null
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-law-on-the-books-is-not-the-law-on-the-ground
+  title: The law on the books is not the law on the ground
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/the-law-on-the-books-is-not-the-law-on-the-ground/
+  pdf: /assets/briefings/2026-11-the-law-on-the-books-thought-piece.pdf
+  card: /assets/creatives/2026-11-the-law-on-the-books-thought-piece/card-1200x627.jpg
+  sectors:
+  - buildings
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take
+  title: 'The second UK–EU summit: what was agreed, and what it will take'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take/
+  pdf: /assets/briefings/2026-11-the-second-uk-eu-summit-briefing.pdf
+  card: /assets/creatives/2026-11-the-second-uk-eu-summit-briefing/card-1200x627.jpg
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-sps-deal-what-it-means-for-northern-ireland
+  title: 'The SPS deal: what Northern Ireland gains, what it gives away'
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/the-sps-deal-what-it-means-for-northern-ireland/
+  pdf: /assets/briefings/2026-11-the-sps-deal-ni-briefing.pdf
+  card: /assets/creatives/2026-11-the-sps-deal-ni-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: who-cuts-the-hedge-northern-ireland
+  title: Who cuts the hedge? Roads, verges and ditches in Northern Ireland
+  type: briefing
+  date: '2026-11-21'
+  url: /blog/2026/11/who-cuts-the-hedge-northern-ireland/
+  pdf: /assets/briefings/2026-11-who-cuts-the-hedge-briefing.pdf
+  card: /assets/creatives/2026-11-who-cuts-the-hedge-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - buildings
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: low-carbon-meat-high-phosphorus-problem-ni-poultry
+  title: 'Low-carbon meat, high-phosphorus problem: the poultry life cycle in Northern Ireland'
+  type: briefing
+  date: '2026-11-23'
+  url: /blog/2026/11/low-carbon-meat-high-phosphorus-problem-ni-poultry/
+  pdf: /assets/poultry/2026-11/poultry-life-cycle-ni-briefing.pdf
+  card: /assets/creatives/poultry-life-cycle-ni-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - electricity
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: radon-the-gas-from-the-ground-a-tighter-house-can-trap
+  title: 'Radon: the gas from the ground a tighter house can trap'
+  type: briefing
+  date: '2026-11-23'
+  url: /blog/2026/11/radon-the-gas-from-the-ground-a-tighter-house-can-trap/
+  pdf: /assets/briefings/elements/radon-briefing.pdf
+  card: /assets/creatives/radon-briefing/card-1200x627.jpg
+  sectors:
+  - buildings
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: carbon-borders-as-industrial-policy-cbam-the-ets-and-reindustrialising-britain
+  title: 'Carbon borders as industrial policy: CBAM, the ETS and UK manufacturing'
+  type: post
+  date: '2026-11-24'
+  url: /blog/2026/11/carbon-borders-as-industrial-policy-cbam-the-ets-and-reindustrialising-britain/
+  pdf: null
+  card: null
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - EU ETS
+  - UK CBAM
+  - UK ETS
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: crown-dependencies-ferries-and-carbon
+  title: 'Crown Dependencies, ferries and carbon: the Isle of Man, Jersey and Guernsey under the UK ETS and CBAM'
+  type: briefing
+  date: '2026-11-24'
+  url: /blog/2026/11/crown-dependencies-ferries-and-carbon/
+  pdf: /assets/briefings/2026-11-crown-dependencies-ferries-and-carbon-briefing.pdf
+  card: /assets/creatives/2026-11-crown-dependencies-ferries-and-carbon-briefing/card-1200x627.jpg
+  sectors:
+  - transport
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - EU ETS
+  - UK CBAM
+  - UK ETS
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough
+  title: 'Phosphorus: the nutrient that fed the farms and fouled the lough'
+  type: briefing
+  date: '2026-11-24'
+  url: /blog/2026/11/phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough/
+  pdf: /assets/briefings/elements/phosphorus-briefing.pdf
+  card: /assets/creatives/phosphorus-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-irish-sea-carbon-bill-who-pays-to-cross
+  title: 'The Irish Sea carbon bill: who pays to cross'
+  type: post
+  date: '2026-11-24'
+  url: /blog/2026/11/the-irish-sea-carbon-bill-who-pays-to-cross/
+  pdf: null
+  card: null
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: nitrogen-from-the-air-through-the-cow-into-the-lough-and-the-sky
+  title: 'Nitrogen: from the air, through the cow, into the lough and the sky'
+  type: briefing
+  date: '2026-11-25'
+  url: /blog/2026/11/nitrogen-from-the-air-through-the-cow-into-the-lough-and-the-sky/
+  pdf: /assets/briefings/elements/nitrogen-briefing.pdf
+  card: /assets/creatives/nitrogen-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: overseas-territories-and-carbon
+  title: 'Overseas Territories and carbon: Gibraltar, the Falklands and the rest under the UK ETS and CBAM'
+  type: briefing
+  date: '2026-11-25'
+  url: /blog/2026/11/overseas-territories-and-carbon/
+  pdf: /assets/briefings/2026-11-overseas-territories-and-carbon-briefing.pdf
+  card: /assets/creatives/2026-11-overseas-territories-and-carbon-briefing/card-1200x627.jpg
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - EU ETS
+  - UK CBAM
+  - UK ETS
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: sulfur-acid-rains-ingredient-now-a-fertiliser-we-buy
+  title: 'Sulfur: acid rain''s ingredient, now a fertiliser we buy'
+  type: briefing
+  date: '2026-11-26'
+  url: /blog/2026/11/sulfur-acid-rains-ingredient-now-a-fertiliser-we-buy/
+  pdf: /assets/briefings/elements/sulfur-briefing.pdf
+  card: /assets/creatives/sulfur-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-slurry-vote-56-to-14
+  title: 'The slurry vote: 56 to 14, and what it means for Lough Neagh'
+  type: briefing
+  date: '2026-11-26'
+  url: /blog/2026/11/the-slurry-vote-56-to-14/
+  pdf: /assets/focus-on-agriculture/2026-11-slurry-vote/the-slurry-vote-56-to-14-briefing.pdf
+  card: /assets/creatives/the-slurry-vote-56-to-14-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: fluorine-in-your-fridge-your-frying-pan-and-your-teeth
+  title: 'Fluorine: in your fridge, your frying pan and your teeth'
+  type: briefing
+  date: '2026-11-27'
+  url: /blog/2026/11/fluorine-in-your-fridge-your-frying-pan-and-your-teeth/
+  pdf: /assets/briefings/elements/fluorine-briefing.pdf
+  card: /assets/creatives/fluorine-briefing/card-1200x627.jpg
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: the-irish-sea-nuclear-fish-and-power
+  title: 'The Irish Sea: nuclear, fish and power'
+  type: briefing
+  date: '2026-11-27'
+  url: /blog/2026/11/the-irish-sea-nuclear-fish-and-power/
+  pdf: /assets/briefings/2026-11-the-irish-sea-nuclear-fish-and-power-briefing.pdf
+  card: /assets/creatives/2026-11-the-irish-sea-nuclear-fish-and-power-briefing/card-1200x627.jpg
+  sectors:
+  - buildings
+  - electricity
+  - industry
+  - land use
+  regimes:
+  - Windsor Framework
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: antimony-the-critical-mineral-nobody-has-heard-of
+  title: 'Antimony: the critical mineral nobody has heard of'
+  type: briefing
+  date: '2026-11-28'
+  url: /blog/2026/11/antimony-the-critical-mineral-nobody-has-heard-of/
+  pdf: /assets/briefings/elements/antimony-briefing.pdf
+  card: /assets/creatives/antimony-briefing/card-1200x627.jpg
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers
+  title: 'Magnesium: the metal in every leaf and the cause of grass staggers'
+  type: briefing
+  date: '2026-11-29'
+  url: /blog/2026/11/magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers/
+  pdf: /assets/briefings/elements/magnesium-briefing.pdf
+  card: /assets/creatives/magnesium-briefing/card-1200x627.jpg
+  sectors:
+  - agriculture
+  - industry
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: carbon-the-element-we-count
+  title: 'Carbon: the element we count'
+  type: briefing
+  date: '2026-11-30'
+  url: /blog/2026/11/carbon-the-element-we-count/
+  pdf: /assets/briefings/elements/carbon-briefing.pdf
+  card: /assets/creatives/carbon-briefing/card-1200x627.jpg
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer
+  title: 'Bolts, brackets and tanks: when a Northern Ireland fabricator is a CBAM importer'
+  type: post
+  date: '2026-12-01'
+  url: /blog/2026/12/bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer/
+  pdf: null
+  card: null
+  sectors:
+  - industry
+  - land use
+  regimes:
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: response-modernising-corporate-reporting
+  title: 'Response: don''t change carbon reporting while the carbon border is still moving'
+  type: consultation response
+  date: '2026-12-01'
+  url: /public-sector/consultation-responses/modernising-corporate-reporting/
+  pdf: /assets/consultations/2026-11-dbist-modernising-corporate-reporting-response.pdf
+  card: /assets/creatives/2026-11-dbist-modernising-corporate-reporting-response/card-1200x627.jpg
+  sectors:
+  - industry
+  regimes:
+  - CSRD/reporting
+  - EU CBAM
+  - UK CBAM
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: pollution-incident-on-site-the-first-hour
+  title: 'Pollution incident on site: the first hour'
+  type: post
+  date: '2026-12-02'
+  url: /blog/2026/12/pollution-incident-on-site-the-first-hour/
+  pdf: null
+  card: null
+  sectors:
+  - land use
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-regulatory-horizon
+  title: NI Regulatory Horizon
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-regulatory-horizon.html
+  pdf: null
+  card: /assets/dashboards/ni-regulatory-horizon.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: cbam-exposure-tracker
+  title: CBAM Exposure Tracker
+  type: dashboard
+  date: null
+  url: /tools/dashboards/cbam-exposure-tracker.html
+  pdf: null
+  card: /assets/dashboards/cbam-exposure-tracker.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: eu-law-windsor-framework
+  title: EU Law and the Windsor Framework
+  type: dashboard
+  date: null
+  url: /tools/dashboards/eu-law-windsor-framework.html
+  pdf: null
+  card: /assets/dashboards/eu-law-windsor-framework.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-carbon-budgets
+  title: NI emissions against its carbon budgets
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-carbon-budgets.html
+  pdf: null
+  card: /assets/dashboards/ni-carbon-budgets.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: climate-now
+  title: Climate now
+  type: dashboard
+  date: null
+  url: /tools/dashboards/climate-now.html
+  pdf: null
+  card: /assets/dashboards/climate-now.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-consultations-monitor
+  title: NI Consultations Monitor
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-consultations-monitor.html
+  pdf: null
+  card: /assets/dashboards/ni-consultations-monitor.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-agriculture-land-carbon
+  title: NI Agriculture and Land Carbon
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-agriculture-land-carbon.html
+  pdf: null
+  card: /assets/dashboards/ni-agriculture-land-carbon.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-food-drink-processing
+  title: NI Food and Drink Processing
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-food-drink-processing.html
+  pdf: null
+  card: /assets/dashboards/ni-food-drink-processing.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-hospitality-retail-leisure
+  title: NI Hospitality, Retail and Leisure
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-hospitality-retail-leisure.html
+  pdf: null
+  card: /assets/dashboards/ni-hospitality-retail-leisure.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-metals-manufacturing
+  title: NI Metals and Manufacturing
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-metals-manufacturing.html
+  pdf: null
+  card: /assets/dashboards/ni-metals-manufacturing.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-transport-fleet
+  title: NI Transport and Fleet
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-transport-fleet.html
+  pdf: null
+  card: /assets/dashboards/ni-transport-fleet.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-construction-building
+  title: NI Construction and Building
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-construction-building.html
+  pdf: null
+  card: /assets/dashboards/ni-construction-building.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-public-realm-water-roads
+  title: 'NI Public Realm: Water, Roads and Floods'
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-public-realm-water-roads.html
+  pdf: null
+  card: /assets/dashboards/ni-public-realm-water-roads.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-council-waste
+  title: 'NI councils compared: waste and recycling'
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-council-waste.html
+  pdf: null
+  card: /assets/dashboards/ni-council-waste.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-screen-industry
+  title: NI Screen Industry
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-screen-industry.html
+  pdf: null
+  card: /assets/dashboards/ni-screen-industry.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: ni-sps-food-trade
+  title: NI food, farming and the SPS deal
+  type: dashboard
+  date: null
+  url: /tools/dashboards/ni-sps-food-trade.html
+  pdf: null
+  card: /assets/dashboards/ni-sps-food-trade.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: uk-eu-sausage-trade
+  title: The sausage dashboard
+  type: dashboard
+  date: null
+  url: /tools/dashboards/uk-eu-sausage-trade.html
+  pdf: null
+  card: /assets/dashboards/uk-eu-sausage-trade.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: uk-trade-diversion
+  title: 'Trade diversion: the EU''s share of UK trade'
+  type: dashboard
+  date: null
+  url: /tools/dashboards/uk-trade-diversion.html
+  pdf: null
+  card: /assets/dashboards/uk-trade-diversion.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: christmas-decorations
+  title: 'Christmas decorations: rules, costs and carbon'
+  type: dashboard
+  date: null
+  url: /tools/dashboards/christmas-decorations.html
+  pdf: null
+  card: /assets/dashboards/christmas-decorations.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: catholic-church-science-environment
+  title: The Catholic Church in numbers
+  type: dashboard
+  date: null
+  url: /tools/dashboards/catholic-church-science-environment.html
+  pdf: null
+  card: /assets/dashboards/catholic-church-science-environment.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags
+- id: periodic-table
+  title: The interactive periodic table
+  type: dashboard
+  date: null
+  url: /tools/periodic-table.html
+  pdf: null
+  card: /assets/dashboards/periodic-table.jpg
+  sectors: []
+  regimes: []
+  audiences: []
+  related: []
+  postcard: null
+  status: draft - check tags

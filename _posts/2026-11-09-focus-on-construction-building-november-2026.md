@@ -5,6 +5,7 @@ tags: [Construction, Housing, Wastewater, CBAM, Timber, Carbon, Northern Ireland
 image: /assets/focus-on-construction/2026-11/01-output.png
 link: /blog/focus-on-construction-building-november-2026/
 description: "NI housing output rose 27% in a year. What wastewater capacity, the UK carbon border levy on imported steel, aluminium and cement from 1 January (EU-origin goods included) and EU deforestation rules for timber from 30 December mean for NI contractors, developers and merchants."
+card: /assets/creatives/focus-on-construction-and-building-9-november-2026/card-1200x627.jpg
 ---
 
 Northern Ireland construction output in early 2026 was 10% above a year earlier and housing work 27% above, but NI Water says around £7bn is needed for wastewater and capacity limits decide where homes can connect. My fifth Focus on briefing covers where construction sits in the emissions inventory, why materials are the footprint, the UK carbon border levy on imported steel, aluminium and cement from 1 January (including supplies from the Republic of Ireland and the rest of the EU), the EU deforestation rules for timber from 30 December (small firms included), contaminated land, and five dates to January 2028.
