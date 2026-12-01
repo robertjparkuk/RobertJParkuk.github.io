@@ -38,6 +38,17 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Postcards:** `assets/postcards/terra-firma-peat-*`, `terra-firma-landwords-*` and `young-explorer-peat-*` (1080×1350 and 1200×627), each with the circular QR code. The peat and Young Explorer cards use soft illustrations in the brand greys with one red accent (a bog landscape with cotton grass; a dig through time to 1912); the Language of Land card uses Robert's own east Antrim photo. **Short links:** `/go/peat/`, `/go/landwords/`, `/go/youngexplorer/`.
 - The Peat Checker link (`/tools/peat-checker.html`) goes live with PR #161 (v0.72.0).
 
+### v0.72.0 — 1 December 2026: Peat Checker
+
+*Robert, 1 December 2026 (WORK chat, Terra Firma): "a peat checker to see if a land has peat on it and if it does what part of the cycle it's in, and a land map of where are most likely as a heat map".*
+
+- **New tool:** `tools/peat-checker.html`. (1) A heat map of the share of each 5 km square mapped as peatland habitat, with optional bog and fen outlines; (2) a point check by postcode, location or map click (on mapped peatland, or how many areas lie within 1 km); (3) a field checklist that places a site in one of seven stages of the peat cycle (forming, holding, drying out, cut over, converted, losing ground, recovering), with what is happening and what helps.
+- **Data:** live queries to DAERA/NIEA "Priority Habitats – Peatland" (NI Peatland Survey 1988), ArcGIS FeatureServer, OGL. Not stored on this site. Caveat shown: 1970s–80s habitat mapping, not peat soils or depth; drained lowland peat may not show.
+- **Privacy:** nothing outside the site is contacted until the reader presses "Load the map". `privacy.md` now records this as the one exception (DAERA via ArcGIS Online, OpenStreetMap tiles, postcodes.io).
+- **Library:** Leaflet 1.9.4 served from `assets/vendor/leaflet-1.9.4/` (BSD-2-Clause licence included), not from a CDN.
+- **`tools.md`:** new entry before the Land Repair Helix.
+- **Tested** with mocked service responses (map, heat squares, postcode, outlines, stage checklist; no script errors). Not yet tested against the live DAERA service from a browser: check on the PR before merging.
+
 ### v0.71.0 — 30 November 2026: Terra Firma publishing schedule
 
 *Robert, 30 November 2026 (WORK chat): "a schedule that we will publish to website readers can see what's coming up and when" for the Terra Firma land briefings.*
@@ -46,7 +57,6 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Data:** `_data/terra_firma.yml` holds the schedule, with 19 entries: the Learn explainer, five briefings before Christmas, then one every other Monday from 11 January to 28 June 2027. To publish an issue, set `status: published` and add `url` (and `young_explorer_url`).
 - **`learn.md`:** a short "Terra Firma: briefings on land" section at the top links to the schedule.
 - No prices or priced products; launch gates unaffected.
-
 ### v0.70.6 — 30 November 2026: Services page brought into line with the price gate and the CBAM wording rule
 
 *Found by the Site Index panel review, 30 November 2026 (WORK chat).*

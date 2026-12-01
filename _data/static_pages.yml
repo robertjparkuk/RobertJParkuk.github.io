@@ -186,6 +186,11 @@
   description: 'The Land Repair Helix: pairs land problems with low-cost, nature-based fixes for soil, water, contamination, PFAS, spills and rewilding in Northern Ireland, with printable site plans. By
     Robert J. Park.'
 - section: Tools
+  title: 'Peat Checker: is there peat here, and what state is it in?'
+  url: /tools/peat-checker.html
+  description: 'Peat Checker for Northern Ireland: see where peatland is most likely on a heat map, check whether a place is on mapped peat, and work out what stage of the peat cycle it is in, from forming
+    bog to drained or recovering. By Robert J. Park.'
+- section: Tools
   title: The interactive periodic table
   url: /tools/periodic-table.html
   description: 'The interactive periodic table: a briefing on all 118 elements, from hydrogen to oganesson: nature, climate, pollution, manufacturing, health, hazards and discovery, plus environmental,
