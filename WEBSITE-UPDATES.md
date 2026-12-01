@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.76.1 — 2 December 2026: split-circle mark on tools, dashboards and puzzles
+
+- **`assets/tools-mark.svg`:** redrawn as the brand split circle (from `assets/brand/mark.svg`, centred in a square), replacing the jigsaw piece. The tool tiles on the home page and Tools page, favicons, puzzles, guides and the 21 Nov post pick it up without edits.
+- **New `assets/tools-mark-reverse.svg`:** red and white version for dark mode.
+- **Dark-mode headers:** the 21 dashboards (including the new Engineering & Fabrication dashboard), UK CBAM Countdown and the six dashboard build scripts in `_scripts/dashboards/` now show the reverse mark in dark mode (a `<picture>` element), so it stays visible. The Carbon Ready Reckoner is light-only and keeps the standard mark.
+- No content, data or layout changes.
+
 ### v0.76.0 — 30 November 2026: Focus on schedule page
 
 *Robert, 30 November 2026 (WORK, Focus On chat): extend the Focus on run to June 2027, add Horticulture, and publish the schedule.*
@@ -49,6 +56,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Short link `/go/engineering/` for the LinkedIn and X posts (Master List card x-li-fabricator-20261203).
 - Firms named only from public records (government, regulator or contract notice), neutral wording, at Robert's instruction of 29 November.
 - Backup before this batch: full-history git bundle made 29 November 2026 (431 commits).
+
 
 ### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
 
@@ -1395,7 +1403,7 @@ Each piece has three illustrative scenarios, practical fixes, the strongest coun
 - `tools/sample-bills/`: six SAMPLE bills (electricity, gas, heating oil, water and sewerage, waste, rates) from invented NI-style suppliers, with the figures the checker needs highlighted.
 - `tools/scopes-map.html`: The Scopes Map. A value-chain diagram of Scope 1, Scope 2 and all 15 Scope 3 categories with GHG Protocol definitions, 15 "where the lines blur" cases (gas before and after the meter, LPG and butane, water sources, vehicles, home EV charging, refrigerants, freight, biomass, farm emissions, leased premises, welding CO₂ and SF₆, CHP exports, goods versus capital goods, flight contrails), and which gases count.
 - Carbon Jigsaw water piece: asks where the water comes from (mains, borehole, rainwater, river) and where wastewater goes (sewer or on-site treatment). Only mains supply and sewer volumes take the Scope 3 water factors, and notes explain why.
-- `assets/tools-mark.svg`: Tools logo, a jigsaw piece split ink/red to match the brand mark.
+- `assets/tools-mark.svg`: Tools logo, a jigsaw piece split ink/red to match the brand mark. (Redrawn as the split circle in v0.76.1.)
 
 **Changed**
 - `tools.md`: added the logo, the Carbon Jigsaw (first) and the Scopes Map.
