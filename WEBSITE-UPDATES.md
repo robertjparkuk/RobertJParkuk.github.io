@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.69.0 — 30 November 2026: Focus on schedule page
+### v0.76.0 — 30 November 2026: Focus on schedule page
 
 *Robert, 30 November 2026 (WORK, Focus On chat): extend the Focus on run to June 2027, add Horticulture, and publish the schedule.*
 
@@ -33,6 +33,38 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New data file `_data/focus_on.yml` (68 entries: 9 published, 59 scheduled). Edit this file to move or add issues.
 - Not yet in the site index: add it when `_scripts/site_index/build.py` is next run.
 
+### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
+
+- **New post:** `_posts/2026-12-01-terra-firma-peat-and-the-bog.md` at `/terra-firma/peat-and-the-bog/`. The full briefing with five figures (peat by the numbers, the peat cycle, the share of land, carbon and emissions, wet versus drained peat, the policy timeline).
+- **New post:** `_posts/2026-12-01-terra-firma-the-language-of-land.md` at `/terra-firma/the-language-of-land/`. Learn explainer with four figures and an expanded section 7, "Find your own: tools and links", which lists official look-up tools checked on 1 December 2026.
+- **New section:** `young-explorer.md` at `/young-explorer/` lists every pack from `_data/terra_firma.yml`, and gives teachers hello@robertjpark.co.uk as their contact. **New page:** `young-explorer/peat-and-the-bog.md`, the first pack, with four figures.
+- **PDFs:** `assets/terra-firma/`: the briefing, the Young Explorer pack and The Language of Land, built to the brand manual (ink cover, Fraunces masthead, mark at 12 mm, 20 mm margins, ink/red/grey figures with sources).
+- **Figures:** `assets/terra-firma/2026-12/*.png` (2x), with alt text on every use.
+- **Schedule data:** issues 00 and 01 marked published, with `url`, `pdf`, `young_explorer_url` and `young_explorer_pdf`. `/terra-firma/` now shows "Read online", "Briefing (PDF)" and "Young Explorer pack" buttons for published issues, and links to Young Explorer and the Peat Checker.
+- **Learn:** the Terra Firma block now links to both issues and the pack.
+- **Share cards:** `assets/creatives/2026-12-*` (made with `make_cards.py`, which now has "Terra Firma" and "Young Explorer" kickers). `_data/creatives.yml` updated.
+- **Postcards:** `assets/postcards/terra-firma-peat-*`, `terra-firma-landwords-*` and `young-explorer-peat-*` (1080×1350 and 1200×627), each with the circular QR code. The peat and Young Explorer cards use soft illustrations in the brand greys with one red accent (a bog landscape with cotton grass; a dig through time to 1912); the Language of Land card uses Robert's own east Antrim photo. **Short links:** `/go/peat/`, `/go/landwords/`, `/go/youngexplorer/`.
+- The Peat Checker link (`/tools/peat-checker.html`) goes live with PR #161 (v0.72.0).
+
+### v0.72.0 — 1 December 2026: Peat Checker
+
+*Robert, 1 December 2026 (WORK chat, Terra Firma): "a peat checker to see if a land has peat on it and if it does what part of the cycle it's in, and a land map of where are most likely as a heat map".*
+
+- **New tool:** `tools/peat-checker.html`. (1) A heat map of the share of each 5 km square mapped as peatland habitat, with optional bog and fen outlines; (2) a point check by postcode, location or map click (on mapped peatland, or how many areas lie within 1 km); (3) a field checklist that places a site in one of seven stages of the peat cycle (forming, holding, drying out, cut over, converted, losing ground, recovering), with what is happening and what helps.
+- **Data:** live queries to DAERA/NIEA "Priority Habitats – Peatland" (NI Peatland Survey 1988), ArcGIS FeatureServer, OGL. Not stored on this site. Caveat shown: 1970s–80s habitat mapping, not peat soils or depth; drained lowland peat may not show.
+- **Privacy:** nothing outside the site is contacted until the reader presses "Load the map". `privacy.md` now records this as the one exception (DAERA via ArcGIS Online, OpenStreetMap tiles, postcodes.io).
+- **Library:** Leaflet 1.9.4 served from `assets/vendor/leaflet-1.9.4/` (BSD-2-Clause licence included), not from a CDN.
+- **`tools.md`:** new entry before the Land Repair Helix.
+- **Tested** with mocked service responses (map, heat squares, postcode, outlines, stage checklist; no script errors). Not yet tested against the live DAERA service from a browser: check on the PR before merging.
+
+### v0.71.0 — 30 November 2026: Terra Firma publishing schedule
+
+*Robert, 30 November 2026 (WORK chat): "a schedule that we will publish to website readers can see what's coming up and when" for the Terra Firma land briefings.*
+
+- **New page:** `terra-firma.md` at `/terra-firma/`. It introduces the series and the Young Explorer packs, then lists the coming issues in a table (date, title, what it covers). Published issues move to a "Published" list with links.
+- **Data:** `_data/terra_firma.yml` holds the schedule, with 19 entries: the Learn explainer, five briefings before Christmas, then one every other Monday from 11 January to 28 June 2027. To publish an issue, set `status: published` and add `url` (and `young_explorer_url`).
+- **`learn.md`:** a short "Terra Firma: briefings on land" section at the top links to the schedule.
+- No prices or priced products; launch gates unaffected.
 ### v0.70.6 — 30 November 2026: Services page brought into line with the price gate and the CBAM wording rule
 
 *Found by the Site Index panel review, 30 November 2026 (WORK chat).*
