@@ -1,19 +1,25 @@
 # Terra Firma: A Briefing on Land. Publishing schedule shown at /terra-firma/.
 # Each issue has a Young Explorer supplement for parents, schools and community groups.
-# status: planned | published. When an issue goes live, set status: published and add url (and young_explorer_url if separate).
+# status: planned | published. When an issue goes live, set status: published and add url, pdf, and young_explorer_url / young_explorer_pdf.
 # Dates are targets and may move; keep this file and the WORK series plan in step.
 issues:
   - no: "00"
-    date: 2026-12-02
+    date: 2026-12-01
     title: The Language of Land
     kind: Learn explainer
-    summary: Townlands to wards, the Land Registry and Registry of Deeds, conacre and fee farm grants, and the designations that decide what you can do with land.
-    status: planned
+    summary: Townlands to wards, the Land Registry and Registry of Deeds, conacre and fee farm grants, the designations that decide what you can do with land, and the free tools to look up your own place.
+    status: published
+    url: /terra-firma/the-language-of-land/
+    pdf: /assets/terra-firma/2026-12-terra-firma-00-the-language-of-land.pdf
   - no: "01"
-    date: 2026-12-02
+    date: 2026-12-01
     title: Peat and the Bog
     summary: Northern Ireland's biggest land carbon store, why most of it is leaking, fire and water on the Garron Plateau, and the peat-compost question.
-    status: planned
+    status: published
+    url: /terra-firma/peat-and-the-bog/
+    pdf: /assets/terra-firma/2026-12-terra-firma-01-peat-and-the-bog.pdf
+    young_explorer_url: /young-explorer/peat-and-the-bog/
+    young_explorer_pdf: /assets/terra-firma/2026-12-young-explorer-01-peat-and-the-bog.pdf
   - no: "02"
     date: 2026-12-04
     title: The Living Skin
