@@ -1,0 +1,856 @@
+{
+ "light-desktop": [],
+ "light-phone": [],
+ "dark-desktop": [
+  {
+   "target": "fieldset:nth-child(1) > legend",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(5)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(6)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(7)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(8)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(9)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(10)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(11)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(12)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(13)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > legend",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(5)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > legend",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > .w-opts > label:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > .w-opts > label:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > .w-opts > label:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(17)",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(18) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(18) > p",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(19) > h3",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(19) > p",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(20) > h3",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(20) > p",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > h3 > a",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "p:nth-child(2) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > .w-note",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "p:nth-child(5)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "p:nth-child(5) > a[rel=\"noopener\"]:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "a[rel=\"noopener\"]:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "a[rel=\"noopener\"]:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(23)",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(23) > a",
+   "summary": "Element has insufficient color contrast of 3.6 (foreground color: #e5484d, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  }
+ ],
+ "dark-phone": [
+  {
+   "target": "fieldset:nth-child(1) > legend",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(1) > .w-opts > label:nth-child(5)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(6)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(7)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(8)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(9)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(10)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(11)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(12)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "label:nth-child(13)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > legend",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "fieldset:nth-child(2) > .w-opts > label:nth-child(5)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > legend",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > .w-opts > label:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > .w-opts > label:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "#w-atrisk > .w-opts > label:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(3) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(4) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(5) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(6) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(4)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(7) > p:nth-child(4) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(9) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(10) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(11) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(13) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(14) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(2) > span",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 9.6pt (12.8px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(15) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(17)",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(18) > h3 > a[rel=\"noopener\"]",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(18) > p",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(19) > h3",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(19) > p",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(20) > h3",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(20) > p",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > h3 > a",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 12.6pt (16.8px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > p:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "p:nth-child(2) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > p:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > p:nth-child(3) > b",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: bold). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-item:nth-child(22) > .w-note",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "p:nth-child(5)",
+   "summary": "Element has insufficient color contrast of 1.17 (foreground color: #f1ece9, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "p:nth-child(5) > a[rel=\"noopener\"]:nth-child(1)",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "a[rel=\"noopener\"]:nth-child(2)",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": "a[rel=\"noopener\"]:nth-child(3)",
+   "summary": "Element has insufficient color contrast of 3.91 (foreground color: #e5484d, background color: #ffffff, font size: 11.6pt (15.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(23)",
+   "summary": "Element has insufficient color contrast of 1.07 (foreground color: #f1ece9, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  },
+  {
+   "target": ".w-note:nth-child(23) > a",
+   "summary": "Element has insufficient color contrast of 3.6 (foreground color: #e5484d, background color: #f7f5f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+  }
+ ]
+}
