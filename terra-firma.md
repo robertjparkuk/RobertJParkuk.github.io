@@ -19,8 +19,8 @@ Land touches almost everything: the water we drink, the carbon we count, what ca
 {% for i in published %}
   <li>
     <p class="meta"><time datetime="{{ i.date | date: '%Y-%m-%d' }}">{{ i.date | date: '%-d %B %Y' }}</time>{% if i.kind %} · {{ i.kind }}{% endif %}</p>
-    <h3>{% if i.url %}<a href="{{ i.url | relative_url }}">Terra Firma: {{ i.title }}</a>{% else %}Terra Firma: {{ i.title }}{% endif %}</h3>
-    <p>{{ i.summary }}{% if i.young_explorer_url %} <a href="{{ i.young_explorer_url | relative_url }}">Young Explorer: {{ i.title }}</a>.{% endif %}</p>
+    <h3>{% if i.url %}<a href="{{ i.url | relative_url }}">Terra Firma — {{ i.title }}</a>{% else %}Terra Firma — {{ i.title }}{% endif %}</h3>
+    <p>{{ i.summary }}{% if i.young_explorer_url %} <a href="{{ i.young_explorer_url | relative_url }}">Young Explorer — {{ i.title }}</a>.{% endif %}</p>
   </li>
 {% endfor %}
 </ul>
@@ -29,6 +29,7 @@ Land touches almost everything: the water we drink, the carbon we count, what ca
 ## Coming up
 
 <table>
+  <caption>Coming up: target dates</caption>
   <thead>
     <tr><th scope="col">Date</th><th scope="col">Briefing</th><th scope="col">What it covers</th></tr>
   </thead>
@@ -43,7 +44,7 @@ Land touches almost everything: the water we drink, the carbon we count, what ca
   </tbody>
 </table>
 
-Dates are targets. A briefing may move if a consultation, a ruling or new figures change the story; this page is updated when it does. Five briefings come out before Christmas, then one every other Monday until the end of June 2027.
+Dates are targets. A briefing may move if a consultation, a ruling or new figures change the story; this page is updated when it does. We aim to publish five briefings before Christmas, then one every other Monday until the end of June 2027, avoiding bank holidays and election week.
 
 Want a topic covered, or have local knowledge to share? [Get in touch]({{ '/contact/' | relative_url }}).
 
