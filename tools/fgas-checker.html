@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>F-gas checker for refrigeration: Northern Ireland and the EU rules | Robert J. Park</title>
+<meta name="description" content="Pick your fridge, freezer or chiller, its refrigerant and a date: can it be sold new, and can it still be topped up, under the EU F-gas Regulation 2024/573 that applies in Northern Ireland?">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/fgas-checker.html">
+<meta property="og:title" content="F-gas checker for refrigeration: Northern Ireland and the EU rules | Robert J. Park">
+<meta property="og:description" content="Pick your fridge, freezer or chiller, its refrigerant and a date: can it be sold new, and can it still be topped up, under the EU F-gas Regulation 2024/573 that applies in Northern Ireland?">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/fgas-checker.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/social/fgas-checker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+/* Site wrapper and tokens. The dashboard body below keeps its original classes; these tokens map them to the Robert J. Park brand. */
+:root{
+  --color-bg:#FFFFFF; --color-fg:#1B1817; --color-fg-muted:#5F5856; --color-panel:#F6F4F2; --color-border-line:#DDD6D2;
+  --color-ok:#2F7A3B; --color-warn:#B5650F; --color-bad:#B3121B;
+  --cds-chart-grid:#ECE7E4; --cds-chart-muted:#5E6E80; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#B3121B;
+  --font-anthropic-serif:'Fraunces',Georgia,'Times New Roman',serif; --font-anthropic-sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --cds-font-size-caption:14px; --cds-font-size-body:17px; --cds-font-size-heading:20px; --cds-font-size-title:clamp(28px,4vw,40px); --cds-font-weight-medium:600;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:36px;
+  --cds-pad-xs:5px; --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:16px; --cds-radius:8px; --cds-dur-slow:.3s;
+  --red:#B3121B; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:16px;line-height:1.45;
+  padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.site-top{max-width:72rem;margin:0 auto 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.site-top nav a{color:var(--color-fg-muted);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+a{color:var(--red)}
+.k-h2{font-family:var(--font-anthropic-serif);font-weight:600}
+.dash-skeleton{color:var(--color-fg-muted)}
+.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
+.src-list .k-card p{margin:var(--cds-gap-xs) 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.src-list ul{margin:var(--cds-gap-xs) 0 var(--cds-gap-sm);padding-left:1.1em;font-size:var(--cds-font-size-caption)}
+.src-list button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.src-list button:hover{border-color:var(--red)}
+.site-foot{max-width:72rem;margin:var(--cds-gap-xl) auto 0;border-top:1px solid var(--color-border-line);padding-top:14px;font-size:14px;color:var(--color-fg-muted)}
+@media print{.site-top nav,.src-list button{display:none}}
+</style>
+<style>.k-wrap { max-width: 72rem; margin-inline: auto; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.k-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.k-head p { color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg); font-size: var(--cds-font-size-body); max-width: 60rem; }
+.k-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+.k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+.k-tile, .k-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.k-tile .k-lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-tile .k-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0; min-height: 1.3em; }
+.k-tile .k-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-good { color: var(--color-ok); } .k-bad { color: var(--color-bad); }
+.k-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.k-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.k-card .k-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+.k-bars { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 4rem; }
+.k-bar-row { display: grid; grid-template-columns: minmax(6rem, 38%) 1fr auto; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.k-bar-label { color: var(--color-fg); overflow-wrap: anywhere; }
+.k-bar-track { height: 14px; background: var(--cds-chart-grid); border-radius: 7px; overflow: hidden; }
+.k-bar { display: block; height: 100%; background: var(--cds-chart-muted); border-radius: 7px; }
+.k-bar.k-accent { background: var(--cds-chart-status-critical); }
+.k-bars.k-blue .k-bar { background: var(--cds-chart-muted); }
+.k-bar-val { font-variant-numeric: tabular-nums; min-width: 4.5rem; text-align: right; color: var(--color-fg); }
+.k-tablebox { max-height: 34rem; overflow: auto; }
+.k-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+.k-table th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.k-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.k-table td.k-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.k-fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: 4rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.k-dot { width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+.k-callout { border-left: 3px solid var(--cds-chart-reference); padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-md); }
+.k-foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xl); }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+
+
+.k-bar-row.k-hi .k-bar-label{font-weight:600}
+.k-div{position:relative;height:14px;background:var(--cds-chart-grid);border-radius:7px}
+.k-div .k-mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.k-div .k-bar{position:absolute;top:0;height:100%}
+.k-bar.k-pos{background:var(--color-bad)} .k-bar.k-neg{background:var(--color-ok)}
+.k-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--cds-gap-md);font-size:13px}
+.k-src{font-size:13px;color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.k-wide{grid-column:1/-1}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.k-pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}.k-big.k-bad{color:var(--color-bad)}</style>
+<style>
+.fg-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:14px 20px;margin:8px 0 18px}
+.fg-form label{display:flex;flex-direction:column;gap:5px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.fg-form select,.fg-form input{font:inherit;font-size:16px;padding:7px 9px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg)}
+.fg-checks{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--color-fg)}
+.fg-checks label{flex-direction:row;align-items:center;gap:8px;color:var(--color-fg);font-size:15px}
+.fg-res{display:grid;gap:12px}
+.fg-card{border:1px solid var(--color-border-line);border-left:6px solid var(--color-fg-muted);border-radius:8px;padding:12px 16px;background:var(--color-panel)}
+.fg-card.no{border-left-color:var(--red)} .fg-card.yes{border-left-color:#1B1817} .fg-card.soon{border-left-color:var(--color-warn)}
+.fg-card h3{margin:0 0 4px;font-size:18px}
+.fg-card .st{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:10px;margin-bottom:6px;color:#fff;background:var(--color-fg-muted)}
+.fg-card.no .st{background:var(--red)} .fg-card.yes .st{background:#1B1817} .fg-card.soon .st{background:var(--color-warn)}
+.fg-card p{margin:4px 0;font-size:15px}
+.fg-cite{font-size:13px;color:var(--color-fg-muted)}
+.fg-gwp{font-family:'IBM Plex Mono',monospace}
+.fg-tl{display:flex;flex-direction:column;gap:6px;margin:6px 0 0;padding:0;list-style:none}
+.fg-tl li{display:grid;grid-template-columns:7.5rem 1fr;gap:10px;font-size:15px;border-top:1px solid var(--color-border-line);padding-top:6px}
+.fg-tl b{font-family:'IBM Plex Mono',monospace;color:var(--red);font-weight:500}
+.fg-warn{border:2px solid var(--red);border-radius:8px;padding:10px 14px;margin:0 0 16px;font-size:15px}
+.fg-gb{display:none}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img src="/assets/tools-mark.svg" alt="" width="30" height="30"></picture>Robert J. <b>Park</b> · Tools</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/learn/">Learn</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+<main id="dash-root">
+<div class="k-wrap">
+<header class="k-head"><h1>F-gas checker for refrigeration</h1>
+<p>Pick your equipment, its refrigerant and a date. The checker tells you whether that kit can be sold or installed new, and whether it can still be topped up, under the EU F-gas Regulation (EU) 2024/573, which applies in Northern Ireland. It works the refrigerant's global warming potential (GWP) out from the Regulation's own figures.</p></header>
+<p class="fg-warn"><b>General information, not legal advice.</b> The Regulation has exemptions this checker cannot see, and authorised exemptions come and go. Before you buy, install or refuse a top-up, confirm with a certified F-gas engineer and the text of the Regulation. Rules checked against EUR-Lex on 1 December 2026.</p>
+
+<div class="fg-form">
+ <label>Where is the equipment?<select id="fg-where"><option value="ni">Northern Ireland (EU F-gas Regulation applies)</option><option value="gb">Great Britain (England, Scotland, Wales)</option></select></label>
+ <label>What kind of equipment?<select id="fg-type">
+  <option value="domestic">Domestic fridge or freezer</option>
+  <option value="commercial_sc" selected>Commercial fridge or freezer, self-contained (plug-in)</option>
+  <option value="other_sc">Other self-contained refrigeration (not a chiller)</option>
+  <option value="multipack">Multipack centralised commercial system, 40 kW or more</option>
+  <option value="other">Other stationary refrigeration (split, condensing unit, cold store, plant)</option>
+  <option value="chiller_small">Chiller, 12 kW or less</option>
+  <option value="chiller_large">Chiller, more than 12 kW</option>
+ </select></label>
+ <label>Refrigerant<select id="fg-gas"></select></label>
+ <label>Date<input type="date" id="fg-date"></label>
+ <label>Refrigerant charge, kg (optional)<input type="number" id="fg-kg" min="0" step="0.1" placeholder="e.g. 12"></label>
+ <div class="fg-checks">
+  <label><input type="checkbox" id="fg-cold"> It cools products below −50°C</label>
+  <label><input type="checkbox" id="fg-safety"> Safety rules at the site require a gas the ban would rule out</label>
+  <label><input type="checkbox" id="fg-cascade"> (Multipack only) the gas is in the primary circuit of a cascade system</label>
+ </div>
+</div>
+
+<div id="fg-gbnote" class="fg-card fg-gb"><span class="st">Different rules</span><h3>Great Britain has its own F-gas regime</h3><p>GB follows its own F-gas rules, not Regulation (EU) 2024/573, and its bans and dates differ. Defra consulted on reforming them from 5 November to 17 December 2025 and reportedly said on 15 May 2026 that it would not legislate in 2026 to change the steps due from 1 January 2027 (from trade press; confirm on GOV.UK). This checker covers the EU Regulation only. A firm with sites in both NI and GB faces two sets of rules.</p><p class="fg-cite"><a href="https://www.gov.uk/guidance/fluorinated-gas-f-gas-bans-and-restrictions">GOV.UK: F-gas bans and restrictions</a></p></div>
+
+<div id="fg-out" class="fg-res" aria-live="polite"></div>
+
+<h2 class="k-h2">The refrigerant</h2>
+<div class="k-card" id="fg-gasinfo"></div>
+
+<section class="k-card" style="margin-top:var(--cds-gap-xl)"><h3>How the checker works</h3>
+<p class="k-note"><b>New equipment</b> follows the placing-on-the-market bans in Annex IV of Regulation (EU) 2024/573: points 2 (domestic), 3 (commercial self-contained), 4 (other self-contained), 5 (other refrigeration), 6 (multipack centralised systems of 40 kW or more) and 7 (chillers). <b>Topping up existing equipment</b> follows Article 13(3) (gases with GWP of 2,500 or more, all refrigeration, from 1 January 2025; reclaimed or recycled gas allowed until 1 January 2030) and Article 13(5) (stationary refrigeration other than chillers, gases with GWP of 750 or more, from 1 January 2032; reclaimed and recycled gas allowed). Military equipment is outside both and is not covered here. Servicing rules for chillers, air conditioning and heat pumps beyond Article 13(3) are not covered.</p>
+<p class="k-note"><b>GWP.</b> Single gases use the 100-year values in Annexes I, II and VI of the Regulation (for example HFC-134a 1,430; HFC-32 675; HFC-125 3,500; HFC-143a 4,470; HFO-1234yf 0.501; propane 0.02). Blends are the weighted average of their components, as Annex VI requires; blend compositions are the standard ASHRAE 34 formulations. CO₂ (R744) has a GWP of 1 by definition. Natural refrigerants (CO₂, ammonia, propane, isobutane) are not F-gases, so the F-gas bans do not apply to them; other safety law does.</p>
+<p class="k-note"><b>Charge in CO₂e.</b> kg of refrigerant × GWP ÷ 1,000 = tonnes of CO₂e. Leak-check frequency, leak detection and record-keeping duties under Article 5 depend on this figure; check the Regulation for the thresholds.</p>
+<p class="k-note">Sources: <a href="https://eur-lex.europa.eu/eli/reg/2024/573/oj">Regulation (EU) 2024/573</a> (EUR-Lex, read 1 December 2026); <a href="https://www.daera-ni.gov.uk/node/41668">DAERA: F-gas regulation in NI</a> (applies directly from 11 March 2024); <a href="https://climate.ec.europa.eu/areas-action/fluorinated-greenhouse-gases/documentation/f-gas-legislation_en">European Commission list of implementing acts and exemptions</a>. Implementing Regulation (EU) 2025/33, which let some self-contained catering kit be sold with GWP 150+ gases, ran out on 30 June 2026.</p>
+<p class="k-note">Related: <a href="/learn/refrigerant-leaks/">Refrigerant leaks: the carbon you can't see</a> · <a href="/blog/2026/12/the-cold-chain-energy-carbon-and-cyber-risk/">The cold chain: energy, carbon and cyber risk</a></p>
+<p class="k-note">AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</p></section>
+<p class="k-foot">robertjpark.co.uk · robert@robertjpark.co.uk · WhatsApp @robertjpark · X <a href="https://x.com/RJPConsultingNI">@RJPConsultingNI</a> · <a href="/contact/">Book a free first call</a></p>
+</div>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. General information, not legal advice. Nothing you enter leaves your browser. <a href="/privacy/">Privacy</a></footer>
+<script>
+(function(){
+// Component GWPs: Regulation (EU) 2024/573, Annexes I, II and VI (GWP100)
+const C={"HFC-32":675,"HFC-125":3500,"HFC-134a":1430,"HFC-143a":4470,"HFC-152a":124,"HFO-1234yf":0.501,"HFO-1234ze":1.37,"CO2":1,"propane":0.02,"isobutane":0,"ammonia":0};
+const HFC=new Set(["HFC-32","HFC-125","HFC-134a","HFC-143a","HFC-152a"]), FG=new Set([...HFC,"HFO-1234yf","HFO-1234ze"]);
+// name: [label, {component: mass %}]
+const G={
+ "R404A":["R404A (HFC blend)",{"HFC-125":44,"HFC-143a":52,"HFC-134a":4}],
+ "R507A":["R507A (HFC blend)",{"HFC-125":50,"HFC-143a":50}],
+ "R410A":["R410A (HFC blend)",{"HFC-32":50,"HFC-125":50}],
+ "R407F":["R407F (HFC blend)",{"HFC-32":30,"HFC-125":30,"HFC-134a":40}],
+ "R407C":["R407C (HFC blend)",{"HFC-32":23,"HFC-125":25,"HFC-134a":52}],
+ "R452A":["R452A (HFC/HFO blend)",{"HFC-32":11,"HFC-125":59,"HFO-1234yf":30}],
+ "R449A":["R449A (HFC/HFO blend)",{"HFC-32":24.3,"HFC-125":24.7,"HFO-1234yf":25.3,"HFC-134a":25.7}],
+ "R448A":["R448A (HFC/HFO blend)",{"HFC-32":26,"HFC-125":26,"HFO-1234yf":20,"HFC-134a":21,"HFO-1234ze":7}],
+ "R134a":["R134a (HFC)",{"HFC-134a":100}],
+ "R32":["R32 (HFC)",{"HFC-32":100}],
+ "R513A":["R513A (HFO/HFC blend)",{"HFO-1234yf":56,"HFC-134a":44}],
+ "R454C":["R454C (HFC/HFO blend)",{"HFC-32":21.5,"HFO-1234yf":78.5}],
+ "R1234yf":["R1234yf (HFO)",{"HFO-1234yf":100}],
+ "R1234ze":["R1234ze(E) (HFO)",{"HFO-1234ze":100}],
+ "R744":["R744 (carbon dioxide, natural)",{"CO2":100}],
+ "R290":["R290 (propane, natural)",{"propane":100}],
+ "R600a":["R600a (isobutane, natural)",{"isobutane":100}],
+ "R717":["R717 (ammonia, natural)",{"ammonia":100}]
+};
+const sel=document.getElementById("fg-gas");
+for(const k in G){const o=document.createElement("option");o.value=k;o.textContent=G[k][0];sel.appendChild(o)}
+sel.value="R404A";
+const d0=new Date();document.getElementById("fg-date").value=d0.toISOString().slice(0,10);
+const gwp=k=>{let t=0;for(const[c,p] of Object.entries(G[k][1]))t+=p/100*C[c];return t};
+const isHFC=k=>Object.keys(G[k][1]).some(c=>HFC.has(c)), isFG=k=>Object.keys(G[k][1]).some(c=>FG.has(c));
+const fmtG=g=>g>=10?Math.round(g).toLocaleString("en-GB"):(g>=1?g.toFixed(1):g.toFixed(2));
+const D=s=>new Date(s+"T00:00:00");
+const nice=s=>D(s).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+// Placing-on-the-market rules: [type, from, test(gas,g,opts), text, cite]
+function marketRules(t,k,g,o){
+ const R=[];const hfc=isHFC(k),fg=isFG(k);
+ const add=(from,applies,text,cite,ex)=>R.push({from,applies,text,cite,ex});
+ if(t==="domestic"){add("2015-01-01",hfc&&g>=150,"New domestic fridges and freezers may not contain HFCs with a GWP of 150 or more.","Annex IV, point 2(a)");
+  add("2026-01-01",fg&&!o.safety,"New domestic fridges and freezers may not contain any F-gas, unless safety rules at the site require one.","Annex IV, point 2(b)");}
+ if(t==="commercial_sc"){add("2020-01-01",hfc&&g>=2500,"New self-contained commercial fridges and freezers may not contain HFCs with a GWP of 2,500 or more.","Annex IV, point 3(a)");
+  add("2022-01-01",hfc&&g>=150,"New self-contained commercial fridges and freezers may not contain HFCs with a GWP of 150 or more.","Annex IV, point 3(b)");
+  add("2025-01-01",fg&&!hfc&&g>=150,"New self-contained commercial fridges and freezers may not contain other F-gases with a GWP of 150 or more.","Annex IV, point 3(c)");}
+ if(t==="commercial_sc"||t==="other_sc"){add("2025-01-01",fg&&g>=150&&!o.safety,"New self-contained refrigeration equipment (other than chillers) may not contain F-gases with a GWP of 150 or more, unless safety rules at the site require one.","Annex IV, point 4");}
+ if(t==="multipack"){add("2022-01-01",hfc&&g>=150&&!(o.cascade&&g<1500),"New multipack centralised commercial systems of 40 kW or more may not contain HFCs with a GWP of 150 or more, except in the primary circuit of a cascade system, where HFCs below GWP 1,500 may be used.","Annex IV, point 6");}
+ if(t==="other"){add("2020-01-01",hfc&&g>=2500&&!o.cold,"New refrigeration equipment may not contain HFCs with a GWP of 2,500 or more, unless it cools products below −50°C.","Annex IV, point 5(a)");
+  add("2025-01-01",fg&&g>=2500&&!o.cold,"New refrigeration equipment may not contain F-gases with a GWP of 2,500 or more, unless it cools products below −50°C.","Annex IV, point 5(b)");
+  add("2030-01-01",fg&&g>=150&&!o.safety,"New refrigeration equipment may not contain F-gases with a GWP of 150 or more, unless safety rules at the site require one.","Annex IV, point 5(c)");}
+ if(t==="chiller_small"||t==="chiller_large"){add("2020-01-01",hfc&&g>=2500&&!o.cold,"New chillers may not contain HFCs with a GWP of 2,500 or more, unless they cool products below −50°C.","Annex IV, point 7(a)");}
+ if(t==="chiller_small"){add("2027-01-01",fg&&g>=150&&!o.safety,"New chillers of 12 kW or less may not contain F-gases with a GWP of 150 or more, unless safety rules at the site require one.","Annex IV, point 7(b)");
+  add("2032-01-01",fg&&!o.safety,"New chillers of 12 kW or less may not contain any F-gas, unless safety rules at the site require one.","Annex IV, point 7(c)");}
+ if(t==="chiller_large"){add("2027-01-01",fg&&g>=750&&!o.safety,"New chillers above 12 kW may not contain F-gases with a GWP of 750 or more, unless safety rules at the site require one.","Annex IV, point 7(d)");}
+ return R;
+}
+function serviceRules(t,k,g,o){
+ const R=[];const fg=isFG(k);
+ R.push({from:"2025-01-01",applies:fg&&g>=2500&&!o.cold,text:"Refrigeration equipment may not be serviced or maintained with F-gases of GWP 2,500 or more. Reclaimed gas (labelled) or recycled gas (used by the business that recovered it) may still be used in existing equipment until 1 January 2030.",cite:"Article 13(3)",until:"2030-01-01"});
+ if(!t.startsWith("chiller")) R.push({from:"2032-01-01",applies:fg&&g>=750&&!o.cold,text:"Stationary refrigeration equipment (not chillers) may not be serviced or maintained with F-gases of GWP 750 or more. Reclaimed and recycled gas remain allowed, with no end date.",cite:"Article 13(5)"});
+ return R;
+}
+function card(cls,st,title,body,cite){return `<div class="fg-card ${cls}"><span class="st">${st}</span><h3>${title}</h3>${body}${cite?`<p class="fg-cite">${cite}</p>`:""}</div>`}
+function run(){
+ const where=document.getElementById("fg-where").value;
+ document.getElementById("fg-gbnote").style.display=where==="gb"?"block":"none";
+ const out=document.getElementById("fg-out");
+ const k=sel.value,t=document.getElementById("fg-type").value,date=document.getElementById("fg-date").value||d0.toISOString().slice(0,10);
+ const o={cold:document.getElementById("fg-cold").checked,safety:document.getElementById("fg-safety").checked,cascade:document.getElementById("fg-cascade").checked};
+ const g=gwp(k),fg=isFG(k),kg=parseFloat(document.getElementById("fg-kg").value);
+ const comp=Object.entries(G[k][1]).map(([c,p])=>`${p}% ${c} (GWP ${fmtG(C[c])})`).join(", ");
+ document.getElementById("fg-gasinfo").innerHTML=`<p style="margin:0 0 6px;font-size:17px"><b>${G[k][0]}</b>: GWP <span class="fg-gwp">${fmtG(g)}</span>${fg?"":" · not an F-gas"}</p><p class="k-note" style="margin:0">${comp}.</p>`+(isFinite(kg)&&kg>0?`<p style="margin:8px 0 0">A charge of ${kg} kg is <b class="fg-gwp">${(kg*g/1000).toLocaleString("en-GB",{maximumFractionDigits:2})} tonnes CO₂e</b>. If all of it leaked, that is the CO₂e you would report: see <a href="/learn/refrigerant-leaks/">the leaks explainer</a> for how to count it.</p>`:"");
+ if(where==="gb"){out.innerHTML="";return}
+ if(!fg){out.innerHTML=card("yes","Not an F-gas","The F-gas bans do not apply to this refrigerant",`<p>${G[k][0].split(" (")[0]} is a natural refrigerant, so the placing-on-the-market and servicing bans in Regulation (EU) 2024/573 do not apply to it. Its own safety rules do: ammonia is toxic, propane and isobutane are flammable, and CO₂ systems run at high pressure. Equipment and charge-size standards, and DSEAR and pressure-system duties, still apply.</p>`,"Annexes IV and Article 13 apply only to fluorinated greenhouse gases.");return}
+ const M=marketRules(t,k,g,o).filter(r=>r.applies), S=serviceRules(t,k,g,o).filter(r=>r.applies);
+ let h="";
+ const nowM=M.filter(r=>r.from<=date), nextM=M.filter(r=>r.from>date).sort((a,b)=>a.from<b.from?-1:1);
+ if(nowM.length){const r=nowM[nowM.length-1];h+=card("no","Not allowed new",`Equipment like this cannot be sold or installed new on ${nice(date)}`,`<p>${r.text} In force since ${nice(r.from)}.</p>`,`Regulation (EU) 2024/573, ${r.cite}`)}
+ else if(nextM.length){const r=nextM[0];h+=card("soon","Allowed new, ban coming",`Allowed new on ${nice(date)}, but banned from ${nice(r.from)}`,`<p>${r.text}</p><p>Equipment bought now can keep running after that date: the ban is on placing new equipment on the market.</p>`,`Regulation (EU) 2024/573, ${r.cite}`)}
+ else h+=card("yes","Allowed new","No placing-on-the-market ban found for this combination",`<p>On the checker's reading of Annex IV, equipment like this can be sold or installed new with ${G[k][0].split(" (")[0]} on ${nice(date)}, and no later ban in Annex IV applies to it.</p>`,"Regulation (EU) 2024/573, Annex IV");
+ const nowS=S.filter(r=>r.from<=date),nextS=S.filter(r=>r.from>date);
+ if(nowS.length){const r=nowS[0];const rec=r.until&&date<r.until;h+=card("no","Top-ups restricted",`Existing equipment cannot be topped up with new ${G[k][0].split(" (")[0]}`,`<p>${r.text}</p>${rec?`<p><b>So on ${nice(date)}:</b> new gas, no; reclaimed or recycled gas, yes until ${nice(r.until)}. Plan a retrofit or replacement.</p>`:""}`,`Regulation (EU) 2024/573, ${r.cite}`)}
+ else if(nextS.length){const r=nextS[0];h+=card("soon","Top-ups allowed, ban coming",`Existing equipment can be topped up until ${nice(r.from)}`,`<p>${r.text}</p>`,`Regulation (EU) 2024/573, ${r.cite}`)}
+ else h+=card("yes","Top-ups allowed","No servicing ban found for this combination","<p>On the checker's reading of Article 13, existing equipment like this can be serviced with this gas.</p>","Regulation (EU) 2024/573, Article 13(3) and (5)");
+ const all=[...marketRules(t,k,g,o),...serviceRules(t,k,g,o)].filter(r=>r.applies).sort((a,b)=>a.from<b.from?-1:1);
+ if(all.length) h+=`<div class="fg-card"><span class="st">Timeline</span><h3>Every date that applies to this combination</h3><ul class="fg-tl">${all.map(r=>`<li><b>${nice(r.from)}</b><span>${r.text} <span class="fg-cite">(${r.cite})</span></span></li>`).join("")}</ul></div>`;
+ out.innerHTML=h;
+}
+document.querySelectorAll("#fg-where,#fg-type,#fg-gas,#fg-date,#fg-kg,#fg-cold,#fg-safety,#fg-cascade").forEach(e=>e.addEventListener("input",run));
+run();
+})();
+</script>
+</body>
+</html>

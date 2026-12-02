@@ -175,6 +175,13 @@
 - group: "Learn and reference"
   intro: "Reference dashboards that explain the science behind the rules: what things are made of and why it matters for climate, land and health."
   items:
+    - title: "Fruit and vegetables: footprint and nutrition"
+      page: /tools/dashboards/fruit-veg-footprint-nutrition.html
+      thumb: /assets/dashboards/fruit-veg-footprint-nutrition.jpg
+      summary: "36 crops that grow in Northern Ireland compared: carbon, land, water and nutrient run-off per kg, phosphate and potash taken off the field per tonne, and vitamins, minerals and fibre per portion, raw and cooked."
+      as_at: "Checked 1 December 2026"
+      related_title: "The cold chain: energy, carbon and cyber risk"
+      related: /blog/2026/12/the-cold-chain-energy-carbon-and-cyber-risk/
     - title: "The interactive periodic table"
       page: /tools/periodic-table.html
       thumb: /assets/dashboards/periodic-table.jpg
