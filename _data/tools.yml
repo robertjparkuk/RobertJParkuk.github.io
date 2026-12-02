@@ -8,15 +8,31 @@
 - group: "Check where you stand"
   intro: "Work through your own position, piece by piece. Everything runs in your browser and nothing you type is sent to a server."
   items:
+    - title: "Carbon Ready Reckoner"
+      cta: "Open the Carbon Ready Reckoner"
+      page: /tools/carbon-ready-reckoner.html
+      thumb: /assets/tools/carbon-ready-reckoner.jpg
+      summary: "A first estimate of your organisation's annual footprint from a year of bills, delivery notes and expense claims: Scope 1, Scope 2 (location- and market-based) and a partial Scope 3. UK Government 2026 factors; NI electricity on the all-island grid."
+      meta: "Calculator · your figures stay in your browser"
     - title: "The Carbon Jigsaw"
       cta: "Open the Carbon Jigsaw"
       page: /tools/carbon-jigsaw.html
       thumb: /assets/tools/carbon-jigsaw.jpg
-      summary: "A rough carbon checker for NI businesses. Fill in each piece from your bills and records to get a rough Scope 1, 2 and partial Scope 3 footprint. The pieces you can't fill show what a full inventory would add."
+      summary: "A rough carbon checker for NI businesses. Fill in each piece from your bills and records to get a rough Scope 1, 2 and partial Scope 3 footprint, with electricity both location- and market-based. The pieces you can't fill show what a full inventory would add."
       meta: "Calculator · your figures stay in your browser"
       extra:
         - title: "Practise with the sample bills"
           url: /tools/sample-bills/sample-01-electricity.pdf
+    - title: "F-gas checker for refrigeration"
+      cta: "Open the F-gas checker"
+      page: /tools/fgas-checker.html
+      thumb: /assets/tools/fgas-checker.jpg
+      summary: "Pick a fridge, freezer or chiller, its refrigerant and a date. See whether it can be sold new and whether it can still be topped up under the EU F-gas Regulation (EU) 2024/573, which applies in Northern Ireland."
+      meta: "Checker · law as at 1 December 2026"
+      extra_label: "Read with"
+      extra:
+        - title: "Refrigerant leaks explained"
+          url: /learn/refrigerant-leaks/
     - title: "Farm Carbon Data Checker"
       cta: "Open the Farm Carbon Data Checker"
       page: /tools/farm-data-checker/
@@ -59,6 +75,22 @@
           url: /tools/site-plans/site-plan-park.pdf
         - title: "river"
           url: /tools/site-plans/site-plan-river.pdf
+    - title: "Quarry Restoration Chooser"
+      cta: "Open the Quarry Restoration Chooser"
+      page: /tools/quarry-restoration.html
+      thumb: /assets/tools/quarry-restoration.jpg
+      summary: "Five questions about a worked-out quarry in Northern Ireland, then six after-uses ranked best fit first, each with the consents and NI law that apply, the carbon and money angle, and what to ask first."
+      meta: "Chooser · law checked 28 November 2026"
+    - title: "Peat Checker"
+      cta: "Open the Peat Checker"
+      page: /tools/peat-checker.html
+      thumb: /assets/tools/peat-checker.jpg
+      summary: "Is there peat on this land, and what state is it in? A heat map from DAERA's peatland map, a check by postcode or map click, and a field guide to place a site in the peat cycle."
+      meta: "Map · loads DAERA and OpenStreetMap data only when you ask"
+      extra_label: "Read with"
+      extra:
+        - title: "Terra Firma — Peat and the Bog"
+          url: /terra-firma/
     - title: "The Joined-Up Wheel"
       cta: "Open the Joined-Up Wheel"
       page: /tools/joined-up-wheel.html
@@ -97,6 +129,18 @@
       thumb: /assets/tools/scopes-map.jpg
       summary: "Scope 1, 2 and 3 on one diagram, with all fifteen Scope 3 categories and their definitions, plus the grey zones clients ask about: leaks before or after the meter, borehole water, grey-fleet mileage and landlord-supplied energy."
       meta: "Reference map"
+    - title: "The interactive periodic table"
+      cta: "Open the periodic table"
+      page: /tools/periodic-table.html
+      thumb: /assets/tools/periodic-table.jpg
+      summary: "All 118 elements, with the environmental, engineering, geological and land context. The eight Elements of the land briefings add COSHH, exposure limits and UN numbers."
+      meta: "Reference"
+    - title: "The future technologies map"
+      cta: "Open the future technologies map"
+      page: /tools/future-technologies.html
+      thumb: /assets/tools/future-technologies.jpg
+      summary: "169 environmental and energy technologies in thirteen maps, from the near term to the frontier, each with a sourced article, its Northern Ireland angle and the law that applies."
+      meta: "Map"
     - title: "ESG Regime Tracker"
       cta: "Open the ESG Regime Tracker"
       page: /tools/esg-regime-tracker.html

@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="ESG Regime Tracker: carbon and sustainability rules across the UK, Northern Ireland, the EU and beyond, then (2023) and now (2026). By Robert J. Park.">
-<link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
 <title>ESG Regime Tracker</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
@@ -15,10 +14,10 @@ body{margin:0}
 
 /* Layout: masthead, filter rail, then a ledger of regime cards (Then 2023 / Now 2026 / Tension), then E-vs-S case files */
 :root{
-  --bg:#f6f4f2; --surface:#ffffff; --ink:#1A1A1A; --muted:#5f5856; --line:#ddd6d2;
-  --red:#A61C1C; --red-soft:#f6e3e3;
+  --bg:#f6f4f2; --surface:#ffffff; --ink:#1b1817; --muted:#5f5856; --line:#ddd6d2;
+  --red:#b3121b; --red-soft:#f6e3e3;
   --ok:#1f6b45; --ok-bg:#e2f1e8; --warn:#8a5a00; --warn-bg:#fbefd6; --stop:#8f1d2c; --stop-bg:#f8e1e5; --info:#24507a; --info-bg:#e1ebf5; --grey-bg:#ecebea;
-  --display:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
   --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
 }
@@ -95,21 +94,14 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;font-si
 @media (max-width:640px){.tn{grid-template-columns:1fr}.row .lab{width:100%}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<style id="rjp-brand">
-/* Brand: split-circle mark, red #A61C1C and ink #1A1A1A (reverse: #E0484A and white), Source Sans 3 headings */
-.rjp-mark{flex:none;display:block}
-.rjp-mark .r{fill:#A61C1C}.rjp-mark .k{fill:#1A1A1A}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rjp-mark .r{fill:#E0484A}:root:not([data-theme="light"]) .rjp-mark .k{fill:#FFFFFF}}
-:root[data-theme="dark"] .rjp-mark .r{fill:#E0484A}:root[data-theme="dark"] .rjp-mark .k{fill:#FFFFFF}
-h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
-</style>
 </head>
 <body>
 <div class="wrap">
 <header class="mast">
-  <svg class="rjp-mark" width="45" height="54" viewBox="0 0 100 120" aria-hidden="true" focusable="false"><path class="r" d="M53.67 10C26.05 10 3.67 32.39 3.67 60s22.38 50 50 50v-8.67C30.84 101.33 12.33 82.83 12.33 60S30.84 18.67 53.67 18.67Z"/><path class="k" d="M60 97c20.43 0 37-16.57 37-37S80.43 23 60 23v8.67c15.65 0 28.33 12.68 28.33 28.33S75.65 88.33 60 88.33Z"/><path class="r" d="M56 115h2V5.33h-2Z"/></svg>
+  <svg class="mark" viewBox="0 0 54 54" aria-hidden="true"><path d="M27 2a25 25 0 0 0 0 50z" fill="var(--ink)"/><path d="M27 2a25 25 0 0 1 0 50z" fill="var(--red)"/></svg>
   <div>
     <a class="brand" href="/" style="text-decoration:none" title="Back to the Robert J. Park website">Robert J. <b>Park</b> · Environment · Carbon · Public Affairs · Northern Ireland</a>
+<a class="si-link" href="/site-index/" style="font-size:14px;font-weight:600;color:inherit;text-decoration:underline;align-self:flex-start">Site index</a>
     <div style="display:flex;gap:16px;align-items:center"><img class="tool-logo" src="/assets/icons/esg-regime-tracker.svg" alt="" width="60" height="60" style="flex:none"><h1 style="margin:0">ESG Regime Tracker</h1></div>
   </div>
 </header>
@@ -165,8 +157,8 @@ const R=[
  key:"Live 1 Jan 2027 · First payment 31 May 2028",src:[["Burges Salmon: UK CBAM","https://www.burges-salmon.com/articles/102mo9q/uk-cbam-from-framework-to-fine-print-ready-for-2027-launch"],["NI Business Info: CBAM","https://www.nibusinessinfo.co.uk/content/cbam-guidance-toolkit-and-resources-businesses"]]},
 {j:"UK",n:"UK ETS and EU ETS linking",st:"proposed",p:["E","G"],ni:true,
  then:"Separate systems since 2021. The Trade and Cooperation Agreement only asked both sides to give linking serious consideration.",
- now:"Common Understanding agreed May 2025; formal negotiations began in early 2026. A link would bring mutual CBAM exemptions, but only once in force. The one precedent, Switzerland, took more than two years.",
- key:"Target: next UK-EU summit",src:[["CBAM Guide: ETS linkage","https://cbamguide.com/learn/uk-cbam/ets-linkage/"],["NI Assembly research paper","https://www.niassembly.gov.uk/assembly-business/committees/2022-2027/windsor-framework-democratic-scrutiny-committee/research-papers/2025/the-eu-uk-reset-implications-of-an-emissions-trading-system-ets-linkage-agreement-for-the-windsor-framework"]]},
+ now:"Linking agreement concluded at the UK-EU summit of 20 November 2026, aimed at 1 January 2028; legal text not published. It needs signature, ratification and legislation on both sides. CBAM exemptions need their own legal acts: the UK intends one for EU, EEA and Swiss-origin goods from 1 January 2027, and the EU one for UK goods is expected from 1 January 2028.",
+ key:"Aimed at 1 January 2028",src:[["DESNZ: UK-EU linking agreement explainer","https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer"],["NI Assembly research paper","https://www.niassembly.gov.uk/assembly-business/committees/2022-2027/windsor-framework-democratic-scrutiny-committee/research-papers/2025/the-eu-uk-reset-implications-of-an-emissions-trading-system-ets-linkage-agreement-for-the-windsor-framework"]]},
 {j:"UK",n:"Modern Slavery Act 2015, section 54",pub:true,st:"force",p:["S","G"],ni:true,
  then:"Annual slavery and human trafficking statements for organisations with £36m+ turnover. Weak enforcement, no penalties for poor statements.",
  now:"Unchanged in substance. Stronger tools now sit in the EU (Forced Labour Regulation) and US (UFLPA), so UK exporters feel those rules through customers first.",
@@ -194,8 +186,8 @@ const R=[
  key:"Elections: 7 May 2027",src:[["Londonderry Chamber: 2027 elections","https://londonderrychamber.co.uk/2027-assembly-elections-what-businesses-should-watch-one-year-out/"]]},
 {j:"Northern Ireland",n:"NI electricity in the EU ETS (Windsor Framework)",st:"force",p:["E"],ni:true,
  then:"NI electricity generation stayed in the EU ETS after Brexit; the rest of NI industry moved to the UK ETS.",
- now:"Unchanged. A UK-EU ETS link would resolve the split; until then NI runs two carbon prices side by side.",
- key:"Ongoing",src:[["CBAM Guide: ETS linkage","https://cbamguide.com/learn/uk-cbam/ets-linkage/"]]},
+ now:"Unchanged, and it stays that way after linking: NI generators and energy-from-waste plants remain in the EU ETS (DESNZ explainer, 20 November 2026). From 2028 the two prices should converge.",
+ key:"Ongoing",src:[["DESNZ: UK-EU linking agreement explainer","https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer"]]},
 {j:"Northern Ireland",n:"EU CBAM and the Windsor Framework",st:"paused",p:["E","G"],ni:true,
  then:"EU CBAM transitional reporting began 1 Oct 2023. Commentators flagged a risk that it could be applied at the Irish Sea border.",
  now:"EU CBAM has not been formally extended to NI under Article 13(4). GB-to-NI goods currently carry no EU CBAM formalities, but 'at risk' rules could change that. NI suppliers already face EU customers asking for emissions data.",
@@ -210,7 +202,7 @@ const R=[
  key:"From 1 Jan 2027 · As at 9 November 2026",src:[["HMRC: CBAM policy summary, section 4","https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary#when-cbam-goods-are-imported"],["Finance Act 2026, s.147","https://www.legislation.gov.uk/ukpga/2026/11/section/147"],["HMRC: goods outside the registration threshold","https://www.gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold"]]},
 {j:"Northern Ireland",n:"UK CBAM in NI: scope, origin and carbon price relief",st:"phase",p:["E","G"],ni:true,
  then:"Did not exist.",
- now:"UK CBAM applies across the whole UK, including NI, and no part of the UK has its own exemption. Goods of UK origin, including goods made in NI, are out of scope. In law, EU goods entering NI count as imports unless Treasury regulations exclude them (Finance Act 2026, s.144(5)(a)), and the Act sets a separate import point for some goods moving from NI to GB (s.144(6)). Carbon price relief can reduce the charge where a qualifying carbon price was paid elsewhere, capped at the CBAM due and backed by a verifier's form. HMRC says no jurisdiction is currently exempt and no international arrangements are in place.",
+ now:"UK CBAM applies across the whole UK, including NI, and no part of the UK has its own exemption. Goods of UK origin, including goods made in NI, are out of scope. In law, EU goods entering NI count as imports unless Treasury regulations exclude them (Finance Act 2026, s.144(5)(a)), and the Act sets a separate import point for some goods moving from NI to GB (s.144(6)). Carbon price relief can reduce the charge where a qualifying carbon price was paid elsewhere, capped at the CBAM due and backed by a verifier's form. HMRC's policy summary (updated 2 November 2026) says no jurisdiction is exempt. On 20 November 2026 the government said it intends to exempt goods originating in the EU, the EEA and Switzerland from 1 January 2027; no regulations had been made by 21 November.",
  key:"No exempt jurisdictions · As at 9 November 2026",src:[["HMRC: CBAM policy summary","https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary"],["Finance Act 2026, s.144","https://www.legislation.gov.uk/ukpga/2026/11/section/144"],["Finance Act 2026, s.150","https://www.legislation.gov.uk/ukpga/2026/11/section/150"],["SI 2026/809: carbon price relief","https://www.legislation.gov.uk/uksi/2026/809"]]},
 // EU
 {j:"EU",n:"Corporate Sustainability Reporting Directive (CSRD)",st:"phase",p:["E","S","G"],ni:true,

@@ -65,7 +65,7 @@ def main():
     srv = serve()
     try:
         with sync_playwright() as p:
-            b = p.chromium.launch()
+            b = p.chromium.launch(executable_path=os.environ.get("CHROME_PATH")) if os.environ.get("CHROME_PATH") else p.chromium.launch()
             pg = b.new_page(viewport={'width': 1280, 'height': 800}, color_scheme='light', reduced_motion='reduce')
             for c in cards:
                 slug = os.path.splitext(os.path.basename(c['thumb']))[0]

@@ -10,6 +10,7 @@ lead: Free, interactive tools for Northern Ireland businesses, councils and anyo
 <div class="wrap page">
   <h1 class="page-title">{{ page.title }}</h1>
   <p class="lead">{{ page.lead }}</p>
+  <p><strong>On a phone or tablet?</strong> <a href="{{ '/app/' | relative_url }}">Carbon Ready – Two Regimes</a> puts the main CBAM and carbon tools on your home screen and works without a signal.</p>
   <p class="dash-count">{{ count }} tools, puzzles and guides, free to use. Click a picture or a title to open one. New to carbon? Start with the plain-English explainers in <a href="{{ '/learn/' | relative_url }}">Learn</a>.</p>
   {%- for g in site.data.tools %}
   <section class="dash-group" aria-labelledby="tg-{{ forloop.index }}">

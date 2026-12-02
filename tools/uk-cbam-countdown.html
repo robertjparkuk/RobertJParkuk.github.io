@@ -10,13 +10,13 @@
 <meta property="og:description" content="How long until the UK carbon border charge starts, the dates that follow, and what NI importers should do now.">
 <meta property="og:url" content="https://robertjpark.co.uk/tools/uk-cbam-countdown.html">
 <meta property="og:image" content="https://robertjpark.co.uk/assets/og-image.jpg">
-<link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
 :root{
-  --bg:#FFFFFF; --fg:#1A1A1A; --muted:#5F5856; --panel:#F6F4F2; --line:#DDD6D2; --grid:#ECE7E4; --bar:#5E6E80;
-  --red:#A61C1C; --note:#FBF1F1;
-  --serif:'Source Sans 3','Segoe UI',system-ui,sans-serif; --sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --bg:#FFFFFF; --fg:#1B1817; --muted:#5F5856; --panel:#F6F4F2; --line:#DDD6D2; --grid:#ECE7E4; --bar:#5E6E80;
+  --red:#B3121B; --note:#FBF1F1;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif; --sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
@@ -90,25 +90,17 @@ ol.dates li.past .left{color:var(--red)}
 .checks{max-width:52rem;padding-left:1.2em}
 .checks li{margin:0 0 8px}
 </style>
-<style id="rjp-brand">
-/* Brand: split-circle mark, red #A61C1C and ink #1A1A1A (reverse: #E0484A and white), Source Sans 3 headings */
-.rjp-mark{flex:none;display:block}
-.rjp-mark .r{fill:#A61C1C}.rjp-mark .k{fill:#1A1A1A}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rjp-mark .r{fill:#E0484A}:root:not([data-theme="light"]) .rjp-mark .k{fill:#FFFFFF}}
-:root[data-theme="dark"] .rjp-mark .r{fill:#E0484A}:root[data-theme="dark"] .rjp-mark .k{fill:#FFFFFF}
-h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
-</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-top">
-  <a class="brand" href="/" aria-label="Robert J. Park home"><svg class="rjp-mark" width="25" height="30" viewBox="0 0 100 120" aria-hidden="true" focusable="false"><path class="r" d="M53.67 10C26.05 10 3.67 32.39 3.67 60s22.38 50 50 50v-8.67C30.84 101.33 12.33 82.83 12.33 60S30.84 18.67 53.67 18.67Z"/><path class="k" d="M60 97c20.43 0 37-16.57 37-37S80.43 23 60 23v8.67c15.65 0 28.33 12.68 28.33 28.33S75.65 88.33 60 88.33Z"/><path class="r" d="M56 115h2V5.33h-2Z"/></svg>Robert J. <b>Park</b> · Tools</a>
-  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/cbam-desk/">CBAM Desk</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img src="/assets/tools-mark.svg" alt="" width="30" height="30"></picture>Robert J. <b>Park</b> · Tools</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/cbam-desk/">CBAM Desk</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a><a href="/site-index/">Site index</a></nav>
 </header>
 <main id="main" class="wrap">
 <p class="eyebrow">UK carbon border charge</p>
 <h1>UK CBAM countdown</h1>
-<p class="lead">The UK Carbon Border Adjustment Mechanism starts on 1 January 2027. From then, importers of aluminium, cement, fertiliser, hydrogen, iron and steel pay for the carbon in those goods once their imports pass £50,000. It applies across the whole UK, including Northern Ireland, and to goods arriving there from Ireland and the rest of the EU.</p>
+<p class="lead">The UK Carbon Border Adjustment Mechanism starts on 1 January 2027. From then, importers of aluminium, cement, fertiliser, hydrogen, iron and steel pay for the carbon in those goods once their imports pass £50,000. It applies across the whole UK, including Northern Ireland. Whether a load arriving in Northern Ireland from Ireland or the rest of the EU counts as a UK CBAM import is a customs question: check it with a customs specialist before you rely on either answer.</p>
 
 <div id="clock" class="clock" role="timer" aria-live="off" aria-label="Time until the UK CBAM starts">
   <div class="unit"><div class="num" id="dd">--</div><div class="ul">Days</div></div>
@@ -120,11 +112,11 @@ h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
 <p class="note">Counting down to 00:00 on 1 January 2027, UK time.</p>
 
 <div class="key"><p><strong>The short version for NI.</strong> The European Commission says goods produced in Northern Ireland &ldquo;are not subject to CBAM&rdquo; (CBAM Q&amp;A, question 7.14), so NI goods sold into Ireland or the EU need no EU CBAM declaration. The UK CBAM bites on what NI firms <em>import</em> from outside the UK, and that includes goods from Ireland and the rest of the EU (Finance Act 2026 s.144(5)(a)); HMRC has not yet published guidance on that case, so take customs advice. EU customers may still ask for your product emissions for their own reporting.</p>
-<p><strong>UK&ndash;EU summit, 20 November 2026.</strong> An emissions trading agreement would start the process of mutual CBAM exemptions, not finish it: each side needs its own legal act first. Plan for both charges in 2027. A link would exempt EU-made goods, not goods made elsewhere and sold through an EU merchant, so check the origin on the invoice.</p></div>
+<p><strong>UK&ndash;EU summit, 20 November 2026 (updated 21 November).</strong> On 20 November 2026 the UK and the EU agreed to link their emissions trading systems, aiming for 1 January 2028. The UK government says it intends to exempt goods originating in the EU, the EEA and Switzerland from UK CBAM from 1 January 2027; the EU exemption for UK goods is expected from 1 January 2028. Neither is law yet: each needs its own legal act. Origin is the test, so goods made elsewhere and sold through an EU merchant stay charged. Check the origin on the invoice. <a href="/go/deal/">What changes, and when</a>.</p></div>
 
 <h2>The dates that follow</h2>
 <ol class="dates" id="dates">
-  <li data-when="2026-11-20"><span class="d">20 November 2026</span><span>UK&ndash;EU summit in Brussels, with emissions trading on the agenda. Any CBAM exemption would still need legal acts on both sides.</span><span class="left"></span></li>
+  <li data-when="2026-11-20"><span class="d">20 November 2026</span><span>UK&ndash;EU summit in Brussels: carbon-market link agreed, aimed at 1 January 2028. CBAM exemptions still need legal acts on both sides.</span><span class="left"></span></li>
   <li data-when="2027-01-01"><span class="d">By 1 January 2027</span><span>HMRC publishes the first live UK CBAM rates, for January to March 2027, replacing the illustrative 2027 rates (HMRC publishes each quarter&rsquo;s rates by the start of that quarter).</span><span class="left"></span></li>
   <li data-when="2027-01-01"><span class="d">1 January 2027</span><span>UK CBAM starts. Keep records from this day. Rates then change every quarter.</span><span class="left"></span></li>
   <li data-when="2027-01-20"><span class="d">20 January 2027</span><span>HM Treasury and HMRC consultation on adding refinery products (fuels) to the UK CBAM closes. Scope may grow; no start date is proposed.</span><span class="left"></span></li>
@@ -136,20 +128,20 @@ h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
 
 <h2>Six things to do before the clock runs out</h2>
 <ol class="checks">
-  <li><strong>Work out who the importer is.</strong> You, your supplier or your customer? If you buy from a UK stockholder or distributor, you are probably not the importer: the cost reaches you in the price. For goods arriving in NI from Ireland or the EU there is no customs declaration, and the importer is the person on whose behalf the goods come in, usually you.</li>
+  <li><strong>Work out who the importer is.</strong> You, your supplier or your customer? If you buy from a UK stockholder or distributor, you are probably not the importer: the cost reaches you in the price. For goods arriving in NI from Ireland or the EU there is no customs declaration, so who counts as the importer, and whether the load is a UK CBAM import at all, is a customs question. Ask a customs specialist. The government also says it intends to exempt goods of EU origin from 1 January 2027; that is not law yet.</li>
   <li><strong>List your CBAM goods.</strong> Check the commodity codes of everything you import from outside the UK against the CBAM list: aluminium, cement, fertiliser, hydrogen, iron and steel. That includes articles such as steel structures, tanks, drums, cans, bolts and fixings, and aluminium foil and cans. Lids and crown corks are not on the list.</li>
-  <li><strong>Test the £50,000 threshold.</strong> Backward test: on the first of each month, look back 12 months. Forward test: on any day, if you expect £50,000 or more of CBAM goods in the next 30 days, you are in. Fixings, brackets and steel sections add up quickly. For goods from Ireland or the EU, count from your invoices.</li>
+  <li><strong>Test the £50,000 threshold.</strong> Backward test: on the first of each month, look back 12 months. Forward test: on any day, if you expect £50,000 or more of CBAM goods in the next 30 days, you are in. Fixings, brackets and steel sections add up quickly. For goods from Ireland or the EU, keep the invoices and the evidence of origin while the customs position is confirmed.</li>
   <li><strong>Ask suppliers for verified emissions, and run the sum.</strong> Verified actual data costs less where your supplier&rsquo;s plant beats the default value by enough to cover verification. For EU customers it usually does, because EU defaults carry a 10 to 30% mark-up. For UK imports at today&rsquo;s illustrative rates it often does not: 500 tonnes of hot-rolled coil in 2027 is about £13,188 on HMRC&rsquo;s default (2.722 tCO2e/t &times; £9.69), and a plant 20% better saves about £2,638. UK returns need data checked by a verifier accredited for the UK CBAM. Ask now; good data takes months.</li>
   <li><strong>Check your contracts and Incoterms.</strong> Decide who carries the carbon cost. The <a href="/tools/incoterms.html">Incoterms Chooser</a> helps.</li>
   <li><strong>Keep records for six years.</strong> Imports, values, emissions data and any carbon price paid abroad, which can reduce what you owe. Relief needs a form from a verifier for the plant that made the goods, and free allowances count for nothing.</li>
 </ol>
 
 <div class="cta">
-<p>More detail: the <a href="/tools/dashboards/cbam-exposure-tracker.html">CBAM Exposure Tracker</a> sets the EU and UK rules side by side, and <a href="/blog/2026/10/cbam-and-csrd-for-ni-manufacturers/">CBAM and CSRD: what NI manufacturers actually need to know</a> explains the background. <a href="/cbam-desk/">Book a Two-Regime Readiness Review (£1,685)</a>: a written review of your liability under your own commodity codes, with a 12-month plan.</p>
+<p>More detail: the <a href="/tools/dashboards/cbam-exposure-tracker.html">CBAM Exposure Tracker</a> sets the EU and UK rules side by side, and <a href="/blog/2026/10/cbam-and-csrd-for-ni-manufacturers/">CBAM and CSRD: what NI manufacturers actually need to know</a> explains the background. <a href="/cbam-desk/">Book a free first call on the CBAM Desk</a> to talk through your products and suppliers.</p>
 </div>
 <p class="note">Sources: HM Revenue &amp; Customs and HM Treasury guidance on the UK CBAM; European Commission CBAM guidance and Q&amp;A. Dates checked on 11 November 2026 and may change; check the current guidance before you act.</p>
 </main>
-<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Dates checked 11 November 2026. General information, not legal or tax advice. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Dates checked 11 November 2026; wording on goods from Ireland and the EU updated 24 November 2026. General information, not legal or tax advice. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
 <script>
 (function(){
   // 1 Jan 2027 00:00 in the UK is 00:00 UTC (GMT in winter).

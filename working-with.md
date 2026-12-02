@@ -2,7 +2,7 @@
 layout: page
 title: Who I work with
 permalink: /working-with/
-description: How Robert J. Park delivers each service, which registered specialists sign off ESOS, CBAM verification and site work, where a customs adviser comes in, and the associate roles he is recruiting.
+description: How Robert J. Park delivers each service, which registered specialists sign off ESOS, CBAM verification and site work, where a customs adviser comes in.
 rules_checked: 11 November 2026
 lead: You deal with one person from first call to final report. Where a job needs a registration I don't hold, or more hands than mine, I bring in specialists and manage them for you.
 ---
@@ -29,7 +29,7 @@ lead: You deal with one person from first call to final report. Where a job need
 - **Geo-environmental and site investigation firms** working in Northern Ireland, with accredited laboratories for soil, water and PFAS testing.
 - **Carbon accountants and inventory auditors** for calculation-heavy work.
 
-I name a partner on a proposal before any work starts, so you know exactly who will be on your site and who signs what. Every partner holds their own professional indemnity insurance. My own cover for the work I manage is being arranged, and a certificate is supplied before any paid work starts.
+I name a partner on a proposal before any work starts, so you know exactly who will be on your site and who signs what. Every partner holds their own professional indemnity insurance. {% if site.pi_cover %}I hold my own professional indemnity cover for the work I manage, and a copy of the certificate is available on request.{% else %}My own cover for the work I manage is being arranged, and a certificate is supplied before any paid work starts.{% endif %}
 
 ## Where I bring in a customs adviser
 
@@ -38,7 +38,7 @@ On CBAM, some points are settled and some are not. I keep them apart.
 **Safe to state, with sources:**
 
 - Goods produced or released for free circulation in Northern Ireland are outside the EU CBAM. The European Commission's CBAM Q&A (updated 15 October 2026, Q7.14) says: "Goods produced and/or released for free circulation in Northern Ireland are not subject to CBAM." ([Commission Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions+and+Answers.pdf))
-- The UK CBAM applies across the UK, including Northern Ireland, from 1 January 2027. It covers EU-origin goods entering Northern Ireland: the Finance Act 2026 treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as imported, and no Treasury regulations exclude them ([Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/part/5)).
+- The UK CBAM applies across the UK, including Northern Ireland, from 1 January 2027. It covers EU-origin goods entering Northern Ireland: the Finance Act 2026 treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as imported, and nothing in force excludes them ([Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/part/5)). On 23 November 2026 HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) that would exempt eligible goods of EU, EEA or Swiss origin from 1 January 2027; it is not law yet (checked 24 November 2026).
 - Goods of UK origin are not charged, and goods returned within three years can be relieved (Finance Act 2026, s.147).
 - Carbon price relief needs a form completed by a verifier for the installation that made the goods ([SI 2026/809](https://www.legislation.gov.uk/uksi/2026/809/made)).
 
@@ -60,10 +60,6 @@ Two free, trusted places for Northern Ireland businesses starting on CBAM:
 - **InterTradeIreland's Cross-Border Trade Hub** covers [the UK CBAM and cross-border trade](https://crossbordertradehub.intertradeireland.com/uk-cbam-what-to-expect-key-dates-and-possible-linkage-to-the-eu) and offers one-to-one support.
 
 HMRC also takes [questions about CBAM](https://www.gov.uk/guidance/send-hmrc-questions-about-the-carbon-border-adjustment-mechanism-cbam) by email and online.
-
-## Associates
-
-I'm building a small bench of project-based associates from the Imperial College London community: a carbon accountant and inventory auditor, a land remediation analyst, and a parliamentary and policy officer. They work remotely on specific projects under a non-disclosure agreement and a service-level agreement.
 
 ## Working with others
 
