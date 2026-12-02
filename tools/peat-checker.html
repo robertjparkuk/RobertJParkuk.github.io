@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Peat Checker for Northern Ireland: see where peatland is most likely on a heat map, check whether a place is on mapped peat, and work out what stage of the peat cycle it is in, from forming bog to drained or recovering. By Robert J. Park.">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<title>Peat Checker: is there peat here, and what state is it in?</title>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--paper:#FFFFFF;--ink:#1B1817;--muted:#5F5856;--rule:#DDD6D2;--tint:#F6F4F2;--red:#B3121B;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;--body:'Source Sans 3','Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#171413;--ink:#F1ECE9;--muted:#B3AAA6;--rule:#3A3332;--tint:#221E1D;--red:#E5484D;color-scheme:dark}}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;padding:24px max(16px,env(safe-area-inset-left,0px)) 48px}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.brand b{color:var(--red)}
+h1{font-family:var(--display);font-size:clamp(32px,5vw,52px);line-height:1.05;margin:8px 0 0}
+h2{font-family:var(--display);font-size:clamp(24px,3.2vw,34px);line-height:1.1;margin:0}
+h3{margin:0;font-size:18px}
+.lede{margin:0;color:var(--muted);max-width:70ch;font-size:18px}
+.sec{display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--ink);padding-top:18px}
+.note{font-size:14px;color:var(--muted);max-width:75ch;margin:0}
+button,.btn{font:inherit;font-weight:600;border:2px solid var(--ink);background:var(--paper);color:var(--ink);padding:8px 14px;border-radius:6px;cursor:pointer}
+button.primary{background:var(--red);border-color:var(--red);color:#fff}
+button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button[disabled]{opacity:.5;cursor:default}
+input[type=text]{font:inherit;padding:8px 10px;border:2px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);min-width:12ch}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#map{height:min(70vh,620px);border:1px solid var(--rule);border-radius:8px;background:var(--tint)}
+.consent{border:1px solid var(--rule);border-top:4px solid var(--red);background:var(--tint);padding:16px;border-radius:6px;display:flex;flex-direction:column;gap:10px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--muted);align-items:center}
+.sw{display:inline-block;width:18px;height:14px;border:1px solid rgba(0,0,0,.2);vertical-align:middle;margin-right:4px}
+.result{border:1px solid var(--rule);border-left:6px solid var(--red);padding:14px 16px;border-radius:6px;background:var(--tint)}
+.result p{margin:4px 0}
+fieldset{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;margin:0}
+legend{font-weight:700;padding:0 6px}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 18px}
+.checks label{display:flex;gap:8px;align-items:flex-start}
+.stage{border:2px solid var(--ink);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.stage .dir{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.cycle{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.cycle div{border:1px solid var(--rule);border-radius:6px;padding:8px;font-size:14px}
+.cycle div.on{border:2px solid var(--red);background:var(--tint)}
+.cycle b{display:block}
+small,.small{font-size:13px;color:var(--muted)}
+a{color:var(--red)}
+.leaflet-container{font-family:var(--body)}
+@media print{#map,.consent,button{display:none!important}}
+</style>
+<link rel="stylesheet" href="/assets/vendor/leaflet-1.9.4/leaflet.css">
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:10px">
+  <a class="brand" href="/" title="Back to the Robert J. Park website"><svg width="26" height="26" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 2a20 20 0 0 0 0 40z" fill="currentColor"/><path d="M22 2a20 20 0 0 1 0 40z" fill="#B3121B"/></svg><span>Robert J. <b>Park</b> · Environment · Carbon · Public Affairs</span></a>
+  <a class="si-link" href="/site-index/" style="font-size:14px;font-weight:600;color:inherit;text-decoration:underline;align-self:flex-start">Site index</a>
+  <h1>Peat Checker</h1>
+  <p class="lede">Is there peat on this land, and what state is it in? See where peatland is most likely across Northern Ireland, check a place by postcode, location or a click on the map, then answer a few questions about what you can see to place it in the peat cycle, from living bog to drained field to recovering ground.</p>
+  <p class="note">A companion to <a href="/terra-firma/">Terra Firma — Peat and the Bog</a> and the explainer <a href="/learn/peat-bogs/">Peat bogs: carbon stores that leak</a>. Indicative only: it is not a site investigation.</p>
+</header>
+
+<section class="sec" aria-labelledby="h-map">
+  <h2 id="h-map">1. Where peat is most likely</h2>
+  <div class="consent" id="consent">
+    <p style="margin:0"><strong>The map loads data from outside this site.</strong> When you press the button, your browser fetches the peatland map from the Department of Agriculture, Environment and Rural Affairs (DAERA) through Esri's ArcGIS Online, and map tiles from OpenStreetMap. Those services see your IP address, as any website would. Nothing is sent to me. If you look up a postcode, it is sent to postcodes.io to find its location.</p>
+    <div class="row"><button class="primary" id="load">Load the map</button><span class="small" id="loadmsg" aria-live="polite"></span></div>
+  </div>
+  <div id="map" hidden></div>
+  <div class="legend" id="legend" hidden>
+    <span><b>Share of each 5 km square mapped as peatland habitat:</b></span>
+    <span><i class="sw" style="background:#fbe3e1"></i>under 2%</span>
+    <span><i class="sw" style="background:#f4a6a0"></i>2–10%</span>
+    <span><i class="sw" style="background:#e3615a"></i>10–25%</span>
+    <span><i class="sw" style="background:#b3121b"></i>25–50%</span>
+    <span><i class="sw" style="background:#6b0a10"></i>over 50%</span>
+    <label><input type="checkbox" id="outlines"> Show peatland outlines</label>
+  </div>
+  <p class="note" id="mapnote" hidden>The heat map shows <em>mapped peatland habitat</em> (blanket bog, raised bog, fen and wet woodland on peat) from the NI Peatland Survey (all of it labelled simply "Peatland"), drawn from 1970s and 1980s aerial photographs. It does not show peat soils that were drained long ago for grass, crops or forestry, so lowland farmland on peat can look empty here. Zoom in and switch on the outlines to see individual sites; the squares fade as you zoom.</p>
+  <p class="note" id="total" hidden></p>
+</section>
+
+<section class="sec" aria-labelledby="h-check">
+  <h2 id="h-check">2. Check a place</h2>
+  <div class="row">
+    <label for="pc">Postcode</label><input type="text" id="pc" autocomplete="postal-code" placeholder="e.g. BT40 2LT" inputmode="text">
+    <button id="pcgo" disabled>Check postcode</button>
+    <button id="here" disabled>Use my location</button>
+    <span class="small">or click the map</span>
+  </div>
+  <p class="small" id="needmap">Load the map first (step 1).</p>
+  <div class="result" id="result" aria-live="polite" hidden></div>
+</section>
+
+<section class="sec" aria-labelledby="h-stage">
+  <h2 id="h-stage">3. What stage of the peat cycle is it in?</h2>
+  <p class="note">Peat forms where waterlogging stops dead plants rotting. Keep it wet and it keeps building; drain, cut or burn it and the stored carbon starts to leave as carbon dioxide. Tick what you can see on the ground, from a public path or with the landowner's permission. You don't need the map for this part.</p>
+  <div class="cycle" id="cycle" aria-hidden="true"></div>
+  <form id="obs">
+    <fieldset><legend>Water</legend><div class="checks">
+      <label><input type="checkbox" name="o" value="pools"> <span>Open pools or water at the surface; squelchy underfoot</span></label>
+      <label><input type="checkbox" name="o" value="drains"> <span>Open drains or ditches cut through it</span></label>
+      <label><input type="checkbox" name="o" value="dams"> <span>Drains blocked with dams; water backing up behind them</span></label>
+    </div></fieldset>
+    <fieldset><legend>Plants</legend><div class="checks">
+      <label><input type="checkbox" name="o" value="sphagnum"> <span>Carpets of <em>Sphagnum</em> moss (red, orange or green, spongy)</span></label>
+      <label><input type="checkbox" name="o" value="cotton"> <span>Bog cotton, heather and sedges, but little <em>Sphagnum</em></span></label>
+      <label><input type="checkbox" name="o" value="dryheath"> <span>Mostly tall heather or purple moor-grass, dry underfoot</span></label>
+      <label><input type="checkbox" name="o" value="trees"> <span>Birch, pine or scrub spreading across the bog</span></label>
+      <label><input type="checkbox" name="o" value="grass"> <span>Reseeded grass, crops or a conifer plantation on dark, peaty soil</span></label>
+    </div></fieldset>
+    <fieldset><legend>Damage</legend><div class="checks">
+      <label><input type="checkbox" name="o" value="bare"> <span>Bare black peat, gullies or peat washing away</span></label>
+      <label><input type="checkbox" name="o" value="burnt"> <span>Burnt ground in the last few years</span></label>
+      <label><input type="checkbox" name="o" value="cut"> <span>Turf banks, cut faces or machine-cut peat</span></label>
+      <label><input type="checkbox" name="o" value="slide"> <span>A peat slide or bog burst</span></label>
+    </div></fieldset>
+  </form>
+  <div id="stage" aria-live="polite"></div>
+</section>
+
+<section class="sec" aria-labelledby="h-about">
+  <h2 id="h-about">About this tool</h2>
+  <p class="note"><strong>Data.</strong> Priority Habitats – Peatland, DAERA / Northern Ireland Environment Agency, from the Northern Ireland Peatland Survey (Cruickshank and Tomlinson, 1988), mapped at 1:20,000 from 1970s and 1980s aerial photographs. Published on OpenDataNI under the Open Government Licence; contains Land &amp; Property Services data © Crown copyright. Map tiles © OpenStreetMap contributors. Postcode locations from postcodes.io (Ordnance Survey and ONS data). The map is mapped habitat, not a peat-depth or soil survey, and it is over 35 years old: some sites shown have since been drained, cut or planted, and some have been restored.</p>
+  <p class="note"><strong>Before you act.</strong> Peat depth needs a probe on the ground. Many bogs are designated (ASSI, SAC, SPA or Ramsar) and works on them need consent from the Northern Ireland Environment Agency. Planting trees on deep peat runs against DAERA's planting policy. This tool is not legal advice and is not a site investigation.</p>
+  <p class="note"><strong>The stage guide</strong> is a simplified version of the condition categories used for peatland restoration (for example the IUCN UK Peatland Code: near-natural, modified, drained, actively eroding). Carbon directions are general; real sites vary with depth, wetness and grazing.</p>
+  <p class="small">AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. Checked 1 December 2026. Robert J. Park · <a href="/contact/">Contact</a></p>
+</section>
+</div>
+
+<script src="/assets/vendor/leaflet-1.9.4/leaflet.js"></script>
+<script>
+(function(){
+'use strict';
+var SVC='https://services-eu1.arcgis.com/kswen6BYexuc1SUk/arcgis/rest/services/PriorityHabitatsPeatland/FeatureServer/0/query';
+var CELL_LAT=0.045, CELL_LON=0.075; // about 5 km by 5 km at NI's latitude
+var map=null, outlineLayer=null, heatLayer=null, features=[], cells={};
+var $=function(id){return document.getElementById(id)};
+
+function colour(p){return p>=50?'#6b0a10':p>=25?'#b3121b':p>=10?'#e3615a':p>=2?'#f4a6a0':'#fbe3e1'}
+function heatOpacity(){var z=map?map.getZoom():8;return z<=9?.62:z===10?.42:z===11?.25:.12}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+function q(params){
+  var u=SVC+'?'+Object.keys(params).map(function(k){return k+'='+encodeURIComponent(params[k])}).join('&');
+  return fetch(u).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(j){if(j.error)throw new Error(j.error.message||'service error');return j});
+}
+
+function centroid(g){
+  var ring=g.type==='Polygon'?g.coordinates[0]:g.type==='MultiPolygon'?g.coordinates[0][0]:null;
+  if(!ring||!ring.length)return null;var x=0,y=0;ring.forEach(function(p){x+=p[0];y+=p[1]});return[y/ring.length,x/ring.length];
+}
+
+function loadAll(){
+  var all=[];
+  function page(offset){
+    return q({where:'1=1',outFields:'Hab_Type,Area_Hectares',outSR:4326,returnGeometry:true,maxAllowableOffset:0.0008,geometryPrecision:5,resultOffset:offset,resultRecordCount:2000,orderByFields:'OBJECTID',f:'geojson'})
+      .then(function(j){var f=j.features||[];all=all.concat(f);$('loadmsg').textContent='Loaded '+all.length.toLocaleString('en-GB')+' peatland areas…';
+        if(f.length===2000||(j.properties&&j.properties.exceededTransferLimit))return page(offset+f.length);return all;});
+  }
+  return page(0);
+}
+
+function buildHeat(){
+  cells={};
+  features.forEach(function(f){var c=centroid(f.geometry);if(!c)return;var ha=+((f.properties||{}).Area_Hectares)||0;
+    var i=Math.floor(c[0]/CELL_LAT),j=Math.floor(c[1]/CELL_LON),k=i+'_'+j;(cells[k]=cells[k]||{i:i,j:j,ha:0,n:0});cells[k].ha+=ha;cells[k].n++;});
+  var layer=L.layerGroup();
+  Object.keys(cells).forEach(function(k){var c=cells[k];var s=c.i*CELL_LAT,w=c.j*CELL_LON,n=s+CELL_LAT,e=w+CELL_LON;
+    var km2=(CELL_LAT*111.32)*(CELL_LON*111.32*Math.cos((s+CELL_LAT/2)*Math.PI/180));var pct=Math.min(100,c.ha/(km2*100)*100);c.pct=pct;
+    L.rectangle([[s,w],[n,e]],{stroke:false,fillColor:colour(pct),fillOpacity:heatOpacity(),interactive:true})
+      .bindTooltip('About '+(pct<1?pct.toFixed(1):Math.round(pct))+'% of this square is mapped peatland ('+Math.round(c.ha).toLocaleString('en-GB')+' ha in '+c.n+' areas)').addTo(layer);});
+  return layer;
+}
+
+function cellAt(lat,lon){var k=Math.floor(lat/CELL_LAT)+'_'+Math.floor(lon/CELL_LON);return cells[k]||null}
+
+$('load').addEventListener('click',function(){
+  this.disabled=true;$('loadmsg').textContent='Loading…';
+  $('map').hidden=false;
+  map=L.map('map',{preferCanvas:true}).setView([54.62,-6.75],8);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Peatland © DAERA/NIEA, OGL'}).addTo(map);
+  map.on('click',function(e){check(e.latlng.lat,e.latlng.lng)});
+  loadAll().then(function(f){features=f;heatLayer=buildHeat().addTo(map);
+    var tot=features.reduce(function(a,x){return a+(+((x.properties||{}).Area_Hectares)||0)},0);
+    $('total').textContent='DAERA\'s map holds '+features.length.toLocaleString('en-GB')+' peatland areas covering about '+Math.round(tot/1000).toLocaleString('en-GB')+',000 hectares, roughly '+Math.round(tot/1413000*100)+'% of Northern Ireland\'s land area.';$('total').hidden=false;
+    map.on('zoomend',function(){var o=heatOpacity();heatLayer.eachLayer(function(l){l.setStyle({fillOpacity:o})})});
+    $('consent').hidden=true;$('legend').hidden=false;$('mapnote').hidden=false;$('needmap').hidden=true;
+    ['pcgo','here'].forEach(function(id){$(id).disabled=false});
+  }).catch(function(err){$('loadmsg').textContent='The peatland map could not be loaded ('+err.message+'). The DAERA service may be busy; try again later. Part 3 still works.';$('load').disabled=false;});
+});
+
+$('outlines').addEventListener('change',function(){
+  if(!map)return;
+  if(this.checked){if(!outlineLayer)outlineLayer=L.geoJSON({type:'FeatureCollection',features:features},{style:function(){return{color:'#7a3e1d',weight:1.2,fillColor:'#c98a5a',fillOpacity:.35}},
+      onEachFeature:function(f,l){var p=f.properties||{};l.bindTooltip('Mapped peatland'+(p.Area_Hectares?' · '+(+p.Area_Hectares).toFixed(1)+' ha':''))}});outlineLayer.addTo(map);}
+  else if(outlineLayer)map.removeLayer(outlineLayer);
+});
+
+var marker=null;
+function check(lat,lon){
+  if(!map)return;
+  if(lat<53.9||lat>55.5||lon<-8.3||lon>-5.3){show('<p>That point is outside Northern Ireland. This checker covers Northern Ireland only.</p>');return}
+  if(marker)map.removeLayer(marker);marker=L.marker([lat,lon]).addTo(map);map.setView([lat,lon],Math.max(map.getZoom(),12));
+  show('<p>Checking…</p>');
+  var base={geometry:lon+','+lat,geometryType:'esriGeometryPoint',inSR:4326,spatialRel:'esriSpatialRelIntersects',outFields:'Hab_Type,Area_Hectares',returnGeometry:false,f:'json'};
+  q(base).then(function(on){
+    var cell=cellAt(lat,lon),pct=cell?cell.pct:0;
+    var around=cell?'About '+(pct<1?pct.toFixed(1):Math.round(pct))+'% of the surrounding 5 km square is mapped peatland.':'No mapped peatland in the surrounding 5 km square.';
+    if(on.features&&on.features.length){var a=on.features[0].attributes||{};
+      show('<p><strong>Yes: this point is on mapped peatland.</strong></p><p>'+(a.Area_Hectares?'It is part of a mapped peatland area of about '+(+a.Area_Hectares).toFixed(1)+' ha. ':'')+'The map does not say whether it is blanket bog, raised bog, fen or wet woodland on peat.</p><p>'+around+'</p><p class="small">Mapped from aerial photographs of the 1970s and 1980s. Go to step 3 to judge what state it is in now. If it is a designated site, works need NIEA consent.</p>');
+      hint();return;}
+    return q(Object.assign({},base,{distance:1000,units:'esriSRUnit_Meter',returnCountOnly:true})).then(function(n){
+      var c=n.count||0;
+      show('<p><strong>'+(c?'Not on mapped peatland, but there '+(c===1?'is 1 mapped peatland area':'are '+c+' mapped peatland areas')+' within 1 km.':'No mapped peatland at this point or within 1 km.')+'</strong></p><p>'+around+'</p><p class="small">That does not rule out peat. Lowland bogs drained long ago for grass, crops or forestry are often missing from this map. Dark, spongy or crumbly black soil, or a field that sinks and stays wet, can mean peat underneath: use step 3, and ask for a peat-depth probe before any works.</p>');
+    });
+  }).catch(function(err){show('<p>The check could not be completed ('+esc(err.message)+'). Try again shortly.</p>')});
+}
+function show(h){var r=$('result');r.hidden=false;r.innerHTML=h}
+function hint(){var s=$('stage');if(!s.dataset.touched){s.innerHTML='<p class="note">This point is on mapped peatland. Tick what you see on the ground below to place it in the cycle.</p>'}}
+
+$('pcgo').addEventListener('click',function(){
+  var pc=$('pc').value.trim();if(!pc)return;show('<p>Finding '+esc(pc)+'…</p>');
+  fetch('https://api.postcodes.io/postcodes/'+encodeURIComponent(pc)).then(function(r){return r.json()}).then(function(j){
+    if(j.status!==200||!j.result){show('<p>That postcode was not found. Check it and try again.</p>');return}
+    check(j.result.latitude,j.result.longitude);}).catch(function(){show('<p>The postcode lookup did not respond. Try clicking the map instead.</p>')});
+});
+$('pc').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();$('pcgo').click()}});
+$('here').addEventListener('click',function(){
+  if(!navigator.geolocation){show('<p>Your browser cannot share your location.</p>');return}
+  navigator.geolocation.getCurrentPosition(function(p){check(p.coords.latitude,p.coords.longitude)},function(){show('<p>Location was not shared.</p>')});
+});
+
+// ---- Peat cycle stages ----
+var STAGES={
+  forming:{t:'Forming: a living, peat-building bog',dir:'Taking in carbon, slowly',c:'#2f6b2a',
+    what:'Waterlogged, with Sphagnum growing on top. Dead plants pile up faster than they rot, so peat builds at roughly a millimetre a year. Some methane is given off, but over decades the bog is a carbon store that grows.',
+    act:'Leave the water alone. Keep grazing light, keep fire off, and keep vehicles and new drains out. If it is designated, any works need NIEA consent.'},
+  holding:{t:'Holding: intact but not building much',dir:'Roughly steady',c:'#5a7d2a',
+    what:'Wet and well vegetated, but with little Sphagnum, so it is holding its carbon rather than adding much. Often lightly grazed or affected by old, slight drainage.',
+    act:'Light grazing and no burning. Look for old drains that could be blocked to bring the Sphagnum back.'},
+  drying:{t:'Drying out: drained or drying bog',dir:'Losing carbon',c:'#b5650f',
+    what:'Drains or a falling water table let air into the peat. Microbes turn the stored carbon into carbon dioxide, the surface sinks, and heather, purple moor-grass or trees take over. Brown, carbon-rich water runs off.',
+    act:'This is the stage where restoration pays best. Blocking drains and removing scrub can lift the water table. Ask DAERA about peatland restoration funding, and RSPB NI, Ulster Wildlife or the National Trust about local schemes.'},
+  losing:{t:'Losing ground: eroding, burnt or bare peat',dir:'Losing carbon fast',c:'#b3121b',
+    what:'Bare peat oxidises, dries, cracks and washes or blows away. A fire can burn down into the peat and destroy centuries of growth. This is the fastest way a bog loses carbon, and the sediment fouls rivers and reservoirs.',
+    act:'Cover bare peat quickly (re-vegetation, heather brash, Sphagnum planting), block gullies and keep fire off. Report fires on 999. Large areas need a restoration plan and funding.'},
+  cut:{t:'Cut over: peat removed for fuel or compost',dir:'Losing carbon',c:'#8a4b1f',
+    what:'Turf cutting or machine extraction has taken away the top of the bog and drained the rest. The cut faces dry and oxidise, and the bog cannot regrow while it drains.',
+    act:'Stop or reduce cutting where you can, dam the cut-over hollows so they flood, and let Sphagnum recolonise. Turbary rights and designations affect what can be done: take advice.'},
+  converted:{t:'Converted: peat under grass, crops or forestry',dir:'Losing carbon, steadily, for decades',c:'#6b0a10',
+    what:'Deep drainage, fertiliser and cultivation keep the peat dry, so it oxidises year after year. Per hectare this is often the largest peat emission source, though the land is producing food or timber.',
+    act:'Options range from raising the water table in the wettest fields, through wetter farming (paludiculture), to full rewetting. Each changes what the land can do, so plan it with an adviser and check what DAERA funding is coming.'},
+  recovering:{t:'Recovering: rewetted and on the way back',dir:'Losses slowing; may become a store again',c:'#2d6ca3',
+    what:'Dams have raised the water table, so the peat stops drying and Sphagnum can return. Methane may rise a little at first, but studies find rewetting still cuts emissions overall. It can take decades to become peat-forming again.',
+    act:'Keep the dams maintained and the water high. Record water levels and plant change, which is the evidence carbon-credit schemes such as the Peatland Code need.'}
+};
+var ORDER=['forming','holding','drying','cut','converted','losing','recovering'];
+var cyc=$('cycle');ORDER.forEach(function(k){var d=document.createElement('div');d.id='cy-'+k;d.innerHTML='<b>'+STAGES[k].t.split(':')[0]+'</b>'+STAGES[k].dir;cyc.appendChild(d)});
+
+function classify(o){
+  var has=function(v){return o.indexOf(v)>=0};
+  if(!o.length)return null;
+  if(has('dams'))return has('bare')||has('burnt')?['recovering','losing']:['recovering'];
+  if(has('grass'))return ['converted'];
+  if(has('bare')||has('burnt')||has('slide'))return has('cut')?['losing','cut']:['losing'];
+  if(has('cut'))return ['cut'];
+  if(has('drains')||has('trees')||has('dryheath'))return ['drying'];
+  if(has('sphagnum')&&has('pools'))return ['forming'];
+  if(has('sphagnum')||has('pools')||has('cotton'))return ['holding'];
+  return null;
+}
+$('obs').addEventListener('change',function(){
+  var o=[].slice.call(document.querySelectorAll('input[name=o]:checked')).map(function(i){return i.value});
+  var s=$('stage');s.dataset.touched='1';
+  ORDER.forEach(function(k){$('cy-'+k).classList.remove('on')});
+  var r=classify(o);
+  if(!r){s.innerHTML=o.length?'<p class="note">Not enough to say yet. Tick a few more things you can see.</p>':'';return}
+  r.forEach(function(k){$('cy-'+k).classList.add('on')});
+  s.innerHTML=r.map(function(k,i){var x=STAGES[k];return '<div class="stage" style="border-color:'+x.c+'"><span class="dir" style="color:'+x.c+'">'+(i?'Also showing: ':'')+esc(x.dir)+'</span><h3>'+esc(x.t)+'</h3><p style="margin:0">'+esc(x.what)+'</p><p style="margin:0"><strong>What helps:</strong> '+esc(x.act)+'</p></div>'}).join('');
+});
+})();
+</script>
+</body>
+</html>

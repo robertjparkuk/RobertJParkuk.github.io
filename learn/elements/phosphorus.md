@@ -31,9 +31,25 @@ Essential for bones and DNA. White phosphorus is very toxic and catches fire by 
 
 Phosphate rock becomes fertiliser, food additives, detergents, flame retardants and LFP batteries. Phosphorus is on the UK critical minerals list.
 
+## Engineering
+
+Phosphorus recovery from sewage is being built into treatment works.
+
+## Politics and trade
+
+Phosphate rock is concentrated in Morocco and Western Sahara, a disputed territory.
+
+## Commerce
+
+Fertiliser phosphate prices spiked in 2008 and 2022.
+
 ## In Northern Ireland
 
 Lough Neagh supplies around two-fifths of Northern Ireland's drinking water. DAERA's new Nutrients Action Programme for 2027–2030 targets the phosphorus surplus.
+
+## Quirks
+
+Discovered in 1669 by an alchemist boiling down urine in search of gold.
 
 ## Remarkable compounds
 
@@ -61,4 +77,4 @@ Discovered by Hennig Brand in 1669 by boiling down urine, the first element foun
 **Add what you know about Phosphorus.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Phosphorus](mailto:robert@robertjpark.co.uk?subject=Phosphorus%3A%20what%20I%20know&body=Element%3A%20Phosphorus%20%28P%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

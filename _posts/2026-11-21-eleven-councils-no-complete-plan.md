@@ -3,6 +3,8 @@ title: "Eleven councils, no complete plan: Northern Ireland's Local Development 
 date: 2026-11-21 19:50:00 +0000
 tags: [Planning, Public realm, Infrastructure, Housing, Land, Carbon, Councils, Northern Ireland, Thought piece]
 description: "Eleven years after planning moved to councils, six of Northern Ireland's eleven councils have an adopted Plan Strategy and none has a complete Local Development Plan. What has been delivered, what is on the way, and where the system is falling short."
+card: /assets/creatives/2026-11-eleven-councils-no-complete-plan-briefing/card-1200x627.jpg
+image: /assets/creatives/2026-11-eleven-councils-no-complete-plan-briefing/card-1200x627.jpg
 ---
 
 *Status as at 21 November 2026. General information, not legal or planning advice.*
@@ -48,4 +50,4 @@ Sources: each council's LDP pages and timetables; DfI.
 
 This briefing is the companion to [The law on the books is not the law on the ground]({% post_url 2026-11-21-the-law-on-the-books-is-not-the-law-on-the-ground %}), which proposes a code of engagement under which councils would be statutory consultees on listed central decisions, with a right to reasons. Northern Ireland needs its plans finished for that voice to carry weight.
 
-*Reviewed by simulated panels of councillors, lawyers, editors and officials; their views are reasoned positions, not quotations from real people. Created with assistive technology including AI and re-checked against the official sources listed.*
+*Reviewed by simulated panels of councillors, lawyers, editors and officials; their views are reasoned positions, not quotations from real people. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

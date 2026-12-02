@@ -4,6 +4,7 @@ date: 2026-11-26 07:30:00 +0000
 tags: ["Elements", "Learn", "Sulfur", "Air quality", "Slurry", "Agriculture", "Northern Ireland"]
 image: /assets/learn/periodic-table-s.png
 description: "Sulfur in climate, soil, land, agri-food and the air: from acid rain to crop nutrient, slurry gas safety, SF₆ in switchgear, and the rules that apply in Northern Ireland."
+card: /assets/creatives/sulfur-briefing/card-1200x627.jpg
 ---
 
 *Element 16 used to fall on our fields for free, as pollution. We cleaned the air, and now farmers buy it in a bag.*
@@ -128,4 +129,4 @@ All sources checked 21 November 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Sulfur* (PDF)]({{ '/assets/briefings/elements/sulfur-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. Created with assistive technology including AI and re-checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Sulfur* (PDF)]({{ '/assets/briefings/elements/sulfur-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

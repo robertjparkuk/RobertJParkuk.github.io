@@ -29,9 +29,25 @@ Essential in small amounts; toxic in excess. Brazil nuts are a rich source. Sele
 
 Glass decolouriser, electronics, pigments and feed supplements.
 
+## Engineering
+
+Selenium made the first photocopiers work, because it conducts better in light.
+
+## Politics and trade
+
+Selenium supplements for livestock are regulated as feed additives.
+
+## Commerce
+
+Mostly a by-product of copper refining.
+
 ## In Northern Ireland
 
 White muscle disease in lambs and calves is linked to low selenium in grass, common on Irish and Northern Irish soils.
+
+## Quirks
+
+Garlic breath can come from selenium: workers exposed to it smell of garlic.
 
 ## Remarkable compounds
 
@@ -59,4 +75,4 @@ Discovered by Berzelius in 1817; named after Selene, the Moon. Stable.
 **Add what you know about Selenium.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Selenium](mailto:robert@robertjpark.co.uk?subject=Selenium%3A%20what%20I%20know&body=Element%3A%20Selenium%20%28Se%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

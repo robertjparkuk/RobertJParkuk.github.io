@@ -4,6 +4,7 @@ date: 2026-11-29 07:30:00 +0000
 tags: ["Elements", "Learn", "Magnesium", "Livestock", "Soil", "Critical minerals", "Northern Ireland"]
 image: /assets/learn/periodic-table-mg.png
 description: "Magnesium in climate, soil, land, agri-food and the air: chlorophyll, grass tetany, Antrim basalt and rock weathering, light metals, fire safety and critical-mineral supply."
+card: /assets/creatives/magnesium-briefing/card-1200x627.jpg
 ---
 
 *Element 12 sits at the centre of every chlorophyll molecule. A cow short of it on lush spring grass can be dead by morning.*
@@ -121,4 +122,4 @@ All sources checked 21 November 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Magnesium* (PDF)]({{ '/assets/briefings/elements/magnesium-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. Created with assistive technology including AI and re-checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Magnesium* (PDF)]({{ '/assets/briefings/elements/magnesium-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

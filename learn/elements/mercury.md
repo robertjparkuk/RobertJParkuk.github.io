@@ -29,6 +29,22 @@ Methylmercury damages the developing brain, which is why large predatory fish ca
 
 Being phased out under the Minamata Convention: thermometers, lamps, dental amalgam and batteries.
 
+## Engineering
+
+Mercury switches and thermometers have been replaced by electronics.
+
+## Politics and trade
+
+The Minamata Convention, named after a Japanese poisoning disaster, controls mercury worldwide.
+
+## Commerce
+
+Small-scale gold mining is now the largest use of mercury.
+
+## Quirks
+
+'Mad as a hatter' comes from hat-makers poisoned by mercury used on felt.
+
 ## Remarkable compounds
 
 | Compound | Why it is remarkable |
@@ -55,4 +71,4 @@ Known in antiquity; symbol Hg from Greek 'hydrargyrum', liquid silver. Stable.
 **Add what you know about Mercury.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Mercury](mailto:robert@robertjpark.co.uk?subject=Mercury%3A%20what%20I%20know&body=Element%3A%20Mercury%20%28Hg%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

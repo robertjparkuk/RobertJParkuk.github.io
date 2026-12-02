@@ -29,9 +29,25 @@ Essential for nerves, but too much salt raises blood pressure. Sodium metal reac
 
 Salt is the base of chlorine and caustic soda, glass, soap, food preservation and road gritting.
 
+## Engineering
+
+Molten sodium has cooled some nuclear reactors because it carries heat so well.
+
+## Politics and trade
+
+Salt taxes helped spark revolutions, including Gandhi's Salt March in 1930.
+
+## Commerce
+
+Road salt demand swings with winter weather.
+
 ## In Northern Ireland
 
 Rock salt is mined at Kilroot near Carrickfergus and used for gritting roads across the UK and Ireland.
+
+## Quirks
+
+Sodium metal is soft enough to cut with a knife and must be kept under oil.
 
 ## Remarkable compounds
 
@@ -59,4 +75,4 @@ Isolated by Humphry Davy in 1807 by electrolysis of caustic soda; symbol Na from
 **Add what you know about Sodium.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Sodium](mailto:robert@robertjpark.co.uk?subject=Sodium%3A%20what%20I%20know&body=Element%3A%20Sodium%20%28Na%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

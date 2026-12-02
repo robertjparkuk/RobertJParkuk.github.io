@@ -29,9 +29,25 @@ Essential for bones and teeth. Quicklime burns skin and eyes. Calcium metal reac
 
 Cement, lime, plaster, steelmaking flux and flue-gas cleaning.
 
+## Engineering
+
+Lime mortar lets old buildings breathe; cement mortar can trap damp in them.
+
+## Politics and trade
+
+Cement is covered by EU CBAM and, from 2027, by UK CBAM.
+
+## Commerce
+
+Cement is heavy and cheap, so it rarely travels far by road.
+
 ## In Northern Ireland
 
 The white chalk of the Antrim coast sits under black basalt: the two are the backbone of the Causeway Coast.
+
+## Quirks
+
+The White Cliffs of Dover and the Antrim chalk are the skeletons of tiny sea creatures.
 
 ## Remarkable compounds
 
@@ -59,4 +75,4 @@ Isolated by Humphry Davy in 1808; from Latin 'calx', lime. Stable.
 **Add what you know about Calcium.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Calcium](mailto:robert@robertjpark.co.uk?subject=Calcium%3A%20what%20I%20know&body=Element%3A%20Calcium%20%28Ca%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

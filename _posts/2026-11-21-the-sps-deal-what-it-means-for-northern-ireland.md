@@ -1,9 +1,10 @@
 ---
 title: "The SPS deal: what Northern Ireland gains, what it gives away"
 date: 2026-11-21 07:00:00 +0000
-image: /assets/photos/food-manufacturing.jpg
+image: /assets/creatives/2026-11-the-sps-deal-ni-briefing/card-1200x627.jpg
 tags: [SPS, Agri-food, Trade, UK-EU summit, Northern Ireland, Windsor Framework, Agriculture, Carbon]
 description: "The UK–EU food and farming (SPS) deal of 20 November 2026, read for Northern Ireland: what changes from 1 March 2028, who it helps and hurts, and the official numbers on what NI farms and food firms make, emit, buy and sell."
+card: /assets/creatives/2026-11-the-sps-deal-ni-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/food-manufacturing.jpg' | relative_url }}" alt="Workers in hairnets and white coats on a food production line" loading="lazy"><figcaption>Half of what NI's food processors make goes to Great Britain; a quarter goes to the EU.</figcaption></figure>
@@ -110,7 +111,7 @@ If processing kept its 2015 to 2022 real growth, NI food processing would reach 
 
 The wider summit package is in [The second UK–EU summit: what was agreed and what it will take]({{ '/go/summit/' | relative_url }}). I'll update this piece when the treaty text is published.
 
-*Created with assistive technology including AI and re-checked against the official sources listed.*
+*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 ## Sources
 

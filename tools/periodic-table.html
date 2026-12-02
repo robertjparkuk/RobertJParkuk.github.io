@@ -89,6 +89,7 @@ footer a{color:var(--red)}
 <div class="wrap">
   <header>
     <a class="brand" href="/" title="Back to the Robert J. Park website"><img src="/assets/brand/mark.svg" alt=""><span>Robert J. <b>Park</b> · Environment · Carbon · Public Affairs</span></a>
+<a class="si-link" href="/site-index/" style="font-size:14px;font-weight:600;color:inherit;text-decoration:underline;align-self:flex-start">Site index</a>
     <h1>The interactive periodic table</h1>
     <p class="lede">All 118 elements. Hover or tab to an element for a one-line description; click or press Enter for its briefing: discovery and stability, where it occurs in nature, its part in climate and pollution, how it is made and used, its health effects and hazards, plus its environmental, engineering, geological, chemical and land context. Even the superheavy elements that exist for less than a second have their own. The eight elements in the <em>Elements of the land</em> series, outlined in red, also carry COSHH, exposure limits, UN numbers and the compounds you meet in nature, manufacturing and the climate.</p>
   </header>
@@ -113,7 +114,7 @@ footer a{color:var(--red)}
   <footer>
     <p><strong>How to use this:</strong> every element's briefing is general reference, checked against standard sources; hazard notes give headline classifications only. The eight featured elements carry full safety tables (CLP, EH40 limits, UN numbers), each dated and sourced in its own briefing. Half-lives are rounded; for the superheavy elements they are approximate and change as new isotopes are made. Always work from the supplier's current safety data sheet and your own COSHH assessment.</p>
     <p>Sources: IUPAC standard atomic weights; Royal Society of Chemistry; British Geological Survey; HSE EH40/2005 (4th edition, 2020); CLP Regulation (EC) No 1272/2008, Annex VI; UNECE ADR 2025; and the official sources listed in each briefing. Data checked <span id="checked"></span>.</p>
-    <p>Created with assistive technology including AI and re-checked against the official sources listed. General information, not legal, safety or agronomic advice. · <a href="/learn/">Learn</a> · <a href="/dashboards/">Dashboards</a> · <a href="/tools/">All tools</a> · <a href="/contact/">Contact</a></p>
+    <p>AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. General information, not legal, safety or agronomic advice. · <a href="/learn/">Learn</a> · <a href="/dashboards/">Dashboards</a> · <a href="/tools/">All tools</a> · <a href="/contact/">Contact</a></p>
   </footer>
 </div>
 
@@ -198,7 +199,7 @@ footer a{color:var(--red)}
 
   function render(e, tab){
     let h = '';
-    if (tab === 'briefing') { BRIEF.forEach(([k,l]) => h += `<h3>${l}</h3><p>${esc(e.briefing_text[k])}</p>`); }
+    if (tab === 'briefing') { BRIEF.forEach(([k,l]) => h += `<h3>${l}</h3><p>${esc(e.briefing_text[k])}</p>`); if (DEEP[e.symbol] && DEEP[e.symbol].quirks) h += `<h3>Quirks</h3><p>${esc(DEEP[e.symbol].quirks)}</p>`; }
     else if (tab === 'all') { TABS.forEach(([k,l]) => h += `<h3>${l}</h3><p>${esc(e.contexts[k])}</p>`); }
     else if (tab === 'safety') {
       const s = e.safety;
@@ -226,7 +227,7 @@ footer a{color:var(--red)}
     const tabs = [['briefing','Briefing'], ['all','Five contexts'], ...TABS]; if (e.featured) tabs.push(['safety','Safety, COSHH and UN'], ['compounds','Compounds']);
     $('tabs').innerHTML = tabs.map(([k,l]) => `<button type="button" role="tab" data-tab="${k}">${l}</button>`).join('');
     $('tabs').onclick = ev => { const t = ev.target.closest('button'); if (t) render(e, t.dataset.tab); };
-    const deep = DEEP[e.symbol] ? `<a href="${DEEP[e.symbol]}">Read the ${esc(e.name.toLowerCase())} deep dive</a>` : '';
+    const deep = DEEP[e.symbol] ? `<a href="${DEEP[e.symbol].url}">Read the ${esc(e.name.toLowerCase())} deep dive</a>` : '';
     $('links').innerHTML = deep + (e.featured ? (live(e) ? `<a href="${e.briefing_url}">Read the ${esc(e.name.toLowerCase())} briefing</a><a class="ghost" href="${e.pdf}">Download the PDF</a>` : `<a href="${e.pdf}">Read the ${esc(e.name.toLowerCase())} briefing (PDF)</a>`) : '');
     render(e, 'briefing');
     $('panel').hidden = false; $('scrim').hidden = false;

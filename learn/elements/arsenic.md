@@ -29,9 +29,25 @@ Inorganic arsenic causes skin lesions and cancers; drinking water is limited to 
 
 Semiconductors and, historically, pesticides and wood preservative (CCA).
 
+## Engineering
+
+Gallium arsenide chips run faster than silicon in phones and radar.
+
+## Politics and trade
+
+Arsenic in Bangladesh's tube wells has been called the largest mass poisoning in history.
+
+## Commerce
+
+Demand has fallen with bans on arsenic pesticides and timber treatment.
+
 ## In Northern Ireland
 
 Old sheep-dip sites on farms are a known source of arsenic in soil.
+
+## Quirks
+
+Napoleon's hair contained arsenic, possibly from green wallpaper.
 
 ## Remarkable compounds
 
@@ -59,4 +75,4 @@ Known in antiquity; isolated by Albertus Magnus in about 1250. Stable.
 **Add what you know about Arsenic.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Arsenic](mailto:robert@robertjpark.co.uk?subject=Arsenic%3A%20what%20I%20know&body=Element%3A%20Arsenic%20%28As%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

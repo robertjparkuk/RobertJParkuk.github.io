@@ -5,6 +5,7 @@ tags: [Science, Business, Environment, Carbon, Net zero, Institutions]
 image: /assets/briefings/catholic-church/share-church-in-numbers.png
 description: "The Catholic Church's record in science, business and the environment, with the evidence: its global footprint in schools and health care, the Vatican offices that do this work, and Vatican City State's own carbon footprint and targets."
 last_modified_at: 2026-11-18
+card: /assets/creatives/2026-11-catholic-church-science-business-environment-briefing/card-1200x627.jpg
 ---
 
 

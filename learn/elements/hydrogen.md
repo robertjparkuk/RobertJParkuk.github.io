@@ -29,9 +29,25 @@ Hydrogen gas is not toxic but is extremely flammable over a very wide range of m
 
 Around half of all hydrogen goes into ammonia for fertiliser; most of the rest goes to oil refining and methanol. Electrolysis powered by wind could make it locally, and stored salt caverns could hold it.
 
+## Engineering
+
+Hydrogen embrittles some steels, so pipelines need testing before they carry it.
+
+## Politics and trade
+
+Governments in the UK and EU subsidise low-carbon hydrogen through contracts and auctions.
+
+## Commerce
+
+Most hydrogen is made and used on the same site, so there is little open market yet.
+
 ## In Northern Ireland
 
 Northern Ireland's wind surplus at night is the case for local electrolytic hydrogen; storage in the Larne salt beds has been studied.
+
+## Quirks
+
+The most abundant element in the universe, yet free hydrogen is rare on Earth because it escapes to space.
 
 ## Remarkable compounds
 
@@ -59,4 +75,4 @@ Identified as an element by Henry Cavendish in 1766; named by Lavoisier from Gre
 **Add what you know about Hydrogen.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Hydrogen](mailto:robert@robertjpark.co.uk?subject=Hydrogen%3A%20what%20I%20know&body=Element%3A%20Hydrogen%20%28H%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

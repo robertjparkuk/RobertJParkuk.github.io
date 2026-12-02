@@ -31,9 +31,25 @@ Nitrate in drinking water is limited to protect babies. Nitrogen dioxide from tr
 
 The Haber–Bosch process makes ammonia from air and gas and feeds about half the world. Nitrogen also makes explosives, nylon and the inert gas in crisp packets.
 
+## Engineering
+
+Liquid nitrogen freezes food fast and shrink-fits engine parts.
+
+## Politics and trade
+
+Ammonia from farms is one of Northern Ireland's most contested environmental issues.
+
+## Commerce
+
+Fertiliser prices follow natural gas prices closely.
+
 ## In Northern Ireland
 
 97% of Northern Ireland's ammonia comes from agriculture, with cattle around 62% of that, according to DAERA.
+
+## Quirks
+
+Fritz Haber won a Nobel Prize for fixing nitrogen and also led Germany's poison gas programme.
 
 ## Remarkable compounds
 
@@ -61,4 +77,4 @@ Isolated in 1772 by Daniel Rutherford; named from Greek for 'nitre-former'. Stab
 **Add what you know about Nitrogen.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Nitrogen](mailto:robert@robertjpark.co.uk?subject=Nitrogen%3A%20what%20I%20know&body=Element%3A%20Nitrogen%20%28N%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

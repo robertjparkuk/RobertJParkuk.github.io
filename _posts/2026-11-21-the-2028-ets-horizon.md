@@ -3,11 +3,12 @@ title: "The 2028 ETS horizon: what linking the UK and EU carbon markets means fo
 date: 2026-11-21 11:00:00 +0000
 tags: ["Carbon", "UK ETS", "EU ETS", "Northern Ireland", "Briefing"]
 description: "The UK and EU agreed on 20 November 2026 to link their emissions trading schemes from 2028. Eight NI cases, where firms may switch, a flow chart and a checklist."
-image: /assets/briefings/ets-2028/flow-ni-ets.svg
+image: /assets/creatives/2026-11-the-2028-ets-horizon-briefing/card-1200x627.jpg
 hero_eyebrow: "Carbon markets · UK ETS and EU ETS · From 2028"
 hero_title: "The 2028 ETS horizon: <em>one carbon price</em> for Northern Ireland?"
 hero_lead: "The UK and EU will link their carbon markets from 2028 if both sides legislate in 2027. No UK price floor, dearer GB–NI shipping and fewer carbon borders. Eight NI cases and a checklist."
 hero_until: 2026-12-05T07:30:00Z
+card: /assets/creatives/2026-11-the-2028-ets-horizon-briefing/card-1200x627.jpg
 ---
 
 <div class="answer-box" markdown="1">
@@ -51,6 +52,7 @@ For Northern Ireland, four things change:
 - **Now:** Since 1 July 2026, ships of 5,000 gross tonnage and above are in the UK ETS ([SI 2026/392](https://www.legislation.gov.uk/uksi/2026/392/contents)). Voyages between NI and GB surrender for only half their emissions.
 - **2028:** The linking terms remove that reduction and bring 50% of international voyage emissions into the UK ETS. The carbon cost of a GB–NI crossing roughly doubles.
 - **Who pays:** the shipowner surrenders. Hauliers and shippers pay through operators' surcharges, and how much is passed on depends on each contract. No official data on pass-through was found.
+- **Islands (added 24 November 2026):** the same terms bring in half the emissions on voyages between the UK and the Isle of Man, Jersey and Guernsey, which are outside the UK ETS at sea today, and promise a temporary relief for passenger and ro-pax voyages to small islands. As the Order is drafted, a ship that makes a genuine call at Douglas between GB and NI is not on a UK ETS voyage today; that is an anomaly I expect to be closed. See [Crown Dependencies, ferries and carbon]({% post_url 2026-11-24-crown-dependencies-ferries-and-carbon %}).
 - **Action:** ask your ferry operator how its surcharge is calculated, and budget for a step up on 1 January 2028.
 
 ### 3. An NI manufacturer with a UK ETS permit (creamery, cement, bricks)
@@ -132,6 +134,6 @@ For Northern Ireland, four things change:
 - [Secretary of State for Northern Ireland, letter to Lord Carlile, 5 March 2026](https://committees.parliament.uk/publications/52219/documents/290167/default/)
 - [NI Assembly Research and Information Service, paper 65/25 (September 2025)](https://www.niassembly.gov.uk/globalassets/documents/raise/publications/2022-2027/2025/wfds/6525.pdf)
 
-*Not yet checked against a primary source: the treaty text (unpublished), the Windsor Framework Annex 4 wording, the ETS2 start date, the NI energy-from-waste position, ferry surcharge pass-through and current allowance prices. Created with assistive technology including AI and re-checked against the official sources listed.*
+*Not yet checked against a primary source: the treaty text (unpublished), the Windsor Framework Annex 4 wording, the ETS2 start date, the NI energy-from-waste position, ferry surcharge pass-through and current allowance prices. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 For a review of what this means for your sites, contracts or supply chain: robert@robertjpark.co.uk · 07450 349480 · WhatsApp @robertjpark.

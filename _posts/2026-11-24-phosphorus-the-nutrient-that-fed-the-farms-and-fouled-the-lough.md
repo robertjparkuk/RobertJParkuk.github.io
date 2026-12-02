@@ -4,6 +4,7 @@ date: 2026-11-24 07:30:00 +0000
 tags: ["Elements", "Learn", "Phosphorus", "Water", "Soil", "Agriculture", "Northern Ireland"]
 image: /assets/learn/periodic-table-p.png
 description: "Phosphorus in climate, soil, land, agri-food and the air: why it drives Lough Neagh's algal blooms, where it comes from, how to handle it safely and the rules that apply in Northern Ireland."
+card: /assets/creatives/phosphorus-briefing/card-1200x627.jpg
 ---
 
 *Element 15 grows our grass and our crops. Spread too much, and it grows algae instead.*
@@ -126,4 +127,4 @@ All sources checked 21 November 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Phosphorus* (PDF)]({{ '/assets/briefings/elements/phosphorus-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. Created with assistive technology including AI and re-checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Phosphorus* (PDF)]({{ '/assets/briefings/elements/phosphorus-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

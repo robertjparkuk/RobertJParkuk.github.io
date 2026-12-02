@@ -2,8 +2,9 @@
 title: "Larne already has taken carbon out of the atmosphere"
 date: 2026-11-21 20:00:00 +0000
 tags: [Carbon, Direct air capture, Larne, Innovation, Energy, Northern Ireland, Thought piece]
-image: /assets/photos/east-antrim-towards-the-coast.jpg
+image: /assets/creatives/2026-11-larne-already-has-taken-carbon-out-of-the-atmosphere/card-1200x627.jpg
 description: "A wind-driven direct air capture trial ran above the Port of Larne from 2023 to 2025. What it did, what it cost, what it did not do, and who decides what comes next."
+card: /assets/creatives/2026-11-larne-already-has-taken-carbon-out-of-the-atmosphere/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/east-antrim-towards-the-coast.jpg' | relative_url }}" alt="Green fields and hedges in east Antrim under a clear blue sky, looking down towards the coast, with industrial buildings and the sea in the distance" loading="lazy"><figcaption>East Antrim, looking towards the coast. Photo: Robert J. Park.</figcaption></figure>
@@ -49,7 +50,7 @@ On money, the report gives three estimates for that future 10,000 tonne plant, n
 
 ## What happens next
 
-In June 2025 the developer said the plant was to move to a site in Belfast for more testing. Its stated aim is a plant of at least 1,500 tonnes a year in Northern Ireland, for which it says it needs £5 million to £9 million. The report mentions, once and without detail, a planned "Randallstown deployment" on off-grid or curtailed wind power. It has signed a memorandum of understanding with an unnamed partner on carbon dioxide for e-methanol, a shipping fuel. I have found no public news on any of this since.
+In June 2025 the developer said the plant was to move to a site in Belfast for more testing. Its stated aim is a plant of at least 1,500 tonnes a year in Northern Ireland, for which it says it needs £5 million to £9 million. **Update, 24 November 2026:** the developer, CO2CirculAir, told me on 23 November 2026 that the 1,500 tonne plant did not go ahead, and that it is looking at other ways to scale up its technology in Northern Ireland. The report mentions, once and without detail, a planned "Randallstown deployment" on off-grid or curtailed wind power. It has signed a memorandum of understanding with an unnamed partner on carbon dioxide for e-methanol, a shipping fuel. I have found no public news on any of this since.
 
 ## What it does not do yet
 
@@ -71,4 +72,4 @@ Carbon has been taken out of the atmosphere in Larne, in a plant designed in the
 
 **Sources.** [CO2CirculAir, SMART-DAC Phase 2 public report, 27 June 2025 (GOV.UK)](https://assets.publishing.service.gov.uk/media/695cf1e134c664251c38a0ee/CO2CirculAir-B-V-final-report.pdf) · [GOV.UK, Greenhouse Gas Removal Innovation Programme, Phase 2 projects](https://www.gov.uk/government/publications/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-selected-projects/direct-air-capture-and-greenhouse-gas-removal-innovation-programme-phase-2-projects) · [Department for the Economy, renewable electricity in 2024](https://www.economy-ni.gov.uk/news/electricity-consumption-and-renewable-generation-northern-ireland-year-ending-december-2024) · [Storage of Carbon Dioxide (Licensing etc.) Regulations (NI) 2015](https://www.legislation.gov.uk/nisr/2015/387) · [University of Edinburgh, 18 November 2025](https://www.ed.ac.uk/news/volcanic-rocks-could-store-captured-co2-study-finds) · [Andrews, Frontiers in Climate, 2023](https://www.frontiersin.org/articles/10.3389/fclim.2023.1207668).
 
-Created with assistive technology including AI and re-checked against the official sources listed.
+AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.

@@ -31,9 +31,25 @@ Carbon monoxide is the silent killer from boilers and engines. Fine soot (black 
 
 Carbon is the backbone of fuels, plastics and medicines, the reducing agent in blast-furnace steel, and the source of CO₂ in cement. Graphite makes battery anodes; carbon fibre makes wind-turbine blades.
 
+## Engineering
+
+Diamond is the hardest natural material and the best natural conductor of heat.
+
+## Politics and trade
+
+Carbon pricing (UK ETS, EU ETS) and border charges (CBAM) now put a price on carbon in trade.
+
+## Commerce
+
+Carbon credits are traded, but quality varies widely; offsets are not the same as cutting emissions.
+
 ## In Northern Ireland
 
 Agriculture was about 31% of Northern Ireland's emissions in 2024. Carbon budgets require average cuts of 33% (2023–27), 48% and 62% against the baseline.
+
+## Quirks
+
+Carbon-14 lets archaeologists date anything that once lived. Graphite and diamond are the same element.
 
 ## Remarkable compounds
 
@@ -61,4 +77,4 @@ Known since prehistory as charcoal and soot; recognised as an element by Lavoisi
 **Add what you know about Carbon.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Carbon](mailto:robert@robertjpark.co.uk?subject=Carbon%3A%20what%20I%20know&body=Element%3A%20Carbon%20%28C%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

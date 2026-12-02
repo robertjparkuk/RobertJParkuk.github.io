@@ -31,9 +31,25 @@ Fluoride protects teeth in small amounts and damages teeth and bone in excess. H
 
 Fluorspar becomes hydrogen fluoride, the start of refrigerants, PTFE, battery salts and the uranium hexafluoride used in enrichment.
 
+## Engineering
+
+PTFE is so slippery that almost nothing sticks to it.
+
+## Politics and trade
+
+Northern Ireland follows EU F-gas rules and Great Britain its own, so engineers work to two rulebooks.
+
+## Commerce
+
+Refrigerant prices rise as quotas tighten.
+
 ## In Northern Ireland
 
 NI Water has never fluoridated the public supply since it was set up in 2007; Ireland has fluoridated since 1964.
+
+## Quirks
+
+Several chemists were poisoned trying to isolate fluorine before Henri Moissan succeeded in 1886.
 
 ## Remarkable compounds
 
@@ -61,4 +77,4 @@ Isolated by Henri Moissan in 1886, after attempts that injured or killed several
 **Add what you know about Fluorine.** Farmers, engineers, teachers, chemists and anyone who has worked with it: tell me what you have seen, measured or learned. I check every contribution against a source before adding it here, and credit you by name if you want. [Email your note about Fluorine](mailto:robert@robertjpark.co.uk?subject=Fluorine%3A%20what%20I%20know&body=Element%3A%20Fluorine%20%28F%29%0A%0AWhat%20I%20know%20or%20have%20seen%20%28where%2C%20when%2C%20how%20you%20know%20it%29%3A%0A%0A%0ASource%20or%20evidence%2C%20if%20any%3A%0A%0AName%20to%20credit%20%28or%20%27anonymous%27%29%3A%0A). See the [privacy notice]({{ '/privacy/' | relative_url }}) for how I handle what you send.
 </aside>
 
-*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. Created with assistive technology including AI and re-checked against the official sources listed.*
+*General information as at 21 November 2026, not legal, safety or agronomic advice. Hazard notes are headline classifications only: always work from the supplier's safety data sheet. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

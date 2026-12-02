@@ -4,6 +4,7 @@ date: 2026-11-30 07:30:00 +0000
 tags: ["Elements", "Learn", "Carbon", "Climate", "Soil", "Peat", "Northern Ireland"]
 image: /assets/learn/periodic-table-c.png
 description: "Carbon in climate, soil, land, agri-food and the air: CO₂ and methane, soil and peat carbon, Northern Ireland's emissions and carbon budgets, and how to handle carbon gases and dusts safely."
+card: /assets/creatives/carbon-briefing/card-1200x627.jpg
 ---
 
 *Element 6 is in every living thing, every fuel and every limestone hill. Climate policy is mostly the business of counting where it goes.*
@@ -129,4 +130,4 @@ All sources checked 21 November 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Carbon* (PDF)]({{ '/assets/briefings/elements/carbon-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. Created with assistive technology including AI and re-checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Carbon* (PDF)]({{ '/assets/briefings/elements/carbon-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

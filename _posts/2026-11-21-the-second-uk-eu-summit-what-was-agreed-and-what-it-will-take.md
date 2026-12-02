@@ -1,9 +1,10 @@
 ---
 title: "The second UK–EU summit: what was agreed, and what it will take"
 date: 2026-11-21 01:40:00 +0000
-image: /assets/photos/eu-flags-berlaymont.jpg
+image: /assets/creatives/2026-11-the-second-uk-eu-summit-briefing/card-1200x627.jpg
 tags: [UK-EU summit, Trade, Public affairs, Northern Ireland, CBAM, Carbon]
 description: "The UK–EU summit of 20 November 2026 concluded agreements on food and farm goods, carbon markets and youth mobility, and left tuition fees unfinished. What was agreed in technical terms, and what it means politically."
+card: /assets/creatives/2026-11-the-second-uk-eu-summit-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/eu-flags-berlaymont.jpg' | relative_url }}" alt="European Union flags outside the Berlaymont building in Brussels" loading="lazy"><figcaption>Three agreements concluded in Brussels on 20 November. None is yet law.</figcaption></figure>
@@ -114,4 +115,4 @@ The legal texts of all three agreements. The dispute and governance provisions. 
 - European External Action Service, [EU-UK Summit, 20 November 2026: joint statement released](https://www.eeas.europa.eu/delegations/united-kingdom/eu-uk-summit-20-november-2026-joint-statement-released_en).
 - DAERA and gov.ie news releases, 20 November 2026.
 - Political statements are from press reports (RTÉ, LBC and others, 20 November 2026) and are labelled as such. Party positions on the carbon measures are from press reports of 1 April and 26 October 2026 and from published party and government papers.
-- Created with assistive technology including AI and re-checked against the official sources listed. Official pages were read through a summarising tool, so check wording on the page before quoting. It is general information, not legal, tax or customs advice.
+- AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. Official pages were read through a summarising tool, so check wording on the page before quoting. It is general information, not legal, tax or customs advice.

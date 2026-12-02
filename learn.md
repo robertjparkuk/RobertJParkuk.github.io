@@ -6,15 +6,21 @@ lead: Plain-English explainers on carbon, from the terms people mix up to the ru
 description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, offsets, the rules behind them, an interactive periodic table of every element and a map of 169 future technologies."
 ---
 
+## Terra Firma: briefings on land
+
+A briefing on land in Northern Ireland every fortnight, from peat and soil to mud, rocks and beaches, each with a free Young Explorer pack for schools and community groups. Start with [The Language of Land]({{ '/terra-firma/the-language-of-land/' | relative_url }}): townlands, titles and the free tools to look up your own place. Then [Peat and the Bog]({{ '/terra-firma/peat-and-the-bog/' | relative_url }}), with its [Young Explorer pack]({{ '/young-explorer/peat-and-the-bog/' | relative_url }}). [See what is coming up and when]({{ '/terra-firma/' | relative_url }}).
+
 ## The elements
 
 <figure class="learn-figure"><a href="{{ '/tools/periodic-table.html' | relative_url }}"><img src="{{ '/assets/learn/periodic-table.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type, with phosphorus, nitrogen, sulfur, fluorine, antimony, magnesium, carbon and radon outlined in red" loading="lazy"></a><figcaption>Click the table to open the interactive version.</figcaption></figure>
 
 The [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}) has a short briefing on all 118 elements, from hydrogen to oganesson. Hover over an element for what it means for climate, greenhouse gases, the air, land, soil, water and health. Click it for where it occurs in nature, its part in pollution, how it is made and used, its health effects and hazards, and how it was discovered.
 
-Each element is getting its own deep-dive page too, starting with the 32 most tied to climate, land, soil and health: [see the element deep dives]({{ '/learn/elements/' | relative_url }}). You can add what you know on every page.
+Each element is getting its own deep-dive page too, with its quirks and its part in climate, soil, engineering, politics and commerce, starting with those most tied to our work: [see the element deep dives]({{ '/learn/elements/' | relative_url }}). You can add what you know on every page.
 
 Read [why I built it]({{ '/blog/2026/11/a-briefing-on-every-element/' | relative_url }}), or find it with the other [dashboards]({{ '/dashboards/' | relative_url }}).
+
+[The law on every element]({{ '/learn/elements/law/' | relative_url }}) gives a legal briefing on all 118: where each comes from, how it must be handled, how it forms compounds, and its effects on climate, carbon and the environment, with the law in Northern Ireland, the UK and, under the Windsor Framework, the EU. The same briefing appears as "Law and handling" on each element's deep-dive page.
 
 Eight elements have a full briefing of their own, with safety and COSHH notes, UN numbers and the compounds you meet in nature, manufacturing and the climate. Download them as PDFs:
 
