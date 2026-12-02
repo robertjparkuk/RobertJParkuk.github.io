@@ -91,6 +91,18 @@
       extra:
         - title: "Terra Firma — Peat and the Bog"
           url: /terra-firma/
+    - title: "Safety Data Sheet Checker"
+      cta: "Open the Safety Data Sheet Checker"
+      page: /tools/sds-checker.html
+      thumb: /assets/tools/sds-checker.jpg
+      summary: "Enter the CAS numbers from a safety data sheet and see which substances are on the UK REACH Candidate List, and which may be PFAS, F-gases or CBAM goods. The EU list, which applies in NI, is added once loaded."
+      meta: "Checker · UK list from HSE, additions to 19 October 2026"
+    - title: "Site Report Reader"
+      cta: "Open the Site Report Reader"
+      page: /tools/site-report-reader.html
+      thumb: /assets/tools/site-report-reader.jpg
+      summary: "For anyone buying, lending on or developing land in NI: what a desk study, site investigation or remediation report should tell you, on one page. See it working on an invented example site; reading your own report comes later."
+      meta: "Example · land contamination"
     - title: "The Joined-Up Wheel"
       cta: "Open the Joined-Up Wheel"
       page: /tools/joined-up-wheel.html

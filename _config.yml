@@ -12,6 +12,15 @@ x: "https://x.com/RJPConsultingNI"   # Consultancy X account (Robert's personal 
 x_handle: "@RJPConsultingNI"
 whatsapp: "@robertjpark"   # WhatsApp username (keeps your number private)
 
+# Weekly digest email sign-up. Leave empty until you choose a newsletter service;
+# then paste its sign-up page address here (e.g. a Buttondown or Mailchimp form page)
+# and update the "Weekly digest by email" section of privacy.md.
+digest_signup_url: ""
+
+# Document readers and weekly digest (v0.79.0). Off until set up: see workers/bill-reader/README.md
+# and .github/workflows/weekly-digest.yml. Turning one on also shows its section on the privacy page.
+readers_live: false   # true once the Cloudflare Worker is deployed and READER_BASE is set in the three tools
+digest_live: false    # true once the first digest edition has been merged
 # jekyll-seo-tag: twitter:site card meta and sameAs links
 twitter:
   username: RJPConsultingNI
@@ -39,6 +48,9 @@ collections:
   learn:
     output: true
     permalink: /learn/:name/
+  digest:
+    output: true
+    permalink: /digest/:name/
 
 defaults:
   - scope:
@@ -52,6 +64,7 @@ exclude:
   - README.md
   - HOW-TO-POST.md
   - WEBSITE-UPDATES.md
+  - workers
 
 # LAUNCH GATES (see LAUNCH-GATES.md). Set a switch to true when the condition is met, then run
 #   python3 _scripts/launch_gates.py
