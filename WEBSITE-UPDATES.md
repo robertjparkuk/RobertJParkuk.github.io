@@ -25,6 +25,10 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.77.2 — 2 December 2026: EU law dashboard weekly housekeeping of 27 November (PATCH, merged on Robert's 'merge all')
+
+- `tools/dashboards/eu-law-windsor-framework.html` and `tools/which-eu-rules-apply.html`: as at 27 November 2026; past dates rolled off the "Coming up" timeline. Rebuilt with `_scripts/dashboards/eu_build.py` after merging main, so the dark-mode mark (v0.76.1) and the 26 November SPS text note are kept.
+
 ### v0.77.1 — 2 December 2026: NI Consultations Monitor weekly refresh of 27 November (PATCH, merged on Robert's 'merge all')
 
 - `data/dashboards/ni-consultations/consultations.json`: 13 consultations added (C458–C470; 468 in all), 3 rolled to closed – awaiting response (C022, C381, C421), and 3 responses recorded (C223 DfI Road Maintenance Strategy; C127 DAERA animal welfare reforms; C092 DAERA draft Air Quality (Amendment) Regulations).
