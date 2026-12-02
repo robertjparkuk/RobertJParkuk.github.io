@@ -23,8 +23,12 @@ issues:
   - no: "02"
     date: 2026-12-04
     title: The Living Skin
-    summary: Soil health, compaction, nutrients and soil carbon, out for World Soil Day.
-    status: planned
+    summary: Northern Ireland's soils mapped field by field, lime and phosphorus, soil carbon, compaction, moving soil from GB under the SPS deal, contamination and the law, for World Soil Day.
+    status: published
+    url: /terra-firma/the-living-skin/
+    pdf: /assets/terra-firma/2026-12-terra-firma-02-the-living-skin.pdf
+    young_explorer_url: /young-explorer/the-living-skin/
+    young_explorer_pdf: /assets/terra-firma/2026-12-young-explorer-02-the-living-skin.pdf
   - no: "03"
     date: 2026-12-09
     title: What Lies Beneath

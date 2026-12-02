@@ -9,7 +9,7 @@ image: /assets/creatives/2026-12-young-explorer-01-peat-and-the-bog/card-1200x62
 
 *Young Explorer · Issue 01 · Companion to [Terra Firma — Peat and the Bog]({{ '/terra-firma/peat-and-the-bog/' | relative_url }}) · December 2026*
 
-<p class="actions"><a class="btn" href="{{ '/assets/terra-firma/2026-12-young-explorer-01-peat-and-the-bog.pdf' | relative_url }}">Download the pack (PDF)</a> <a class="btn-ghost" href="{{ '/young-explorer/' | relative_url }}">All Young Explorer packs</a></p>
+<p class="actions"><a class="btn" href="{{ '/assets/terra-firma/2026-12-young-explorer-01-peat-and-the-bog.pdf' | relative_url }}">Download the pack (PDF, screen)</a> <a class="btn-ghost" href="{{ '/assets/terra-firma/2026-12-young-explorer-01-peat-and-the-bog-print.pdf' | relative_url }}">Print version (PDF)</a> <a class="btn-ghost" href="{{ '/young-explorer/' | relative_url }}">All Young Explorer packs</a></p>
 
 <div class="answer-box" markdown="1">
 <p class="answer-label">Teachers, schools and group leaders</p>

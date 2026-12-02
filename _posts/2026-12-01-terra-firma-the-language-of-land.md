@@ -12,7 +12,7 @@ description: "Townlands, baronies, wards and Data Zones; the Land Registry and R
 
 Northern Ireland's land is divided twice, owned through two registers and governed by words found almost nowhere else in the UK. This guide explains them in plain English, then shows you the free public tools to look up your own street or field: its townland and barony, who owns it, what it is zoned for, what protects it and what lies beneath.
 
-<p class="actions"><a class="btn" href="{{ '/assets/terra-firma/2026-12-terra-firma-00-the-language-of-land.pdf' | relative_url }}">Download the guide (PDF)</a> <a class="btn-ghost" href="{{ '/terra-firma/' | relative_url }}">The Terra Firma series</a> <a class="btn-ghost" href="{{ '/learn/' | relative_url }}">Learn</a></p>
+<p class="actions"><a class="btn" href="{{ '/assets/terra-firma/2026-12-terra-firma-00-the-language-of-land.pdf' | relative_url }}">Download the guide (PDF, screen)</a> <a class="btn-ghost" href="{{ '/assets/terra-firma/2026-12-terra-firma-00-the-language-of-land-print.pdf' | relative_url }}">Print version (PDF)</a> <a class="btn-ghost" href="{{ '/terra-firma/' | relative_url }}">The Terra Firma series</a> <a class="btn-ghost" href="{{ '/learn/' | relative_url }}">Learn</a></p>
 
 <div class="answer-box" markdown="1">
 <p class="answer-label">In short</p>
