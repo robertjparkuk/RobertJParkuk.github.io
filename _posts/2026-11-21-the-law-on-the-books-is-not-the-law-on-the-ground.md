@@ -3,6 +3,8 @@ title: "The law on the books is not the law on the ground"
 date: 2026-11-21 19:45:00 +0000
 tags: [Law reform, Public realm, Environment, Climate, Infrastructure, Devolution, Public affairs, Northern Ireland, Thought piece]
 description: "A register of fifteen pieces of environment, infrastructure and climate law that are uncommenced, not working, bypassed or overtaken by the courts, and a single code of engagement for how decisions are made across the UK and in Northern Ireland."
+card: /assets/creatives/2026-11-the-law-on-the-books-annex-register-and-draft-bill/card-1200x627.jpg
+image: /assets/creatives/2026-11-the-law-on-the-books-annex-register-and-draft-bill/card-1200x627.jpg
 ---
 
 *Status as at 21 November 2026. General information, not legal advice.*

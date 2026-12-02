@@ -25,6 +25,194 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.77.2 — 2 December 2026: EU law dashboard weekly housekeeping of 27 November (PATCH, merged on Robert's 'merge all')
+
+- `tools/dashboards/eu-law-windsor-framework.html` and `tools/which-eu-rules-apply.html`: as at 27 November 2026; past dates rolled off the "Coming up" timeline. Rebuilt with `_scripts/dashboards/eu_build.py` after merging main, so the dark-mode mark (v0.76.1) and the 26 November SPS text note are kept.
+
+### v0.77.0 — 2 December 2026: cold chain post, fruit and veg dashboard, F-gas checker, refrigerant leaks
+
+*Robert, 1–2 December 2026 (WORK, cold chain chat): approved for publication.*
+
+- **New post** `_posts/2026-12-03-the-cold-chain-energy-carbon-and-cyber-risk.md` (dated 3 December 2026, 07:30), with social image `assets/social/cold-chain.jpg`.
+- **New dashboard** `/tools/dashboards/fruit-veg-footprint-nutrition.html`: 36 NI crops, with carbon, run-off, land, water, phosphate and potash offtake, and nutrition raw and cooked. Adds the section "What Northern Ireland could, and should, be growing" (Defra Family Food NI trends, hospitality and home kitchen). Data in `data/dashboards/fruit-veg/crops.json`, built by `_scripts/dashboards/fruit_veg_build.py` from the CSVs in `_scripts/dashboards/fruit_veg/`. Card added to `_data/dashboards.yml`; thumbnail `assets/dashboards/fruit-veg-footprint-nutrition.jpg`.
+- **New tool** `/tools/fgas-checker.html`: F-gas checker for NI (Regulation (EU) 2024/573, Annex IV points 2–7 and Article 13), with a GB note. Listed in `tools.md`.
+- **New Learn page** `/learn/refrigerant-leaks/` with three diagrams in `assets/learn/`.
+- **Social preview images** (1200×630) in `assets/social/` for the post, dashboard, checker and Learn page.
+- **Short links** `/go/coldchain/`, `/go/fruitveg/`, `/go/fgas/`, `/go/leaks/` and their `-x` versions (UTM-tagged). Each carries its own Open Graph and X card tags, so LinkedIn and X show a preview image even before a dated post goes live.
+- Both new HTML pages use the split-circle mark with the dark-mode reverse, as in v0.76.1.
+
+### v0.76.1 — 2 December 2026: split-circle mark on tools, dashboards and puzzles
+
+- **`assets/tools-mark.svg`:** redrawn as the brand split circle (from `assets/brand/mark.svg`, centred in a square), replacing the jigsaw piece. The tool tiles on the home page and Tools page, favicons, puzzles, guides and the 21 Nov post pick it up without edits.
+- **New `assets/tools-mark-reverse.svg`:** red and white version for dark mode.
+- **Dark-mode headers:** the 21 dashboards (including the new Engineering & Fabrication dashboard), UK CBAM Countdown and the six dashboard build scripts in `_scripts/dashboards/` now show the reverse mark in dark mode (a `<picture>` element), so it stays visible. The Carbon Ready Reckoner is light-only and keeps the standard mark.
+- No content, data or layout changes.
+
+### v0.76.0 — 30 November 2026: Focus on schedule page
+
+*Robert, 30 November 2026 (WORK, Focus On chat): extend the Focus on run to June 2027, add Horticulture, and publish the schedule.*
+
+- New page `/focus-on/` (`focus-on.md`) listing every Focus on issue and the forward schedule to June 2027, grouped by month. An issue shows "Out now" with a link once its date has passed and it has a `link`; otherwise "Coming". The page updates itself at each site build.
+- New data file `_data/focus_on.yml` (68 entries: 9 published, 59 scheduled). Edit this file to move or add issues.
+- Not yet in the site index: add it when `_scripts/site_index/build.py` is next run.
+### v0.75.0 — 29 November 2026: Focus on Quarrying, Cement & Minerals (goes live 4 December) and the Quarry Restoration Chooser
+
+*Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 4 December, after v0.74.0: the full page, PDF and tool are static files and go live as soon as they are merged; the post stub is future-dated to 4 Dec 08:00.*
+
+- New post `_posts/2026-12-04-focus-on-quarrying-cement-minerals-december-2026.md` (issue 8), full briefing `blog/focus-on-quarrying-cement-minerals-december-2026/index.html`, PDF and chart in `assets/focus-on-quarrying/2026-12/`. Figures checked to 29 November 2026 (DfE Annual Mineral Statement 2024, NISRA, HMRC CBAM rates and default values, UK ETS Registry, HMRC Aggregates Levy rates).
+- New tool `tools/quarry-restoration.html` and entry on `/tools/`.
+- Short link `/go/quarrying/` for the LinkedIn and X posts (Master List card x-li-quarrying-20261204).
+
+### v0.74.0 — 29 November 2026: Focus on Engineering & Fabrication (goes live 3 December)
+
+*Robert, 29 November 2026 (WORK, Focus On chat): yes to the PR. Merge on the morning of 3 December: the full page, PDF and dashboard are static files and go live as soon as they are merged; the post stub is future-dated to 3 Dec 08:00.*
+
+- New post `_posts/2026-12-03-focus-on-engineering-fabrication-december-2026.md` (issue 7), full briefing `blog/focus-on-engineering-fabrication-december-2026/index.html`, PDF and chart in `assets/focus-on-engineering/2026-12/`. Built by `/home/claude/focus/build` scripts (focuslib); figures checked to 29 November 2026 against NISRA BRES 2024, NIETS 2025, HMRC Regional Trade Statistics and HMRC CBAM guidance.
+- New dashboard `tools/dashboards/ni-engineering-fabrication.html`, card in `_data/dashboards.yml`, thumbnail `assets/dashboards/ni-engineering-fabrication.jpg`.
+- Short link `/go/engineering/` for the LinkedIn and X posts (Master List card x-li-fabricator-20261203).
+- Firms named only from public records (government, regulator or contract notice), neutral wording, at Robert's instruction of 29 November.
+- Backup before this batch: full-history git bundle made 29 November 2026 (431 commits).
+
+
+### v0.73.0 — 1 December 2026: Terra Firma launch (issues 00 and 01), Young Explorer section
+
+- **New post:** `_posts/2026-12-01-terra-firma-peat-and-the-bog.md` at `/terra-firma/peat-and-the-bog/`. The full briefing with five figures (peat by the numbers, the peat cycle, the share of land, carbon and emissions, wet versus drained peat, the policy timeline).
+- **New post:** `_posts/2026-12-01-terra-firma-the-language-of-land.md` at `/terra-firma/the-language-of-land/`. Learn explainer with four figures and an expanded section 7, "Find your own: tools and links", which lists official look-up tools checked on 1 December 2026.
+- **New section:** `young-explorer.md` at `/young-explorer/` lists every pack from `_data/terra_firma.yml`, and gives teachers hello@robertjpark.co.uk as their contact. **New page:** `young-explorer/peat-and-the-bog.md`, the first pack, with four figures.
+- **PDFs:** `assets/terra-firma/`: the briefing, the Young Explorer pack and The Language of Land, built to the brand manual (ink cover, Fraunces masthead, mark at 12 mm, 20 mm margins, ink/red/grey figures with sources).
+- **Figures:** `assets/terra-firma/2026-12/*.png` (2x), with alt text on every use.
+- **Schedule data:** issues 00 and 01 marked published, with `url`, `pdf`, `young_explorer_url` and `young_explorer_pdf`. `/terra-firma/` now shows "Read online", "Briefing (PDF)" and "Young Explorer pack" buttons for published issues, and links to Young Explorer and the Peat Checker.
+- **Learn:** the Terra Firma block now links to both issues and the pack.
+- **Share cards:** `assets/creatives/2026-12-*` (made with `make_cards.py`, which now has "Terra Firma" and "Young Explorer" kickers). `_data/creatives.yml` updated.
+- **Postcards:** `assets/postcards/terra-firma-peat-*`, `terra-firma-landwords-*` and `young-explorer-peat-*` (1080×1350 and 1200×627), each with the circular QR code. The peat and Young Explorer cards use soft illustrations in the brand greys with one red accent (a bog landscape with cotton grass; a dig through time to 1912); the Language of Land card uses Robert's own east Antrim photo. **Short links:** `/go/peat/`, `/go/landwords/`, `/go/youngexplorer/`.
+- The Peat Checker link (`/tools/peat-checker.html`) goes live with PR #161 (v0.72.0).
+
+### v0.72.0 — 1 December 2026: Peat Checker
+
+*Robert, 1 December 2026 (WORK chat, Terra Firma): "a peat checker to see if a land has peat on it and if it does what part of the cycle it's in, and a land map of where are most likely as a heat map".*
+
+- **New tool:** `tools/peat-checker.html`. (1) A heat map of the share of each 5 km square mapped as peatland habitat, with optional bog and fen outlines; (2) a point check by postcode, location or map click (on mapped peatland, or how many areas lie within 1 km); (3) a field checklist that places a site in one of seven stages of the peat cycle (forming, holding, drying out, cut over, converted, losing ground, recovering), with what is happening and what helps.
+- **Data:** live queries to DAERA/NIEA "Priority Habitats – Peatland" (NI Peatland Survey 1988), ArcGIS FeatureServer, OGL. Not stored on this site. Caveat shown: 1970s–80s habitat mapping, not peat soils or depth; drained lowland peat may not show.
+- **Privacy:** nothing outside the site is contacted until the reader presses "Load the map". `privacy.md` now records this as the one exception (DAERA via ArcGIS Online, OpenStreetMap tiles, postcodes.io).
+- **Library:** Leaflet 1.9.4 served from `assets/vendor/leaflet-1.9.4/` (BSD-2-Clause licence included), not from a CDN.
+- **`tools.md`:** new entry before the Land Repair Helix.
+- **Tested** with mocked service responses (map, heat squares, postcode, outlines, stage checklist; no script errors). Not yet tested against the live DAERA service from a browser: check on the PR before merging.
+
+### v0.71.0 — 30 November 2026: Terra Firma publishing schedule
+
+*Robert, 30 November 2026 (WORK chat): "a schedule that we will publish to website readers can see what's coming up and when" for the Terra Firma land briefings.*
+
+- **New page:** `terra-firma.md` at `/terra-firma/`. It introduces the series and the Young Explorer packs, then lists the coming issues in a table (date, title, what it covers). Published issues move to a "Published" list with links.
+- **Data:** `_data/terra_firma.yml` holds the schedule, with 19 entries: the Learn explainer, five briefings before Christmas, then one every other Monday from 11 January to 28 June 2027. To publish an issue, set `status: published` and add `url` (and `young_explorer_url`).
+- **`learn.md`:** a short "Terra Firma: briefings on land" section at the top links to the schedule.
+- No prices or priced products; launch gates unaffected.
+### v0.70.6 — 30 November 2026: Services page brought into line with the price gate and the CBAM wording rule
+
+*Found by the Site Index panel review, 30 November 2026 (WORK chat).*
+
+- **`services.md`, public affairs:** the £1,100 a day guide rate was shown although `pi_cover` and `aml_supervised` are both false. It is now behind the same test as every other price; until both are true the line says only that disbursements are charged at cost.
+- **`services.md`, CBAM:** "goods arriving in Northern Ireland from Ireland or the rest of the EU count as UK CBAM imports" was stated as fact. It now says "may count", gives it as Robert's reading of Finance Act 2026 s.144, not yet confirmed by HMRC, and says a customs adviser should confirm it, matching the CBAM Desk and "Who I work with" pages.
+- **`cbam-desk.md`, opening box:** "Opening shortly: … at the prices below" pointed at prices that v0.70.3 hid. It now says "See what each covers; prices will be published when booking opens."
+### v0.70.5 — 30 November 2026: "Site index" link on the standalone tool, dashboard and puzzle pages
+
+*Robert, 30 November 2026 (WORK chat), answering whether the Site index link should go on the pages with their own headers: "Yes".*
+
+- **Dashboards (20) and the Carbon Ready Reckoner:** "Site index" added at the end of the main navigation, after Contact.
+- **Standalone tools and puzzles (13), whose headers have no navigation:** a small underlined "Site index" link sits under the brand mark. It uses the page's own text colour, so it reads in light and dark themes.
+- **Christmas decorations dashboard:** added to its breadcrumb line.
+- Every self-contained page under `tools/`, `tools/dashboards/` and `puzzles/` now links to the Site index.
+
+### v0.70.4 — 30 November 2026: who emitted the world's CO2, on Climate now
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a dynamic, colourful graphic on Climate now showing each country's share of global emissions from 1750 to today, with the total growing over time. Draft approved 29 Nov ("add it").*
+
+- **`tools/dashboards/climate-now.html`:** new section "Who emitted the world's CO2, 1750 to 2025", placed before "What Treasury collects". It has an animated stacked chart of fossil CO2 by country, a circle drawn to scale with the year's total and split by country, a ranked legend, and captions at the turning points (US overtakes the UK 1888–90; China overtakes the US 2006). Controls: Play/Pause, a year slider, "Each year" or "Total since 1750", and "Tonnes" or "Share". Motion is slower when reduced motion is set.
+- **Data:** `data/dashboards/global-emissions/series.json`, built by `_scripts/dashboards/global_emissions_build.py` from Our World in Data's co2-data file (Global Carbon Budget 2026). Checked on 29 Nov 2026 against the Global Carbon Project's own "National fossil carbon emissions v2026" file: 18 spot checks from 1850 to 2025 match. 1750–1849 come from OWID's extension of the series and are labelled as such.
+- **"Why?" link** (Robert, 30 Nov 00:02): when the chart reaches 2025, the caption ending "Britain's early start still counts in the running total" gets a "Why?" link to a new section, and a second link to the CO₂e and GWP explainer, which covers how long each gas lasts and how strongly it warms.
+- **`_learn/was-it-the-sun.md`:** new section "The fingerprint in the carbon itself" (`#fossil-fingerprint`). Covers the carbon-14 dilution (Suess effect), the fall in carbon-13 and the fall in oxygen, the IPCC AR6 "unequivocal" finding, and why the running total matters. Sources: IPCC AR6 WG1 Ch. 5 and Graven, Keeling and Rogelj 2020. Suess 1955 is cited from memory and flagged to verify. Checked date moved to 30 Nov.
+- Not yet on the site: a thumbnail or postcard for this chart.
+
+### v0.70.3 — 29 November 2026: CBAM Desk prices hidden until both launch gates clear
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): "yes hide the price ladder on CBAM desk" (Master List card x-cbam-desk-prices-gate-20261129).*
+
+- **`cbam-desk.md`:** the five service headings, the unit sentence and the £550 credit line now show figures only when `pi_cover` and `aml_supervised` are both true in `_config.yml`. Until then the headings carry no price, the "Opening for booking shortly" note says fixed prices will be published when booking opens, and the free first call stays bookable. The descriptions of each service are unchanged.
+- **`services.md`:** the carbon inventory price line (Project and Carbon Journey) was gated on `pi_cover` alone; it now needs both gates, like every other price on the site.
+- **Not changed:** the worked liability examples (HMRC illustrative rates and default values) and the £50,000 UK threshold, which are regulatory figures, not prices. When both gates are set to true, the full price ladder returns with no further edit.
+
+### v0.70.2 — 29 November 2026: summit line on the three CBAM Desk sub-pages
+
+- `cbam-desk/checklist.md`, `cbam-desk/is-it-a-cbam-good.md`, `cbam-desk/sample-review.md`: a dated note under the opening paragraph. The UK intends to exempt EU, EEA and Swiss-origin goods from 1 January 2027 (HMRC draft legislation, 23 November 2026, checked on GOV.UK 29 November 2026); not law until enacted; Republic-to-NI loads flagged as a customs question. The sample review's 12-month plan row is updated to match, and the sample notes that its Dutch fertiliser line would fall away if the exemption is enacted as drafted.
+- `rules_checked` dates left as they were: only the exemption line was rechecked.
+
+### v0.70.1 — 29 November 2026: "Site index" link beside the search box
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): on each page, next to the search box, add a link to the Site index.*
+
+- **Header:** `_layouts/default.html` now shows a "Site index" link straight after the Search button, on every page that uses the site layout.
+- **Styles:** `assets/style.css`, class `.site-index-link`.
+- **Not changed:** the self-contained tool, puzzle and dashboard pages, which have their own headers and no search box. The footer links to the Site index and Search remain.
+
+### v0.70.0 — 29 November 2026: electricity prices since 1986
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): a tracker of pence per kWh for NI and GB from 1986 in real terms, with grid usage; check Hansard for 1986–1997; show 1986–89 as dashed estimates; make clear the prices are in today's money.*
+
+- **New dashboard:** `tools/dashboards/electricity-prices.html`. Typical household price per kWh, standing charge included, for Northern Ireland, England and Wales, and Scotland, 1986–2025.
+  - Shown in today's money (2026 prices) by default, with a switch to cash at the time.
+  - Also shows UK electricity use (DUKES 5.1.2), a table of every figure, and a dated sources and method note.
+  - Deflator: GDP deflator at market prices, HM Treasury October 2026 (ONS outturn to 2025, OBR forecast for 2026). The page explains why this measure was chosen over CPI or RPI.
+- **Data:** `data/dashboards/electricity-prices/series.json`, built by `_scripts/dashboards/electricity_prices_build.py`. Every input in the script is copied from a named source.
+  - 1990–2025: DESNZ QEP table 2.2.2 bills, divided by the assumed consumption.
+  - 1986–1989: estimates from Hansard (written answers of 27 February 1987, 17 October 1989, 13 March 1990 and 3 November 1994), shown dashed.
+- **Images:**
+  - Thumbnail `assets/dashboards/electricity-prices.jpg`, from `_scripts/creatives/electricity_chart_image.py`.
+  - The dashboard is listed under Climate now in `_data/dashboards.yml`.
+- **Short link:** `go/power` redirects to the dashboard with UTM `postcard-power`. The postcard (1080x1350 and 1200x627, with the brand QR) is on the Mac in Creatives - Claude/Postcards.
+- **Not yet sourced:** a Northern Ireland electricity-use series back to 1986.
+### v0.69.0 — 29 November 2026: COP31 in plain English (post, briefing PDF, four infographics)
+
+*Robert, 29 November 2026 (WORK chat): apply all 16 COP31 review panels, rebuild tonight, one PR; Robert merges. Master List card x-cop31-plain-english (panels x-cop31-panel-01 to -16).*
+
+- **Post** `_posts/2026-11-29-cop31-in-plain-english.md`, published Sunday 29 November 2026 22:30 on Robert's instruction in chat (was due with Monday's noon rebuild). Free first call and CBAM Desk only (launch gates closed); no prices. "Book a free first call" button near the top; links to the CBAM Desk, Is it a CBAM good?, the UK CBAM Countdown and Learn; infographics open full size when tapped. No home-page hero fields, so the current slides are not displaced.
+- **Briefing PDF** `assets/briefings/2026-11-cop31-in-plain-english-briefing.pdf` (6 pages, A4), built from the post by `_scripts/briefings/cop31/build_pdf.py`. "Talk it through" box sits before the Sources.
+- **Infographics** in `assets/briefings/cop31/`, drawn by `_scripts/briefings/cop31/graphics.py`: then and now (Paris 2015 v Antalya 2026); timeline 1992–2028 (Belém 2025 shown as agreement reached; Copenhagen 2009 and Antalya 2026 as no deal); four scenarios ("Rules change" label, rule 42 caveat); road to COP33 (UK and EU CBAM dates above the line, UN talks below).
+- **Share cards** for the PDF in `assets/creatives/2026-11-cop31-in-plain-english-briefing/`; `_data/creatives.yml` updated by `make_cards.py`.
+- **Checked 29 November 2026:** decision 1/CMA.7 overshoot wording (UNFCCC); US exit from the UNFCCC on 27 February 2027 (C.N.102.2026); HMRC household-impact line (TIIN); DESNZ £3.8bn linking gain and price convergence (methodology note, 19 May 2025); OECD US$115.9bn for 2022; WMO 1.44°C and 1.48°C. EU CBAM dates (certificates 1 February 2027, first declaration 30 September 2027, 50-tonne threshold) from ICAP and law-firm summaries of Regulation (EU) 2025/2083; the EUR-Lex text itself was not opened.
+
+### v0.68.1 — 29 November 2026: rules dashboards rechecked
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): check the rules dashboards first.*
+
+- **NI Regulatory Horizon** rebuilt as at 29 November 2026. The Joint Committee of 10 November is marked held. Decision 4/2026 confirms the EU Forced Labour Regulation applies in NI from 14 December 2027, and that row is now confirmed. The EU act on carbon prices paid abroad is law (Implementing Regulation (EU) 2026/2498, OJ 16 November 2026); only the certificate-sales act is still awaited. The UK CBAM exemption for EU, EEA and Swiss goods row cites HMRC's draft regulations of 23 November (not yet law). The summit row notes that the SPS and ETS texts were published on 26 November (House of Commons Library).
+- **CBAM Exposure Tracker**: EU rules check dated 29 November 2026; the linking agreement texts noted as published on 26 November.
+- **EU law and the Windsor Framework**: SPS and ETS texts noted as published on 26 November.
+- `_data/dashboards.yml` "as at" lines updated for all three.
+
+### v0.68.0 — 29 November 2026: Site index and search
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): asked for a Site Index showing the whole structure, and a search box.*
+
+- **Site index** at `/site-index/` (`site-index.md`): main pages; every briefing and paper PDF, grouped by type; Focus On issues; dashboards; tools; puzzles and guides; Learn explainers by theme; the elements; every blog post by month. It is built from the site's own data, so new content appears without editing the page.
+- **Search** at `/search/` (`search.md`, `search.json`): searches titles, summaries and text of posts, Learn explainers, pages, elements, tools, dashboards and PDFs, entirely in the browser (no outside service, no tracking). There is a search box in the header on every page, and "Site index" and "Search" are in the footer.
+- `_scripts/site_index/build.py` lists the self-contained HTML pages (tools, puzzles, dashboards, guides, Focus On issues) in `_data/static_pages.yml`; the deploy workflow reruns it before each build.
+- PR check: confirms `search.json` is valid and the site index has content.
+
+### v0.67.0 — 29 November 2026: share cards for every PDF, Climate now dashboard, nightly data feed, the Library
+
+*Robert, 29 November 2026 (WORK chat "Marketing, Branding and Creatives"): yes to the thumbnail look and sizes, the 1am data refresh, a GB grid figure alongside NI, Treasury environmental tax receipts, and the sweep for a register.*
+
+- **Share cards.** `_scripts/creatives/make_cards.py` renders page 1 of each of the 46 published PDFs into three branded JPEG cards (1200×627 for LinkedIn link previews and og:image; 1080×1080; 1080×1350) in `assets/creatives/<slug>/`, listed in `_data/creatives.yml`. Each post that links a PDF gains `card:`. Its `image:` (the share image) now points to the card where it was a generic photo, missing, or an SVG (LinkedIn does not show SVG); bespoke share cards and charts are kept (26 posts).
+- **Climate now** (`tools/dashboards/climate-now.html`): NI and GB grid carbon intensity, Mauna Loa CO2, ERA5 global temperature, NI/UK/world carbon budgets, HMRC monthly environmental tax receipts and annual totals. Hand-checked figures in `data/live/kpis.json` (checked 29 Nov 2026); nightly figures in `data/live/latest.json`. Added to `_data/dashboards.yml`.
+- **Deployment moves to GitHub Actions** (`.github/workflows/deploy.yml`): the site is built and deployed by Actions, with `_scripts/live/fetch_live.py` run before each build (nightly at 01:00 UTC and at the old scheduled-post times). No commits are made by the refresh. `publish-scheduled-posts.yml` is removed; its times are in the new workflow. **After merging, set Settings › Pages › Source to "GitHub Actions" and run "Deploy site" once.**
+- **PR check** now reports (never fails on) whether each live feed answers.
+- **The Library** (`_data/library.yml`): draft register of 105 items (posts, PDFs without a post, dashboards) with suggested sectors and regimes, for checking. Not yet shown on any page.
+
+### v0.66.3 — 28 November 2026: home-page headline, Irish Sea slide replaced
+
+*Robert, 28 November 2026 (Master List chat): yes to replacing the Irish Sea carbon bill slide before it expires on 2 December.*
+
+- `_posts/2026-11-27-the-irish-sea-nuclear-fish-and-power.md`: `hero_eyebrow`, `hero_title`, `hero_lead` and `hero_until` (11 December 2026, 07:30) added, so the newest piece takes a "recent piece" slot. The home page shows the two newest unexpired pieces, so this replaces "The Irish Sea carbon bill" (24 November) now; "Carbon borders as industrial policy" keeps the other slot to 7 December. Lead wording taken from the post. No price button (not a CBAM post).
+
 ### v0.66.2 — 27 November 2026: X @RJPConsultingNI across the site
 
 - `_config.yml`: `twitter.username` and `social.links` so jekyll-seo-tag emits twitter:site and sameAs for LinkedIn and X (the footer, contact page and home-page schema already carried X).
@@ -1231,7 +1419,7 @@ Each piece has three illustrative scenarios, practical fixes, the strongest coun
 - `tools/sample-bills/`: six SAMPLE bills (electricity, gas, heating oil, water and sewerage, waste, rates) from invented NI-style suppliers, with the figures the checker needs highlighted.
 - `tools/scopes-map.html`: The Scopes Map. A value-chain diagram of Scope 1, Scope 2 and all 15 Scope 3 categories with GHG Protocol definitions, 15 "where the lines blur" cases (gas before and after the meter, LPG and butane, water sources, vehicles, home EV charging, refrigerants, freight, biomass, farm emissions, leased premises, welding CO₂ and SF₆, CHP exports, goods versus capital goods, flight contrails), and which gases count.
 - Carbon Jigsaw water piece: asks where the water comes from (mains, borehole, rainwater, river) and where wastewater goes (sewer or on-site treatment). Only mains supply and sewer volumes take the Scope 3 water factors, and notes explain why.
-- `assets/tools-mark.svg`: Tools logo, a jigsaw piece split ink/red to match the brand mark.
+- `assets/tools-mark.svg`: Tools logo, a jigsaw piece split ink/red to match the brand mark. (Redrawn as the split circle in v0.76.1.)
 
 **Changed**
 - `tools.md`: added the logo, the Carbon Jigsaw (first) and the Scopes Map.

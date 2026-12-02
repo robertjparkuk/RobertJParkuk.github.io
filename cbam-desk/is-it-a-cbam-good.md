@@ -9,6 +9,8 @@ lead: The headings that most often catch engineering, pharmaceutical, food and d
 
 Match the commodity code on your invoice or customs entry: most rows are four-digit headings, but some (2601 12, 2804 10, 2834 21, 2507 00 80) apply only at six or eight digits. "EU now" means the EU CBAM applies to imports into the EU today. "UK 2027" means the UK CBAM applies to imports into the UK, including Northern Ireland, from 1 January 2027. Some eight- and ten-digit codes within a heading are excepted, so always confirm the exact code on GOV.UK or EUR-Lex.
 
+> **Update, 29 November 2026.** On 20 November 2026 the UK government said it intends to exempt CBAM goods of EU, EEA and Swiss origin from UK CBAM from 1 January 2027. HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) on 23 November 2026. It is not law yet: it goes through Parliament, may change, and would apply back to 1 January 2027 once enacted. Until then, keep the records the current law requires, including evidence of origin. Goods made anywhere else stay in. Whether a load from the Republic of Ireland into Northern Ireland is a UK CBAM import is a customs question: check it with a customs specialist.
+
 ## Iron and steel
 
 | Heading | What it covers | EU now | UK 2027 |

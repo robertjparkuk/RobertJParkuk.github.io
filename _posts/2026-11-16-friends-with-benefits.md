@@ -4,6 +4,7 @@ date: 2026-11-16 12:30:00 +0000
 tags: [Trade, UK-EU summit, Northern Ireland, CBAM, Carbon, Food and drink, Briefing]
 image: /assets/briefings/friends-with-benefits/friends-with-benefits-card.png
 description: "Voice, but no vote. Ahead of Friday's UK–EU summit: why mutual recognition beats dynamic alignment, what the trade data shows, and what it means for Northern Ireland."
+card: /assets/creatives/2026-11-friends-with-benefits-briefing/card-1200x627.jpg
 ---
 
 *Update, 21 November 2026: the food and farm-goods (SPS) agreement was concluded at the UK–EU summit on 20 November and is aimed at 1 March 2028, not 2027. It is not yet law. This piece is as published; see [what the summit agreed]({% post_url 2026-11-21-the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take %}).*

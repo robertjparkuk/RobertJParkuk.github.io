@@ -1,9 +1,10 @@
 ---
 title: "The second UK–EU summit: what was agreed, and what it will take"
 date: 2026-11-21 01:40:00 +0000
-image: /assets/photos/eu-flags-berlaymont.jpg
+image: /assets/creatives/2026-11-the-second-uk-eu-summit-briefing/card-1200x627.jpg
 tags: [UK-EU summit, Trade, Public affairs, Northern Ireland, CBAM, Carbon]
 description: "The UK–EU summit of 20 November 2026 concluded agreements on food and farm goods, carbon markets and youth mobility, and left tuition fees unfinished. What was agreed in technical terms, and what it means politically."
+card: /assets/creatives/2026-11-the-second-uk-eu-summit-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/eu-flags-berlaymont.jpg' | relative_url }}" alt="European Union flags outside the Berlaymont building in Brussels" loading="lazy"><figcaption>Three agreements concluded in Brussels on 20 November. None is yet law.</figcaption></figure>

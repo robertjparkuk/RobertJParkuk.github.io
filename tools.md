@@ -18,6 +18,12 @@ New to carbon? Start with the plain-English explainers in [Learn]({{ '/learn/' |
 
 [Open the Carbon Ready Reckoner →]({{ '/tools/carbon-ready-reckoner.html' | relative_url }})
 
+<h2 class="tool-h"><img src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="48" height="48">F-gas checker for refrigeration</h2>
+
+**New.** Pick a fridge, freezer, chiller or refrigeration plant, its refrigerant and a date. The checker tells you whether it can be sold or installed new, and whether it can still be topped up, under the EU F-gas Regulation (EU) 2024/573, which applies in Northern Ireland. It works out the refrigerant's GWP from the Regulation's own figures and shows every date that applies. General information, not legal advice.
+
+[Open the F-gas checker →]({{ '/tools/fgas-checker.html' | relative_url }})
+
 <h2 class="tool-h"><img src="{{ '/assets/icons/carbon-jigsaw.svg' | relative_url }}" alt="" width="48" height="48">The Carbon Jigsaw</h2>
 
 A rough carbon checker for Northern Ireland businesses. Fill in each piece of the jigsaw from your bills and records: electricity, gas, oil, vehicles, refrigerants, water, waste, travel and commuting. You'll get a rough Scope 1, 2 and partial Scope 3 footprint, and the pieces you can't fill show what a full inventory would add. Your figures stay in your browser. Practise first with the sample bills.
@@ -59,6 +65,18 @@ For Northern Ireland businesses caught between UK and EU rules. Tick what you ma
 Northern Ireland data on one page, from official statistics, with every table downloadable as CSV. **CBAM Exposure Tracker**: where an NI business stands under the EU and UK carbon border charges, the EU certificate price and the rules side by side. **NI Agriculture and Land Carbon**: farm and land emissions from 1990 to 2024, nutrients, livestock, peatland, F-gases and the measures that cut them. **EU Law and the Windsor Framework**: which EU laws apply in NI, Stormont Brake cases, effects on GB and open EU and Irish consultations.
 
 [Open the CBAM Exposure Tracker →]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) · [EU Law and the Windsor Framework →]({{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }}) · [All dashboards →]({{ '/dashboards/' | relative_url }})
+
+<h2 class="tool-h"><img src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="48" height="48">Quarry Restoration Chooser</h2>
+
+**New.** Five questions about a worked-out or worked-down quarry in Northern Ireland, then six after-uses ranked best fit first: nature, water, farming, woodland, solar, infill and built development. Each lists the consents and NI law that apply, the carbon and money angle, and what to ask first. Law checked 28 November 2026.
+
+[Open the Quarry Restoration Chooser →]({{ '/tools/quarry-restoration.html' | relative_url }})
+
+<h2 class="tool-h"><img src="{{ '/assets/tools-mark.svg' | relative_url }}" alt="" width="48" height="48">Peat Checker</h2>
+
+Is there peat on this land, and what state is it in? A heat map shows where peatland is most likely across Northern Ireland, from DAERA's peatland map. Check a place by postcode, your location or a click on the map, then tick what you can see on the ground to place it in the peat cycle: forming, holding, drying out, cut over, converted to farmland or forestry, losing ground, or recovering. The map loads data from DAERA and OpenStreetMap only when you ask it to.
+
+[Open the Peat Checker →]({{ '/tools/peat-checker.html' | relative_url }}) · Read with [Terra Firma — Peat and the Bog]({{ '/terra-firma/' | relative_url }})
 
 <h2 class="tool-h"><img src="{{ '/assets/icons/land-repair-helix.svg' | relative_url }}" alt="" width="48" height="48">The Land Repair Helix</h2>
 

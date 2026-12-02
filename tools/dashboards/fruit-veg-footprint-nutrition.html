@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fruit and vegetables: footprint and nutrition | Robert J. Park</title>
+<meta name="description" content="36 fruits and vegetables grown in Northern Ireland compared: carbon, land, water and nutrient run-off per kg, phosphate and potash offtake per tonne, and vitamins, minerals and fibre per portion, raw and cooked. From CoFID, RB209 and Poore and Nemecek.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/dashboards/fruit-veg-footprint-nutrition.html">
+<meta property="og:title" content="Fruit and vegetables: footprint and nutrition | Robert J. Park">
+<meta property="og:description" content="36 fruits and vegetables grown in Northern Ireland compared: carbon, land, water and nutrient run-off per kg, phosphate and potash offtake per tonne, and vitamins, minerals and fibre per portion, raw and cooked. From CoFID, RB209 and Poore and Nemecek.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/dashboards/fruit-veg-footprint-nutrition.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/social/fruit-veg.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+/* Site wrapper and tokens. The dashboard body below keeps its original classes; these tokens map them to the Robert J. Park brand. */
+:root{
+  --color-bg:#FFFFFF; --color-fg:#1B1817; --color-fg-muted:#5F5856; --color-panel:#F6F4F2; --color-border-line:#DDD6D2;
+  --color-ok:#2F7A3B; --color-warn:#B5650F; --color-bad:#B3121B;
+  --cds-chart-grid:#ECE7E4; --cds-chart-muted:#5E6E80; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#B3121B;
+  --font-anthropic-serif:'Fraunces',Georgia,'Times New Roman',serif; --font-anthropic-sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --cds-font-size-caption:14px; --cds-font-size-body:17px; --cds-font-size-heading:20px; --cds-font-size-title:clamp(28px,4vw,40px); --cds-font-weight-medium:600;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:36px;
+  --cds-pad-xs:5px; --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:16px; --cds-radius:8px; --cds-dur-slow:.3s;
+  --red:#B3121B; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:16px;line-height:1.45;
+  padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.site-top{max-width:72rem;margin:0 auto 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.site-top nav a{color:var(--color-fg-muted);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+a{color:var(--red)}
+.k-h2{font-family:var(--font-anthropic-serif);font-weight:600}
+.dash-skeleton{color:var(--color-fg-muted)}
+.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
+.src-list .k-card p{margin:var(--cds-gap-xs) 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.src-list ul{margin:var(--cds-gap-xs) 0 var(--cds-gap-sm);padding-left:1.1em;font-size:var(--cds-font-size-caption)}
+.src-list button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.src-list button:hover{border-color:var(--red)}
+.site-foot{max-width:72rem;margin:var(--cds-gap-xl) auto 0;border-top:1px solid var(--color-border-line);padding-top:14px;font-size:14px;color:var(--color-fg-muted)}
+@media print{.site-top nav,.src-list button{display:none}}
+</style>
+<style>.k-wrap { max-width: 72rem; margin-inline: auto; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.k-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.k-head p { color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg); font-size: var(--cds-font-size-body); max-width: 60rem; }
+.k-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+.k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+.k-tile, .k-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.k-tile .k-lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-tile .k-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0; min-height: 1.3em; }
+.k-tile .k-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-good { color: var(--color-ok); } .k-bad { color: var(--color-bad); }
+.k-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.k-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.k-card .k-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+.k-bars { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 4rem; }
+.k-bar-row { display: grid; grid-template-columns: minmax(6rem, 38%) 1fr auto; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.k-bar-label { color: var(--color-fg); overflow-wrap: anywhere; }
+.k-bar-track { height: 14px; background: var(--cds-chart-grid); border-radius: 7px; overflow: hidden; }
+.k-bar { display: block; height: 100%; background: var(--cds-chart-muted); border-radius: 7px; }
+.k-bar.k-accent { background: var(--cds-chart-status-critical); }
+.k-bars.k-blue .k-bar { background: var(--cds-chart-muted); }
+.k-bar-val { font-variant-numeric: tabular-nums; min-width: 4.5rem; text-align: right; color: var(--color-fg); }
+.k-tablebox { max-height: 34rem; overflow: auto; }
+.k-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+.k-table th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.k-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.k-table td.k-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.k-fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: 4rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.k-dot { width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+.k-callout { border-left: 3px solid var(--cds-chart-reference); padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-md); }
+.k-foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xl); }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+
+
+.k-bar-row.k-hi .k-bar-label{font-weight:600}
+.k-div{position:relative;height:14px;background:var(--cds-chart-grid);border-radius:7px}
+.k-div .k-mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.k-div .k-bar{position:absolute;top:0;height:100%}
+.k-bar.k-pos{background:var(--color-bad)} .k-bar.k-neg{background:var(--color-ok)}
+.k-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--cds-gap-md);font-size:13px}
+.k-src{font-size:13px;color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.k-wide{grid-column:1/-1}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.k-pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}.k-big.k-bad{color:var(--color-bad)}</style>
+<style>
+.fv-controls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:8px 0 14px}
+.fv-controls label{display:flex;flex-direction:column;gap:4px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.fv-controls select{font:inherit;font-size:15px;padding:6px 8px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);min-width:12rem}
+.fv-toggle{display:inline-flex;border:1px solid var(--color-border-line);border-radius:8px;overflow:hidden}
+.fv-toggle button{font:inherit;font-size:14px;padding:6px 12px;border:0;background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.fv-toggle button[aria-pressed=true]{background:var(--red);color:#fff}
+.fv-row{display:grid;grid-template-columns:minmax(8rem,30%) 1fr;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-caption);padding:3px 0}
+.fv-bars{display:flex;flex-direction:column;gap:3px}
+.fv-bar{display:grid;grid-template-columns:1fr 5.5rem;gap:8px;align-items:center}
+.fv-track{height:12px;background:var(--cds-chart-grid);border-radius:6px;overflow:hidden}
+.fv-fill{display:block;height:100%;border-radius:6px;background:var(--cds-chart-muted)}
+.fv-fill.raw{background:var(--red)}
+.fv-val{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.fv-legend{display:flex;gap:16px;font-size:var(--cds-font-size-caption);margin:4px 0 10px;flex-wrap:wrap}
+.fv-legend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.fv-tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:9px;border:1px solid var(--color-border-line);color:var(--color-fg-muted);margin-left:6px}
+.k-table th.k-num{text-align:right}
+.fv-up{color:var(--color-ok)} .fv-down{color:var(--color-bad)}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img src="/assets/tools-mark.svg" alt="" width="30" height="30"></picture>Robert J. <b>Park</b> · Dashboards</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a><a href="/site-index/">Site index</a></nav>
+</header>
+<main id="dash-root">
+<div class="k-wrap">
+<header class="k-head"><h1>Fruit and vegetables: footprint and nutrition</h1>
+<p>36 fruits, vegetables, a mushroom and a seaweed that grow in Northern Ireland, side by side, and what NI could be growing more of. For each: its carbon, land, water and nutrient run-off per kilogram; the phosphate and potash a crop takes off the field; and what an 80 g portion gives you in vitamins, minerals and fibre, raw and cooked. Pick a measure to rank them.</p></header>
+<div class="k-tiles" id="fv-tiles" aria-live="polite"></div>
+
+<h2 class="k-h2">Rank them</h2>
+<div class="fv-controls">
+ <label>Measure<select id="fv-measure"></select></label>
+ <label>Show<select id="fv-type"><option value="all">Fruit and vegetables</option><option value="Vegetable">Vegetables only</option><option value="Fruit">Fruit only</option></select></label>
+ <div><span style="font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)">Nutrition</span><br>
+ <div class="fv-toggle" role="group" aria-label="Raw or cooked"><button type="button" data-state="both" aria-pressed="true">Raw and cooked</button><button type="button" data-state="raw" aria-pressed="false">Raw</button><button type="button" data-state="cooked" aria-pressed="false">Cooked</button></div></div>
+</div>
+<p class="k-note" id="fv-explain"></p>
+<div class="fv-legend" id="fv-legend" aria-hidden="true"></div>
+<div class="k-card"><div id="fv-chart" role="list" aria-label="Ranked crops"></div></div>
+
+<div class="k-grid" style="margin-top:var(--cds-gap-lg)">
+ <div class="k-card"><h3>What cooking does</h3>
+ <p class="k-note">Change per 100 g from raw to cooked, for crops with both in the UK tables. Boiling leaches vitamin C, folate and potassium into the water; steaming loses less. Figures are per 100 g of cooked food, so water lost or gained in cooking also moves them. Where the raw value is under 5 (mg or µg) or is a trace, no percentage is shown. Fibre uses one method (AOAC or NSP) for both raw and cooked.</p>
+ <div class="k-tablebox" style="max-height:24rem"><table class="k-table" id="fv-cook"><thead><tr><th scope="col">Crop</th><th scope="col">Cooked</th><th scope="col" class="k-num">Vitamin C</th><th scope="col" class="k-num">Folate</th><th scope="col" class="k-num">Potassium</th></tr></thead><tbody></tbody></table></div></div>
+ <div class="k-card"><h3>Reading the footprint</h3>
+ <ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+  <li><b>Carbon</b> is kg CO2e per kg of food at the shop, from farm to retail, as a world average. Heated glasshouses and air freight push a crop up; field crops grown and sold locally sit at the low end.</li>
+  <li><b>Nitrogen and phosphorus</b> show up twice. <i>Eutrophying emissions</i> are the nitrogen and phosphorus that leave the farm and feed algae in rivers and loughs, counted as grams of phosphate equivalent per kg of food. <i>Offtake</i> is the phosphate and potash carried off the field in the harvest, which the soil has to have replaced.</li>
+  <li><b>Land and water</b> are square metres a year and litres of fresh water withdrawn per kg.</li>
+  <li><b>World averages, not NI figures.</b> Crops in the same food group share one value (all berries 1.53 kg), so ties are real. Most NI field crops are rain-fed, so the water figures will overstate them; and the tomato figure is an average that hides the much higher footprint of heated glasshouses.</li>
+  <li><b>Where a crop has no footprint bar</b>, the study had no matching category (mushrooms, seaweed). Several crops share their category's figure, so beetroot and salsify show the same root-vegetable value.</li>
+ </ul></div>
+</div>
+
+<h2 class="k-h2">The figures</h2>
+<div class="k-card k-tablebox"><table class="k-table" id="fv-table"><caption class="k-note" style="text-align:left">Footprint per kg of food; offtake per tonne harvested; nutrition per 80 g portion as % of the adult reference intake (raw / cooked). – = no figure.</caption><thead><tr>
+<th scope="col">Crop</th><th scope="col">NI production</th><th scope="col" class="k-num">kg CO2e /kg</th><th scope="col" class="k-num">Run-off g PO4e /kg</th><th scope="col" class="k-num">Land m² /kg</th><th scope="col" class="k-num">Water L /kg</th><th scope="col" class="k-num">P2O5 kg/t</th><th scope="col" class="k-num">K2O kg/t</th><th scope="col" class="k-num">Vit C %</th><th scope="col" class="k-num">Folate %</th><th scope="col" class="k-num">Vit A %</th><th scope="col" class="k-num">Potassium %</th><th scope="col" class="k-num">Iron %</th><th scope="col" class="k-num">Fibre %</th></tr></thead><tbody></tbody></table></div>
+<p class="k-actions"><a href="/data/dashboards/fruit-veg/crops.json" download>Download the data (JSON)</a> <a href="#" id="fv-csv">Download the table (CSV)</a></p>
+
+<h2 class="k-h2" id="what-to-grow">What Northern Ireland could, and should, be growing</h2>
+<p class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">Households here are buying a different basket from twenty years ago. Set that change beside what the crops above offer on carbon and nutrition, and beside what chefs and home cooks now want, and three groups of crops stand out.</p>
+<div class="k-card"><h3>How NI household buying has changed</h3>
+<p class="k-note">Grams per person per week bought for the home, average of 2022/23 to 2024/25 against 2001/02 to 2003/04. Red: up; grey: down; ▸ the bar is cut off at +300%. Hover for the amounts. ◇ marks a high sampling error (above 20%): treat as direction only.</p>
+<div id="fv-trend"></div>
+<p class="k-src">Source: Defra, Family Food, purchased quantities by region, Northern Ireland sheet (released 17 September 2026). Household purchases only; eating out is not included.</p></div>
+<div class="k-grid" style="margin-top:var(--cds-gap-lg)">
+ <div class="k-card"><h3>1. Grow more: demand is rising and NI can supply it</h3><ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+ <li><b>Soft fruit for fresh and for freezing.</b> Berry buying is up about fourfold, and frozen fruit has gone from almost nothing to about 9 g a head a week. Strawberries and raspberries under polytunnels, and blackcurrants (200% of daily vitamin C per portion), with a shared freezer to compete with Poland and Serbia.</li>
+ <li><b>Courgettes, squash and pumpkin.</b> Up 136%. Field or polytunnel crops with a short season that suit farm shops, markets and autumn menus.</li>
+ <li><b>Herbs and salad leaves under cover.</b> Herbs are up about threefold (from a small base). Prepared salads are up 27%. Small glasshouses and vertical farms can supply chefs year round, but heated glasshouse energy needs costing.</li>
+ <li><b>Mushrooms.</b> Already NI's largest horticultural crop by value; home buying is up 13%.</li></ul></div>
+ <div class="k-card"><h3>2. Reposition: good crops, falling home demand</h3><ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+ <li><b>Swede ("turnip").</b> Home buying is down two-thirds, yet it is among the lowest-carbon, best-keeping crops here. Sell it ready to cook: diced, in roasting and stew packs (up 33%), and to hospitality as a seasonal side, mash or ferment.</li>
+ <li><b>Potatoes.</b> Fresh potato buying has more than halved, while chips and other potato products are up. The opportunity is processing in NI (oven chips, wedges) and premium whole bakers, which Waitrose reports selling a third more of.</li>
+ <li><b>Apples and pears.</b> Down about a third. Cooking apples from Armagh have a story chefs and shoppers pay for; juice, cider, dried and frozen slices hold value beyond the fresh shelf.</li>
+ <li><b>Cabbage and sprouts.</b> Down; but fermented as sauerkraut or kimchi they meet a strong menu trend.</li></ul></div>
+ <div class="k-card"><h3>3. Try: niche lines for chefs and specialist shops</h3><ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+ <li><b>Heritage and unusual roots:</b> salsify, celeriac, kohlrabi, coloured carrots and beetroot. "Other root vegetables" are up about 64% in home buying.</li>
+ <li><b>Sea vegetables:</b> dulse and carrageen, harvested under licence. Seaweed now appears on many menus.</li>
+ <li><b>Edible flowers and microgreens:</b> high value per square metre, short cycles, sold direct to kitchens.</li>
+ <li><b>Fresh beans and peas:</b> fresh beans up 60% from a small base; frozen peas up 43%, which points back to freezing capacity.</li></ul></div>
+</div>
+<div class="k-grid" style="margin-top:var(--cds-gap-lg)">
+ <div class="k-card"><h3>What hospitality is asking for</h3><ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+ <li><b>Plant-forward menus.</b> UKHospitality's 2026 trend report calls plant-forward dining a structural shift, not a trend: vegetables at the centre of the plate rather than a token vegan option.</li>
+ <li><b>Whole vegetables, not substitutes.</b> Industry menu tracking reports plant-based moving from meat alternatives to whole vegetables.</li>
+ <li><b>Ferments, pickles and seaweed.</b> In a 2026 survey of UK chefs and operators, about half said they were using more ferments and pickles, and over a third were using seaweed.</li>
+ <li><b>Provenance on the menu.</b> In a diner survey, about three-quarters said they would pay more for dishes made with British ingredients, and a similar share were more likely to order if the menu named where in the UK they came from. Gastropub chefs expect local and estate-grown produce to grow.</li>
+ <li><b>Policy pull.</b> DAERA's Food Strategy Framework (14 November 2024) and Action Plan 2025–2027 back local, in-season food; farmers' groups want public procurement to go further, with local-sourcing targets.</li></ul>
+ <p class="k-src">Industry and survey sources (secondary, not official statistics): UKHospitality 2026 trend report; Lumina Intelligence Menu &amp; Food Trends 2025; chefs' survey reported by Retail Times, 22 May 2026; Lightspeed diner survey; Morning Advertiser, 15 January 2026. Official: DAERA Food Strategy Framework and Action Plan.</p></div>
+ <div class="k-card"><h3>What the home kitchen is doing</h3><ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+ <li><b>Eating in, cooking more from scratch.</b> AHDB, citing Worldpanel, reports 87% of UK food and drink occasions were at home in 2025, with scratch cooking rising.</li>
+ <li><b>Convenience without ultra-processing.</b> Prepared salads, stir-fry and stew packs, and frozen vegetables are growing in NI homes: whole vegetables, already cut.</li>
+ <li><b>Fibre and potatoes back in favour.</b> Waitrose's 2025–26 report links rising sales of whole large potatoes to interest in fibre-rich foods.</li>
+ <li><b>The freezer as a store cupboard.</b> Frozen peas and frozen fruit are both up in NI homes. Local frozen lines need local freezing.</li>
+ <li><b>Cost of living.</b> Value matters: low-cost, high-nutrient crops (swede, cabbage, carrots, frozen peas) do the most work per pound and per kg of carbon.</li></ul>
+ <p class="k-src">Sources: Defra Family Food (official); AHDB consumer insight, 26 May 2026 (citing Worldpanel by Numerator); Waitrose Food &amp; Drink Report 2025–26 (secondary, via trade press).</p></div>
+</div>
+<section class="k-card" style="margin-top:var(--cds-gap-xl)"><h3>Where it fits in the food chain</h3>
+<p class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">For a grower, the footprint columns are the figures a supermarket, a hospitality buyer or a carbon inventory will ask for; the offtake columns tell you what each tonne sold takes out of the soil, and so what must go back on under the Nutrients Action Programme. For a shop, school or hospital kitchen, the nutrition columns show which local crops do the most work per portion: blackcurrants, kale, sprouts and broccoli for vitamin C; carrots and spinach for vitamin A; peas, broad beans and parsnips for folate and fibre. Low-footprint field crops with high nutrient density, such as swede, cabbage, kale and carrots, are where Northern Ireland can compete on both counts. The NI production column is a judgement from DAERA horticulture statistics and the NI niche horticulture evidence base, not an official classification.</p></section>
+
+<section class="k-card" style="margin-top:var(--cds-gap-lg)"><h3>Sources and method</h3>
+<p class="k-note"><b>Nutrition.</b> UK Health Security Agency (formerly Public Health England), <a href="https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid">McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID) 2021</a>, published 19 March 2021, sheets 1.3 to 1.5, per 100 g edible portion. Each crop uses the CoFID entry named in the data file; "cooked" is boiled in unsalted water unless the label says otherwise, and fruit is stewed without sugar. "Tr" (trace) is shown as 0; "N" (present but not measured) is shown as –. Vitamin A is β-carotene equivalent divided by 6. Fibre is AOAC fibre where given, otherwise non-starch polysaccharide.</p>
+<p class="k-note"><b>Reference intakes.</b> Per 80 g, the NHS portion for "5 A Day". Percentages use the adult nutrient reference values in Regulation (EU) No 1169/2011, Annex XIII (retained in UK law; also applies in NI): vitamin C 80 mg, folate 200 µg, vitamin A 800 µg, vitamin K 75 µg, potassium 2,000 mg, iron 14 mg, calcium 800 mg, magnesium 375 mg. Fibre uses the SACN (2015) guideline of 30 g a day, which is advice, not an NRV.</p>
+<p class="k-note"><b>Footprint.</b> Poore and Nemecek (2018), <i>Reducing food's environmental impacts through producers and consumers</i>, Science 360:987–992: global means per kg of product, farm to retail, from about 38,700 farms; data year 2010. Read from <a href="https://ourworldindata.org/grapher/ghg-per-kg-poore">Our World in Data</a> (secondary source; primary named). These are world averages, not Northern Ireland figures, and each crop takes its food group's value.</p>
+<p class="k-note"><b>Offtake.</b> AHDB <a href="https://ahdb.org.uk/RB209">Nutrient Management Guide (RB209)</a>, 2020 values for P2O5 and K2O removed per tonne of fresh produce, as tabulated by the <a href="https://www.pda.org.uk/?p=1350">Potash Development Association</a> (secondary; primary named). RB209 covers England, Wales and Northern Ireland. It gives no per-tonne figure for most of the other crops here, and gives nitrogen as a recommendation per hectare rather than an offtake, so nitrogen offtake is not shown.</p>
+<p class="k-note"><b>Not verified against a primary source:</b> the Poore and Nemecek and RB209 figures were read from the secondary sources named, not from the paper's supplementary data or the RB209 sections themselves.</p>
+<p class="k-note">Checked 1 December 2026. Rebuild: <code>python3 _scripts/dashboards/fruit_veg_build.py .</code></p>
+<p class="k-note">AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</p></section>
+<p class="k-foot">More: <a href="/tools/dashboards/ni-agriculture-land-carbon.html">NI agriculture, land and carbon</a> · <a href="/dashboards/">all dashboards</a> · <a href="/contact/">Book a free first call</a><br>robertjpark.co.uk · robert@robertjpark.co.uk · WhatsApp @robertjpark · X <a href="https://x.com/RJPConsultingNI">@RJPConsultingNI</a></p>
+</div>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. General information, not legal, tax or medical advice. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<script>
+(async function(){
+let D;
+try{D=await (await fetch("/data/dashboards/fruit-veg/crops.json")).json();}catch(e){document.getElementById("fv-explain").textContent="The data file could not be loaded.";return}
+const C=D.crops, P=D.meta.portion_g;
+const N=(v,d=1)=>v==null?"–":(Math.abs(v)>=100?Math.round(v).toLocaleString("en-GB"):v.toFixed(d).replace(/\.0$/,""));
+const M=[
+ {k:"ghg",g:"Footprint per kg of food",l:"Carbon, kg CO2e per kg",get:c=>c.footprint&&c.footprint.ghg_kgco2e_per_kg,lowGood:1,d:2,ex:"Greenhouse gas emissions per kg of food, farm to shop, world average for the crop's food group (Poore and Nemecek 2018). Lower is better."},
+ {k:"eut",g:"Footprint per kg of food",l:"Nitrogen and phosphorus run-off, g PO4e per kg",get:c=>c.footprint&&c.footprint.eutrophying_gpo4e_per_kg,lowGood:1,ex:"Eutrophying emissions: nitrogen and phosphorus lost to water, as grams of phosphate equivalent per kg of food. Lower is better."},
+ {k:"land",g:"Footprint per kg of food",l:"Land, m² per kg",get:c=>c.footprint&&c.footprint.land_m2_per_kg,lowGood:1,d:2,ex:"Square metres of land used for a year per kg of food. Lower is better."},
+ {k:"water",g:"Footprint per kg of food",l:"Fresh water withdrawn, litres per kg",get:c=>c.footprint&&c.footprint.water_l_per_kg,lowGood:1,ex:"Litres of fresh water withdrawn per kg of food, mostly for irrigation. Lower is better."},
+ {k:"p2o5",g:"Taken off the field per tonne harvested",l:"Phosphate (P2O5), kg per tonne",get:c=>c.offtake&&c.offtake.p2o5_kg_per_t,ex:"Phosphate removed in each tonne of produce (RB209). This is what the soil must have replaced to hold its fertility; only crops with an RB209 value are shown."},
+ {k:"k2o",g:"Taken off the field per tonne harvested",l:"Potash (K2O), kg per tonne",get:c=>c.offtake&&c.offtake.k2o_kg_per_t,ex:"Potash removed in each tonne of produce (RB209). Only crops with an RB209 value are shown."},
+ ...[["VITC","Vitamin C"],["FOLT","Folate"],["VITA","Vitamin A (from carotene)"],["VITK1","Vitamin K"],["K","Potassium"],["FE","Iron"],["CA","Calcium"],["MG","Magnesium"],["FIBRE","Fibre"]].map(([k,l])=>({k,g:"Per 80 g portion, % of adult reference intake",l:l+", % per portion",nut:k,ex:`${l} in an ${P} g portion, as a percentage of the adult reference intake. Raw and cooked shown side by side where the UK tables have both.`})),
+ {k:"kcal",g:"Per 80 g portion",l:"Energy, kcal per portion",nut:"kcal",ex:`Energy in an ${P} g portion.`}
+];
+const nutv=(c,k,s)=>{const r=c[s];if(!r)return null;return k==="kcal"?(r.per100g.kcal==null?null:r.per100g.kcal*P/100):r.pct_ref_per_80g[k]};
+const sel=document.getElementById("fv-measure");
+let og=null,grp;M.forEach((m,i)=>{if(m.g!==og){grp=document.createElement("optgroup");grp.label=m.g;sel.appendChild(grp);og=m.g}const o=document.createElement("option");o.value=i;o.textContent=m.l;grp.appendChild(o)});
+let state="both";
+document.querySelectorAll(".fv-toggle button").forEach(b=>b.onclick=()=>{state=b.dataset.state;document.querySelectorAll(".fv-toggle button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+sel.onchange=draw;document.getElementById("fv-type").onchange=draw;
+function draw(){
+ const m=M[+sel.value],t=document.getElementById("fv-type").value;
+ document.getElementById("fv-explain").textContent=m.ex;
+ const crops=C.filter(c=>t==="all"||c.type===t);
+ let rows;
+ if(m.nut){
+  rows=crops.filter(c=>!c.portion_note).map(c=>({c,raw:state!=="cooked"?nutv(c,m.nut,"raw"):null,cook:state!=="raw"?nutv(c,m.nut,"cooked"):null})).filter(r=>r.raw!=null||r.cook!=null);
+  rows.sort((a,b)=>Math.max(b.raw??-1,b.cook??-1)-Math.max(a.raw??-1,a.cook??-1));
+  document.getElementById("fv-legend").innerHTML=(state!=="cooked"?'<span><i style="background:var(--red)"></i>Raw</span>':"")+(state!=="raw"?'<span><i style="background:var(--cds-chart-muted)"></i>Cooked</span>':"");
+ }else{
+  rows=crops.map(c=>({c,v:m.get(c)})).filter(r=>r.v!=null);
+  rows.sort((a,b)=>m.lowGood?a.v-b.v:b.v-a.v);
+  document.getElementById("fv-legend").innerHTML="";
+ }
+ const max=Math.max(...rows.flatMap(r=>m.nut?[r.raw??0,r.cook??0]:[r.v]),1e-9);
+ const unit=m.nut?(m.nut==="kcal"?" kcal":"%"):"";
+ const bar=(v,cls,lab)=>v==null?"":`<div class="fv-bar"><span class="fv-track"><span class="fv-fill ${cls}" style="width:${(v/max*100).toFixed(1)}%"></span></span><span class="fv-val">${lab?lab+" ":""}${N(v,m.d||1)}${unit}</span></div>`;
+ document.getElementById("fv-chart").innerHTML=rows.map(r=>{
+  const c=r.c, sub=m.nut&&state!=="raw"&&c.cooked_method&&r.cook!=null?`<span class="fv-tag">${c.cooked_method}</span>`:"";
+  const body=m.nut?bar(r.raw,"raw",state==="both"?"raw":"")+bar(r.cook,"",state==="both"?"cooked":""):bar(r.v,"raw","");
+  return `<div class="fv-row" role="listitem"><span>${c.crop}${sub}</span><div class="fv-bars">${body}</div></div>`}).join("")||'<p class="k-note">No crops have this figure.</p>';
+}
+// tiles
+const pick=(f,lo)=>C.filter(c=>f(c)!=null).sort((a,b)=>lo?f(a)-f(b):f(b)-f(a))[0];
+const vc=c=>c.raw&&c.raw.pct_ref_per_80g.VITC, fo=c=>c.raw&&c.raw.pct_ref_per_80g.FOLT, gh=c=>c.footprint&&c.footprint.ghg_kgco2e_per_kg, eu=c=>c.footprint&&c.footprint.eutrophying_gpo4e_per_kg;
+const a=pick(vc),b=pick(fo),g1=pick(gh,1),g2=pick(gh),e2=pick(eu);
+document.getElementById("fv-tiles").innerHTML=
+ `<div class="k-tile"><div class="k-lab">Most vitamin C, raw</div><div class="k-big">${a.crop}</div><div class="k-sub">${N(vc(a))}% of the daily reference in ${P} g</div></div>`+
+ `<div class="k-tile"><div class="k-lab">Most folate, raw</div><div class="k-big">${b.crop}</div><div class="k-sub">${N(fo(b))}% of the daily reference in ${P} g</div></div>`+
+ `<div class="k-tile"><div class="k-lab">Lowest carbon per kg</div><div class="k-big">${N(gh(g1),2)} kg</div><div class="k-sub">CO2e per kg: ${g1.footprint.category.toLowerCase()} and apples</div></div>`+
+ `<div class="k-tile"><div class="k-lab">Highest carbon and run-off</div><div class="k-big">${g2.crop}</div><div class="k-sub">${N(gh(g2),2)} kg CO2e and ${N(eu(e2))} g PO4e per kg, world average</div></div>`;
+// cooking table
+const ch=(c,k)=>{const r=c.raw&&c.raw.per100g[k],k2=c.cooked&&c.cooked.per100g[k];if(r==null||k2==null)return"–";if(r<5||(c.raw.trace||[]).includes(k)||(c.cooked.trace||[]).includes(k))return'<span title="Raw value under 5 or a trace: a percentage change would mislead">small base</span>';const p=Math.round((k2/r-1)*100);return `<span class="${p>=0?"fv-up":"fv-down"}">${p>0?"+":""}${p}%</span>`};
+document.querySelector("#fv-cook tbody").innerHTML=C.filter(c=>c.raw&&c.cooked).map(c=>`<tr><th scope="row">${c.crop}</th><td>${c.cooked_method}</td><td class="k-num">${ch(c,"VITC")}</td><td class="k-num">${ch(c,"FOLT")}</td><td class="k-num">${ch(c,"K")}</td></tr>`).join("");
+// full table
+const pr=(c,k)=>{const r=c.raw?c.raw.pct_ref_per_80g[k]:null,k2=c.cooked?c.cooked.pct_ref_per_80g[k]:null;return c.raw&&c.cooked?`${N(r,0)} / ${N(k2,0)}`:N(r??k2,0)};
+const f=(c,k,d)=>c.footprint?N(c.footprint[k],d):"–", o=(c,k)=>c.offtake?N(c.offtake[k]):"–";
+const tableRows=C.map(c=>[c.crop,c.ni_production,f(c,"ghg_kgco2e_per_kg",2),f(c,"eutrophying_gpo4e_per_kg"),f(c,"land_m2_per_kg",2),f(c,"water_l_per_kg"),o(c,"p2o5_kg_per_t"),o(c,"k2o_kg_per_t"),pr(c,"VITC"),pr(c,"FOLT"),pr(c,"VITA"),pr(c,"K"),pr(c,"FE"),pr(c,"FIBRE")]);
+document.querySelector("#fv-table tbody").innerHTML=tableRows.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td>${r.slice(2).map(v=>`<td class="k-num">${v}</td>`).join("")}</tr>`).join("");
+document.getElementById("fv-csv").onclick=e=>{e.preventDefault();const h=[...document.querySelectorAll("#fv-table thead th")].map(t=>t.textContent);const csv=[h,...tableRows].map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");const u=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));const a=document.createElement("a");a.href=u;a.download="fruit-veg-footprint-nutrition.csv";a.click();URL.revokeObjectURL(u)};
+draw();
+// NI purchase trend chart
+{const T=(D.ni_purchases||[]).filter(t=>!t.item.startsWith("All ")).sort((a,b)=>b.pct_change-a.pct_change);
+ const cap=300, el=document.getElementById("fv-trend");
+ el.innerHTML=T.map(t=>{const v=Math.max(-cap,Math.min(cap,t.pct_change)),w=Math.abs(v)/cap*50,up=v>=0;
+  return `<div class="fv-row" title="${t.start.toFixed(1)} g to ${t.end.toFixed(1)} g a head a week"><span>${t.item}${t.rse==="Very High"?" ◇":""}</span><div class="fv-bar"><span class="fv-track" style="position:relative;background:var(--cds-chart-grid)"><span style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--color-fg-muted)"></span><span class="fv-fill ${up?"raw":""}" style="position:absolute;${up?"left:50%":"right:50%"};width:${w}%"></span></span><span class="fv-val">${t.pct_change>0?"+":""}${t.pct_change.toLocaleString("en-GB")}%${t.pct_change>cap?" ▸":""}</span></div></div>`}).join("");}
+})();
+</script>
+</body>
+</html>

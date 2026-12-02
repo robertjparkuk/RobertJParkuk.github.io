@@ -2,7 +2,7 @@
 title: "We don't fund the drains. Then we pay for the flood. Who pays to fix it?"
 date: 2026-11-02 00:45:00 +0000
 tags: [Public realm, Infrastructure, Climate adaptation, Water, Councils, Policy, Northern Ireland, Thought piece]
-image: /assets/photos/bins-collection.jpg
+image: /assets/creatives/2026-11-who-pays-for-the-public-realm-briefing/card-1200x627.jpg
 description: "Full sewage works, held-back homes, worn-out roads and a green Lough Neagh: why Northern Ireland's public realm is under-funded, how appraisal and land value capture could pay for it, and three scenarios."
 hero_eyebrow: "Land · Water · Duty · Civic pride"
 hero_title: "We don't fund the drains. <em>Then we pay for the flood.</em>"
@@ -10,6 +10,7 @@ hero_lead: "Around 100 places in Northern Ireland can't take new homes because t
 hero_button: "Read the piece"
 hero_button2: ["Read: Largs flooded", "/blog/2026/10/largs-flooded-nobody-to-blame/"]
 last_modified_at: 2026-11-18
+card: /assets/creatives/2026-11-who-pays-for-the-public-realm-briefing/card-1200x627.jpg
 ---
 
 *Northern Ireland's sewers, roads, rivers and flood defences are failing for the same reason: we treat looking after them as optional, then pay many times over when they break. A duty to maintain them is half the answer. This piece is about the other half: who pays.*
