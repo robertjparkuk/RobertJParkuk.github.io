@@ -4,6 +4,7 @@ date: 2026-11-21 15:00:00 +0000
 image: /assets/beef/2026-11/beef-life-cycle-card.png
 tags: [Beef, Dairy, Agriculture, Food, Carbon, Lough Neagh, Windsor Framework, Northern Ireland]
 description: "The beef life cycle in Northern Ireland, calf to plate: two herds, prices, methane, feed and soy, phosphorus, schemes, the whole animal, dairy, raw milk and UK–EU rules. As at 21 Nov 2026."
+card: /assets/creatives/beef-life-cycle-ni-briefing/card-1200x627.jpg
 ---
 
 Northern Ireland's beef supply is moving from the suckler herd to the dairy herd. Price, retail specification and public money all reward cattle that finish faster. Phosphorus, not only carbon, is the limit that bites first. And for NI the carbon question is speed and system, not grass against grain. This piece follows beef from the calf to the plate and on to the hide, the offal and the slurry, with the dairy herd that now breeds almost half of it.

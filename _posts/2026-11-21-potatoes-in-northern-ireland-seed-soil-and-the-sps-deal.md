@@ -3,6 +3,8 @@ title: "Potatoes in Northern Ireland: seed, soil and the SPS deal"
 date: 2026-11-21 18:00:00 +0000
 tags: ["Food", "Farming", "Potatoes", "SPS", "Windsor Framework", "Carbon", "Northern Ireland"]
 description: "The UK–EU SPS deal will let GB seed potatoes back into the EU. What that means for Northern Ireland's seed growers, plus the soil, carbon, nutrition and waste story of the potato. Briefing, November 2026."
+card: /assets/creatives/2026-11-potatoes-ni-briefing/card-1200x627.jpg
+image: /assets/creatives/2026-11-potatoes-ni-briefing/card-1200x627.jpg
 ---
 
 Since 1 January 2021, Northern Ireland has been the only part of the UK able to sell seed potatoes into the EU. On 20 November 2026 the UK and EU concluded negotiations on a sanitary and phytosanitary (SPS) agreement that will change that. If it applies from its target date of 1 March 2028, GB seed goes back into EU markets.

@@ -4,6 +4,7 @@ date: 2026-11-21 12:00:00 +0000
 image: /assets/seafood/2026-11/seafood_cycle.png
 tags: [Seafood, Fishing, Windsor Framework, SPS, Health, Food, Northern Ireland]
 description: "Where Northern Ireland's fish and shellfish is landed and where it goes, how the Windsor Framework gives NI-landed fish access to both markets, and the case for growth and for eating more of our own catch."
+card: /assets/creatives/ni-seafood-where-it-goes/card-1200x627.jpg
 ---
 
 Northern Ireland's fishing boats caught fish and shellfish worth £63.1 million in 2024. In 2023 the value landed into Northern Ireland's own ports, by boats from anywhere, was £36.2 million. On those figures, roughly £27 million of our catch is landed somewhere else, and probably more, because the port figure includes boats from GB and Ireland (the years differ: 2024 catch, 2023 landings). Most of it is mackerel, unloaded in Killybegs, Scotland, Norway and Denmark and processed there.

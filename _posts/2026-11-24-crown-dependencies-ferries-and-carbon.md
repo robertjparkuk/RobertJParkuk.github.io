@@ -2,8 +2,9 @@
 title: "Crown Dependencies, ferries and carbon: the Isle of Man, Jersey and Guernsey under the UK ETS and CBAM"
 date: 2026-11-24 23:45:00 +0000
 tags: ["Carbon", "UK ETS", "EU ETS", "CBAM", "Northern Ireland", "Briefing"]
-image: /assets/photos/ferry-lorries-port.jpg
+image: /assets/creatives/2026-11-crown-dependencies-ferries-and-carbon-briefing/card-1200x627.jpg
 description: "How the UK ETS, the EU ETS and UK CBAM treat ferries and goods moving through the Isle of Man, Jersey and Guernsey, what changes in 2028, and a drafting gap the 2028 legislation will need to close."
+card: /assets/creatives/2026-11-crown-dependencies-ferries-and-carbon-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/ferry-lorries-port.jpg' | relative_url }}" alt="Lorries waiting to board a ferry at a port" loading="lazy"><figcaption>The carbon charge on a crossing depends on which ports the ship calls at, not on who owns it.</figcaption></figure>

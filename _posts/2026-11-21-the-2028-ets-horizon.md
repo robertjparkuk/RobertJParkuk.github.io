@@ -3,11 +3,12 @@ title: "The 2028 ETS horizon: what linking the UK and EU carbon markets means fo
 date: 2026-11-21 11:00:00 +0000
 tags: ["Carbon", "UK ETS", "EU ETS", "Northern Ireland", "Briefing"]
 description: "The UK and EU agreed on 20 November 2026 to link their emissions trading schemes from 2028. Eight NI cases, where firms may switch, a flow chart and a checklist."
-image: /assets/briefings/ets-2028/flow-ni-ets.svg
+image: /assets/creatives/2026-11-the-2028-ets-horizon-briefing/card-1200x627.jpg
 hero_eyebrow: "Carbon markets · UK ETS and EU ETS · From 2028"
 hero_title: "The 2028 ETS horizon: <em>one carbon price</em> for Northern Ireland?"
 hero_lead: "The UK and EU will link their carbon markets from 2028 if both sides legislate in 2027. No UK price floor, dearer GB–NI shipping and fewer carbon borders. Eight NI cases and a checklist."
 hero_until: 2026-12-05T07:30:00Z
+card: /assets/creatives/2026-11-the-2028-ets-horizon-briefing/card-1200x627.jpg
 ---
 
 <div class="answer-box" markdown="1">

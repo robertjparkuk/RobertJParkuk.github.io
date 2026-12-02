@@ -4,6 +4,7 @@ date: 2026-11-21 19:00:00 +0000
 image: /assets/pork/2026-11/chart_price.png
 tags: [Pigs, Pork, Agriculture, Food, Carbon, Lough Neagh, Biomethane, Windsor Framework, Northern Ireland]
 description: "The pork life cycle in Northern Ireland: prices, Cookstown contracts and the 2025 fair-dealing rules, nitrites, swine fever and flu, local feeds, slurry to biomethane and what to ask for. As at 21 Nov 2026."
+card: /assets/creatives/pork-life-cycle-ni-briefing/card-1200x627.jpg
 ---
 
 If your Cookstown pig contract ends on 31 December, you have six weeks, a law on written pig contracts that now covers every contract, and a biomethane consultation closing on 15 December. Northern Ireland's pig herd grew to June 2025, but prices have fallen since and the kill is shrinking. This piece sets out what has changed, and what to ask for.

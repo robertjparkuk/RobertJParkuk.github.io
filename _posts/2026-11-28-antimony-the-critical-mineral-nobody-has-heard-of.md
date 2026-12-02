@@ -4,6 +4,7 @@ date: 2026-11-28 07:30:00 +0000
 tags: ["Elements", "Learn", "Antimony", "Critical minerals", "Contaminated land", "Supply chains"]
 image: /assets/learn/periodic-table-sb.png
 description: "Antimony in climate, soil, land, agri-food and the air: flame retardants, batteries and solar glass, contaminated land, safe handling, and why its supply is a strategic question."
+card: /assets/creatives/antimony-briefing/card-1200x627.jpg
 ---
 
 *Element 51 is in the plastic of your bottle, the battery in your car and the glass on a solar panel. Most of it comes from one country.*
