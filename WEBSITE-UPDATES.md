@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.80.0 — 2 December 2026: VAT registration live; cold chain PDFs; food-law and cyber review; swede and turnip
+
+- **VAT:** `vat_registered: true` and new `vat_number: "533 9743 66"` in `_config.yml` (HMRC letter of 21 November 2026, effective 1 October 2026). Footer and Terms now show the VAT registration number and "All prices exclude VAT, which is charged at the prevailing rate"; the CBAM Desk terms switch automatically. Schema gains `vatID` (GB533974366). LAUNCH-GATES.md records the gate as cleared. PI and AML gates unchanged, so prices stay hidden.
+- **Cold chain post:** food-safety and cyber-reporting passages rewritten after a review against primary sources (Food Hygiene Regulations (NI) 2006 Sch. 4; Quick-Frozen Foodstuffs (No.2) Regulations (NI) 2007 Sch. 2; Regulation 178/2002 Art. 19; NIS Regulations 2018; Cyber Security and Resilience Bill stage; NIS2 Art. 23 and Annex II). New download line linking both PDFs.
+- **PDFs:** `assets/briefings/cold-chain-briefing-2026-12.pdf` (12 pp) and `assets/briefings/fruit-veg-footprint-nutrition-2026-12.pdf` (13 pp), final versions dated 2 December 2026.
+- **Fruit and veg dashboard:** new "Swede or turnip? The names and the varieties" box (swede is the NI "turnip"; varieties of each, from RHS and Teagasc), a link to it and to the PDF under the title; the Reposition card now reads "Swede, which most people in NI call a turnip".
+
 ### v0.79.2 — 2 December 2026: v0.38.0 and v0.39.0 merged, services switched off
 
 *Robert, 2 December 2026 (WORK chat): "a" — merge both as built, with the readers and the digest switched off until set up.*

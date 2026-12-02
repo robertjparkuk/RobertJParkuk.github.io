@@ -74,4 +74,5 @@ aml_supervised: false  # HMRC anti-money-laundering supervision in place (or con
 trading_name: "Robert J Park Consultancy"
 address: "4 Mullaghsandall Road, Larne BT40 2LT"
 ico: "ZC306378"   # ICO data protection register, fee paid 20 Nov 2026
-vat_registered: false  # HMRC VAT registration confirmed
+vat_registered: true  # HMRC VAT registration confirmed: letter of 21 Nov 2026, effective 1 Oct 2026
+vat_number: "533 9743 66"  # shown in the footer, terms and schema (vatID GB533974366)
