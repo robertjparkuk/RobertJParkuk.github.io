@@ -34,7 +34,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **New tool** `/tools/fgas-checker.html`: F-gas checker for NI (Regulation (EU) 2024/573, Annex IV points 2–7 and Article 13), with a GB note. Listed in `tools.md`.
 - **New Learn page** `/learn/refrigerant-leaks/` with three diagrams in `assets/learn/`.
 - **Social preview images** (1200×630) in `assets/social/` for the post, dashboard, checker and Learn page.
-- **Short links** `/go/coldchain/`, `/go/coldchain-x/`, `/go/fruitveg/`, `/go/fruitveg-x/` (UTM-tagged).
+- **Short links** `/go/coldchain/`, `/go/fruitveg/`, `/go/fgas/`, `/go/leaks/` and their `-x` versions (UTM-tagged). Each carries its own Open Graph and X card tags, so LinkedIn and X show a preview image even before a dated post goes live.
 - Both new HTML pages use the split-circle mark with the dark-mode reverse, as in v0.76.1.
 
 ### v0.76.1 — 2 December 2026: split-circle mark on tools, dashboards and puzzles
