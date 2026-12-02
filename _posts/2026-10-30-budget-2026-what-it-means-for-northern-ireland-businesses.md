@@ -2,12 +2,13 @@
 title: "Budget 2026: what it means for Northern Ireland businesses on energy, carbon and CBAM"
 date: 2026-10-30 14:50:00 +0000
 tags: [Budget 2026, Energy, CBAM, Carbon, Waste, Windsor Framework, Northern Ireland, Briefing]
-image: /assets/photos/energy-costs.jpg
+image: /assets/creatives/2026-10-budget-2026-northern-ireland-business-briefing/card-1200x627.jpg
 description: "The 28 October 2026 Budget cuts electricity costs for Great Britain's manufacturers, leaves Northern Ireland waiting for a comparable scheme, and changes the detail of the UK carbon border charge. What NI businesses should do now, and what to ask Stormont."
 hero_eyebrow: "Budget 2026 · Energy · Carbon"
 hero_title: "Budget 2026: GB manufacturers get a 25% electricity cut. <em>Northern Ireland gets a promise.</em>"
 hero_lead: "The Red Book reshapes business energy costs, the UK carbon border charge and waste taxes. Three of its biggest measures stop at the Irish Sea. Here is what changes for NI businesses and what to do about it."
 hero_button: "Read the briefing"
+card: /assets/creatives/2026-10-budget-2026-northern-ireland-business-briefing/card-1200x627.jpg
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/energy-costs.jpg' | relative_url }}" alt="Industrial electricity meters on a plant-room wall" loading="lazy"><figcaption>The Budget's largest business measure is a 20–25% electricity discount for manufacturers in Great Britain, from April 2027.</figcaption></figure>

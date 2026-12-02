@@ -17,8 +17,9 @@
 name: Weekly digest
 
 on:
-  schedule:
-    - cron: "35 16 * * 5"
+  # Schedule switched off on merge (2 Dec 2026) until this is set up; to turn it on, uncomment:
+  # schedule:
+  #   - cron: "35 16 * * 5"
   workflow_dispatch:
 
 permissions:

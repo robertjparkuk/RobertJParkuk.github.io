@@ -9,6 +9,8 @@ lead: A shortened example of what the Two-Regime Readiness Review gives you. The
 
 > **This is a fictional sample.** "Example Agri-Engineering Ltd" does not exist. The figures use HMRC's illustrative 2027 rates and published default values as at 11 November 2026, and they will change when HMRC publishes live rates. A real review is based on your own trade data. This is not legal or tax advice.
 
+> **Update, 29 November 2026.** On 20 November 2026 the UK government said it intends to exempt CBAM goods of EU, EEA and Swiss origin from UK CBAM from 1 January 2027. HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) on 23 November 2026. It is not law yet: it goes through Parliament, may change, and would apply back to 1 January 2027 once enacted. Until then, keep the records the current law requires, including evidence of origin. Goods made anywhere else stay in. Whether a load from the Republic of Ireland into Northern Ireland is a UK CBAM import is a customs question: check it with a customs specialist. In this sample the fertiliser is made in the Netherlands, so its UK CBAM cost below would fall away if the exemption is enacted as drafted; the Turkish steel coil would not change.
+
 ## The firm
 
 Example Agri-Engineering Ltd is a fictional County Antrim firm with 45 staff. It makes galvanised steel gates and livestock equipment, and runs a farm-supplies branch.
@@ -54,10 +56,11 @@ The firm's gates are made in Northern Ireland, so its Irish customers make no CB
 | When | Action |
 | --- | --- |
 | November 2026 | Confirm the commodity codes on recent invoices; ask a customs adviser to confirm the importer for the fertiliser line |
+| From 1 January 2027 | Keep evidence that the fertiliser is of EU origin. The UK intends to exempt EU-origin goods (HMRC draft legislation, 23 November 2026); not law until enacted. |
 | December 2026 | Update the estimate when HMRC publishes the Q1 2027 rates; ask the steel mill whether it has verified emissions data |
 | January 2027 | Start CBAM records for every consignment: code, value, origin, net mass |
-| After 20 November 2026 | Check whether any UK–EU agreement changes the fertiliser line. EU-made goods could be exempted later, but only once both sides have passed their own legal acts. |
-| April–May 2028 | Register (by 31 January 2028), then prepare and submit the first return by 31 May 2028 |
+| By 31 January 2028 | Register for UK CBAM with HMRC |
+| April–May 2028 | Prepare and submit the first return and payment, due by 31 May 2028 |
 
 ## What the full review adds
 

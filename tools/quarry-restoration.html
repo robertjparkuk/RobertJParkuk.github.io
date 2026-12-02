@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Quarry Restoration Chooser: compare after-uses for a worked-out Northern Ireland quarry, with the consents, nature and carbon questions each one raises. By Robert J. Park.">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<title>Quarry Restoration Chooser</title>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--paper:#fff;--ink:#1B1817;--muted:#5F5856;--rule:#DDD6D2;--tint:#F6F4F2;--red:#B3121B;--red-bg:#FBEDED;--ok:#4F7F2A;--ok-bg:#EEF5E6;--amb:#B5650F;--amb-bg:#FCF1E3;
+--display:'Fraunces',Georgia,serif;--body:'Source Sans 3','Segoe UI',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#171413;--ink:#F1ECE9;--muted:#B3AAA6;--rule:#3A3332;--tint:#221E1D;--red:#E5484D;--red-bg:#3A1C1E;--ok:#9CCB6E;--ok-bg:#22301A;--amb:#E9A55A;--amb-bg:#35261A;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 var(--body);padding:24px max(16px,env(safe-area-inset-left,0px)) 48px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.brand b{color:var(--red)}
+h1{font:600 clamp(28px,4vw,42px)/1.1 var(--display);margin:0}
+.lead{color:var(--muted);max-width:760px;margin:6px 0 0}
+.grid{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:28px}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+fieldset{border:0;border-top:1px solid var(--rule);margin:0;padding:14px 0}
+legend{font-weight:700;padding:0 0 6px}
+legend small{display:block;font-weight:400;color:var(--muted)}
+label{display:flex;gap:8px;align-items:flex-start;padding:3px 0;cursor:pointer}
+input{accent-color:var(--red);margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;background:var(--paper);display:flex;flex-direction:column;gap:8px}
+.card.pick{border-color:var(--red);box-shadow:0 0 0 2px var(--red-bg)}
+.card h3{font:600 20px/1.2 var(--display);margin:0}
+.fit{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px}
+.fit.good{background:var(--ok-bg);color:var(--ok)}.fit.maybe{background:var(--amb-bg);color:var(--amb)}.fit.hard{background:var(--red-bg);color:var(--red)}
+.card ul{margin:0;padding-left:18px}.card li{margin:2px 0}
+.k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.flags{background:var(--tint);border-left:4px solid var(--red);padding:12px 16px;border-radius:4px}
+.flags p{margin:4px 0}
+.note{font-size:14px;color:var(--muted);border-top:1px solid var(--rule);padding-top:14px}
+a{color:var(--red)}
+button{font:inherit;border:1px solid var(--rule);background:var(--tint);color:var(--ink);padding:6px 12px;border-radius:6px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="brand" href="/" title="Back to the Robert J. Park website"><img src="/assets/brand/mark.svg" width="26" height="26" alt=""> Robert J. <b>Park</b> · Free tools</a>
+<header>
+<h1>Quarry Restoration Chooser</h1>
+<p class="lead">Five questions about a worked-out or worked-down quarry in Northern Ireland. The tool rates six common after-uses and lists the consents, nature and carbon questions each one raises. It is a starting point for a conversation with the planning authority, NIEA and your own advisers, not a decision.</p>
+</header>
+<div class="grid">
+<form id="qs" aria-label="About the quarry">
+<fieldset><legend>1. What was worked?</legend>
+<label><input type="radio" name="min" value="hard" checked> Hard rock (basalt, sandstone, greywacke)</label>
+<label><input type="radio" name="min" value="lime"> Limestone</label>
+<label><input type="radio" name="min" value="sand"> Sand and gravel</label></fieldset>
+<fieldset><legend>2. Does the permission have modern restoration and aftercare conditions?<small>Older NI permissions often do not. The Review of Old Mineral Permissions in the Planning Act (NI) 2011 is not yet in force.</small></legend>
+<label><input type="radio" name="perm" value="yes"> Yes, with an approved restoration scheme</label>
+<label><input type="radio" name="perm" value="weak" checked> Thin or none</label>
+<label><input type="radio" name="perm" value="dk"> Don't know</label></fieldset>
+<fieldset><legend>3. Was it worked below the water table?</legend>
+<label><input type="radio" name="wet" value="wet"> Yes, it floods or is pumped</label>
+<label><input type="radio" name="wet" value="dry" checked> No, it stays dry</label></fieldset>
+<fieldset><legend>4. What is close by?</legend>
+<label><input type="checkbox" name="near" value="desig"> A designated site (SAC, SPA, ASSI or Ramsar) or an AONB</label>
+<label><input type="checkbox" name="near" value="homes"> Homes within a few hundred metres</label>
+<label><input type="checkbox" name="near" value="grid"> A grid connection point or substation nearby</label>
+<label><input type="checkbox" name="near" value="town"> A settlement limit or zoned land in the Local Development Plan</label></fieldset>
+<fieldset><legend>5. What matters most to the owner?</legend>
+<label><input type="radio" name="aim" value="nature" checked> Nature and carbon storage</label>
+<label><input type="radio" name="aim" value="income"> Ongoing income</label>
+<label><input type="radio" name="aim" value="value"> Land value</label>
+<label><input type="radio" name="aim" value="farm"> Back to farming</label></fieldset>
+<button type="button" id="reset">Start again</button>
+</form>
+<section aria-live="polite">
+<div class="flags" id="flags"></div>
+<h2 style="font:600 22px var(--display);margin:18px 0 10px">After-uses, best fit first</h2>
+<div class="cards" id="cards"></div>
+</section>
+</div>
+<div class="note">
+<p><b>Sources and law (Northern Ireland), checked 28 November 2026.</b> <a href="https://www.legislation.gov.uk/nia/2011/25/section/129">Planning Act (Northern Ireland) 2011, section 129 and Schedules 2–3</a> (Review of Old Mineral Permissions: prospective, not in force) · <a href="https://www.legislation.gov.uk/nisr/2017/83/contents">Planning (Environmental Impact Assessment) Regulations (NI) 2017</a> · <a href="https://www.legislation.gov.uk/nisr/2003/493/contents">Waste Management Licensing Regulations (NI) 2003</a> · <a href="https://www.legislation.gov.uk/nisr/2006/482/contents">Water Abstraction and Impoundment (Licensing) Regulations (NI) 2006</a> · <a href="https://www.legislation.gov.uk/nisi/1999/662/contents">Water (NI) Order 1999</a> · <a href="https://www.legislation.gov.uk/nisr/1995/380/contents">Conservation (Natural Habitats, etc.) Regulations (NI) 1995</a> · <a href="https://www.legislation.gov.uk/nia/2011/15/contents">Wildlife and Natural Environment Act (NI) 2011</a> · <a href="https://www.legislation.gov.uk/nisr/2006/205/contents">Quarries Regulations (NI) 2006</a> · <a href="https://www.infrastructure-ni.gov.uk/publications/strategic-planning-policy-statement">Strategic Planning Policy Statement</a> (minerals). Part III of the Waste and Contaminated Land (NI) Order 1997 has never been commenced, so contamination on a former quarry is dealt with through planning conditions and waste law.</p>
+<p>General information, not legal or planning advice. Ratings are a rule of thumb from your answers, not an assessment of a site. For a site-specific view, book a free 30-minute first call: <a href="mailto:robert@robertjpark.co.uk">robert@robertjpark.co.uk</a> · 07450 349480 · WhatsApp @robertjpark. See also <a href="/tools/land-repair-helix.html">Land Repair Helix</a> and <a href="/blog/2026/11/eleven-councils-no-complete-plan/">Eleven councils, no complete plan</a>.</p>
+</div>
+</div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const val=n=>(document.querySelector(`input[name="${n}"]:checked`)||{}).value;
+const near=()=>[...document.querySelectorAll('input[name="near"]:checked')].map(i=>i.value);
+const USES=[
+ {id:"nature",name:"Nature: grassland, scrub, cliff and wetland",
+  what:"Let the void and faces become habitat, managed for wildlife. Bare rock faces, ponds and calcareous grassland on limestone are often rarer than the farmland round them.",
+  law:["Planning: restoration scheme and aftercare under the permission, or a new permission if none applies","Biodiversity duty on public bodies (Wildlife and Natural Environment Act (NI) 2011)","Habitats assessment if near a SAC or SPA (1995 Regulations)","Quarries Regulations (NI) 2006: make faces and edges safe"],
+  carbon:"Low cost, some carbon in soils and wetland vegetation over decades; little income unless a nature or biodiversity scheme pays.",
+  ask:["Who manages it, and who pays for that, after the operator leaves?","Is there an ecological survey of what has already colonised?"]},
+ {id:"water",name:"Lake, fishery or water amenity",
+  what:"Allow a wet void to fill and use it for angling, water sports or as a reservoir.",
+  law:["Abstraction or impoundment licence if water is taken or held back (2006 Regulations)","Discharge consent for any outflow (Water (NI) Order 1999)","Planning for the new use and any buildings","Water safety and public access risk assessment"],
+  carbon:"Wetland margins can store carbon; open water itself stores little. Income from permits or leisure is possible.",
+  ask:["What will the water level settle at when pumping stops?","Is the water quality fit for the use?"]},
+ {id:"farm",name:"Back to agriculture",
+  what:"Spread stored soils over the floor and benches and return the land to grazing or forage.",
+  law:["Planning: restoration and aftercare conditions, usually five years of aftercare","Soil handling: only the site's own stored soils, or imported material under waste law","Waste licence or registered exemption if soils or inert material are brought in (2003 Regulations)"],
+  carbon:"Soil carbon recovers slowly; agricultural land value returns. Needs enough stored soil, which old sites often lack.",
+  ask:["How much topsoil and subsoil was stored, and where is it?","Will it qualify for any farm support scheme once restored?"]},
+ {id:"woodland",name:"Woodland",
+  what:"Plant native broadleaves or mixed woodland on benches and floor.",
+  law:["Planning: restoration scheme or new permission","Forest Service guidance and any woodland grant conditions","Habitats assessment if near a designated site"],
+  carbon:"Steady carbon storage in trees and soil over decades; may be eligible for woodland carbon schemes. Shallow rocky floors limit growth.",
+  ask:["Is there enough soil depth for trees to establish?","Who maintains the planting through the first ten years?"]},
+ {id:"solar",name:"Solar or other renewable energy",
+  what:"Use a flat, dry quarry floor for a solar array or battery storage.",
+  law:["Planning permission for the energy development (EIA screening for larger schemes, 2017 Regulations)","Grid connection offer from NIE Networks","Glint and glare, drainage and landscape assessments"],
+  carbon:"Generates low-carbon electricity and income. Floor stability, drainage and grid capacity decide feasibility.",
+  ask:["What grid capacity is available, and when?","Is the floor stable and dry year-round?"]},
+ {id:"infill",name:"Infill to original levels, then a new use",
+  what:"Fill the void with inert waste or soils and restore on top.",
+  law:["Waste management licence or registered exemption (2003 Regulations)","Landfill Tax: check with HMRC whether the material is taxable","Planning permission for the infilling and the end use; EIA screening","Groundwater protection: NIEA will look hard at wet voids","Contaminated land: Part III of the 1997 Order is not in force, so conditions and the waste licence carry the controls"],
+  carbon:"Haulage-heavy and slow; can generate gate-fee income. The rules on what may be tipped are strict and enforced.",
+  ask:["Where is the material coming from, and how will it be tested?","What happens if the fill does not reach the intended level?"]},
+ {id:"develop",name:"Built development: housing, industry or business",
+  what:"Redevelop a restored or infilled quarry for buildings.",
+  law:["Planning permission, judged against the Local Development Plan and SPPS","Ground stability and gas investigation for any filled ground","EIA screening for larger schemes"],
+  carbon:"Highest land value, highest embodied carbon in the new buildings. Usually only realistic near settlement limits or zoned land.",
+  ask:["Is the site within or next to a settlement limit or zoned land?","What will ground investigation cost before value is known?"]}
+];
+function score(u,a){
+ let s=0;const n=a.near;
+ if(u.id==="nature"){s+=2;if(a.aim==="nature")s+=3;if(n.includes("desig"))s+=2;if(a.min==="lime")s+=1;}
+ if(u.id==="water"){s+=a.wet==="wet"?3:-3;if(a.aim==="income"||a.aim==="nature")s+=1;}
+ if(u.id==="farm"){s+=a.wet==="dry"?1:-2;if(a.aim==="farm")s+=3;if(a.min==="sand")s+=1;if(a.perm!=="yes")s-=1;}
+ if(u.id==="woodland"){s+=1;if(a.aim==="nature")s+=2;if(a.wet==="dry")s+=1;if(a.min==="hard")s-=1;}
+ if(u.id==="solar"){s+=a.wet==="dry"?1:-3;if(n.includes("grid"))s+=3;if(a.aim==="income")s+=2;if(n.includes("desig"))s-=1;}
+ if(u.id==="infill"){s+=0;if(a.wet==="wet")s-=2;if(n.includes("homes"))s-=1;if(a.aim==="value")s+=1;if(n.includes("desig"))s-=2;}
+ if(u.id==="develop"){s+=n.includes("town")?3:-3;if(a.aim==="value")s+=2;if(n.includes("desig"))s-=2;}
+ return s;
+}
+function render(){
+ const a={min:val("min"),perm:val("perm"),wet:val("wet"),aim:val("aim"),near:near()};
+ const fl=[];
+ if(a.perm!=="yes")fl.push("<b>Old or unclear permission.</b> Without modern conditions there may be no enforceable restoration duty. The Review of Old Mineral Permissions (Planning Act (NI) 2011, s.129 and Schedules 2–3) would add them but is still not in force at 28 November 2026. Check the planning history with the council before planning an after-use.");
+ if(a.wet==="wet")fl.push("<b>Wet void.</b> Stopping pumping changes groundwater; infill or dry uses need NIEA's view early.");
+ if(a.near.includes("desig"))fl.push("<b>Designated site nearby.</b> Any new permission is likely to need a habitats assessment, and nature-led after-uses usually score better.");
+ if(a.near.includes("homes"))fl.push("<b>Neighbours.</b> Infill haulage, noise and dust will weigh heavily; talk to them before the planning application.");
+ if(!fl.length)fl.push("<b>No red flags from your answers.</b> The planning history and site surveys still decide what is possible.");
+ $("flags").innerHTML=fl.map(f=>`<p>${f}</p>`).join("");
+ const list=USES.map(u=>({u,s:score(u,a)})).sort((x,y)=>y.s-x.s);
+ $("cards").innerHTML=list.map(({u,s},i)=>{const f=s>=4?["good","Good fit"]:s>=1?["maybe","Possible"]:["hard","Hard"];
+  return `<article class="card ${i===0?"pick":""}"><span class="fit ${f[0]}">${f[1]}</span><h3>${u.name}</h3><p style="margin:0">${u.what}</p>
+  <div class="k">Consents and law</div><ul>${u.law.map(x=>`<li>${x}</li>`).join("")}</ul>
+  <div class="k">Carbon and money</div><p style="margin:0">${u.carbon}</p>
+  <div class="k">Ask first</div><ul>${u.ask.map(x=>`<li>${x}</li>`).join("")}</ul></article>`;}).join("");
+}
+document.querySelectorAll("#qs input").forEach(i=>i.addEventListener("change",render));
+$("reset").onclick=()=>{$("qs").reset();render();};
+render();
+})();
+</script>
+</body>
+</html>
