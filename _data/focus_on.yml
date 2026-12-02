@@ -1,0 +1,74 @@
+# Focus on: published issues and the forward schedule, shown on /focus-on/.
+# Each entry: date (YYYY-MM-DD), title, kind (sector | cross-cutting | agriculture | short), blurb, and link once published.
+# An entry shows as "Out now" when its date has passed and it has a link; otherwise as "Coming".
+# Keep blurbs to one line and free of regulatory claims; the issues carry the dated facts.
+# Schedule agreed by Robert 27 Nov 2026 (Dec–Jan) and extended to June 2027 on 30 Nov 2026. Dates may move.
+
+- {date: 2026-10-18, title: "Agriculture: October", kind: agriculture, link: /blog/focus-on-agriculture-october-2026/, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2026-10-24, title: "Food & Drink Processing", kind: sector, link: /blog/focus-on-food-and-drink-processing-october-2026/, blurb: "Turnover, sales, emissions and the deforestation rules for NI processors."}
+- {date: 2026-10-30, title: "Hospitality, Retail & Leisure", kind: sector, link: /blog/focus-on-hospitality-retail-leisure-october-2026/, blurb: "Venues and shops: buildings, refrigerants, grants and deadlines."}
+- {date: 2026-11-02, title: "Agriculture: November", kind: agriculture, link: /blog/focus-on-agriculture-november-2026/, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2026-11-05, title: "Metals & Manufacturing", kind: sector, link: /blog/focus-on-metals-manufacturing-november-2026/, blurb: "The UK carbon border, EU customers' data requests and carbon-market linking."}
+- {date: 2026-11-09, title: "Construction & Building", kind: sector, link: /blog/focus-on-construction-building-november-2026/, blurb: "Housing output, wastewater capacity, CBAM on materials and timber rules."}
+- {date: 2026-11-09, title: "Transport & Fleet", kind: sector, link: /blog/focus-on-transport-fleet-november-2026/, blurb: "Chargers, transport emissions, company cars and GB–NI shipping."}
+- {date: 2026-12-03, title: "Engineering & Fabrication", kind: sector, link: /blog/focus-on-engineering-fabrication-december-2026/, blurb: "Fabricators don't make steel, but they may pay for its carbon."}
+- {date: 2026-12-04, title: "Quarrying, Cement & Minerals", kind: sector, link: /blog/focus-on-quarrying-cement-minerals-december-2026/, blurb: "Cement crosses the carbon border; the Aggregates Levy; quarry restoration."}
+- {date: 2026-12-10, title: "Agriculture: December", kind: agriculture, blurb: "Biomethane: what the strategy means for farms, ahead of the consultation close."}
+- {date: 2026-12-15, title: "Plastics, Rubber & Packaging", kind: sector, blurb: "Packaging rules on both sides of the Irish Sea, and what customers ask for."}
+- {date: 2026-12-17, title: "Construction & Building: CBAM on construction products", kind: sector, blurb: "Steel, aluminium and cement in the supply chain from 1 January."}
+- {date: 2026-12-22, title: "Timber, Furniture & Forestry", kind: short, blurb: "The EU deforestation rules for timber and wood products."}
+- {date: 2027-01-04, title: "Agriculture: January", kind: agriculture, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2027-01-05, title: "Your Value Chain", kind: cross-cutting, blurb: "What suppliers and customers will ask each other for in 2027, and why."}
+- {date: 2027-01-07, title: "Aerospace & Defence", kind: sector, blurb: "Supply chains, materials and reporting for NI's aerospace and defence firms."}
+- {date: 2027-01-12, title: "Professional & Financial Services", kind: sector, blurb: "Advisers, lenders and insurers: what clients and regulators now expect."}
+- {date: 2027-01-13, title: "Corporate Governance", kind: cross-cutting, blurb: "What boards should see on carbon and environmental risk."}
+- {date: 2027-01-14, title: "Scrap Metal, Recycling & Waste", kind: sector, blurb: "Scrap, recyclate and waste rules, and where the carbon value sits."}
+- {date: 2027-01-19, title: "Public Sector", kind: sector, blurb: "Councils and public bodies: duties, procurement and reporting."}
+- {date: 2027-01-21, title: "Chemicals, Paints & Coatings", kind: sector, blurb: "Chemical rules in two regimes, PFAS and customer questions."}
+- {date: 2027-01-22, title: "Drinks & Distilling", kind: sector, blurb: "Energy, water, packaging and export markets for NI drinks makers."}
+- {date: 2027-01-26, title: "Energy, Grid & Renewables", kind: sector, blurb: "Generation, the grid and what it means for NI energy users."}
+- {date: 2027-01-27, title: "Data Centres & Tech", kind: short, blurb: "Power, cooling and reporting for data centres and tech firms."}
+- {date: 2027-01-28, title: "Pharma & Life Sciences", kind: sector, blurb: "Energy, solvents, refrigerants and supplier data in life sciences."}
+- {date: 2027-01-29, title: "ESG", kind: cross-cutting, blurb: "What ESG gets right, where its pillars pull against each other, and what to keep."}
+- {date: 2027-02-01, title: "Agriculture: February", kind: agriculture, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2027-02-02, title: "Fertiliser & Animal Feed", kind: sector, blurb: "Fertiliser is a CBAM good: what importers, merchants and farms need to know."}
+- {date: 2027-02-04, title: "Food & Drink Processing: dairy and meat", kind: sector, blurb: "Second issue: the processors that buy from NI farms."}
+- {date: 2027-02-09, title: "Electronics & Electrical Components", kind: sector, blurb: "Product rules, materials and supplier data for electronics makers."}
+- {date: 2027-02-11, title: "Metals & Manufacturing: the first weeks of UK CBAM", kind: sector, blurb: "Second issue: how the carbon border is working in practice."}
+- {date: 2027-02-16, title: "Water & Wastewater", kind: cross-cutting, blurb: "Water use, discharges and capacity for NI businesses and developers."}
+- {date: 2027-02-18, title: "Ports, Shipping & Logistics", kind: sector, blurb: "Ports, freight and shipping emissions across the Irish Sea."}
+- {date: 2027-02-23, title: "Textiles, Clothing & Print", kind: short, blurb: "Materials, chemicals and packaging for textile and print firms."}
+- {date: 2027-02-25, title: "Health & Social Care Estate", kind: sector, blurb: "Hospitals, care homes and clinics: energy, refrigerants and waste."}
+- {date: 2027-03-01, title: "Agriculture: March", kind: agriculture, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2027-03-02, title: "Horticulture", kind: sector, blurb: "Mushrooms, orchards, protected crops and nurseries: growing media, energy and water."}
+- {date: 2027-03-04, title: "Hospitality, Retail & Leisure: second issue", kind: sector, blurb: "Venues and shops ahead of the tourist season."}
+- {date: 2027-03-09, title: "Fisheries & Seafood", kind: sector, blurb: "Fleets, ports and processors: fuel, refrigeration and markets."}
+- {date: 2027-03-11, title: "Nature & Biodiversity", kind: cross-cutting, blurb: "What nature rules and reporting ask of land, sites and supply chains."}
+- {date: 2027-03-16, title: "Transport & Fleet: second issue", kind: sector, blurb: "Fleets, freight and charging, a season on."}
+- {date: 2027-03-18, title: "Education", kind: sector, blurb: "Schools, colleges and universities: estates, energy and learning."}
+- {date: 2027-03-23, title: "Housing & Social Landlords", kind: sector, blurb: "Homes, retrofit and heat for landlords and housing associations."}
+- {date: 2027-03-25, title: "Circular Economy & Repair", kind: cross-cutting, blurb: "Reuse, repair and remanufacture: where the money and the rules are."}
+- {date: 2027-04-01, title: "Agriculture: April", kind: agriculture, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2027-04-06, title: "Hydrogen & Low-Carbon Fuels", kind: cross-cutting, blurb: "Hydrogen, biomethane and other fuels: what is real for NI users."}
+- {date: 2027-04-08, title: "Climate Risk & Adaptation", kind: cross-cutting, blurb: "Flooding, heat, insurance and what lenders and buyers ask."}
+- {date: 2027-04-13, title: "Public Procurement", kind: cross-cutting, blurb: "What UK, NI and Irish public buyers ask on carbon and environment."}
+- {date: 2027-04-15, title: "The Next Mandate", kind: cross-cutting, blurb: "A neutral guide to the environment and economy in-tray before the Assembly election."}
+- {date: 2027-04-20, title: "Creative Industries, Film & Events", kind: short, blurb: "Studios, productions and events: power, travel and waste."}
+- {date: 2027-04-22, title: "Skills & Green Jobs", kind: cross-cutting, blurb: "The skills NI firms need for the carbon and environment work ahead."}
+- {date: 2027-04-27, title: "Energy Costs & Contracts", kind: cross-cutting, blurb: "Reading bills, contracts and audits to cut cost and carbon."}
+- {date: 2027-04-29, title: "Construction & Building: retrofit", kind: sector, blurb: "Third issue: retrofit of existing buildings."}
+- {date: 2027-05-04, title: "Agriculture: May", kind: agriculture, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2027-05-11, title: "Plastics, Rubber & Packaging: second issue", kind: sector, blurb: "Packaging rules and costs, five months on."}
+- {date: 2027-05-13, title: "Retail & Grocery Supply Chains", kind: short, blurb: "What supermarkets and wholesalers ask of NI suppliers."}
+- {date: 2027-05-18, title: "Engineering & Fabrication: second issue", kind: sector, blurb: "Fabricators and the carbon border, five months in."}
+- {date: 2027-05-20, title: "Quarrying, Cement & Minerals: second issue", kind: sector, blurb: "Cement, aggregates and restoration, five months on."}
+- {date: 2027-05-25, title: "Your Value Chain: supplier data season", kind: cross-cutting, blurb: "Second issue: collecting and answering carbon data requests."}
+- {date: 2027-05-27, title: "Carbon Reporting", kind: cross-cutting, blurb: "UK, EU and voluntary reporting for NI firms, side by side."}
+- {date: 2027-06-01, title: "Agriculture: June", kind: agriculture, blurb: "Farming, land and climate in Northern Ireland, month by month."}
+- {date: 2027-06-03, title: "Scrap Metal, Recycling & Waste: second issue", kind: sector, blurb: "Recyclate, waste rules and markets, a half-year on."}
+- {date: 2027-06-08, title: "Corporate Governance: annual-report season", kind: cross-cutting, blurb: "Second issue: what boards report on carbon and risk."}
+- {date: 2027-06-10, title: "Energy, Grid & Renewables: second issue", kind: sector, blurb: "Generation, grid and prices, a half-year on."}
+- {date: 2027-06-15, title: "PFAS", kind: cross-cutting, blurb: "The 'forever chemicals': where they turn up in NI firms and what the rules say."}
+- {date: 2027-06-17, title: "Heritage, Land & Estates", kind: short, blurb: "Historic buildings and estates: repair, energy and land use."}
+- {date: 2027-06-22, title: "ESG: half-year review", kind: cross-cutting, blurb: "Second issue: what held up and what didn't."}
+- {date: 2027-06-24, title: "Half-Year Round-up", kind: cross-cutting, blurb: "What changed for NI firms between December and June, in one place."}

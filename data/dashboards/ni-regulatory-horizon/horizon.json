@@ -2,8 +2,8 @@
  {
   "id": "H001",
   "date": "2026-11-10",
-  "title": "Withdrawal Agreement Joint Committee meets",
-  "detail": "The UK has said it intends to agree at this meeting to add the EU Forced Labour Regulation (EU) 2024/3015 to the Windsor Framework, so that it would apply in Northern Ireland from 14 December 2027 (Article 36 excluded), subject to the Assembly's democratic scrutiny safeguards.",
+  "title": "Withdrawal Agreement Joint Committee meets (held)",
+  "detail": "The Joint Committee adopted three decisions: social security coordination, and two adding new EU acts to the Windsor Framework, on artificial intelligence (Decision 3/2026) and forced labour (Decision 4/2026). They entered into force on 11 November 2026. A joint declaration treats the EU parcel handling fee like a customs duty, not charged on goods staying in the UK.",
   "topic": "Windsor Framework",
   "sectors": [
    "Importers",
@@ -13,9 +13,9 @@
   "jurisdiction": "UK–EU",
   "status": "confirmed",
   "kind": "Decision",
-  "action": "Watch for the decision text. If the regulation is added, start mapping forced-labour risk in the supply chains behind goods you place on the NI market.",
-  "source_title": "Explanatory memorandum on Regulation (EU) 2024/3015 (UK Government, 4 November 2026)",
-  "source_url": "https://assets.publishing.service.gov.uk/media/6aec60d7d548048bba0e7db3/2026-11-04_-_EU_EM_Regulation__EU__2024.3015.pdf",
+  "action": "If you place goods on the NI market, start mapping forced-labour risk in the supply chains behind them: the regulation applies in NI from 14 December 2027.",
+  "source_title": "Joint Statement on the Withdrawal Agreement Joint Committee, 10 November 2026 (GOV.UK)",
+  "source_url": "https://gov.uk/government/news/joint-statement-on-the-withdrawal-agreement-joint-committee-10-november-2026",
   "related": "/tools/dashboards/eu-law-windsor-framework.html",
   "related_title": "EU Law and the Windsor Framework dashboard",
   "note": ""
@@ -44,8 +44,8 @@
  {
   "id": "H003",
   "date": "2026-11-20",
-  "title": "UK–EU summit in Brussels",
-  "detail": "The second UK–EU summit. Draft texts reported by the press would conclude talks on linking the UK and EU emissions trading systems, with each side's goods exempt from the other's carbon border levy, and on an agri-food (SPS) agreement. None of this is confirmed, and nothing changes for either CBAM until both sides legislate.",
+  "title": "UK–EU summit in Brussels (held)",
+  "detail": "The second UK–EU summit concluded negotiations on linking the UK and EU emissions trading systems, a food and farm-goods (SPS) agreement and a Youth Experience Scheme. None is law yet: each needs signature, ratification and legislation. Nothing changes for either CBAM until each side makes its own legal act.",
   "topic": "Trade, customs and CBAM",
   "sectors": [
    "Manufacturers",
@@ -55,14 +55,14 @@
    "Farmers"
   ],
   "jurisdiction": "UK–EU",
-  "status": "expected",
+  "status": "confirmed",
   "kind": "Decision",
-  "action": "Plan on both CBAMs applying as they stand. Read the summit statement for any link start date and for how goods moving GB to NI would be treated.",
-  "source_title": "Prime Minister to attend UK–EU summit in Brussels on 20 November (GOV.UK, 12 October 2026)",
-  "source_url": "https://www.gov.uk/government/news/prime-minister-to-attend-uk-eu-summit-in-brussels-on-20-november",
-  "related": "/tools/dashboards/cbam-exposure-tracker.html",
-  "related_title": "CBAM Exposure Tracker",
-  "note": "The summit date is confirmed by GOV.UK. The ETS link and SPS outcomes are reported from draft texts (Euronews, 6 November 2026), not confirmed. On 10 November 2026 the Council’s Working Party on the United Kingdom discussed a draft agreement linking the two emissions trading systems (Council document CM 4531/26). Any CBAM exemption then needs UK regulations approved by both Houses (Finance Act 2026 s.156) and an EU delegated act adding the UK to Annex III of Regulation (EU) 2023/956."
+  "action": "Plan on UK CBAM applying from 1 January 2027 until exempting regulations are made. Get the origin of every CBAM good in writing.",
+  "source_title": "UK/EU Summit 2026: Key documents (Cabinet Office, 20 November 2026)",
+  "source_url": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents",
+  "related": "/go/deal/",
+  "related_title": "The carbon deal: what changes, and when",
+  "note": "The Joint Statement is a political declaration and the explainers are government guides. The House of Commons Library reports that the SPS and ETS agreement texts were published on 26 November 2026; the youth scheme text had not been. Each still needs signature, ratification and legislation."
  },
  {
   "id": "H004",
@@ -146,7 +146,7 @@
   "source_title": "Next steps in ECHA's assessment of the universal PFAS restriction (ECHA presentation, EMA, 4 February 2026)",
   "source_url": "https://www.ema.europa.eu/en/documents/presentation/presentation-next-steps-echa-assessment-pfas-universal-restriction-under-reach-l-enes-r-mezzasalma-ema_en.pdf",
   "related": "/blog/2026/11/forever-chemicals-two-rulebooks/",
-  "related_title": "Forever chemicals, two rulebooks",
+  "related_title": "Forever chemicals, two rulebooks (updated 16 Nov 2026)",
   "note": "Timetable as published in February 2026; ECHA may move it."
  },
  {
@@ -187,14 +187,14 @@
   "source_title": "How to comply with ESOS phase 4 (GOV.UK, published 30 July 2026)",
   "source_url": "https://www.gov.uk/government/publications/comply-with-the-energy-savings-opportunity-scheme-esos-phase-4/how-to-comply-with-the-energy-savings-opportunity-scheme-esos-phase-4",
   "related": "/blog/2026/11/esos-and-the-audit-that-pays-only-if-you-act/",
-  "related_title": "ESOS and the audit that pays only if you act",
+  "related_title": "ESOS and the audit that pays only if you act (updated 16 Nov 2026)",
   "note": ""
  },
  {
   "id": "H010",
   "date": "2027-01-01",
   "title": "UK CBAM starts",
-  "detail": "The UK carbon border levy applies across the UK, NI included, to imported aluminium, cement, fertiliser, hydrogen, iron and steel of any non-UK origin, EU included: HMRC says no jurisdiction is currently exempt. Liability starts once covered imports pass £50,000: looking back over the last 12 months (tested on the first of each month) or forward over the next 30 days (tested on any day). Union goods entering NI from Ireland or the EU count as imports under Finance Act 2026 s.144(5)(a); HMRC guidance does not yet cover this case. Charged on direct emissions, using global default values in 2027 and 2028 where supplier data is missing.",
+  "detail": "The UK carbon border levy applies across the UK, NI included, to imported aluminium, cement, fertiliser, hydrogen, iron and steel of any non-UK origin, EU included: HMRC's guidance says no jurisdiction is exempt; on 20 November 2026 the government said it intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027, which needs regulations. Liability starts once covered imports pass £50,000: looking back over the last 12 months (tested on the first of each month) or forward over the next 30 days (tested on any day). Union goods entering NI from Ireland or the EU count as imports under Finance Act 2026 s.144(5)(a); HMRC guidance does not yet cover this case. Charged on direct emissions, using global default values in 2027 and 2028 where supplier data is missing.",
   "topic": "Trade, customs and CBAM",
   "sectors": [
    "Importers",
@@ -252,7 +252,7 @@
   "source_title": "Regulation (EU) 2024/573 on fluorinated greenhouse gases, Annexes IV and VII (EUR-Lex)",
   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/573/2024-02-20/eng/pdf",
   "related": "/blog/2026/11/two-refrigerant-rulebooks-one-small-market/",
-  "related_title": "Two refrigerant rulebooks, one small market",
+  "related_title": "Two refrigerant rulebooks, one small market (updated 16 Nov 2026)",
   "note": "Kit placed on the market before 1 January 2027 can still be installed and serviced."
  },
  {
@@ -272,7 +272,7 @@
   "source_title": "Digital waste tracking (NetRegs, for NIEA and SEPA)",
   "source_url": "https://www.netregs.org.uk/environmental-topics/waste/duty-of-care-your-waste-responsibilities/digital-waste-tracking/",
   "related": "/blog/2026/11/the-end-of-the-paper-trail-digital-waste-tracking/",
-  "related_title": "The end of the paper trail: digital waste tracking",
+  "related_title": "The end of the paper trail: digital waste tracking (updated 16 Nov 2026)",
   "note": "Marked expected because the NI regulations were not yet made on 9 November 2026. GOV.UK's service page (updated 1 October 2026) also gives January 2027 for NI."
  },
  {
@@ -293,7 +293,7 @@
   "source_title": "PS26/19: Aligning listed issuers' sustainability disclosures with international standards (FCA, 30 September 2026)",
   "source_url": "https://www.fca.org.uk/publications/policy-statements/ps26-19-aligning-listed-issuers-sustainability-disclosures-international-standards",
   "related": "/blog/2026/11/one-data-set-many-requests/",
-  "related_title": "One data set, many requests",
+  "related_title": "One data set, many requests (updated 16 Nov 2026)",
   "note": ""
  },
  {
@@ -439,7 +439,7 @@
   "source_title": "EU batteries regulations in Northern Ireland (GOV.UK, updated 17 October 2026)",
   "source_url": "https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland",
   "related": "/blog/2026/11/gold-in-the-bin/",
-  "related_title": "Gold in the bin",
+  "related_title": "Gold in the bin (updated 16 Nov 2026)",
   "note": "OPSS handles compliance queries; DAERA handles waste battery (Chapter 8) queries."
  },
  {
@@ -460,7 +460,7 @@
   "source_title": "Directive (EU) 2026/470 (Omnibus I), Official Journal, 26 February 2026 (EUR-Lex)",
   "source_url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
   "related": "/blog/2026/11/one-data-set-many-requests/",
-  "related_title": "One data set, many requests",
+  "related_title": "One data set, many requests (updated 16 Nov 2026)",
   "note": "Transposition rule read in the adopted text (Council PE-CONS 66/25, Article 5). Published commentary gives 19 March 2027."
  },
  {
@@ -539,7 +539,7 @@
   "source_title": "Budget 2026, HC 726, paras 4.145 and 6.31 (HM Treasury, 28 October 2026)",
   "source_url": "https://assets.publishing.service.gov.uk/media/6ae20b9039d29f3f9b9b3f55/E03668986_HMT_Budget_2026_TEXT_PRINT__1_.pdf",
   "related": "/blog/2026/11/the-price-of-a-separate-grid/",
-  "related_title": "The price of a separate grid",
+  "related_title": "The price of a separate grid (updated 16 Nov 2026)",
   "note": "GOV.UK's NI Budget release of 28 October 2026 gives no start date for the NI version."
  },
  {
@@ -560,7 +560,7 @@
   "source_title": "VENSAV2083: VAT rates for energy-saving materials with commencement dates (HMRC manual)",
   "source_url": "https://www.gov.uk/hmrc-internal-manuals/vat-energy-saving-materials-and-grant-funded-heating-supplies/vensav2083",
   "related": "/blog/2026/11/two-refrigerant-rulebooks-one-small-market/",
-  "related_title": "Two refrigerant rulebooks, one small market",
+  "related_title": "Two refrigerant rulebooks, one small market (updated 16 Nov 2026)",
   "note": "Heat batteries added to the reduced rate from 1 April 2027 by Budget 2026 (para 6.215)."
  },
  {
@@ -581,7 +581,7 @@
   "source_title": "Plastic Packaging Tax: mass balance approach and removal of pre-consumer plastic (HMRC policy paper)",
   "source_url": "https://www.gov.uk/government/publications/plastic-packaging-tax-mass-balance-approach-and-removal-of-pre-consumer-plastic/plastic-packaging-tax-mass-balance-approach-and-removal-of-pre-consumer-plastic",
   "related": "/blog/2026/11/northern-irelands-waste-bill/",
-  "related_title": "Northern Ireland's waste bill",
+  "related_title": "Northern Ireland's waste bill (updated 16 Nov 2026)",
   "note": "Plastic Packaging Tax applies UK-wide."
  },
  {
@@ -602,7 +602,7 @@
   "source_title": "Landfill Communities Fund value 2027 to 2028 (HMRC, 28 October 2026)",
   "source_url": "https://www.gov.uk/government/publications/landfill-communities-fund-value-for-2027-to-2028/landfill-communities-fund-value-2027-to-2028",
   "related": "/blog/2026/11/northern-irelands-waste-bill/",
-  "related_title": "Northern Ireland's waste bill",
+  "related_title": "Northern Ireland's waste bill (updated 16 Nov 2026)",
   "note": "Rate uprating from Budget 2026, HC 726, para 6.221."
  },
  {
@@ -724,7 +724,7 @@
   "source_title": "Budget 2026, HC 726, para 6.210 (HM Treasury, 28 October 2026)",
   "source_url": "https://assets.publishing.service.gov.uk/media/6ae20b9039d29f3f9b9b3f55/E03668986_HMT_Budget_2026_TEXT_PRINT__1_.pdf",
   "related": "/blog/2026/11/the-price-of-a-separate-grid/",
-  "related_title": "The price of a separate grid",
+  "related_title": "The price of a separate grid (updated 16 Nov 2026)",
   "note": "HMRC's GB guidance (updated 30 September 2026) still shows the original end date of 31 March 2027. Some site posts say 30 June 2027; the Budget text says 'to 1 July 2027'."
  },
  {
@@ -766,7 +766,7 @@
   "source_title": "EU batteries regulations in Northern Ireland (GOV.UK, updated 17 October 2026)",
   "source_url": "https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland",
   "related": "/blog/2026/11/gold-in-the-bin/",
-  "related_title": "Gold in the bin",
+  "related_title": "Gold in the bin (updated 16 Nov 2026)",
   "note": ""
  },
  {
@@ -808,7 +808,7 @@
   "source_title": "Extended Producer Responsibility: deposit return scheme for single-use drinks containers (DAERA, updated 14 April 2026)",
   "source_url": "https://www.daera-ni.gov.uk/articles/extended-producer-responsibility-deposit-return-scheme-single-use-drinks-containers",
   "related": "/blog/2026/11/northern-irelands-waste-bill/",
-  "related_title": "Northern Ireland's waste bill",
+  "related_title": "Northern Ireland's waste bill (updated 16 Nov 2026)",
   "note": "DAERA gives October 2027 without a day."
  },
  {
@@ -829,7 +829,7 @@
   "source_title": "Digital waste tracking (NetRegs, for NIEA and SEPA)",
   "source_url": "https://www.netregs.org.uk/environmental-topics/waste/duty-of-care-your-waste-responsibilities/digital-waste-tracking/",
   "related": "/blog/2026/11/the-end-of-the-paper-trail-digital-waste-tracking/",
-  "related_title": "The end of the paper trail: digital waste tracking",
+  "related_title": "The end of the paper trail: digital waste tracking (updated 16 Nov 2026)",
   "note": "NetRegs and GOV.UK (updated 1 October 2026) both give October 2027."
  },
  {
@@ -850,7 +850,7 @@
   "source_title": "Commission Regulation (EU) 2024/2462 (EUR-Lex)",
   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/2462/oj/eng",
   "related": "/blog/2026/11/forever-chemicals-two-rulebooks/",
-  "related_title": "Forever chemicals, two rulebooks",
+  "related_title": "Forever chemicals, two rulebooks (updated 16 Nov 2026)",
   "note": "Dates read in the Official Journal text of the regulation."
  },
  {
@@ -869,14 +869,14 @@
   "source_title": "How to comply with ESOS phase 4 (GOV.UK, published 30 July 2026)",
   "source_url": "https://www.gov.uk/government/publications/comply-with-the-energy-savings-opportunity-scheme-esos-phase-4/how-to-comply-with-the-energy-savings-opportunity-scheme-esos-phase-4",
   "related": "/blog/2026/11/esos-and-the-audit-that-pays-only-if-you-act/",
-  "related_title": "ESOS and the audit that pays only if you act",
+  "related_title": "ESOS and the audit that pays only if you act (updated 16 Nov 2026)",
   "note": ""
  },
  {
   "id": "H043",
   "date": "2027-12-14",
-  "title": "EU Forced Labour Regulation would apply in NI",
-  "detail": "If the Joint Committee adds Regulation (EU) 2024/3015 to the Windsor Framework, products made with forced labour could not be placed on the NI market or exported from it from 14 December 2027. GB would have its own regime for businesses with turnover over £350 million.",
+  "title": "EU Forced Labour Regulation applies in NI",
+  "detail": "Joint Committee Decision 4/2026 of 10 November 2026 added Regulation (EU) 2024/3015 (Article 36 excluded) to the Windsor Framework. From 14 December 2027 products made with forced labour cannot be placed on the NI market or exported from it. GB will have its own regime for businesses with turnover over £350 million.",
   "topic": "Windsor Framework",
   "sectors": [
    "Importers",
@@ -884,14 +884,14 @@
    "Retail and hospitality"
   ],
   "jurisdiction": "NI",
-  "status": "proposed",
+  "status": "confirmed",
   "kind": "Rule change",
   "action": "Map high-risk inputs (cotton, solar components, electronics, seafood) and supplier audits now.",
-  "source_title": "Explanatory memorandum on Regulation (EU) 2024/3015 (UK Government, 4 November 2026)",
-  "source_url": "https://assets.publishing.service.gov.uk/media/6aec60d7d548048bba0e7db3/2026-11-04_-_EU_EM_Regulation__EU__2024.3015.pdf",
+  "source_title": "Joint Statement on the Withdrawal Agreement Joint Committee, 10 November 2026 (GOV.UK); explanatory memorandum on Regulation (EU) 2024/3015 (4 November 2026)",
+  "source_url": "https://gov.uk/government/news/joint-statement-on-the-withdrawal-agreement-joint-committee-10-november-2026",
   "related": "/tools/dashboards/eu-law-windsor-framework.html",
   "related_title": "EU Law and the Windsor Framework dashboard",
-  "note": "Depends on the Joint Committee decision expected on 10 November 2026."
+  "note": "The 14 December 2027 date is the regulation's own application date, as set out in the UK explanatory memorandum."
  },
  {
   "id": "H044",
@@ -911,7 +911,7 @@
   "source_title": "Climate Change Act (Northern Ireland) 2022, Part 2 (legislation.gov.uk)",
   "source_url": "https://www.legislation.gov.uk/nia/2022/31/part/2",
   "related": "/blog/2026/11/the-act-that-outran-its-plan/",
-  "related_title": "The Act that outran its plan",
+  "related_title": "The Act that outran its plan (updated 16 Nov 2026)",
   "note": "Budget level from DAERA's news release of 11 December 2024 on the Climate Change (Carbon Budgets 2023–2037) Regulations (NI) 2024."
  },
  {
@@ -953,7 +953,7 @@
   "source_title": "Muir welcomes Assembly approval of emissions targets (DAERA, 11 December 2024)",
   "source_url": "https://www.daera-ni.gov.uk/news/muir-welcomes-assembly-approval-emissions-targets",
   "related": "/blog/2026/11/the-act-that-outran-its-plan/",
-  "related_title": "The Act that outran its plan",
+  "related_title": "The Act that outran its plan (updated 16 Nov 2026)",
   "note": ""
  },
  {
@@ -1017,7 +1017,7 @@
   "source_title": "Packaging EPR regulatory position statement (NIEA, September 2026)",
   "source_url": "https://www.daera-ni.gov.uk/sites/default/files/2026-09/pEPR%20Regulatory%20Position%20Statement%20September%202026.pdf",
   "related": "/blog/2026/11/northern-irelands-waste-bill/",
-  "related_title": "Northern Ireland's waste bill",
+  "related_title": "Northern Ireland's waste bill (updated 16 Nov 2026)",
   "note": "NIEA will not normally take enforcement action before these dates; the legal duty is unchanged."
  },
  {
@@ -1098,7 +1098,7 @@
   "source_title": "Budget 2026, HC 726, para 6.209 (HM Treasury, 28 October 2026)",
   "source_url": "https://assets.publishing.service.gov.uk/media/6ae20b9039d29f3f9b9b3f55/E03668986_HMT_Budget_2026_TEXT_PRINT__1_.pdf",
   "related": "/blog/2026/11/esos-and-the-audit-that-pays-only-if-you-act/",
-  "related_title": "ESOS and the audit that pays only if you act",
+  "related_title": "ESOS and the audit that pays only if you act (updated 16 Nov 2026)",
   "note": ""
  },
  {
@@ -1221,7 +1221,7 @@
   "source_title": "Directive (EU) 2026/470 (Omnibus I), Official Journal, 26 February 2026 (EUR-Lex)",
   "source_url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
   "related": "/blog/2026/11/one-data-set-many-requests/",
-  "related_title": "One data set, many requests",
+  "related_title": "One data set, many requests (updated 16 Nov 2026)",
   "note": "Transposition date read in the adopted text (Council PE-CONS 66/25, Article 5)."
  },
  {
@@ -1242,7 +1242,7 @@
   "source_title": "Packaging EPR regulatory position statement (NIEA, September 2026)",
   "source_url": "https://www.daera-ni.gov.uk/sites/default/files/2026-09/pEPR%20Regulatory%20Position%20Statement%20September%202026.pdf",
   "related": "/blog/2026/11/northern-irelands-waste-bill/",
-  "related_title": "Northern Ireland's waste bill",
+  "related_title": "Northern Ireland's waste bill (updated 16 Nov 2026)",
   "note": ""
  },
  {
@@ -1261,7 +1261,7 @@
   "source_title": "How to comply with ESOS phase 4 (GOV.UK, published 30 July 2026)",
   "source_url": "https://www.gov.uk/government/publications/comply-with-the-energy-savings-opportunity-scheme-esos-phase-4/how-to-comply-with-the-energy-savings-opportunity-scheme-esos-phase-4",
   "related": "/blog/2026/11/esos-and-the-audit-that-pays-only-if-you-act/",
-  "related_title": "ESOS and the audit that pays only if you act",
+  "related_title": "ESOS and the audit that pays only if you act (updated 16 Nov 2026)",
   "note": ""
  },
  {
@@ -1329,8 +1329,8 @@
  {
   "id": "H065",
   "date": "2026-12",
-  "title": "Commission due to adopt CBAM acts on certificate sales and carbon prices paid abroad",
-  "detail": "Two EU acts were consulted on in 2026 and are not yet adopted: the rules for selling and repurchasing CBAM certificates on the common central platform, and the rules for deducting a carbon price paid in a third country. The Commission says the carbon price act will be adopted in 2026, in time for declarations due by 30 September 2027.",
+  "title": "Commission due to adopt the CBAM act on certificate sales",
+  "detail": "The rules for deducting a carbon price paid in a third country are now law: Implementing Regulation (EU) 2026/2498, adopted 5 November and published 16 November 2026, applying from 1 January 2026. Still to come: the delegated act on selling and repurchasing CBAM certificates on the common central platform, consulted on from 9 July to 6 August 2026, needed before certificate sales open on 1 February 2027.",
   "topic": "Trade, customs and CBAM",
   "sectors": [
    "Exporters to the EU",
@@ -1340,11 +1340,11 @@
   "status": "expected",
   "kind": "Rule change",
   "action": "If you sell from Great Britain to EU customers, keep evidence of UK ETS costs your plant actually pays, net of free allowances.",
-  "source_title": "CBAM legislation and guidance (European Commission)",
-  "source_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en",
+  "source_title": "Commission Implementing Regulation (EU) 2026/2498 (EUR-Lex, OJ L 16 November 2026)",
+  "source_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2498/oj",
   "related": "/tools/dashboards/cbam-exposure-tracker.html",
   "related_title": "CBAM Exposure Tracker",
-  "note": "Neither act was on the Commission’s list of adopted acts at 11 November 2026. The December timing for the certificate act comes from secondary reports. Goods made in NI are outside the EU CBAM."
+  "note": "The certificate-sales act was not on the Commission's list of adopted acts at 29 November 2026; its December timing comes from secondary reports. Goods made in NI are outside the EU CBAM."
  },
  {
   "id": "H066",
@@ -1407,5 +1407,87 @@
   "related": "/tools/dashboards/cbam-exposure-tracker.html",
   "related_title": "CBAM Exposure Tracker",
   "note": ""
+ },
+ {
+  "id": "H069",
+  "date": "2027-01-01",
+  "title": "UK CBAM: intended exemption for EU, EEA and Swiss-origin goods",
+  "detail": "The government said on 20 November 2026 that it intends to exempt goods originating in the EU, the EEA and Switzerland from UK CBAM from the day it starts. HMRC published the draft regulations on 23 November 2026. They are not yet law: until they are made, EU-origin goods entering NI are in scope.",
+  "topic": "Trade, customs and CBAM",
+  "sectors": [
+   "Importers",
+   "Manufacturers",
+   "Farmers"
+  ],
+  "jurisdiction": "UK–EU",
+  "status": "proposed",
+  "kind": "Rule change",
+  "action": "Treat the exemption as likely, not as law. Keep origin evidence for every line, because goods of other origins stay charged.",
+  "source_title": "Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM (HMRC, 23 November 2026)",
+  "source_url": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+  "related": "/go/deal/",
+  "related_title": "The carbon deal: what changes, and when",
+  "note": "Origin means non-preferential origin under UK customs rules. The exempting regulations may set their own test."
+ },
+ {
+  "id": "H070",
+  "date": "2028-01-01",
+  "title": "UK–EU carbon market link intended to operate; EU CBAM exemption for UK goods expected",
+  "detail": "UK and EU allowances become usable in either scheme. The EU exemption for UK-origin goods is expected from the same date and needs an EU act adding the UK to Annex III of Regulation (EU) 2023/956. NI electricity generators stay in the EU ETS. The temporary 50% reduction for NI–GB voyages is removed under the linking terms.",
+  "topic": "Trade, customs and CBAM",
+  "sectors": [
+   "Manufacturers",
+   "Exporters to the EU",
+   "Importers"
+  ],
+  "jurisdiction": "UK–EU",
+  "status": "expected",
+  "kind": "Rule change",
+  "action": "UK ETS sites: plan on the linked price and EU benchmarks for free allocation. Exporters: keep supplying CBAM data for 2026 and 2027 goods.",
+  "source_title": "UK-EU linking agreement: explainer (DESNZ, 20 November 2026)",
+  "source_url": "https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer",
+  "related": "/go/deal/",
+  "related_title": "The carbon deal: what changes, and when",
+  "note": "Subject to signature, ratification and legislation on both sides. The Joint Statement says from 2028; 1 January is the aim given in the explainer."
+ },
+ {
+  "id": "H071",
+  "date": "2028-03-01",
+  "title": "UK–EU food and farm-goods (SPS) agreement intended to apply",
+  "detail": "A common sanitary and phytosanitary area between Great Britain and the EU, removing most certificates and checks, with the benefits extended to movements from Great Britain to NI through the Windsor Framework. NI already follows EU rules in this area.",
+  "topic": "Trade, customs and CBAM",
+  "sectors": [
+   "Food and drink",
+   "Farmers",
+   "Importers"
+  ],
+  "jurisdiction": "UK–EU",
+  "status": "expected",
+  "kind": "Rule change",
+  "action": "Food firms: plan 2027 on the rules as they stand. Watch for the legal text and for what customs formalities remain.",
+  "source_title": "UK/EU Summit 2026: Key documents, Joint Statement paragraph 48 (Cabinet Office, 20 November 2026)",
+  "source_url": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents",
+  "related": "",
+  "related_title": "",
+  "note": "Subject to signature, ratification and legislation. The legal text was not published on 20 November 2026."
+ },
+ {
+  "id": "H072",
+  "date": "2028-09-30",
+  "title": "First surrender deadline accepting both UK and EU allowances",
+  "detail": "The first compliance deadline under the linked schemes, covering 2027 emissions.",
+  "topic": "Carbon",
+  "sectors": [
+   "Manufacturers"
+  ],
+  "jurisdiction": "UK–EU",
+  "status": "expected",
+  "kind": "Deadline",
+  "action": "UK ETS operators: check registry changes and guidance from the UK ETS Authority during 2027.",
+  "source_title": "UK-EU linking agreement: explainer (DESNZ, 20 November 2026)",
+  "source_url": "https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer",
+  "related": "/go/deal/",
+  "related_title": "The carbon deal: what changes, and when",
+  "note": "Depends on the link operating from 1 January 2028."
  }
 ]

@@ -1,0 +1,4323 @@
+{
+ "checked": "21 November 2026",
+ "elements": [
+  {
+   "z": 1,
+   "symbol": "H",
+   "name": "Hydrogen",
+   "weight": "1.008",
+   "category": "nonmetal",
+   "category_label": "Reactive non-metal",
+   "row": 1,
+   "col": 1,
+   "period": 1,
+   "group": 1,
+   "short": "Low-carbon fuel and feedstock for fertiliser and steel. Not a greenhouse gas itself, but leaks extend methane's life in the air.",
+   "contexts": {
+    "environmental": "Hydrogen itself is not a greenhouse gas, but leaked hydrogen slows the breakdown of methane, so it warms indirectly.",
+    "engineering": "Made mostly from natural gas today; electrolysis of water with renewable power is the low-carbon route. Storage and pipe embrittlement are the engineering problems.",
+    "geological": "Bound in water, hydrocarbons and clay minerals; natural free hydrogen deposits are being explored.",
+    "chemical": "Forms covalent bonds with almost everything; H⁺ sets pH. Flammable in air from about 4% to 75% by volume.",
+    "land": "Land is needed for the wind and solar that make electrolytic hydrogen; storage salt caverns and pipelines bring planning questions."
+   },
+   "briefing_text": {
+    "nature": "The most abundant element in the universe; on Earth mostly bound in water and organic matter. Free hydrogen is rare, though natural underground deposits exist.",
+    "climate": "Not a greenhouse gas, but leaked hydrogen slows the breakdown of methane in the air, so it warms indirectly. Low-carbon hydrogen is promoted for steel, fertiliser, shipping and heavy transport.",
+    "pollution": "Burning hydrogen gives water, but high-temperature combustion still forms nitrogen oxides. Making it from gas without carbon capture emits CO₂.",
+    "manufacturing": "Used to make ammonia, refine oil and hydrogenate fats; produced mostly by steam reforming of natural gas, increasingly by electrolysis. Hydrogen is covered by EU CBAM.",
+    "health": "Non-toxic; an asphyxiant only in enclosed spaces.",
+    "hazards": "Extremely flammable (H220), burns with an almost invisible flame, leaks easily and embrittles some steels. UN1049 (compressed), UN1966 (refrigerated liquid).",
+    "discovery": "Identified as an element by Henry Cavendish in 1766; named by Lavoisier from Greek for 'water-former'. Stable."
+   }
+  },
+  {
+   "z": 2,
+   "symbol": "He",
+   "name": "Helium",
+   "weight": "4.0026",
+   "category": "noble-gas",
+   "category_label": "Noble gas",
+   "row": 1,
+   "col": 18,
+   "period": 1,
+   "group": 18,
+   "short": "Inert, finite gas from natural gas fields. No climate or soil role; escapes to space once released.",
+   "contexts": {
+    "environmental": "Escapes to space once released, so supply is finite; no direct climate effect.",
+    "engineering": "Liquid helium cools MRI magnets; used in welding shields and leak detection.",
+    "geological": "Produced by radioactive decay of uranium and thorium and trapped in natural gas fields.",
+    "chemical": "A noble gas: no stable compounds. Asphyxiant in confined spaces.",
+    "land": "Little land footprint; extraction is tied to gas fields."
+   },
+   "briefing_text": {
+    "nature": "Second most abundant element in the universe but rare on Earth; made by radioactive decay underground and trapped in some natural gas fields.",
+    "climate": "No climate effect. Released helium escapes to space, so supply is finite.",
+    "pollution": "None of note.",
+    "manufacturing": "Cooling for MRI scanners and research magnets, leak testing, welding shield gas, semiconductor making and balloons.",
+    "health": "Non-toxic; breathing pure helium causes asphyxiation.",
+    "hazards": "Gas under pressure; liquid helium causes cold burns and expands violently. UN1046 (compressed), UN1963 (refrigerated liquid).",
+    "discovery": "Seen in the Sun's spectrum in 1868 (Janssen, Lockyer) before it was found on Earth in 1895 (Ramsay). Named from Greek 'helios', the Sun. Stable."
+   }
+  },
+  {
+   "z": 3,
+   "symbol": "Li",
+   "name": "Lithium",
+   "weight": "6.94",
+   "category": "alkali",
+   "category_label": "Alkali metal",
+   "row": 2,
+   "col": 1,
+   "period": 2,
+   "group": 1,
+   "short": "Battery metal of the energy transition. Brine and rock mining strain water and land; spent batteries are a fire risk at waste sites.",
+   "contexts": {
+    "environmental": "Brine and hard-rock mining use water and energy; battery recycling recovers lithium.",
+    "engineering": "Lithium-ion batteries for vehicles and grid storage; also glass, ceramics and greases.",
+    "geological": "Found in pegmatites (spodumene) and salt-lake brines; on the UK critical minerals list.",
+    "chemical": "Reactive alkali metal; reacts with water to give hydrogen. Lithium salts are used in medicine.",
+    "land": "Mine sites and evaporation ponds take large areas; battery fires are a waste-site risk."
+   },
+   "briefing_text": {
+    "nature": "Present in pegmatite rocks, clays and salt-lake brines; traces in seawater and some mineral springs.",
+    "climate": "Central to lithium-ion batteries for electric vehicles and grid storage. Hard-rock lithium refining is energy intensive.",
+    "pollution": "Brine extraction draws down water in arid regions; mine wastes and battery fires at waste sites are growing concerns.",
+    "manufacturing": "Batteries, ceramics and glass, lubricating greases, aluminium alloys. On the UK critical minerals list.",
+    "health": "Lithium salts are a medicine for bipolar disorder, with a narrow safe dose range.",
+    "hazards": "The metal reacts with water to release hydrogen (H260) and burns fiercely. Lithium batteries are dangerous goods (UN3480, UN3481, UN3090, UN3091).",
+    "discovery": "Discovered in 1817 by Johan Arfwedson; named from Greek 'lithos', stone. Stable."
+   }
+  },
+  {
+   "z": 4,
+   "symbol": "Be",
+   "name": "Beryllium",
+   "weight": "9.0122",
+   "category": "alkaline-earth",
+   "category_label": "Alkaline earth metal",
+   "row": 2,
+   "col": 2,
+   "period": 2,
+   "group": 2,
+   "short": "Rare aerospace metal. No soil or climate role of note; its dust causes chronic lung disease and cancer.",
+   "contexts": {
+    "environmental": "Rare in the environment; airborne dust from processing is the concern.",
+    "engineering": "Copper-beryllium alloys for non-sparking tools and springs; aerospace and X-ray windows.",
+    "geological": "Found in beryl and bertrandite; emerald and aquamarine are beryl.",
+    "chemical": "Beryllium compounds cause chronic beryllium disease and are carcinogens; tight exposure limits apply.",
+    "land": "Contaminated land is possible at old aerospace and electronics sites."
+   },
+   "briefing_text": {
+    "nature": "Rare; found in beryl (emerald, aquamarine) and bertrandite.",
+    "climate": "Minor; used in some aerospace and nuclear components.",
+    "pollution": "Dust from machining and processing is the concern; little enters the wider environment.",
+    "manufacturing": "Copper-beryllium alloys for springs and non-sparking tools, X-ray windows, aerospace and defence parts.",
+    "health": "Beryllium dust causes chronic beryllium disease and is a human carcinogen. Strict workplace controls apply.",
+    "hazards": "Carc. 1B; acutely toxic by inhalation. UN1567 (beryllium powder).",
+    "discovery": "Discovered in beryl by Louis-Nicolas Vauquelin in 1798; isolated in 1828. Stable."
+   }
+  },
+  {
+   "z": 5,
+   "symbol": "B",
+   "name": "Boron",
+   "weight": "10.81",
+   "category": "metalloid",
+   "category_label": "Metalloid",
+   "row": 2,
+   "col": 13,
+   "period": 2,
+   "group": 13,
+   "short": "Plant micronutrient needed by brassicas and beet. Used in insulation glass fibre and wind-turbine magnets; boric acid harms fertility.",
+   "contexts": {
+    "environmental": "Plants need trace boron; too much in irrigation water is toxic.",
+    "engineering": "Borosilicate glass, fibreglass insulation, neodymium magnets and nuclear control rods.",
+    "geological": "Mined as borates (borax) from evaporite deposits.",
+    "chemical": "Forms covalent boron–oxygen compounds; boric acid is a reproductive toxicant.",
+    "land": "Boron deficiency shows in brassicas and beet; fertiliser trace element."
+   },
+   "briefing_text": {
+    "nature": "Found as borates in evaporite deposits; plants need small amounts.",
+    "climate": "Used in glass-fibre insulation and in NdFeB magnets for wind turbines and motors.",
+    "pollution": "Boron in some effluents and irrigation water can harm crops.",
+    "manufacturing": "Borosilicate glass, fibreglass, detergents, ceramics, magnets and nuclear control rods.",
+    "health": "Boric acid and borax are classed as toxic to reproduction.",
+    "hazards": "Boric acid and borates: Repr. 1B. Boron powder is flammable.",
+    "discovery": "Isolated in 1808 by Gay-Lussac and Thénard, and by Humphry Davy; name from borax. Stable."
+   }
+  },
+  {
+   "z": 6,
+   "symbol": "C",
+   "name": "Carbon",
+   "weight": "12.011",
+   "category": "nonmetal",
+   "category_label": "Reactive non-metal",
+   "row": 2,
+   "col": 14,
+   "period": 2,
+   "group": 14,
+   "short": "The element we count: CO₂ and methane drive warming. Soils and peat store more carbon than the air; soot and carbon monoxide harm health.",
+   "contexts": {
+    "environmental": "Carbon dioxide and methane are the two largest causes of human-made warming. In Northern Ireland in 2023, carbon dioxide made up 61.5% of greenhouse gas emissions and methane 30.2%. Soils, peat and forests hold far more carbon than the air, and can lose it fast when drained or ploughed.",
+    "engineering": "Carbon is the backbone of fuels, plastics, steel (as the reducing agent and alloying element), cement chemistry (limestone) and carbon fibre. Graphite is a battery anode material and is on the UK critical minerals list. Carbon capture aims to keep CO₂ from industrial sources out of the air.",
+    "geological": "Carbon is stored in limestone and chalk (the largest store), coal, oil, gas, peat and diamonds. Northern Ireland has chalk and limestone, lignite near Lough Neagh, and extensive blanket and raised bogs.",
+    "chemical": "Group 14, period 2. Carbon forms four bonds and long chains and rings with itself, giving millions of organic compounds. Forms include graphite, diamond, graphene and fullerenes. Carbon-14 dating uses its radioactive isotope.",
+    "land": "Agriculture produced 31.4% of Northern Ireland's emissions in 2024, mostly methane from cattle and sheep. Peat soils store a large share of Northern Ireland's land carbon; drained peat is a net source of CO₂. Soil carbon is measured slowly and is easy to lose."
+   },
+   "briefing_text": {
+    "nature": "In every living thing, in limestone and chalk, coal, oil, gas, peat and diamonds, and as CO₂ and methane in the air.",
+    "climate": "Carbon dioxide and methane are the two largest causes of human-made warming. Soils and peat hold more carbon than the air.",
+    "pollution": "Soot (black carbon), carbon monoxide and volatile organic compounds harm health; plastics are carbon-based pollution.",
+    "manufacturing": "Fuels, plastics, steel (as reducer and alloy), cement chemistry, carbon black, graphite, carbon fibre.",
+    "health": "Elemental carbon is low in toxicity; carbon monoxide poisons, and fine soot damages lungs and heart.",
+    "hazards": "See the carbon briefing safety tab: CO₂, CO, methane, carbon dusts and self-heating charcoal.",
+    "discovery": "Known since prehistory as charcoal and soot; recognised as an element by Lavoisier in the 1780s; name from Latin 'carbo', charcoal. Stable (carbon-14 is radioactive, half-life 5,730 years)."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to carbon dusts (carbon black, graphite, coal) and to carbon monoxide and carbon dioxide. Most deaths come from carbon monoxide (combustion in poorly ventilated spaces) and from CO₂ build-up in cellars, silos and slurry stores.",
+    "classes": [
+     [
+      "Carbon: graphite, diamond",
+      "Not classified."
+     ],
+     [
+      "Carbon black",
+      "No harmonised CLP classification; IARC Group 2B. Combustible dust."
+     ],
+     [
+      "Activated carbon and charcoal",
+      "May be self-heating (class 4.2 for transport) depending on test results."
+     ]
+    ],
+    "wels": [
+     [
+      "Carbon black",
+      "3.5 mg/m³ LTEL; 7 mg/m³ STEL"
+     ],
+     [
+      "Carbon dioxide",
+      "5,000 ppm LTEL; 15,000 ppm STEL"
+     ],
+     [
+      "Carbon monoxide",
+      "20 ppm LTEL; 100 ppm STEL"
+     ],
+     [
+      "Graphite",
+      "10 mg/m³ LTEL inhalable; 4 mg/m³ LTEL respirable"
+     ]
+    ],
+    "un": [
+     [
+      "UN1361",
+      "Carbon, animal or vegetable origin (e.g. charcoal)",
+      "4.2"
+     ],
+     [
+      "UN1362",
+      "Carbon, activated",
+      "4.2"
+     ],
+     [
+      "UN1013",
+      "Carbon dioxide",
+      "2.2"
+     ],
+     [
+      "UN2187",
+      "Carbon dioxide, refrigerated liquid",
+      "2.2"
+     ],
+     [
+      "UN1845",
+      "Carbon dioxide, solid (dry ice)",
+      "9"
+     ],
+     [
+      "UN1016",
+      "Carbon monoxide, compressed",
+      "2.3 (2.1)"
+     ],
+     [
+      "UN1971",
+      "Methane, compressed (or natural gas)",
+      "2.1"
+     ],
+     [
+      "UN1972",
+      "Methane, refrigerated liquid (LNG)",
+      "2.1"
+     ]
+    ],
+    "risks": "Elemental carbon is low in toxicity, but its dusts can explode and charcoal can self-heat in storage. Carbon monoxide gives no warning. Carbon dioxide is heavier than air and collects in pits and slurry tanks; dry ice in a vehicle or cold room can reach dangerous levels."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Carbon dioxide (CO₂)",
+      "about 0.04% of air and rising"
+     ],
+     [
+      "Methane (CH₄)",
+      "from wetlands, ruminants and landfill"
+     ],
+     [
+      "Calcium carbonate (CaCO₃)",
+      "limestone, chalk, shells"
+     ],
+     [
+      "Soil organic matter and peat",
+      "the land carbon store"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Coke and coal",
+      "reducing agent in blast-furnace steel"
+     ],
+     [
+      "Clinker (from limestone)",
+      "cement; covered by EU and UK CBAM"
+     ],
+     [
+      "Carbon black",
+      "tyres, inks, plastics"
+     ],
+     [
+      "Graphite",
+      "battery anodes, electrodes, lubricants"
+     ],
+     [
+      "Plastics and fuels",
+      "almost all made from fossil carbon"
+     ],
+     [
+      "Biochar",
+      "charcoal made for soils"
+     ]
+    ],
+    "climate": [
+     [
+      "Carbon dioxide",
+      "GWP 1 by definition; lasts centuries to millennia"
+     ],
+     [
+      "Methane",
+      "100-year GWP 28 (AR5, as used in the UK inventory); lasts about 12 years"
+     ],
+     [
+      "Black carbon (soot)",
+      "warms by absorbing sunlight and darkening snow"
+     ],
+     [
+      "Carbon monoxide",
+      "not a direct greenhouse gas, but extends methane's life"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/carbon-the-element-we-count/",
+   "pdf": "/assets/briefings/elements/carbon-briefing.pdf",
+   "post_live_from": "2026-11-30T12:30:00Z"
+  },
+  {
+   "z": 7,
+   "symbol": "N",
+   "name": "Nitrogen",
+   "weight": "14.007",
+   "category": "nonmetal",
+   "category_label": "Reactive non-metal",
+   "row": 2,
+   "col": 15,
+   "period": 2,
+   "group": 15,
+   "short": "Grass's main nutrient and Northern Ireland's main air and water pollutant from farming: ammonia, nitrate and the greenhouse gas nitrous oxide.",
+   "contexts": {
+    "environmental": "Nitrogen gas is harmless, but reactive nitrogen is not. Ammonia from slurry and fertiliser damages peat bogs, woodland and lichens; nitrate leaches into water; nitrous oxide is a powerful greenhouse gas; and nitrogen oxides from engines harm lungs. DAERA reports that 97% of Northern Ireland's ammonia comes from agriculture.",
+    "engineering": "The Haber–Bosch process turns nitrogen from air and hydrogen from natural gas into ammonia, which becomes most of the world's fertiliser. It is energy intensive; fertilisers are covered by EU CBAM and will be covered by UK CBAM. Ammonia is also proposed as a shipping fuel and hydrogen carrier.",
+    "geological": "Most of the Earth's nitrogen is in the atmosphere as N₂. Rocks hold little. Natural nitrate deposits exist in deserts such as Chile's Atacama.",
+    "chemical": "Group 15, period 2. The triple bond in N₂ makes it very unreactive, which is why fixing nitrogen takes either lightning, bacteria in clover roots, or an industrial plant. Reactive forms include ammonia (NH₃), ammonium (NH₄⁺), nitrate (NO₃⁻), nitrous oxide (N₂O) and nitrogen oxides (NOₓ).",
+    "land": "Grassland in Northern Ireland runs on nitrogen from slurry, fertiliser and clover. The Nutrients Action Programme limits how much manure nitrogen can be applied and when. Ammonia drifts from farms onto designated sites, which is why planning applications for livestock housing are assessed for ammonia."
+   },
+   "briefing_text": {
+    "nature": "78% of the air as N₂; fixed into soil by lightning and by bacteria in clover and other legumes.",
+    "climate": "Nitrous oxide is a powerful, long-lived greenhouse gas; ammonia and nitrogen oxides affect air quality and ozone.",
+    "pollution": "Ammonia damages habitats; nitrate pollutes water; nitrogen oxides harm lungs.",
+    "manufacturing": "Ammonia and nitrogen fertilisers, nitric acid, explosives, nylon, and nitrogen gas for food packaging and inerting.",
+    "health": "Nitrogen gas is inert but asphyxiates in confined spaces; nitrogen dioxide and ammonia irritate lungs.",
+    "hazards": "See the nitrogen briefing safety tab.",
+    "discovery": "Isolated in 1772 by Daniel Rutherford; named from Greek for 'nitre-former'. Stable."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "Nitrogen gas is not toxic, but it is a simple asphyxiant: in a confined space it displaces oxygen without warning. COSHH applies to the nitrogen compounds below, and confined-space rules apply to nitrogen gas.",
+    "classes": [
+     [
+      "Nitrogen, compressed gas",
+      "Press. Gas H280 (contains gas under pressure; may explode if heated). No harmonised CLP entry; this is the supplier classification."
+     ],
+     [
+      "Nitrogen, refrigerated liquid",
+      "Press. Gas H281 (contains refrigerated gas; may cause cryogenic burns)."
+     ]
+    ],
+    "wels": [
+     [
+      "Nitrogen",
+      "No WEL: an asphyxiant. Control is by keeping oxygen above safe levels."
+     ],
+     [
+      "Ammonia, anhydrous",
+      "25 ppm LTEL; 35 ppm STEL"
+     ],
+     [
+      "Nitrogen dioxide",
+      "0.5 ppm LTEL; 1 ppm STEL (from 2018)"
+     ],
+     [
+      "Nitrogen monoxide",
+      "2 ppm LTEL (from 2018)"
+     ],
+     [
+      "Nitrous oxide",
+      "100 ppm LTEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1066",
+      "Nitrogen, compressed",
+      "2.2"
+     ],
+     [
+      "UN1977",
+      "Nitrogen, refrigerated liquid",
+      "2.2"
+     ],
+     [
+      "UN1005",
+      "Ammonia, anhydrous",
+      "2.3 (8)"
+     ],
+     [
+      "UN1942",
+      "Ammonium nitrate (≤0.2% combustible)",
+      "5.1"
+     ],
+     [
+      "UN2067",
+      "Ammonium nitrate based fertiliser",
+      "5.1"
+     ],
+     [
+      "UN1070",
+      "Nitrous oxide",
+      "2.2 (5.1)"
+     ],
+     [
+      "UN2031",
+      "Nitric acid",
+      "8 (5.1 above certain strengths)"
+     ]
+    ],
+    "risks": "Nitrogen gas causes asphyxiation in tanks, silos and cold rooms; liquid nitrogen causes cold burns and expands about 700 times as it boils. Ammonium nitrate fertiliser is an oxidiser and must be stored away from fuel and organic matter."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Dinitrogen (N₂)",
+      "78% of air"
+     ],
+     [
+      "Ammonium and nitrate",
+      "plant-available nitrogen in soil"
+     ],
+     [
+      "Organic nitrogen",
+      "proteins in grass, manure and soil organic matter"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Ammonia (NH₃)",
+      "made by Haber–Bosch; the root of nearly all nitrogen fertiliser"
+     ],
+     [
+      "Urea and protected urea",
+      "solid fertiliser; protected urea cuts ammonia loss"
+     ],
+     [
+      "Ammonium nitrate and calcium ammonium nitrate (CAN)",
+      "the main straight nitrogen fertilisers in the UK and Ireland"
+     ],
+     [
+      "Nitric acid (HNO₃)",
+      "made from ammonia; its production emits nitrous oxide"
+     ],
+     [
+      "Adipic acid and nylon",
+      "another industrial source of nitrous oxide"
+     ]
+    ],
+    "climate": [
+     [
+      "Nitrous oxide (N₂O)",
+      "a greenhouse gas with a 100-year global warming potential of 265 (AR5, as used in the UK inventory)"
+     ],
+     [
+      "Ammonia",
+      "not a greenhouse gas, but it re-deposits and part of it is later emitted as N₂O"
+     ],
+     [
+      "Nitrogen oxides (NOₓ)",
+      "form ground-level ozone, itself a greenhouse gas"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/nitrogen-from-the-air-through-the-cow-into-the-lough-and-the-sky/",
+   "pdf": "/assets/briefings/elements/nitrogen-briefing.pdf",
+   "post_live_from": "2026-11-25T12:30:00Z"
+  },
+  {
+   "z": 8,
+   "symbol": "O",
+   "name": "Oxygen",
+   "weight": "15.999",
+   "category": "nonmetal",
+   "category_label": "Reactive non-metal",
+   "row": 2,
+   "col": 16,
+   "period": 2,
+   "group": 16,
+   "short": "Makes up 21% of the air. Ozone shields us high up but is a pollutant and greenhouse gas near the ground; low oxygen kills fish in rivers.",
+   "contexts": {
+    "environmental": "Ozone (O₃) shields the Earth from UV high up but is a pollutant and greenhouse gas at ground level.",
+    "engineering": "Used in steelmaking, medicine, water treatment and oxy-fuel combustion.",
+    "geological": "The most abundant element in the Earth's crust, bound in silicates and oxides.",
+    "chemical": "Highly reactive oxidiser; most elements form oxides. Oxygen-enriched air raises fire risk.",
+    "land": "Dissolved oxygen in rivers falls when nutrients cause algal blooms, killing fish."
+   },
+   "briefing_text": {
+    "nature": "21% of the air and nearly half the Earth's crust by mass, bound in water, silicates and oxides.",
+    "climate": "Ozone (O₃) protects from UV in the stratosphere but is a greenhouse gas and pollutant near the ground.",
+    "pollution": "Ground-level ozone forms from traffic and industrial emissions in sunlight; low oxygen in rivers kills fish.",
+    "manufacturing": "Steelmaking, medicine, water treatment, welding and cutting, oxy-fuel combustion; separated from air.",
+    "health": "Essential for breathing; high concentrations over long periods can damage lungs.",
+    "hazards": "Oxidiser: oxygen-enriched air makes fires burn fiercely. UN1072 (compressed), UN1073 (refrigerated liquid).",
+    "discovery": "Discovered by Carl Scheele (about 1772) and Joseph Priestley (1774); named by Lavoisier. Stable."
+   }
+  },
+  {
+   "z": 9,
+   "symbol": "F",
+   "name": "Fluorine",
+   "weight": "18.998",
+   "category": "halogen",
+   "category_label": "Halogen",
+   "row": 2,
+   "col": 17,
+   "period": 2,
+   "group": 17,
+   "short": "Source of F-gas refrigerants (powerful greenhouse gases) and PFAS 'forever chemicals'. Fluoride reaches soil in phosphate fertiliser.",
+   "contexts": {
+    "environmental": "Fluorine's carbon compounds are the problem: hydrofluorocarbons (HFCs) and other F-gases are powerful greenhouse gases, and PFAS ('forever chemicals') persist in water, soil and blood. Fluoride also enters soils as an impurity in phosphate fertiliser.",
+    "engineering": "Fluorspar (calcium fluoride) is turned into hydrogen fluoride, the starting point for refrigerants, PTFE, lithium battery salts, uranium enrichment and aluminium smelting. Northern Ireland follows the EU F-gas Regulation (EU) 2024/573 under the Windsor Framework; Great Britain still applies its retained 2014-based regime.",
+    "geological": "Fluorine occurs as fluorspar (fluorite), in cryolite and in fluoroapatite, the main mineral of phosphate rock. Natural fluoride in groundwater varies with geology.",
+    "chemical": "Group 17, period 2. The most electronegative and most reactive element; it reacts with almost everything, including glass. The carbon–fluorine bond is the strongest single bond in organic chemistry, which is why PFAS do not break down.",
+    "land": "Northern Ireland's public water supply is not artificially fluoridated (NI Water, January 2025); Ireland's has been since 1964. Land contaminated by firefighting foam at airports, fire-training grounds and some industrial sites is the main PFAS land issue."
+   },
+   "briefing_text": {
+    "nature": "Fluorspar, cryolite and the fluoroapatite in phosphate rock; fluoride in some groundwater.",
+    "climate": "F-gases (HFCs, SF₆, NF₃) are powerful, long-lived greenhouse gases.",
+    "pollution": "PFAS 'forever chemicals' persist in water, soil and blood; fluoride enters soil with phosphate fertiliser.",
+    "manufacturing": "Refrigerants, fluoropolymers such as PTFE, battery salts, aluminium smelting, uranium enrichment.",
+    "health": "Fluoride protects teeth in small amounts and harms teeth and bone in excess; some PFAS are linked to health effects.",
+    "hazards": "See the fluorine briefing safety tab.",
+    "discovery": "Isolated by Henri Moissan in 1886, after attempts that injured or killed several chemists; name from fluorspar. Stable."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies. Fluorine gas and hydrogen fluoride are among the most hazardous industrial chemicals; hydrofluoric acid burns may not hurt at first but can be fatal. Anyone handling them needs specific first aid (calcium gluconate) on site.",
+    "classes": [
+     [
+      "Fluorine (gas)",
+      "Ox. Gas 1 H270 (may cause or intensify fire); Press. Gas H280; Acute Tox. 2 H330 (fatal if inhaled); Skin Corr. 1A H314. Harmonised (CLP Annex VI)."
+     ]
+    ],
+    "wels": [
+     [
+      "Fluorine",
+      "1 ppm LTEL; 1 ppm STEL"
+     ],
+     [
+      "Hydrogen fluoride (as F)",
+      "1.8 ppm LTEL; 3 ppm STEL"
+     ],
+     [
+      "Fluorides (inorganic, as F)",
+      "2.5 mg/m³ LTEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1045",
+      "Fluorine, compressed",
+      "2.3 (5.1, 8)"
+     ],
+     [
+      "UN1052",
+      "Hydrogen fluoride, anhydrous",
+      "8 (6.1)"
+     ],
+     [
+      "UN1790",
+      "Hydrofluoric acid",
+      "8 (6.1)"
+     ],
+     [
+      "UN1778",
+      "Fluorosilicic acid",
+      "8"
+     ],
+     [
+      "UN3159",
+      "1,1,1,2-Tetrafluoroethane (R-134a)",
+      "2.2"
+     ],
+     [
+      "UN3163",
+      "Liquefied gas, n.o.s. (e.g. R-410A blends)",
+      "2.2"
+     ]
+    ],
+    "risks": "Elemental fluorine is a pale yellow gas that is toxic, corrosive and ignites many materials on contact. It is handled only in specialist plant. Refrigerant gases are not toxic in normal use but displace oxygen in enclosed spaces and some are flammable (for example R-32 and the hydrocarbon alternatives)."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Fluorite / fluorspar (CaF₂)",
+      "the main ore"
+     ],
+     [
+      "Fluoroapatite",
+      "in phosphate rock; carries fluoride into fertilisers"
+     ],
+     [
+      "Fluoride ion (F⁻)",
+      "in groundwater, tea and toothpaste"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Hydrogen fluoride (HF)",
+      "feedstock for almost all fluorochemicals"
+     ],
+     [
+      "HFC refrigerants (R-134a, R-32, R-410A, R-404A)",
+      "fridges, heat pumps, air conditioning"
+     ],
+     [
+      "PTFE and fluoropolymers",
+      "non-stick coatings, seals, membranes"
+     ],
+     [
+      "PFAS (PFOS, PFOA and thousands more)",
+      "firefighting foam, textiles, food packaging"
+     ],
+     [
+      "Lithium hexafluorophosphate (LiPF₆)",
+      "electrolyte salt in lithium-ion batteries"
+     ]
+    ],
+    "climate": [
+     [
+      "HFCs",
+      "e.g. HFC-134a, 100-year GWP 1,300 (AR5)"
+     ],
+     [
+      "Sulfur hexafluoride (SF₆) and nitrogen trifluoride (NF₃)",
+      "very high GWP, very long-lived"
+     ],
+     [
+      "Trifluoroacetic acid (TFA)",
+      "a breakdown product of some newer refrigerants, building up in water"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/fluorine-in-your-fridge-your-frying-pan-and-your-teeth/",
+   "pdf": "/assets/briefings/elements/fluorine-briefing.pdf",
+   "post_live_from": "2026-11-27T12:30:00Z"
+  },
+  {
+   "z": 10,
+   "symbol": "Ne",
+   "name": "Neon",
+   "weight": "20.180",
+   "category": "noble-gas",
+   "category_label": "Noble gas",
+   "row": 2,
+   "col": 18,
+   "period": 2,
+   "group": 18,
+   "short": "Inert trace gas in the air. No climate, soil or health effect beyond asphyxiation in confined spaces.",
+   "contexts": {
+    "environmental": "No environmental effect of note.",
+    "engineering": "Lighting, lasers and cryogenics; a by-product of air separation.",
+    "geological": "A trace gas in the atmosphere.",
+    "chemical": "A noble gas: no stable compounds.",
+    "land": "No land use of note."
+   },
+   "briefing_text": {
+    "nature": "A trace gas in air (about 18 parts per million).",
+    "climate": "No effect.",
+    "pollution": "None.",
+    "manufacturing": "Neon signs, lasers (including for chip lithography), cryogenics; a by-product of air separation.",
+    "health": "Non-toxic; asphyxiant in confined spaces.",
+    "hazards": "Gas under pressure. UN1065 (compressed), UN1913 (refrigerated liquid).",
+    "discovery": "Discovered by Ramsay and Travers in 1898; from Greek 'neos', new. Stable."
+   }
+  },
+  {
+   "z": 11,
+   "symbol": "Na",
+   "name": "Sodium",
+   "weight": "22.990",
+   "category": "alkali",
+   "category_label": "Alkali metal",
+   "row": 3,
+   "col": 1,
+   "period": 3,
+   "group": 1,
+   "short": "Salt. Road salt raises chloride in streams and damages verges; too much in the diet raises blood pressure. Sodium-ion batteries are emerging.",
+   "contexts": {
+    "environmental": "Road salt raises chloride in streams; sodium in soils damages structure.",
+    "engineering": "Sodium-ion batteries are emerging; sodium hydroxide and carbonate are bulk chemicals.",
+    "geological": "Rock salt deposits, including those mined at Kilroot near Carrickfergus.",
+    "chemical": "Metal reacts violently with water. Sodium salts are mostly soluble.",
+    "land": "Salt on roads and spray near coasts affects verges and hedges."
+   },
+   "briefing_text": {
+    "nature": "Seawater salt, rock salt and many minerals; the sixth most abundant element in the crust.",
+    "climate": "Sodium-ion batteries are emerging as a lower-cost storage option; soda ash making emits CO₂.",
+    "pollution": "Road salt raises chloride and sodium in streams and damages verges; salty soils lose structure.",
+    "manufacturing": "Salt, caustic soda, soda ash for glass, sodium bicarbonate, de-icing; rock salt mined at Kilroot near Carrickfergus.",
+    "health": "An essential nutrient; too much dietary salt raises blood pressure.",
+    "hazards": "The metal reacts violently with water (H260). UN1428 (sodium).",
+    "discovery": "Isolated by Humphry Davy in 1807 by electrolysis of caustic soda; symbol Na from Latin 'natrium'. Stable."
+   }
+  },
+  {
+   "z": 12,
+   "symbol": "Mg",
+   "name": "Magnesium",
+   "weight": "24.305",
+   "category": "alkaline-earth",
+   "category_label": "Alkaline earth metal",
+   "row": 3,
+   "col": 2,
+   "period": 3,
+   "group": 2,
+   "short": "At the heart of chlorophyll. Low magnesium in spring grass causes grass tetany in cattle and sheep; magnesium-rich basalt can draw down CO₂.",
+   "contexts": {
+    "environmental": "Every chlorophyll molecule holds a magnesium atom, so no magnesium means no photosynthesis. Magnesium-rich rocks such as basalt and olivine absorb CO₂ slowly as they weather, which is the basis of 'enhanced rock weathering' as a carbon removal method, still at the research and trial stage.",
+    "engineering": "Magnesium metal is a third lighter than aluminium and is alloyed for car parts, laptops and aircraft. Most is made in China by the Pidgeon process, which is energy and carbon intensive. Magnesium oxide is used in refractories, animal feed, cements and water treatment. Magnesium and magnesite are on the UK 2024 critical minerals list.",
+    "geological": "Magnesium is the eighth most abundant element in the crust. It is found in dolomite, magnesite, olivine, serpentine and the basalts of the Antrim Plateau, and in seawater as magnesium chloride and sulfate.",
+    "chemical": "Group 2, period 3; an alkaline earth metal. Burns with a dazzling white flame and keeps burning in carbon dioxide and steam, so water makes a magnesium fire worse. Forms Mg²⁺ ions in water.",
+    "land": "Cattle and sheep cannot store magnesium. Fast-growing spring grass, high potassium and heavy nitrogen lower the magnesium cows take in, causing grass tetany (staggers), which can kill within hours. Magnesian (dolomitic) lime supplies magnesium as well as raising pH."
+   },
+   "briefing_text": {
+    "nature": "Dolomite, magnesite, olivine, basalt and seawater; at the centre of every chlorophyll molecule.",
+    "climate": "Magnesium-rich rocks absorb CO₂ as they weather; making the metal is carbon intensive.",
+    "pollution": "Little pollution concern; dust and fume at work.",
+    "manufacturing": "Light alloys, refractories, animal feed, fertiliser, de-icing salts and cements.",
+    "health": "An essential nutrient; low magnesium in grazing cattle and sheep causes grass tetany.",
+    "hazards": "See the magnesium briefing safety tab: powder and swarf are fire risks.",
+    "discovery": "Isolated by Humphry Davy in 1808; named from Magnesia, a district in Greece. Stable."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to magnesium dust and fume and to magnesium oxide. The bigger risk is fire: magnesium powder and swarf are flammable and react with water to release hydrogen.",
+    "classes": [
+     [
+      "Magnesium powder (pyrophoric)",
+      "Pyr. Sol. 1 H250; Water-react. 1 H260 (releases flammable gas with water). Harmonised (CLP Annex VI)."
+     ],
+     [
+      "Magnesium powder or turnings (stabilised)",
+      "Flam. Sol. 1 H228; Water-react. 2 H261. Harmonised (CLP Annex VI)."
+     ],
+     [
+      "Magnesium (massive metal)",
+      "Not classified in solid form, but it burns once alight."
+     ]
+    ],
+    "wels": [
+     [
+      "Magnesium oxide (as Mg)",
+      "10 mg/m³ LTEL inhalable dust; 4 mg/m³ LTEL respirable dust"
+     ]
+    ],
+    "un": [
+     [
+      "UN1418",
+      "Magnesium powder or magnesium alloys powder",
+      "4.3 (4.2)"
+     ],
+     [
+      "UN1869",
+      "Magnesium or magnesium alloys (>50% Mg) in pellets, turnings or ribbons",
+      "4.1"
+     ],
+     [
+      "UN1474",
+      "Magnesium nitrate",
+      "5.1"
+     ]
+    ],
+    "risks": "Never use water or a CO₂ extinguisher on burning magnesium; use dry sand or a Class D powder. Machining swarf and fine powder are the main fire risks in workshops. Magnesium compounds in fertiliser and feed are of low hazard."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Chlorophyll",
+      "the green pigment in every leaf"
+     ],
+     [
+      "Dolomite (CaMg(CO₃)₂) and magnesite (MgCO₃)",
+      "carbonate rocks"
+     ],
+     [
+      "Olivine and serpentine",
+      "magnesium silicates in basalts and ultramafic rocks"
+     ],
+     [
+      "Magnesium in seawater",
+      "about 1.3 g per litre"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Magnesium oxide (MgO)",
+      "refractories, feed supplements, cements"
+     ],
+     [
+      "Magnesium sulfate (kieserite, Epsom salt)",
+      "fertiliser and medicine"
+     ],
+     [
+      "Magnesium hydroxide",
+      "flame retardant and wastewater treatment"
+     ],
+     [
+      "Magnesium chloride",
+      "de-icing and dust suppression"
+     ],
+     [
+      "Magnesium alloys",
+      "light-weighting of vehicles and electronics"
+     ]
+    ],
+    "climate": [
+     [
+      "Calcining magnesite",
+      "releases process CO₂, as with limestone for cement"
+     ],
+     [
+      "Enhanced rock weathering",
+      "spreading crushed basalt or olivine on land to draw down CO₂; research stage"
+     ],
+     [
+      "Light-weighting",
+      "lighter vehicles use less energy"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers/",
+   "pdf": "/assets/briefings/elements/magnesium-briefing.pdf",
+   "post_live_from": "2026-11-29T12:30:00Z"
+  },
+  {
+   "z": 13,
+   "symbol": "Al",
+   "name": "Aluminium",
+   "weight": "26.982",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 3,
+   "col": 13,
+   "period": 3,
+   "group": 13,
+   "short": "Energy-hungry metal covered by CBAM. In acid soils and water it turns toxic to roots and fish; liming locks it up.",
+   "contexts": {
+    "environmental": "Primary smelting uses huge amounts of electricity; recycling uses a small fraction of that energy.",
+    "engineering": "Cans, window frames, vehicles and power lines. Aluminium is covered by EU and UK CBAM.",
+    "geological": "Most abundant metal in the crust; bauxite is the ore.",
+    "chemical": "Forms a protective oxide layer. Soluble aluminium is toxic to fish and roots in acid water.",
+    "land": "In acid soils, aluminium becomes soluble and limits root growth; liming locks it up."
+   },
+   "briefing_text": {
+    "nature": "The most abundant metal in the crust, in clays, feldspars and bauxite. Soluble only in acid conditions.",
+    "climate": "Primary aluminium smelting uses large amounts of electricity and releases perfluorocarbons; recycling uses a small fraction of the energy. Covered by EU and UK CBAM.",
+    "pollution": "Bauxite residue ('red mud') is a large waste stream; acid rain mobilises aluminium that kills fish.",
+    "manufacturing": "Packaging, building frames, vehicles, power lines, cookware.",
+    "health": "Low toxicity at normal exposure; aluminium in dialysis fluid once caused harm.",
+    "hazards": "Powder is flammable and reacts with water (UN1396 uncoated, UN1309 coated). Massive metal is not classified.",
+    "discovery": "Isolated by Hans Christian Ørsted in 1825 and Friedrich Wöhler in 1827; 'aluminium' is the IUPAC spelling. Stable."
+   }
+  },
+  {
+   "z": 14,
+   "symbol": "Si",
+   "name": "Silicon",
+   "weight": "28.085",
+   "category": "metalloid",
+   "category_label": "Metalloid",
+   "row": 3,
+   "col": 14,
+   "period": 3,
+   "group": 14,
+   "short": "Solar panels and chips. Respirable silica dust from cutting stone and concrete causes silicosis.",
+   "contexts": {
+    "environmental": "Respirable crystalline silica dust causes silicosis; a workplace, not a field, problem.",
+    "engineering": "Solar panels, semiconductors, silicones and concrete aggregate.",
+    "geological": "Second most abundant crustal element; quartz and silicate minerals.",
+    "chemical": "Forms silicon–oxygen networks; silicones are silicon–oxygen polymers.",
+    "land": "Quarrying for sand and gravel; silica in soils from weathered rock."
+   },
+   "briefing_text": {
+    "nature": "Second most abundant element in the crust, in quartz, sand and silicate rocks.",
+    "climate": "The base of solar panels; making metallurgical silicon is electricity and carbon intensive.",
+    "pollution": "Respirable crystalline silica from cutting stone and concrete causes silicosis and lung cancer.",
+    "manufacturing": "Solar cells, microchips, silicones, glass, concrete and aggregates, aluminium alloys.",
+    "health": "Silicon itself is low in toxicity; respirable silica dust is the hazard.",
+    "hazards": "Respirable crystalline silica WEL 0.1 mg/m³ (EH40). Silicon powder is flammable.",
+    "discovery": "Isolated by Jöns Jacob Berzelius in 1824; from Latin 'silex', flint. Stable."
+   }
+  },
+  {
+   "z": 15,
+   "symbol": "P",
+   "name": "Phosphorus",
+   "weight": "30.974",
+   "category": "nonmetal",
+   "category_label": "Reactive non-metal",
+   "row": 3,
+   "col": 15,
+   "period": 3,
+   "group": 15,
+   "short": "Essential crop nutrient and the main cause of Lough Neagh's algal blooms. Northern Ireland's farms run a phosphorus surplus.",
+   "contexts": {
+    "environmental": "Phosphorus is the nutrient that limits plant and algal growth in most fresh water. Too much of it, washed or leached from farmland, slurry and sewage, feeds the algal blooms that have covered Lough Neagh. DAERA describes excess phosphorus as the main cause of poor water quality in Northern Ireland.",
+    "engineering": "Mined phosphate rock is turned into fertiliser with sulfuric acid, making phosphoric acid and phosphogypsum waste. Phosphorus is also recovered from wastewater as struvite, and lithium iron phosphate (LFP) is now a leading battery chemistry.",
+    "geological": "Phosphorus is not found free in nature. It is mined as phosphate rock (apatite), much of it from Morocco and Western Sahara. Phosphate rock carries cadmium, uranium and fluoride as impurities. Phosphorus is on the UK 2024 critical minerals list.",
+    "chemical": "Group 15, period 3. White phosphorus is a waxy solid that catches fire on its own in air and is very toxic; red phosphorus is stable and is used on match strikers. In soils and water it is almost always present as phosphate (PO₄³⁻), which binds tightly to iron, aluminium and calcium.",
+    "land": "Northern Ireland's farm system brings in more phosphorus, in feed and fertiliser, than it sends out in food. The surplus builds up in soil. The Soil Nutrient Health Scheme has found many fields above the agronomic target index. Fields above the target need no more phosphorus for years, and run-off from them reaches streams."
+   },
+   "briefing_text": {
+    "nature": "Phosphate rock (apatite), bones and teeth, soil and manure; never free in nature.",
+    "climate": "Indirect: fertiliser making uses energy, and phosphorus-rich lakes emit more methane.",
+    "pollution": "Excess phosphorus causes algal blooms, including in Lough Neagh.",
+    "manufacturing": "Fertilisers, phosphoric acid, food additives, LFP batteries, flame retardants, pesticides.",
+    "health": "Essential nutrient; white phosphorus is highly toxic.",
+    "hazards": "See the phosphorus briefing safety tab.",
+    "discovery": "Discovered by Hennig Brand in 1669 by boiling down urine, the first element found by a known person; from Greek for 'light-bearer'. Stable."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to phosphorus and its compounds. White phosphorus is one of the most dangerous elements to handle; it is not something a farm or general workshop should ever hold.",
+    "classes": [
+     [
+      "White (yellow) phosphorus",
+      "Pyr. Sol. 1 H250 (catches fire spontaneously in air); Acute Tox. 2 H300 + H330 (fatal if swallowed or inhaled); Skin Corr. 1A H314; Aquatic Acute 1 H400. Harmonised (CLP Annex VI)."
+     ],
+     [
+      "Red phosphorus",
+      "Flam. Sol. 1 H228 (flammable solid); Aquatic Chronic 3 H412. Harmonised (CLP Annex VI)."
+     ]
+    ],
+    "wels": [
+     [
+      "Phosphine",
+      "0.1 ppm LTEL; 0.2 ppm STEL"
+     ],
+     [
+      "Orthophosphoric acid",
+      "1 mg/m³ LTEL; 2 mg/m³ STEL"
+     ],
+     [
+      "Yellow phosphorus",
+      "0.1 mg/m³ LTEL; 0.3 mg/m³ STEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1381",
+      "Phosphorus, white or yellow, dry or under water or in solution",
+      "4.2 (6.1)"
+     ],
+     [
+      "UN2447",
+      "Phosphorus, white, molten",
+      "4.2 (6.1)"
+     ],
+     [
+      "UN1338",
+      "Phosphorus, amorphous (red phosphorus)",
+      "4.1"
+     ],
+     [
+      "UN1805",
+      "Phosphoric acid, solution",
+      "8"
+     ],
+     [
+      "UN2199",
+      "Phosphine",
+      "2.3 (2.1)"
+     ]
+    ],
+    "risks": "White phosphorus ignites in air at around 30 °C, burns deep into skin and is fatal in small doses; it is kept under water. Red phosphorus is far safer but burns easily and can release phosphine if contaminated. Phosphate fertilisers themselves are low hazard to people; the harm is to water."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Apatite (calcium phosphate)",
+      "the mineral in phosphate rock, bones and teeth"
+     ],
+     [
+      "Orthophosphate (PO₄³⁻)",
+      "the form plants take up and the form that feeds algae"
+     ],
+     [
+      "Organic phosphorus",
+      "in manure, soil organic matter, DNA and ATP"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Phosphoric acid (H₃PO₄)",
+      "made from rock and sulfuric acid; fertilisers, food, metal treatment"
+     ],
+     [
+      "MAP, DAP and triple superphosphate",
+      "the main phosphate fertilisers"
+     ],
+     [
+      "Struvite (MgNH₄PO₄·6H₂O)",
+      "recovered from wastewater and digestate as a slow-release fertiliser"
+     ],
+     [
+      "Lithium iron phosphate (LiFePO₄)",
+      "battery cathode material"
+     ],
+     [
+      "Organophosphates",
+      "pesticides such as glyphosate and historic sheep dips"
+     ],
+     [
+      "Aluminium phosphide",
+      "grain fumigant that releases toxic phosphine gas (UN1397)"
+     ]
+    ],
+    "climate": [
+     [
+      "No phosphorus greenhouse gas",
+      "phosphorus acts on climate indirectly"
+     ],
+     [
+      "Algal blooms",
+      "nutrient-rich lakes emit more methane"
+     ],
+     [
+      "Fertiliser manufacture",
+      "energy for mining, acid production and transport"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough/",
+   "pdf": "/assets/briefings/elements/phosphorus-briefing.pdf",
+   "post_live_from": "2026-11-24T12:30:00Z"
+  },
+  {
+   "z": 16,
+   "symbol": "S",
+   "name": "Sulfur",
+   "weight": "32.06",
+   "category": "nonmetal",
+   "category_label": "Reactive non-metal",
+   "row": 3,
+   "col": 16,
+   "period": 3,
+   "group": 16,
+   "short": "Once acid rain, now a fertiliser crops lack. Hydrogen sulfide from slurry kills; SF₆ in switchgear is the strongest greenhouse gas in common use.",
+   "contexts": {
+    "environmental": "Sulfur dioxide from coal and oil caused acid rain and smog. UK emissions fell by 98% between 1970 and 2022, mainly because coal use in power stations ended. Sulfate particles in the air reflect sunlight and cool the climate, so cleaner air has removed some masking of warming. Hydrogen sulfide from slurry is the gas that kills farmers.",
+    "engineering": "Most sulfur now comes from cleaning oil and gas, not mining. It is turned into sulfuric acid, the most produced industrial chemical, used for fertilisers, batteries and metal processing. Sulfur hexafluoride (SF₆), an insulating gas in electrical switchgear, is the most potent greenhouse gas regulated under the UNFCCC.",
+    "geological": "Sulfur occurs as native sulfur near volcanoes, as sulfides such as pyrite (fool's gold) and galena, and as sulfates such as gypsum. Pyrite exposed to air and water makes acid mine drainage.",
+    "chemical": "Group 16, period 3. Spelled 'sulfur' by IUPAC and the Royal Society of Chemistry; 'sulphur' remains common in UK law and HSE guidance. Oxidation states run from −2 (sulfide, H₂S) to +6 (sulfate, sulfuric acid).",
+    "land": "With less sulfur falling in rain, many crops and grass silage now need sulfur fertiliser. Sulfur is one of the nutrients reported under Northern Ireland's Soil Nutrient Health Scheme. Gypsum and other sulfates in soil, plasterboard waste and landfill can produce hydrogen sulfide."
+   },
+   "briefing_text": {
+    "nature": "Volcanic sulfur, sulfide and sulfate minerals, hydrogen sulfide from bogs and slurry, and dimethyl sulfide from the sea.",
+    "climate": "Sulfate particles cool the climate; SF₆ is the most potent greenhouse gas in common use.",
+    "pollution": "Sulfur dioxide caused acid rain; hydrogen sulfide from slurry kills.",
+    "manufacturing": "Sulfuric acid, fertilisers, vulcanised rubber, gypsum board, batteries.",
+    "health": "Essential in proteins; SO₂ and H₂S are toxic.",
+    "hazards": "See the sulfur briefing safety tab.",
+    "discovery": "Known since antiquity as brimstone; recognised as an element by Lavoisier in 1777. Stable."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to sulfur and its compounds. On farms, the controlling risk is hydrogen sulfide from slurry: HSENI warns that one breath at high concentration can kill.",
+    "classes": [
+     [
+      "Sulfur (element)",
+      "Skin Irrit. 2 H315 (causes skin irritation). Harmonised (CLP Annex VI). Sulfur dust is also combustible and can explode."
+     ]
+    ],
+    "wels": [
+     [
+      "Sulfur",
+      "No specific WEL; general dust limits apply (10 mg/m³ inhalable, 4 mg/m³ respirable)"
+     ],
+     [
+      "Hydrogen sulfide",
+      "5 ppm LTEL; 10 ppm STEL"
+     ],
+     [
+      "Sulfur dioxide",
+      "0.5 ppm LTEL; 1 ppm STEL (from 2018)"
+     ],
+     [
+      "Sulfuric acid (mist)",
+      "0.05 mg/m³ LTEL, thoracic fraction"
+     ],
+     [
+      "Sulfur hexafluoride",
+      "1,000 ppm LTEL; 1,250 ppm STEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1350",
+      "Sulphur (some formed sulphur such as prills or granules may be exempt; check ADR special provision 242)",
+      "4.1"
+     ],
+     [
+      "UN2448",
+      "Sulphur, molten",
+      "4.1"
+     ],
+     [
+      "UN1053",
+      "Hydrogen sulphide",
+      "2.3 (2.1)"
+     ],
+     [
+      "UN1079",
+      "Sulphur dioxide",
+      "2.3 (8)"
+     ],
+     [
+      "UN1830",
+      "Sulphuric acid",
+      "8"
+     ],
+     [
+      "UN1080",
+      "Sulphur hexafluoride",
+      "2.2"
+     ]
+    ],
+    "risks": "Solid sulfur is low in toxicity but burns with a blue flame to give choking sulfur dioxide, and its dust can explode. Molten sulfur releases hydrogen sulfide. Hydrogen sulfide deadens the sense of smell at high concentration, so the 'rotten eggs' warning disappears just when it matters."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Hydrogen sulfide (H₂S)",
+      "from slurry, bogs, sewers and volcanoes"
+     ],
+     [
+      "Dimethyl sulfide (DMS)",
+      "released by marine plankton; seeds clouds over the sea"
+     ],
+     [
+      "Pyrite (FeS₂) and gypsum (CaSO₄·2H₂O)",
+      "common sulfur minerals"
+     ],
+     [
+      "Sulfate (SO₄²⁻)",
+      "the form plants take up"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Sulfuric acid (H₂SO₄)",
+      "fertiliser production, batteries, metal pickling"
+     ],
+     [
+      "Ammonium sulfate and sulfur-containing fertilisers",
+      "supply sulfur to grass and crops"
+     ],
+     [
+      "Gypsum and plasterboard",
+      "building material; must be kept separate from biodegradable waste in landfill"
+     ],
+     [
+      "Sulfur hexafluoride (SF₆)",
+      "insulating gas in electrical switchgear"
+     ]
+    ],
+    "climate": [
+     [
+      "Sulfate aerosols",
+      "cool the climate by reflecting sunlight; their decline has unmasked some warming"
+     ],
+     [
+      "Sulfur hexafluoride (SF₆)",
+      "100-year global warming potential of 23,500 (AR5) and a lifetime of thousands of years"
+     ],
+     [
+      "Shipping fuel",
+      "the global 0.50% sulfur cap from 2020 cut ship SO₂ and some cooling with it"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/sulfur-acid-rains-ingredient-now-a-fertiliser-we-buy/",
+   "pdf": "/assets/briefings/elements/sulfur-briefing.pdf",
+   "post_live_from": "2026-11-26T12:30:00Z"
+  },
+  {
+   "z": 17,
+   "symbol": "Cl",
+   "name": "Chlorine",
+   "weight": "35.45",
+   "category": "halogen",
+   "category_label": "Halogen",
+   "row": 3,
+   "col": 17,
+   "period": 3,
+   "group": 17,
+   "short": "Disinfects drinking water. Chlorine from CFCs thinned the ozone layer; persistent organochlorines (PCBs, dioxins) build up in food chains.",
+   "contexts": {
+    "environmental": "Chlorine from CFCs damaged the ozone layer; chloride from road salt and effluent raises river salinity.",
+    "engineering": "Water disinfection, PVC, solvents and pharmaceuticals.",
+    "geological": "Found as chloride in seawater and salt deposits.",
+    "chemical": "Toxic yellow-green gas; strong oxidiser. Mixing bleach and acid releases it.",
+    "land": "Saline soils near coasts; chloride runoff from salted roads."
+   },
+   "briefing_text": {
+    "nature": "Chloride in seawater and salt deposits; natural organochlorines are made by some seaweeds and fungi.",
+    "climate": "Chlorine from CFCs destroyed stratospheric ozone; CFCs are also strong greenhouse gases, now phased out under the Montreal Protocol.",
+    "pollution": "Persistent organochlorines (DDT, PCBs, dioxins) build up in food chains; chloride from road salt raises river salinity.",
+    "manufacturing": "Water disinfection, PVC, solvents, pharmaceuticals, bleach; made by electrolysis of brine.",
+    "health": "Chloride is essential; chlorine gas damages the lungs.",
+    "hazards": "Chlorine: Press. Gas, Acute Tox. 3 H331, Aquatic Acute 1. Never mix bleach with acid. UN1017.",
+    "discovery": "Prepared by Carl Scheele in 1774; shown to be an element by Humphry Davy in 1810; from Greek 'chloros', pale green. Stable."
+   }
+  },
+  {
+   "z": 18,
+   "symbol": "Ar",
+   "name": "Argon",
+   "weight": "39.95",
+   "category": "noble-gas",
+   "category_label": "Noble gas",
+   "row": 3,
+   "col": 18,
+   "period": 3,
+   "group": 18,
+   "short": "Nearly 1% of air; fills double glazing and shields welds. No climate effect; asphyxiant in pits.",
+   "contexts": {
+    "environmental": "No climate effect.",
+    "engineering": "Shielding gas for welding; filling for double glazing; a by-product of air separation.",
+    "geological": "Produced by decay of potassium-40 in rocks.",
+    "chemical": "A noble gas: no stable compounds. Asphyxiant in confined spaces.",
+    "land": "No land use of note."
+   },
+   "briefing_text": {
+    "nature": "Nearly 1% of air, made by decay of potassium-40 in rocks over geological time.",
+    "climate": "No effect.",
+    "pollution": "None.",
+    "manufacturing": "Welding shield gas, double-glazing fill, steelmaking, light bulbs.",
+    "health": "Non-toxic; asphyxiant in confined spaces such as welding pits.",
+    "hazards": "Heavier than air; collects in low spaces. UN1006 (compressed), UN1951 (refrigerated liquid).",
+    "discovery": "Discovered by Lord Rayleigh and William Ramsay in 1894; from Greek 'argos', idle. Stable."
+   }
+  },
+  {
+   "z": 19,
+   "symbol": "K",
+   "name": "Potassium",
+   "weight": "39.098",
+   "category": "alkali",
+   "category_label": "Alkali metal",
+   "row": 4,
+   "col": 1,
+   "period": 4,
+   "group": 1,
+   "short": "Major crop nutrient (potash) and plentiful in slurry. Too much in grass blocks magnesium uptake in livestock.",
+   "contexts": {
+    "environmental": "Excess potassium in grass can lock out magnesium in livestock.",
+    "engineering": "Potash fertiliser; potassium hydroxide for soaps and batteries.",
+    "geological": "Mined as potash from evaporites (for example under North Yorkshire).",
+    "chemical": "Very reactive metal; potassium salts are soluble.",
+    "land": "Soil K indices guide fertiliser; slurry is rich in potassium."
+   },
+   "briefing_text": {
+    "nature": "Feldspars, micas and clays; potash deposits; a major plant nutrient.",
+    "climate": "Potash mining and fertiliser transport carry energy costs; potassium-40 gives a small natural radioactivity.",
+    "pollution": "Excess potassium in grass can induce magnesium deficiency in livestock.",
+    "manufacturing": "Potash fertiliser, potassium hydroxide, soaps, glass.",
+    "health": "Essential for nerves and muscles; too much or too little affects the heart.",
+    "hazards": "The metal reacts violently with water (H260). UN2257.",
+    "discovery": "Isolated by Humphry Davy in 1807, his first metal by electrolysis; symbol K from Latin 'kalium'. Stable (potassium-40 is a natural radioactive isotope)."
+   }
+  },
+  {
+   "z": 20,
+   "symbol": "Ca",
+   "name": "Calcium",
+   "weight": "40.078",
+   "category": "alkaline-earth",
+   "category_label": "Alkaline earth metal",
+   "row": 4,
+   "col": 2,
+   "period": 4,
+   "group": 2,
+   "short": "Limestone, chalk and lime. Liming fixes acid soils; cement and lime making release CO₂ and are covered by CBAM.",
+   "contexts": {
+    "environmental": "Liming soils and quarrying limestone release CO₂ from carbonate.",
+    "engineering": "Cement and lime (CBAM good: cement), plaster, flue-gas desulfurisation.",
+    "geological": "Limestone, chalk (the white cliffs of Antrim) and gypsum.",
+    "chemical": "Reactive metal; calcium carbonate dissolves in acid.",
+    "land": "Lime raises soil pH; most NI grassland soils need lime."
+   },
+   "briefing_text": {
+    "nature": "Limestone, chalk, gypsum and shells; bones and teeth. The white cliffs of the Antrim coast are chalk.",
+    "climate": "Cement and lime making release CO₂ from limestone as well as from fuel; covered by EU and UK CBAM (cement).",
+    "pollution": "Liming acid soils and lakes reduces aluminium toxicity; quarry dust is a local nuisance.",
+    "manufacturing": "Cement, lime, plaster, steelmaking flux, flue-gas desulfurisation.",
+    "health": "Essential for bones; quicklime burns skin and eyes.",
+    "hazards": "Calcium metal reacts with water (UN1401); quicklime is Skin Irrit. and Eye Dam. 1.",
+    "discovery": "Isolated by Humphry Davy in 1808; from Latin 'calx', lime. Stable."
+   }
+  },
+  {
+   "z": 21,
+   "symbol": "Sc",
+   "name": "Scandium",
+   "weight": "44.956",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 3,
+   "period": 4,
+   "group": 3,
+   "short": "Rare metal in light aluminium alloys and fuel cells. No soil, climate or health role of note.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Aluminium-scandium alloys for aerospace; solid oxide fuel cells.",
+    "geological": "Dispersed in many ores; recovered as a by-product.",
+    "chemical": "Behaves like the rare earths.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Widely dispersed at low levels; rarely concentrated.",
+    "climate": "Used in solid oxide fuel cells and light aluminium alloys.",
+    "pollution": "Little data.",
+    "manufacturing": "Aluminium-scandium alloys, stadium lighting, fuel cells.",
+    "health": "Low toxicity data; treated with care as a fine dust.",
+    "hazards": "Metal powder is flammable.",
+    "discovery": "Discovered by Lars Nilson in 1879, filling a gap Mendeleev had predicted; named after Scandinavia. Stable."
+   }
+  },
+  {
+   "z": 22,
+   "symbol": "Ti",
+   "name": "Titanium",
+   "weight": "47.867",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 4,
+   "period": 4,
+   "group": 4,
+   "short": "Light, strong metal; its oxide whitens paint. Titanium dioxide was banned as a food additive in the EU in 2022.",
+   "contexts": {
+    "environmental": "Titanium dioxide pigment production generates acidic wastes.",
+    "engineering": "Aircraft, implants and desalination plant; TiO₂ is in paints, plastics and sunscreens.",
+    "geological": "Ores are ilmenite and rutile, from beach sands and igneous rocks.",
+    "chemical": "Protective oxide layer; metal powder is flammable.",
+    "land": "Mineral sand mining in coastal areas."
+   },
+   "briefing_text": {
+    "nature": "Ilmenite and rutile in igneous rocks and beach sands.",
+    "climate": "Titanium is light and durable; titanium dioxide production is energy intensive.",
+    "pollution": "TiO₂ production produces acidic wastes; TiO₂ nanoparticles are studied for effects in water.",
+    "manufacturing": "Aircraft, implants, desalination plant; TiO₂ whitens paint, plastics, paper and sunscreen.",
+    "health": "Metal is biocompatible; TiO₂ as a food additive (E171) was banned in the EU in 2022.",
+    "hazards": "Powder is flammable (UN2546, UN1352).",
+    "discovery": "Found by William Gregor in Cornwall in 1791; named by Martin Klaproth after the Titans. Stable."
+   }
+  },
+  {
+   "z": 23,
+   "symbol": "V",
+   "name": "Vanadium",
+   "weight": "50.942",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 5,
+   "period": 4,
+   "group": 5,
+   "short": "Strengthens steel and stores renewable power in flow batteries. Released by burning heavy oil; its pentoxide is a suspected carcinogen.",
+   "contexts": {
+    "environmental": "Released from burning heavy fuel oil.",
+    "engineering": "High-strength steel; vanadium redox flow batteries for grid storage.",
+    "geological": "In magnetite ores and some oil residues; on the 2022 UK critical minerals list.",
+    "chemical": "Several oxidation states; vanadium pentoxide is toxic.",
+    "land": "Little land issue."
+   },
+   "briefing_text": {
+    "nature": "In magnetite ores, some shales, crude oil and coal.",
+    "climate": "Vanadium redox flow batteries store renewable power; vanadium strengthens steel.",
+    "pollution": "Released by burning heavy fuel oil and coal.",
+    "manufacturing": "High-strength steel, flow batteries, catalysts for sulfuric acid.",
+    "health": "Vanadium pentoxide is toxic and a suspected carcinogen.",
+    "hazards": "Vanadium pentoxide: Muta. 2, Carc. 1B, Repr. 2 (harmonised). UN2862.",
+    "discovery": "Found in 1801 by Andrés Manuel del Río, rediscovered in 1830 by Nils Sefström; named after Vanadís (Freyja). Stable."
+   }
+  },
+  {
+   "z": 24,
+   "symbol": "Cr",
+   "name": "Chromium",
+   "weight": "51.996",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 6,
+   "period": 4,
+   "group": 6,
+   "short": "Makes steel stainless. Hexavalent chromium from plating and tanning is a carcinogen and a contaminated-land priority.",
+   "contexts": {
+    "environmental": "Hexavalent chromium (Cr(VI)) is carcinogenic and a contaminated-land priority.",
+    "engineering": "Stainless steel, plating and tanning.",
+    "geological": "Ore is chromite.",
+    "chemical": "Cr(III) is a trace nutrient; Cr(VI) is toxic and mobile in water.",
+    "land": "Old tanneries, plating works and chromite-ore residues leave contaminated sites."
+   },
+   "briefing_text": {
+    "nature": "Chromite ore; small amounts in most soils.",
+    "climate": "Essential to stainless steel used in energy plant.",
+    "pollution": "Hexavalent chromium from plating, tanning and pigments is a priority contaminant in water and land.",
+    "manufacturing": "Stainless steel, plating, leather tanning, pigments.",
+    "health": "Chromium(III) is a trace nutrient; chromium(VI) causes lung cancer and skin ulcers.",
+    "hazards": "Chromium(VI) compounds: Carc. 1B, skin sensitiser; strict WELs.",
+    "discovery": "Discovered by Louis-Nicolas Vauquelin in 1797; from Greek 'chroma', colour. Stable."
+   }
+  },
+  {
+   "z": 25,
+   "symbol": "Mn",
+   "name": "Manganese",
+   "weight": "54.938",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 7,
+   "period": 4,
+   "group": 7,
+   "short": "Steel and battery metal and a plant micronutrient. Dissolves in waterlogged and peaty ground, staining water supplies.",
+   "contexts": {
+    "environmental": "Manganese dissolves in waterlogged soils and peaty water, staining supplies.",
+    "engineering": "Steel deoxidiser; battery cathodes.",
+    "geological": "Manganese oxides and nodules on the ocean floor.",
+    "chemical": "Many oxidation states; permanganate is a strong oxidiser.",
+    "land": "Deficiency in limed, high-organic soils; toxicity in acid wet soils."
+   },
+   "briefing_text": {
+    "nature": "Manganese oxides in rocks and soils; nodules on the ocean floor.",
+    "climate": "Used in steel and in battery cathodes.",
+    "pollution": "Dissolves in waterlogged soils and peaty water, staining supplies and blocking pipes.",
+    "manufacturing": "Steelmaking, aluminium cans, batteries, fertiliser micronutrient.",
+    "health": "Essential trace nutrient; chronic exposure to fume (welding, mining) affects the nervous system.",
+    "hazards": "Manganese and inorganic compounds WEL 0.2 mg/m³ inhalable, 0.05 mg/m³ respirable (EH40).",
+    "discovery": "Isolated by Johan Gottlieb Gahn in 1774; name from magnesia nigra. Stable."
+   }
+  },
+  {
+   "z": 26,
+   "symbol": "Fe",
+   "name": "Iron",
+   "weight": "55.845",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 8,
+   "period": 4,
+   "group": 8,
+   "short": "Steel: a major CO₂ source and a CBAM good. Iron binds phosphate in soil; ochre from old mines smothers streams.",
+   "contexts": {
+    "environmental": "Blast-furnace steelmaking is a major CO₂ source; scrap and hydrogen routes cut it.",
+    "engineering": "Structural steel, reinforcement, machinery. Iron and steel are covered by EU and UK CBAM.",
+    "geological": "Haematite and magnetite ores; laterite iron ores formed between the Antrim lavas.",
+    "chemical": "Rusts in air and water; iron binds phosphate in soils.",
+    "land": "Ochre in drains and streams from iron-rich groundwater and old mines."
+   },
+   "briefing_text": {
+    "nature": "Fourth most abundant element in the crust; haematite and magnetite ores, and the Earth's core.",
+    "climate": "Blast-furnace steel is a major CO₂ source; scrap-based and hydrogen routes cut it. Iron and steel are covered by EU and UK CBAM.",
+    "pollution": "Iron ochre from old mines and iron-rich drains smothers stream beds.",
+    "manufacturing": "Steel for construction, vehicles and machinery; cast iron.",
+    "health": "Essential for blood; iron overdose is dangerous to children.",
+    "hazards": "Iron powder can be flammable; metal is not classified.",
+    "discovery": "Used since about 1200 BC (the Iron Age); symbol Fe from Latin 'ferrum'. Stable."
+   }
+  },
+  {
+   "z": 27,
+   "symbol": "Co",
+   "name": "Cobalt",
+   "weight": "58.933",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 9,
+   "period": 4,
+   "group": 9,
+   "short": "Battery and turbine metal with hard supply chains. Trace nutrient for sheep (cobalt 'pine'); some compounds are carcinogens.",
+   "contexts": {
+    "environmental": "Mining in some regions raises human-rights and pollution concerns.",
+    "engineering": "Lithium-ion cathodes, jet-engine superalloys, magnets.",
+    "geological": "Mostly a by-product of copper and nickel mining; on the UK critical minerals list.",
+    "chemical": "Vitamin B12 contains cobalt; some cobalt compounds are carcinogens.",
+    "land": "Cobalt-deficient pasture causes 'pine' in sheep; supplemented in minerals."
+   },
+   "briefing_text": {
+    "nature": "With copper and nickel ores; traces in soils.",
+    "climate": "Used in battery cathodes and superalloys for turbines.",
+    "pollution": "Mining in some regions brings serious human-rights and pollution concerns.",
+    "manufacturing": "Batteries, jet-engine superalloys, magnets, catalysts, blue pigments.",
+    "health": "Part of vitamin B12; some cobalt compounds are carcinogens.",
+    "hazards": "Cobalt metal: Carc. 1B, Repr. 1B, sensitiser (harmonised).",
+    "discovery": "Isolated by Georg Brandt in about 1735; from German 'Kobold', a goblin of the mines. Stable."
+   }
+  },
+  {
+   "z": 28,
+   "symbol": "Ni",
+   "name": "Nickel",
+   "weight": "58.693",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 10,
+   "period": 4,
+   "group": 10,
+   "short": "Stainless steel and battery metal. A common skin allergen; smelting releases sulfur dioxide.",
+   "contexts": {
+    "environmental": "Nickel refining emits sulfur dioxide; nickel is a common contact allergen.",
+    "engineering": "Stainless steel, plating, battery cathodes.",
+    "geological": "Laterite and sulfide ores.",
+    "chemical": "Some nickel compounds are carcinogens.",
+    "land": "Ultramafic soils are naturally rich in nickel."
+   },
+   "briefing_text": {
+    "nature": "Laterite and sulfide ores; ultramafic soils.",
+    "climate": "Nickel-rich cathodes give batteries more range; nickel mining can clear forest.",
+    "pollution": "Smelting releases sulfur dioxide and metal dust.",
+    "manufacturing": "Stainless steel, batteries, plating, coins.",
+    "health": "A common skin allergen; some nickel compounds are carcinogens.",
+    "hazards": "Nickel metal: Carc. 2, skin sensitiser (harmonised).",
+    "discovery": "Isolated by Axel Cronstedt in 1751; from German 'Kupfernickel', devil's copper. Stable."
+   }
+  },
+  {
+   "z": 29,
+   "symbol": "Cu",
+   "name": "Copper",
+   "weight": "63.546",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 11,
+   "period": 4,
+   "group": 11,
+   "short": "Wiring for electrification. Toxic to aquatic life; builds up in soils from pig slurry and fungicides; too much poisons sheep.",
+   "contexts": {
+    "environmental": "Toxic to aquatic life; copper fungicides and antifouling build up in soils and sediments.",
+    "engineering": "Electrical cables, motors, heat exchangers. Demand rises with electrification.",
+    "geological": "Porphyry and sulfide ores; historic mining in Ireland, including Avoca.",
+    "chemical": "Good conductor; copper salts are toxic to fungi and algae.",
+    "land": "Trace nutrient for livestock; pig slurry can raise soil copper."
+   },
+   "briefing_text": {
+    "nature": "Copper sulfide and oxide ores; traces in soil and food.",
+    "climate": "Demand rises with electrification: cables, motors, renewables.",
+    "pollution": "Toxic to aquatic life; copper fungicides and antifouling paint build up in soils and sediments.",
+    "manufacturing": "Wiring, plumbing, motors, heat exchangers, brass and bronze.",
+    "health": "Essential trace nutrient; too much is toxic, especially to sheep.",
+    "hazards": "Copper powder: Aquatic hazards. Massive metal not classified.",
+    "discovery": "Used since about 9000 BC; symbol Cu from Latin 'cuprum', from Cyprus. Stable."
+   }
+  },
+  {
+   "z": 30,
+   "symbol": "Zn",
+   "name": "Zinc",
+   "weight": "65.38",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 4,
+   "col": 12,
+   "period": 4,
+   "group": 12,
+   "short": "Galvanises steel. Washes off roofs and roads into drains, harming aquatic life; an essential nutrient for people and stock.",
+   "contexts": {
+    "environmental": "Washes off galvanised and roofing surfaces into drains; toxic to aquatic life.",
+    "engineering": "Galvanising, die-casting, brass, batteries.",
+    "geological": "Sphalerite ore; Ireland's Tara mine is one of Europe's largest zinc mines.",
+    "chemical": "Essential trace nutrient; zinc oxide is used in creams and rubber.",
+    "land": "Pig slurry and sewage sludge can raise soil zinc."
+   },
+   "briefing_text": {
+    "nature": "Sphalerite ore; Ireland's Tara mine is among Europe's largest.",
+    "climate": "Galvanising extends the life of steel; zinc batteries are researched for storage.",
+    "pollution": "Runoff from galvanised roofs and roads; toxic to aquatic life.",
+    "manufacturing": "Galvanising, die-casting, brass, rubber, sunscreen.",
+    "health": "Essential trace nutrient; zinc fume causes 'metal fume fever'.",
+    "hazards": "Zinc powder (stabilised): Aquatic Acute/Chronic 1 (harmonised); powder reacts with water (UN1436).",
+    "discovery": "Used in brass since antiquity; isolated in Europe by Andreas Marggraf in 1746. Stable."
+   }
+  },
+  {
+   "z": 31,
+   "symbol": "Ga",
+   "name": "Gallium",
+   "weight": "69.723",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 4,
+   "col": 13,
+   "period": 4,
+   "group": 13,
+   "short": "Makes efficient LEDs and power electronics. A critical mineral with exports controlled by China; no soil or climate role.",
+   "contexts": {
+    "environmental": "Little environmental concern at current use.",
+    "engineering": "Gallium nitride LEDs and power electronics; gallium arsenide chips.",
+    "geological": "By-product of aluminium and zinc refining; on the UK critical minerals list.",
+    "chemical": "Liquid just above room temperature; attacks aluminium.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Very dispersed; recovered as a by-product of bauxite and zinc processing.",
+    "climate": "Gallium nitride makes efficient LEDs and power electronics for chargers, inverters and EVs.",
+    "pollution": "Little environmental concern at present use.",
+    "manufacturing": "LEDs, radio-frequency chips, power electronics, solar cells. On the UK critical minerals list; China dominates supply and controls exports.",
+    "health": "Low toxicity; some compounds used in medicine.",
+    "hazards": "Liquid just above room temperature; corrodes aluminium (UN2803). Metal is Skin Corr./Eye Dam. by many suppliers.",
+    "discovery": "Discovered by Paul-Émile Lecoq de Boisbaudran in 1875, as Mendeleev predicted; named after Gallia (France). Stable."
+   }
+  },
+  {
+   "z": 32,
+   "symbol": "Ge",
+   "name": "Germanium",
+   "weight": "72.630",
+   "category": "metalloid",
+   "category_label": "Metalloid",
+   "row": 4,
+   "col": 14,
+   "period": 4,
+   "group": 14,
+   "short": "Fibre optics and satellite solar cells. Little environmental concern; supply controlled by China.",
+   "contexts": {
+    "environmental": "Little environmental concern.",
+    "engineering": "Fibre optics, infrared lenses, solar cells for satellites.",
+    "geological": "By-product of zinc and coal; supply concentrated.",
+    "chemical": "Semiconductor like silicon.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Traces in zinc ores and some coals.",
+    "climate": "Used in high-efficiency solar cells for satellites and in infrared optics.",
+    "pollution": "Little concern.",
+    "manufacturing": "Fibre-optic glass, infrared lenses, PET catalyst in some regions, semiconductors. Export controls apply in China.",
+    "health": "Low toxicity; some 'germanium supplements' have caused kidney damage.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Clemens Winkler in 1886; named after Germany. Stable."
+   }
+  },
+  {
+   "z": 33,
+   "symbol": "As",
+   "name": "Arsenic",
+   "weight": "74.922",
+   "category": "metalloid",
+   "category_label": "Metalloid",
+   "row": 4,
+   "col": 15,
+   "period": 4,
+   "group": 15,
+   "short": "Natural in some groundwater and a legacy of sheep dip and timber treatment. A carcinogen in drinking water and a contaminated-land priority.",
+   "contexts": {
+    "environmental": "Arsenic in groundwater is a major global health problem; also from old pesticides and timber treatment.",
+    "engineering": "Semiconductors (gallium arsenide); historic wood preservative (CCA).",
+    "geological": "In sulfide ores and some sedimentary rocks.",
+    "chemical": "Inorganic arsenic is a carcinogen.",
+    "land": "Old sheep-dip, timber-treatment and mine sites can be contaminated."
+   },
+   "briefing_text": {
+    "nature": "In sulfide ores, some shales and groundwater; naturally high in groundwater in parts of South Asia.",
+    "climate": "No direct role; gallium arsenide is used in some solar cells.",
+    "pollution": "Arsenic in drinking water is a major global health problem; also from old pesticides, wood preservative (CCA), mining and smelting.",
+    "manufacturing": "Semiconductors, historic pesticides and timber treatment, lead alloys.",
+    "health": "Inorganic arsenic causes cancers and skin lesions; drinking-water limit 10 µg/l.",
+    "hazards": "Arsenic compounds: Acute Tox. 3, Carc. 1A. Arsine gas is extremely toxic (UN2188). UN1558 (arsenic).",
+    "discovery": "Known in antiquity; isolated by Albertus Magnus in about 1250. Stable."
+   }
+  },
+  {
+   "z": 34,
+   "symbol": "Se",
+   "name": "Selenium",
+   "weight": "78.971",
+   "category": "nonmetal",
+   "category_label": "Reactive non-metal",
+   "row": 4,
+   "col": 16,
+   "period": 4,
+   "group": 16,
+   "short": "Trace nutrient many UK and Irish soils lack, so livestock are supplemented. Toxic in excess to birds and fish.",
+   "contexts": {
+    "environmental": "Selenium-poor soils give low-selenium grass; excess is toxic to birds and fish.",
+    "engineering": "Glass decolouriser, electronics, photovoltaics.",
+    "geological": "Associated with sulfide minerals and some shales.",
+    "chemical": "Chemically similar to sulfur.",
+    "land": "Many UK and Irish soils are low in selenium; livestock are supplemented."
+   },
+   "briefing_text": {
+    "nature": "With sulfide minerals; soils vary widely; many UK and Irish soils are low.",
+    "climate": "Used in some thin-film solar cells (CIGS).",
+    "pollution": "Selenium from coal ash and irrigation drainage has poisoned birds and fish.",
+    "manufacturing": "Glass decolouriser, electronics, pigments, feed supplements.",
+    "health": "Essential trace nutrient with a narrow line between deficiency and toxicity.",
+    "hazards": "Selenium and compounds: Acute Tox. 3, STOT RE 2. UN2658 (selenium powder).",
+    "discovery": "Discovered by Berzelius in 1817; named after Selene, the Moon. Stable."
+   }
+  },
+  {
+   "z": 35,
+   "symbol": "Br",
+   "name": "Bromine",
+   "weight": "79.904",
+   "category": "halogen",
+   "category_label": "Halogen",
+   "row": 4,
+   "col": 17,
+   "period": 4,
+   "group": 17,
+   "short": "Halons and methyl bromide destroyed ozone; some brominated flame retardants persist in the environment.",
+   "contexts": {
+    "environmental": "Bromine from halons and methyl bromide depletes ozone; some brominated flame retardants are persistent pollutants.",
+    "engineering": "Flame retardants, drilling fluids, water treatment.",
+    "geological": "Extracted from brines and seawater.",
+    "chemical": "Corrosive, toxic red-brown liquid.",
+    "land": "Methyl bromide soil fumigation is now banned in the UK and EU."
+   },
+   "briefing_text": {
+    "nature": "Bromide in seawater and brines; seaweeds make natural organobromines.",
+    "climate": "Bromine from halons and methyl bromide destroys stratospheric ozone more efficiently than chlorine.",
+    "pollution": "Some brominated flame retardants are persistent organic pollutants; bromate forms when bromide-rich water is ozonated.",
+    "manufacturing": "Flame retardants, drilling fluids, water treatment, pharmaceuticals.",
+    "health": "Bromine liquid and vapour burn skin and lungs.",
+    "hazards": "Bromine: Acute Tox. 2 H330, Skin Corr. 1A. UN1744.",
+    "discovery": "Discovered independently by Antoine Balard (1826) and Carl Löwig (1825); from Greek 'bromos', stench. Stable."
+   }
+  },
+  {
+   "z": 36,
+   "symbol": "Kr",
+   "name": "Krypton",
+   "weight": "83.798",
+   "category": "noble-gas",
+   "category_label": "Noble gas",
+   "row": 4,
+   "col": 18,
+   "period": 4,
+   "group": 18,
+   "short": "Inert gas filling high-performance glazing. No climate or soil effect.",
+   "contexts": {
+    "environmental": "No climate effect.",
+    "engineering": "Fills high-performance double and triple glazing; lighting.",
+    "geological": "Trace gas in air.",
+    "chemical": "A noble gas; forms very few compounds.",
+    "land": "No land use of note."
+   },
+   "briefing_text": {
+    "nature": "Trace gas in air (about 1 part per million).",
+    "climate": "Fills high-performance glazing to cut heat loss.",
+    "pollution": "Krypton-85 from nuclear reprocessing is released at low levels.",
+    "manufacturing": "Insulating glass units, lighting, lasers; by-product of air separation.",
+    "health": "Non-toxic; asphyxiant.",
+    "hazards": "Gas under pressure. UN1056.",
+    "discovery": "Discovered by Ramsay and Travers in 1898; from Greek 'kryptos', hidden. Stable."
+   }
+  },
+  {
+   "z": 37,
+   "symbol": "Rb",
+   "name": "Rubidium",
+   "weight": "85.468",
+   "category": "alkali",
+   "category_label": "Alkali metal",
+   "row": 5,
+   "col": 1,
+   "period": 5,
+   "group": 1,
+   "short": "Used in atomic clocks. No environmental role of note.",
+   "contexts": {
+    "environmental": "No significant environmental role.",
+    "engineering": "Atomic clocks and research.",
+    "geological": "Trace in potassium minerals; rubidium–strontium dating of rocks.",
+    "chemical": "Very reactive alkali metal.",
+    "land": "No land issue."
+   },
+   "briefing_text": {
+    "nature": "Traces in potassium minerals and seawater.",
+    "climate": "No significant role.",
+    "pollution": "None of note.",
+    "manufacturing": "Atomic clocks (used in GPS), research, specialist glass.",
+    "health": "Low toxicity; behaves like potassium in the body.",
+    "hazards": "Metal ignites in air and reacts violently with water (UN1423).",
+    "discovery": "Discovered by Bunsen and Kirchhoff in 1861 by spectroscopy; from Latin 'rubidus', deep red. Stable (rubidium-87 is weakly radioactive)."
+   }
+  },
+  {
+   "z": 38,
+   "symbol": "Sr",
+   "name": "Strontium",
+   "weight": "87.62",
+   "category": "alkaline-earth",
+   "category_label": "Alkaline earth metal",
+   "row": 5,
+   "col": 2,
+   "period": 5,
+   "group": 2,
+   "short": "Follows calcium into bone. Radioactive strontium-90 from fallout is the concern; stable strontium is low risk.",
+   "contexts": {
+    "environmental": "Strontium-90 from nuclear fallout is a radiological concern; stable strontium is low risk.",
+    "engineering": "Fireworks, flares, ferrite magnets.",
+    "geological": "Celestine and strontianite (named after Strontian, Scotland).",
+    "chemical": "Behaves like calcium in bone.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Celestine and strontianite; follows calcium in shells and bones.",
+    "climate": "No direct role.",
+    "pollution": "Strontium-90 from fallout and nuclear accidents is a radiological concern; stable strontium is low risk.",
+    "manufacturing": "Red fireworks and flares, ferrite magnets, toothpaste for sensitive teeth.",
+    "health": "Stable strontium is low toxicity; strontium ranelate was a bone drug.",
+    "hazards": "Metal reacts with water. Strontium nitrate is an oxidiser (UN1507).",
+    "discovery": "Identified from a mineral found at Strontian, Scotland, in 1790; isolated by Davy in 1808. Stable."
+   }
+  },
+  {
+   "z": 39,
+   "symbol": "Y",
+   "name": "Yttrium",
+   "weight": "88.906",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 3,
+   "period": 5,
+   "group": 3,
+   "short": "Phosphors for efficient lighting and fuel-cell ceramics. Comes with rare earth mining impacts.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "LED phosphors, lasers, superconductors, zirconia ceramics.",
+    "geological": "Found with the rare earth elements.",
+    "chemical": "Behaves like the heavy lanthanides.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With rare earth minerals.",
+    "climate": "Used in phosphors for efficient lighting and in zirconia for fuel cells.",
+    "pollution": "Rare earth mining impacts apply.",
+    "manufacturing": "LED and display phosphors, lasers, superconductors, ceramics.",
+    "health": "Low toxicity data; avoid dust.",
+    "hazards": "Powder is flammable.",
+    "discovery": "From a mineral found at Ytterby, Sweden; identified by Johan Gadolin in 1794. Stable."
+   }
+  },
+  {
+   "z": 40,
+   "symbol": "Zr",
+   "name": "Zirconium",
+   "weight": "91.224",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 4,
+   "period": 5,
+   "group": 4,
+   "short": "Holds nuclear fuel and makes ceramics. Mineral sand mining; zircon carries natural radioactivity.",
+   "contexts": {
+    "environmental": "Low toxicity.",
+    "engineering": "Nuclear fuel cladding, ceramics, dental crowns.",
+    "geological": "Zircon sand; zircon crystals date the oldest rocks.",
+    "chemical": "Metal powder is flammable.",
+    "land": "Mineral sand mining."
+   },
+   "briefing_text": {
+    "nature": "Zircon in sands and igneous rocks; zircon crystals are the oldest dated minerals on Earth.",
+    "climate": "Zirconium alloy cladding holds nuclear fuel.",
+    "pollution": "Mineral sand mining; zircon carries natural radioactivity.",
+    "manufacturing": "Nuclear fuel cladding, ceramics, foundry sand, dental crowns.",
+    "health": "Low toxicity.",
+    "hazards": "Powder is pyrophoric (UN2008, UN1358).",
+    "discovery": "Identified by Klaproth in 1789; isolated by Berzelius in 1824. Stable."
+   }
+  },
+  {
+   "z": 41,
+   "symbol": "Nb",
+   "name": "Niobium",
+   "weight": "92.906",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 5,
+   "period": 5,
+   "group": 5,
+   "short": "Makes lighter, stronger steel for vehicles and pipelines. Top of the UK's 2024 criticality list.",
+   "contexts": {
+    "environmental": "Little environmental concern.",
+    "engineering": "High-strength low-alloy steel, superconducting magnets (MRI).",
+    "geological": "Mostly from Brazilian pyrochlore deposits; top of the UK 2024 criticality list.",
+    "chemical": "Forms a protective oxide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Pyrochlore and columbite; Brazil dominates supply.",
+    "climate": "Lighter, stronger steel for vehicles and pipelines; superconducting magnets.",
+    "pollution": "Little concern.",
+    "manufacturing": "High-strength low-alloy steel, superconducting wire for MRI and fusion research, jet engines.",
+    "health": "Low toxicity.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Charles Hatchett in 1801 as 'columbium'; named niobium after Niobe. Stable."
+   }
+  },
+  {
+   "z": 42,
+   "symbol": "Mo",
+   "name": "Molybdenum",
+   "weight": "95.95",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 6,
+   "period": 5,
+   "group": 6,
+   "short": "Steel alloy and trace nutrient for clover. Too much in pasture causes copper deficiency in stock.",
+   "contexts": {
+    "environmental": "Excess molybdenum in pasture induces copper deficiency in cattle and sheep.",
+    "engineering": "Stainless and tool steels, catalysts, lubricants.",
+    "geological": "Molybdenite ore.",
+    "chemical": "Needed by the enzymes that fix nitrogen in clover.",
+    "land": "Molybdenum-rich 'teart' pastures cause scouring in stock."
+   },
+   "briefing_text": {
+    "nature": "Molybdenite ore; trace nutrient in soils.",
+    "climate": "Strengthens steel for wind turbines and pipelines; molybdenum catalysts remove sulfur from fuel.",
+    "pollution": "Excess molybdenum in pasture induces copper deficiency in livestock.",
+    "manufacturing": "Stainless and tool steels, catalysts, lubricants (molybdenum disulfide).",
+    "health": "Essential trace nutrient.",
+    "hazards": "Molybdenum trioxide: Carc. 2.",
+    "discovery": "Identified by Carl Scheele in 1778; isolated by Peter Hjelm in 1781. Stable."
+   }
+  },
+  {
+   "z": 43,
+   "symbol": "Tc",
+   "name": "Technetium",
+   "weight": "[98]",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 7,
+   "period": 5,
+   "group": 7,
+   "short": "The first man-made element; vital for medical scans. Traces from Sellafield have been found in Irish Sea seaweed.",
+   "contexts": {
+    "environmental": "Technetium-99 from reprocessing is found in Irish Sea seaweed and shellfish at very low levels.",
+    "engineering": "Technetium-99m is the most used medical imaging isotope.",
+    "geological": "Essentially absent from nature; made in reactors.",
+    "chemical": "All isotopes are radioactive.",
+    "land": "No land use of note."
+   },
+   "briefing_text": {
+    "nature": "Almost absent from nature; tiny traces from uranium fission.",
+    "climate": "No role.",
+    "pollution": "Technetium-99 from Sellafield reprocessing has been measured in Irish Sea seaweed and lobsters.",
+    "manufacturing": "Technetium-99m is the most widely used medical imaging isotope, made from molybdenum-99.",
+    "health": "Radioactive; medical doses are short-lived and small.",
+    "hazards": "Radioactive; IRR applies. Class 7 in transport.",
+    "discovery": "The first artificially made element, by Perrier and Segrè in 1937; from Greek 'technetos', artificial. No stable isotope; technetium-97 and -98 last about 4 million years."
+   }
+  },
+  {
+   "z": 44,
+   "symbol": "Ru",
+   "name": "Ruthenium",
+   "weight": "101.07",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 8,
+   "period": 5,
+   "group": 8,
+   "short": "Electronics and catalysts for hydrogen and ammonia research. Little environmental data.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Hard-disk coatings, electrical contacts, catalysts.",
+    "geological": "With platinum ores.",
+    "chemical": "Ruthenium tetroxide is toxic and volatile.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With platinum ores.",
+    "climate": "Catalysts for ammonia and hydrogen research.",
+    "pollution": "Ruthenium-106 releases have been detected after nuclear incidents.",
+    "manufacturing": "Hard-disk coatings, electrical contacts, chip-making, catalysts.",
+    "health": "Ruthenium tetroxide is toxic.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Isolated by Karl Klaus in 1844; named after Ruthenia (Russia). Stable."
+   }
+  },
+  {
+   "z": 45,
+   "symbol": "Rh",
+   "name": "Rhodium",
+   "weight": "102.91",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 9,
+   "period": 5,
+   "group": 9,
+   "short": "Catalytic converters cut nitrogen oxides from car exhausts; converter metals collect in roadside dust.",
+   "contexts": {
+    "environmental": "Converters cut nitrogen oxides from car exhausts; some metal is lost in road dust.",
+    "engineering": "Three-way catalytic converters, glass-fibre bushings.",
+    "geological": "With platinum ores, mainly South Africa.",
+    "chemical": "Very unreactive metal.",
+    "land": "Platinum-group metals build up in roadside soil."
+   },
+   "briefing_text": {
+    "nature": "Rare; with platinum ores, mainly in South Africa.",
+    "climate": "Catalytic converters cut nitrogen oxides from petrol engines.",
+    "pollution": "Converter metals accumulate in roadside dust and soil.",
+    "manufacturing": "Three-way catalysts, glass-fibre bushings, jewellery plating.",
+    "health": "Low toxicity as metal.",
+    "hazards": "Some compounds are sensitisers.",
+    "discovery": "Discovered by William Hyde Wollaston in 1803; from Greek 'rhodon', rose. Stable."
+   }
+  },
+  {
+   "z": 46,
+   "symbol": "Pd",
+   "name": "Palladium",
+   "weight": "106.42",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 10,
+   "period": 5,
+   "group": 10,
+   "short": "Catalytic converters and hydrogen purification. Builds up in roadside soils.",
+   "contexts": {
+    "environmental": "Catalytic converter metal; lost to road dust.",
+    "engineering": "Petrol-engine catalysts, electronics, dental alloys; absorbs hydrogen.",
+    "geological": "Russia and South Africa dominate supply.",
+    "chemical": "Excellent hydrogenation catalyst.",
+    "land": "Accumulates in roadside soils."
+   },
+   "briefing_text": {
+    "nature": "With platinum and nickel ores; Russia and South Africa supply most.",
+    "climate": "Catalytic converters; absorbs hydrogen and is studied for hydrogen purification.",
+    "pollution": "Converter metals accumulate on roadsides.",
+    "manufacturing": "Petrol-engine catalysts, electronics, dental alloys, hydrogenation catalysts.",
+    "health": "Can cause allergy.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Wollaston in 1802; named after the asteroid Pallas. Stable."
+   }
+  },
+  {
+   "z": 47,
+   "symbol": "Ag",
+   "name": "Silver",
+   "weight": "107.87",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 11,
+   "period": 5,
+   "group": 11,
+   "short": "Contacts on solar cells. Silver ions and nanosilver are toxic to aquatic life.",
+   "contexts": {
+    "environmental": "Silver ions are toxic to aquatic life; nanosilver in products is a concern.",
+    "engineering": "Solar cell contacts, electronics, mirrors, antimicrobials.",
+    "geological": "By-product of lead, zinc and copper mining.",
+    "chemical": "Tarnishes with sulfur compounds.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Native silver and in lead, zinc and copper ores.",
+    "climate": "Silver paste makes the contacts on most solar cells; demand rises with solar.",
+    "pollution": "Silver ions and nanosilver are toxic to aquatic life.",
+    "manufacturing": "Solar cells, electronics, mirrors, brazing, antimicrobial dressings, jewellery.",
+    "health": "Low toxicity; long exposure can turn skin grey (argyria).",
+    "hazards": "Silver nitrate: oxidiser, corrosive (UN1493).",
+    "discovery": "Used since prehistory; symbol Ag from Latin 'argentum'. Stable."
+   }
+  },
+  {
+   "z": 48,
+   "symbol": "Cd",
+   "name": "Cadmium",
+   "weight": "112.41",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 5,
+   "col": 12,
+   "period": 5,
+   "group": 12,
+   "short": "Impurity in phosphate fertiliser that builds up in soil and crops. Carcinogen; damages kidneys and bones.",
+   "contexts": {
+    "environmental": "Builds up in soils from phosphate fertiliser and sludge; taken up by crops.",
+    "engineering": "Nickel-cadmium batteries and pigments, now restricted; cadmium telluride solar panels.",
+    "geological": "Impurity in zinc ores and phosphate rock.",
+    "chemical": "Carcinogen; damages kidneys.",
+    "land": "EU fertiliser rules limit cadmium in phosphate fertilisers."
+   },
+   "briefing_text": {
+    "nature": "Impurity in zinc ores and phosphate rock.",
+    "climate": "Cadmium telluride thin-film solar panels.",
+    "pollution": "Builds up in soils from phosphate fertiliser and sewage sludge; taken up by crops.",
+    "manufacturing": "Now restricted: batteries, pigments, plating; still in CdTe solar panels.",
+    "health": "Carcinogen; damages kidneys and bones (itai-itai disease in Japan).",
+    "hazards": "Cadmium: Carc. 1B, Muta. 2, Repr. 2, Acute Tox. 2 (inhalation).",
+    "discovery": "Discovered by Friedrich Stromeyer in 1817; from Latin 'cadmia', zinc ore. Stable."
+   }
+  },
+  {
+   "z": 49,
+   "symbol": "In",
+   "name": "Indium",
+   "weight": "114.82",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 5,
+   "col": 13,
+   "period": 5,
+   "group": 13,
+   "short": "Touchscreens and some solar cells. A critical mineral; dust causes lung disease in workers.",
+   "contexts": {
+    "environmental": "Little environmental concern.",
+    "engineering": "Indium tin oxide for touchscreens and displays; solders.",
+    "geological": "By-product of zinc mining; on the UK critical minerals list.",
+    "chemical": "Soft, low-melting metal.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "By-product of zinc mining.",
+    "climate": "Indium tin oxide is used in some solar cells and displays.",
+    "pollution": "Little concern.",
+    "manufacturing": "Touchscreens and displays, solders, LEDs. On the UK critical minerals list.",
+    "health": "Indium tin oxide dust causes lung disease in workers.",
+    "hazards": "Indium compounds: dust controls.",
+    "discovery": "Discovered by Reich and Richter in 1863 by its indigo spectral line. Stable."
+   }
+  },
+  {
+   "z": 50,
+   "symbol": "Sn",
+   "name": "Tin",
+   "weight": "118.71",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 5,
+   "col": 14,
+   "period": 5,
+   "group": 14,
+   "short": "Solder in every circuit. Banned TBT antifouling paint once caused sex changes in sea snails.",
+   "contexts": {
+    "environmental": "Organotin antifouling paints (TBT) caused sex changes in sea snails and are banned.",
+    "engineering": "Solder for electronics, tin plate for cans, bronze.",
+    "geological": "Cassiterite ore; Cornish tin mining history.",
+    "chemical": "Inorganic tin is low toxicity; organotins are toxic.",
+    "land": "Old boatyard sediments can hold TBT."
+   },
+   "briefing_text": {
+    "nature": "Cassiterite ore; Cornwall once led world supply.",
+    "climate": "Solder for every electronic circuit, including solar inverters.",
+    "pollution": "Organotin antifouling paint (TBT) caused sex changes in dog-whelks and is banned.",
+    "manufacturing": "Solder, tin plate for cans, bronze, glass (float process).",
+    "health": "Inorganic tin is low toxicity; organotins are toxic.",
+    "hazards": "Organotins: acutely toxic, Aquatic Chronic 1.",
+    "discovery": "Used since the Bronze Age; symbol Sn from Latin 'stannum'. Stable."
+   }
+  },
+  {
+   "z": 51,
+   "symbol": "Sb",
+   "name": "Antimony",
+   "weight": "121.76",
+   "category": "metalloid",
+   "category_label": "Metalloid",
+   "row": 5,
+   "col": 15,
+   "period": 5,
+   "group": 15,
+   "short": "Critical mineral for flame retardants, batteries and solar glass. Found at shooting ranges and in roadside brake dust.",
+   "contexts": {
+    "environmental": "Antimony reaches soil from shooting ranges, brake-pad wear on busy roads, smelting and landfill. It is toxic in a similar way to arsenic, its neighbour in the table, though less potent. Small amounts migrate from PET plastic, which is made with an antimony catalyst.",
+    "engineering": "Most antimony goes into flame retardants (antimony trioxide boosts brominated retardants in plastics and textiles), lead-acid battery grids, PET catalysts, solar-panel glass and ammunition. It is on the UK critical minerals list. China dominates refining and has controlled exports since September 2024.",
+    "geological": "The main ore is stibnite (antimony sulfide), found with gold, lead and silver deposits. Supply is concentrated in China, Russia and Tajikistan.",
+    "chemical": "Group 15, period 5; a metalloid. Brittle, silvery and a poor conductor. Common states are +3 and +5. Stibine (SbH₃) is a very toxic gas that can form when antimony alloys meet acid, as in battery charging.",
+    "land": "Antimony is a contaminant to look for at shooting grounds, battery recycling and scrap yards, smelters and old landfill. Roadside soils and drain sediments on busy routes carry antimony from brake dust."
+   },
+   "briefing_text": {
+    "nature": "Stibnite ore, often with gold.",
+    "climate": "Used in solar glass, lead-acid batteries and flame retardants for cables and insulation.",
+    "pollution": "Shooting ranges, brake dust, smelting and landfill.",
+    "manufacturing": "Flame retardants, battery grids, PET catalyst, glass fining.",
+    "health": "Dust irritates lungs and skin; antimony trioxide is a suspected carcinogen.",
+    "hazards": "See the antimony briefing safety tab.",
+    "discovery": "Known in antiquity (kohl eye make-up); symbol Sb from Latin 'stibium'. Stable."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to antimony and its compounds. The main workplace risks are dust and fume (from smelting, battery and alloy work) and stibine gas.",
+    "classes": [
+     [
+      "Antimony (metal)",
+      "No harmonised CLP entry for the massive metal; suppliers classify powder by its hazards (check the safety data sheet)."
+     ],
+     [
+      "Antimony compounds (group entry, with listed exceptions)",
+      "Acute Tox. 4 H302 + H332 (harmful if swallowed or inhaled); Aquatic Chronic 2 H411. Harmonised (CLP Annex VI)."
+     ],
+     [
+      "Diantimony trioxide (Sb₂O₃)",
+      "Carc. 2 H351 (suspected of causing cancer). Harmonised (CLP Annex VI)."
+     ]
+    ],
+    "wels": [
+     [
+      "Antimony and compounds except stibine (as Sb)",
+      "0.5 mg/m³ LTEL"
+     ],
+     [
+      "Stibine",
+      "No WEL in EH40 (the antimony limit excludes it); keep exposure as low as reasonably practicable"
+     ]
+    ],
+    "un": [
+     [
+      "UN2871",
+      "Antimony powder",
+      "6.1"
+     ],
+     [
+      "UN2676",
+      "Stibine",
+      "2.3 (2.1)"
+     ],
+     [
+      "UN1733",
+      "Antimony trichloride",
+      "8"
+     ],
+     [
+      "UN1730",
+      "Antimony pentachloride, liquid",
+      "8"
+     ]
+    ],
+    "risks": "Solid antimony is of low hazard to handle. Its dust and fume irritate the lungs and skin ('antimony spots'), and long exposure to the trioxide dust is a suspected cause of lung cancer. Stibine gas is acutely toxic."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Stibnite (Sb₂S₃)",
+      "the main ore"
+     ],
+     [
+      "Antimonate and antimonite ions",
+      "the mobile forms in soil water"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Antimony trioxide (Sb₂O₃)",
+      "flame-retardant synergist; PET catalyst; glass fining"
+     ],
+     [
+      "Lead–antimony alloys",
+      "battery grids, cable sheathing, shot"
+     ],
+     [
+      "Antimony sulfide",
+      "friction modifier in brake pads; match heads"
+     ],
+     [
+      "Sodium antimonate",
+      "clarifying agent in glass, including solar glass"
+     ]
+    ],
+    "climate": [
+     [
+      "No antimony greenhouse gas",
+      "its climate link is supply: solar glass, storage batteries and grid equipment"
+     ],
+     [
+      "Flame retardants in insulation and cables",
+      "part of the building and electrification supply chain"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/antimony-the-critical-mineral-nobody-has-heard-of/",
+   "pdf": "/assets/briefings/elements/antimony-briefing.pdf",
+   "post_live_from": "2026-11-28T12:30:00Z"
+  },
+  {
+   "z": 52,
+   "symbol": "Te",
+   "name": "Tellurium",
+   "weight": "127.60",
+   "category": "metalloid",
+   "category_label": "Metalloid",
+   "row": 5,
+   "col": 16,
+   "period": 5,
+   "group": 16,
+   "short": "Thin-film solar panels. Very rare; little environmental data.",
+   "contexts": {
+    "environmental": "Little environmental data; low natural abundance.",
+    "engineering": "Cadmium telluride thin-film solar panels, thermoelectrics.",
+    "geological": "By-product of copper refining.",
+    "chemical": "Chemically like selenium.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Very rare; by-product of copper refining.",
+    "climate": "Cadmium telluride solar panels; thermoelectric generators.",
+    "pollution": "Little data.",
+    "manufacturing": "Thin-film solar, thermoelectrics, alloys.",
+    "health": "Exposure gives a garlic smell on the breath.",
+    "hazards": "Tellurium compounds: Acute Tox.",
+    "discovery": "Discovered by Franz-Joseph Müller von Reichenstein in 1782; from Latin 'tellus', earth. Stable (tellurium-128 decays so slowly it counts as stable)."
+   }
+  },
+  {
+   "z": 53,
+   "symbol": "I",
+   "name": "Iodine",
+   "weight": "126.90",
+   "category": "halogen",
+   "category_label": "Halogen",
+   "row": 5,
+   "col": 17,
+   "period": 5,
+   "group": 17,
+   "short": "Essential for the thyroid. Radioactive iodine-131 after nuclear accidents; ocean iodine affects ozone low in the atmosphere.",
+   "contexts": {
+    "environmental": "Iodine-131 from nuclear accidents is a short-lived radiological hazard.",
+    "engineering": "Disinfectants, X-ray contrast agents, iodised salt.",
+    "geological": "From brines and Chilean nitrate deposits; seaweed was once a source.",
+    "chemical": "Least reactive stable halogen.",
+    "land": "Seaweed-fed coastal soils are higher in iodine."
+   },
+   "briefing_text": {
+    "nature": "In seawater and seaweed; coastal soils are richer in iodine.",
+    "climate": "Iodine from the ocean affects ozone in the lower atmosphere.",
+    "pollution": "Iodine-131 from nuclear accidents is short-lived but concentrates in the thyroid.",
+    "manufacturing": "Disinfectants, X-ray contrast agents, iodised salt, LCD polarisers.",
+    "health": "Essential for thyroid hormones; deficiency causes goitre. Potassium iodide tablets protect after nuclear releases.",
+    "hazards": "Iodine: Acute Tox. 4, STOT RE 1 (thyroid), Aquatic Acute 1.",
+    "discovery": "Discovered by Bernard Courtois in 1811 in seaweed ash; from Greek 'iodes', violet. Stable."
+   }
+  },
+  {
+   "z": 54,
+   "symbol": "Xe",
+   "name": "Xenon",
+   "weight": "131.29",
+   "category": "noble-gas",
+   "category_label": "Noble gas",
+   "row": 5,
+   "col": 18,
+   "period": 5,
+   "group": 18,
+   "short": "Inert gas for lamps, satellite thrusters and anaesthesia. No climate effect.",
+   "contexts": {
+    "environmental": "No climate effect.",
+    "engineering": "High-intensity lamps, ion thrusters, anaesthetic.",
+    "geological": "Trace in air.",
+    "chemical": "Noble gas that forms a few compounds with fluorine.",
+    "land": "No land use of note."
+   },
+   "briefing_text": {
+    "nature": "Trace gas in air (about 0.09 parts per million).",
+    "climate": "No effect.",
+    "pollution": "Radioactive xenon isotopes are monitored to detect nuclear tests.",
+    "manufacturing": "High-intensity lamps, ion thrusters for satellites, anaesthesia, imaging.",
+    "health": "Non-toxic; acts as an anaesthetic at high concentration.",
+    "hazards": "Gas under pressure. UN2036.",
+    "discovery": "Discovered by Ramsay and Travers in 1898; from Greek 'xenos', stranger. Stable."
+   }
+  },
+  {
+   "z": 55,
+   "symbol": "Cs",
+   "name": "Caesium",
+   "weight": "132.91",
+   "category": "alkali",
+   "category_label": "Alkali metal",
+   "row": 6,
+   "col": 1,
+   "period": 6,
+   "group": 1,
+   "short": "Defines the second in atomic clocks. Caesium-137 from Chernobyl lingered in upland soils and sheep for decades.",
+   "contexts": {
+    "environmental": "Caesium-137 from Chernobyl fallout persisted in upland soils and sheep.",
+    "engineering": "Atomic clocks, drilling fluids.",
+    "geological": "Pollucite ore.",
+    "chemical": "Most reactive stable alkali metal.",
+    "land": "Post-Chernobyl sheep restrictions applied in parts of the UK until 2012."
+   },
+   "briefing_text": {
+    "nature": "Pollucite ore; traces in rocks.",
+    "climate": "No direct role.",
+    "pollution": "Caesium-137 (half-life 30 years) from Chernobyl and Fukushima contaminated soils, upland grazing and fish.",
+    "manufacturing": "Atomic clocks (the second is defined by caesium), drilling fluids, research.",
+    "health": "Stable caesium is low toxicity; caesium-137 is a radiation hazard.",
+    "hazards": "Metal ignites in air, reacts explosively with water (UN1407).",
+    "discovery": "Discovered by Bunsen and Kirchhoff in 1860 by spectroscopy; from Latin 'caesius', sky blue. Stable (caesium-133)."
+   }
+  },
+  {
+   "z": 56,
+   "symbol": "Ba",
+   "name": "Barium",
+   "weight": "137.33",
+   "category": "alkaline-earth",
+   "category_label": "Alkaline earth metal",
+   "row": 6,
+   "col": 2,
+   "period": 6,
+   "group": 2,
+   "short": "Barite weights drilling mud. Soluble barium salts are toxic; barium sulfate is safe.",
+   "contexts": {
+    "environmental": "Barite is inert; soluble barium salts are toxic.",
+    "engineering": "Barite drilling mud, X-ray contrast, glass.",
+    "geological": "Barite veins.",
+    "chemical": "Soluble barium compounds are poisonous.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Barite (barium sulfate) veins.",
+    "climate": "Barite weights drilling mud for oil and gas wells.",
+    "pollution": "Barite is inert; soluble barium salts are toxic.",
+    "manufacturing": "Drilling mud, X-ray contrast meals, glass, ceramics, fireworks (green).",
+    "health": "Soluble barium compounds poison; barium sulfate is safe because it does not dissolve.",
+    "hazards": "Soluble barium compounds: Acute Tox. 4. UN1564.",
+    "discovery": "Isolated by Humphry Davy in 1808; from Greek 'barys', heavy. Stable."
+   }
+  },
+  {
+   "z": 57,
+   "symbol": "La",
+   "name": "Lanthanum",
+   "weight": "138.91",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 3,
+   "period": 6,
+   "group": null,
+   "short": "Hybrid-car batteries and refinery catalysts. Lanthanum clay is used to lock up phosphorus in lakes.",
+   "contexts": {
+    "environmental": "Lanthanum clays are used to lock up phosphate in lakes.",
+    "engineering": "Oil-refining catalysts, camera lenses, nickel-metal-hydride batteries.",
+    "geological": "Bastnäsite and monazite with other rare earths.",
+    "chemical": "Typical lanthanide, +3 ions.",
+    "land": "Lanthanum-modified clay has been trialled to treat phosphorus in lakes."
+   },
+   "briefing_text": {
+    "nature": "Bastnäsite and monazite with other rare earths.",
+    "climate": "Nickel-metal hydride batteries in hybrid cars; oil-refining catalysts.",
+    "pollution": "Lanthanum clays are used to lock up phosphate in lakes; rare earth mining leaves radioactive tailings.",
+    "manufacturing": "Catalysts, camera lenses, batteries, phosphate binders.",
+    "health": "Low toxicity; lanthanum carbonate is a kidney medicine.",
+    "hazards": "Metal powder is flammable and reacts with water.",
+    "discovery": "Discovered by Carl Mosander in 1839; from Greek 'lanthanein', to lie hidden. Stable."
+   }
+  },
+  {
+   "z": 58,
+   "symbol": "Ce",
+   "name": "Cerium",
+   "weight": "140.12",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 4,
+   "period": 6,
+   "group": null,
+   "short": "Most common rare earth; catalysts and glass polishing. Nanoparticles from fuel additives are studied as pollutants.",
+   "contexts": {
+    "environmental": "Cerium oxide nanoparticles from diesel additives are studied as pollutants.",
+    "engineering": "Glass polishing, catalytic converters, self-cleaning ovens.",
+    "geological": "Bastnäsite and monazite.",
+    "chemical": "Has a stable +4 state as well as +3.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "The most abundant rare earth.",
+    "climate": "Used in catalytic converters and diesel additives.",
+    "pollution": "Cerium oxide nanoparticles from fuel additives are studied as pollutants.",
+    "manufacturing": "Glass polishing, catalysts, self-cleaning ovens, lighter flints.",
+    "health": "Low toxicity.",
+    "hazards": "Metal sparks when scraped; powder is pyrophoric.",
+    "discovery": "Discovered in 1803 by Berzelius and Hisinger, and by Klaproth; named after the asteroid Ceres. Stable."
+   }
+  },
+  {
+   "z": 59,
+   "symbol": "Pr",
+   "name": "Praseodymium",
+   "weight": "140.91",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 5,
+   "period": 6,
+   "group": null,
+   "short": "Magnet metal for EV motors and wind turbines. Rare earth processing leaves acidic and radioactive waste.",
+   "contexts": {
+    "environmental": "Rare earth mining produces radioactive and acidic wastes.",
+    "engineering": "Neodymium-praseodymium magnets for motors and wind turbines.",
+    "geological": "With other rare earths.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue in the UK."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths.",
+    "climate": "Neodymium-praseodymium magnets drive EV motors and wind turbines.",
+    "pollution": "Rare earth processing creates acidic and radioactive wastes.",
+    "manufacturing": "Magnets, yellow glass and ceramics, aircraft alloys.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Separated by Carl Auer von Welsbach in 1885; 'green twin'. Stable."
+   }
+  },
+  {
+   "z": 60,
+   "symbol": "Nd",
+   "name": "Neodymium",
+   "weight": "144.24",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 6,
+   "period": 6,
+   "group": null,
+   "short": "The strongest magnets, in most wind turbines and EV motors. Supply and processing are concentrated in China.",
+   "contexts": {
+    "environmental": "Mining and processing are concentrated and polluting; recycling is small.",
+    "engineering": "NdFeB magnets for EV motors, wind turbines, headphones.",
+    "geological": "Bastnäsite, monazite and ionic clays; rare earths are on the UK critical minerals list.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue in the UK."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths; ionic clays in southern China.",
+    "climate": "NdFeB magnets are essential to most wind turbine generators and EV motors.",
+    "pollution": "Mining and separation are polluting; recycling is small.",
+    "manufacturing": "Permanent magnets, lasers, glass.",
+    "health": "Low toxicity; strong magnets can injure if swallowed.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Separated by Carl Auer von Welsbach in 1885; 'new twin'. Stable."
+   }
+  },
+  {
+   "z": 61,
+   "symbol": "Pm",
+   "name": "Promethium",
+   "weight": "[145]",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 7,
+   "period": 6,
+   "group": null,
+   "short": "Radioactive rare earth almost absent from nature. No environmental role.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Formerly used in luminous paint and nuclear batteries.",
+    "geological": "Traces from uranium fission.",
+    "chemical": "All isotopes radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Almost absent from nature; traces from uranium fission.",
+    "climate": "No role.",
+    "pollution": "None of note.",
+    "manufacturing": "Formerly luminous paint and nuclear batteries for pacemakers.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive; IRR applies.",
+    "discovery": "Identified at Oak Ridge in 1945 in fission products; named after Prometheus. No stable isotope; longest-lived, promethium-145, half-life about 18 years."
+   }
+  },
+  {
+   "z": 62,
+   "symbol": "Sm",
+   "name": "Samarium",
+   "weight": "150.36",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 8,
+   "period": 6,
+   "group": null,
+   "short": "Heat-resistant magnets and a cancer-treatment isotope. Comes with rare earth mining impacts.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Samarium-cobalt magnets, cancer treatment isotope.",
+    "geological": "With other rare earths.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths.",
+    "climate": "Samarium-cobalt magnets work at high temperature in motors and aerospace.",
+    "pollution": "Rare earth mining impacts.",
+    "manufacturing": "Magnets, nuclear control materials, cancer treatment (samarium-153).",
+    "health": "Low toxicity.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Lecoq de Boisbaudran in 1879 in samarskite, named after a Russian mining official. Stable."
+   }
+  },
+  {
+   "z": 63,
+   "symbol": "Eu",
+   "name": "Europium",
+   "weight": "151.96",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 9,
+   "period": 6,
+   "group": null,
+   "short": "Phosphors for efficient lighting and screens, and anti-forgery marks on euro notes. Little environmental data.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Phosphors in screens and LEDs; anti-forgery marks on euro notes.",
+    "geological": "With other rare earths.",
+    "chemical": "Has a stable +2 state.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths.",
+    "climate": "Phosphors in energy-efficient lighting and screens.",
+    "pollution": "Rare earth mining impacts.",
+    "manufacturing": "Red and blue phosphors; anti-forgery marks on euro banknotes.",
+    "health": "Low toxicity data.",
+    "hazards": "Metal reacts with water; powder is flammable.",
+    "discovery": "Isolated by Eugène-Anatole Demarçay in 1901; named after Europe. Stable."
+   }
+  },
+  {
+   "z": 64,
+   "symbol": "Gd",
+   "name": "Gadolinium",
+   "weight": "157.25",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 10,
+   "period": 6,
+   "group": null,
+   "short": "MRI contrast agent that passes through sewage works into rivers; studied for refrigeration without F-gases.",
+   "contexts": {
+    "environmental": "Gadolinium from MRI contrast passes through sewage works into rivers.",
+    "engineering": "MRI contrast agents, neutron absorbers.",
+    "geological": "With other rare earths.",
+    "chemical": "Strongly magnetic ion.",
+    "land": "Elevated gadolinium is a tracer for treated wastewater."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths.",
+    "climate": "Studied for magnetic refrigeration without F-gases.",
+    "pollution": "Gadolinium from MRI contrast agents passes through sewage works into rivers and tap water at trace levels.",
+    "manufacturing": "MRI contrast agents, neutron shielding, magnets.",
+    "health": "Free gadolinium is toxic; contrast agents bind it, with rare kidney-related reactions.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Jean Charles Galissard de Marignac in 1880; named after Johan Gadolin. Stable."
+   }
+  },
+  {
+   "z": 65,
+   "symbol": "Tb",
+   "name": "Terbium",
+   "weight": "158.93",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 11,
+   "period": 6,
+   "group": null,
+   "short": "Keeps magnets working in EV motors and wind turbines. Mined mainly from clays in southern China.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Green phosphors; added to NdFeB magnets for heat resistance.",
+    "geological": "Ionic clay deposits, mainly China.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Rare; mainly from ionic clays in China.",
+    "climate": "Added to magnets for heat resistance in EV motors and wind turbines.",
+    "pollution": "Mining impacts in source regions.",
+    "manufacturing": "Green phosphors, magnets, magnetostrictive alloys.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Carl Mosander in 1843; named after Ytterby. Stable."
+   }
+  },
+  {
+   "z": 66,
+   "symbol": "Dy",
+   "name": "Dysprosium",
+   "weight": "162.50",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 12,
+   "period": 6,
+   "group": null,
+   "short": "Essential for hot-running EV motor magnets. Supply concentrated in China.",
+   "contexts": {
+    "environmental": "Supply concentrated; mining impacts in source regions.",
+    "engineering": "Added to EV motor and wind turbine magnets.",
+    "geological": "Ionic clays.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Ionic clays and rare earth minerals.",
+    "climate": "Keeps NdFeB magnets working when hot; key to EV motors.",
+    "pollution": "Mining impacts; supply concentrated in China.",
+    "manufacturing": "Magnets, data storage, lasers.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Identified by Lecoq de Boisbaudran in 1886; from Greek 'dysprositos', hard to get. Stable."
+   }
+  },
+  {
+   "z": 67,
+   "symbol": "Ho",
+   "name": "Holmium",
+   "weight": "164.93",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 13,
+   "period": 6,
+   "group": null,
+   "short": "Surgical lasers and magnets. No environmental role of note.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Lasers, magnetic pole pieces.",
+    "geological": "With other rare earths.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths.",
+    "climate": "No significant role.",
+    "pollution": "Little data.",
+    "manufacturing": "Lasers for surgery, magnetic pole pieces.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Per Teodor Cleve in 1878; named after Stockholm (Holmia). Stable."
+   }
+  },
+  {
+   "z": 68,
+   "symbol": "Er",
+   "name": "Erbium",
+   "weight": "167.26",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 14,
+   "period": 6,
+   "group": null,
+   "short": "Amplifies signals in fibre-optic cables. No environmental role of note.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Erbium-doped fibre amplifiers, pink glass.",
+    "geological": "With other rare earths.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths.",
+    "climate": "Erbium-doped fibre amplifiers carry internet traffic efficiently.",
+    "pollution": "Little data.",
+    "manufacturing": "Fibre-optic amplifiers, lasers, pink glass.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Carl Mosander in 1843; named after Ytterby. Stable."
+   }
+  },
+  {
+   "z": 69,
+   "symbol": "Tm",
+   "name": "Thulium",
+   "weight": "168.93",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 15,
+   "period": 6,
+   "group": null,
+   "short": "One of the rarest rare earths; portable X-ray sources. No environmental role of note.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Portable X-ray sources, lasers.",
+    "geological": "With other rare earths.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "One of the rarest rare earths.",
+    "climate": "No significant role.",
+    "pollution": "Little data.",
+    "manufacturing": "Portable X-ray sources, lasers.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Per Teodor Cleve in 1879; named after Thule. Stable."
+   }
+  },
+  {
+   "z": 70,
+   "symbol": "Yb",
+   "name": "Ytterbium",
+   "weight": "173.05",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 16,
+   "period": 6,
+   "group": null,
+   "short": "Fibre lasers and atomic clocks. No environmental role of note.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Fibre lasers, atomic clocks, stress gauges.",
+    "geological": "With other rare earths.",
+    "chemical": "Has a stable +2 state.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths.",
+    "climate": "No significant role.",
+    "pollution": "Little data.",
+    "manufacturing": "Fibre lasers, atomic clocks, stress gauges, stainless steel additive.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Marignac in 1878; named after Ytterby. Stable."
+   }
+  },
+  {
+   "z": 71,
+   "symbol": "Lu",
+   "name": "Lutetium",
+   "weight": "174.97",
+   "category": "lanthanide",
+   "category_label": "Lanthanide",
+   "row": 8,
+   "col": 17,
+   "period": 6,
+   "group": null,
+   "short": "PET scanner crystals and a cancer-therapy isotope. No environmental role of note.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "PET scanner crystals, catalysts, cancer therapy isotope.",
+    "geological": "With other rare earths.",
+    "chemical": "Typical lanthanide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With other rare earths; the rarest stable lanthanide by some measures.",
+    "climate": "Catalysts in oil refining.",
+    "pollution": "Little data.",
+    "manufacturing": "PET scanner crystals, catalysts; lutetium-177 for cancer therapy.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered in 1907 by Georges Urbain and others; named after Lutetia (Paris). Stable."
+   }
+  },
+  {
+   "z": 72,
+   "symbol": "Hf",
+   "name": "Hafnium",
+   "weight": "178.49",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 4,
+   "period": 6,
+   "group": 4,
+   "short": "Nuclear control rods and efficient gas-turbine alloys. Little environmental concern.",
+   "contexts": {
+    "environmental": "Low toxicity.",
+    "engineering": "Nuclear control rods, superalloys, chip gate insulators.",
+    "geological": "Separated from zirconium.",
+    "chemical": "Chemically almost identical to zirconium.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "Always with zirconium in zircon.",
+    "climate": "Superalloys for efficient gas turbines; nuclear control rods.",
+    "pollution": "Little concern.",
+    "manufacturing": "Control rods, superalloys, insulating layers in microchips.",
+    "health": "Low toxicity.",
+    "hazards": "Powder is pyrophoric (UN1326).",
+    "discovery": "Discovered by Coster and de Hevesy in 1923 in Copenhagen; from Hafnia (Copenhagen). Stable."
+   }
+  },
+  {
+   "z": 73,
+   "symbol": "Ta",
+   "name": "Tantalum",
+   "weight": "180.95",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 5,
+   "period": 6,
+   "group": 5,
+   "short": "Capacitors in phones and power electronics. A conflict mineral linked to mining in central Africa.",
+   "contexts": {
+    "environmental": "Coltan mining is linked to conflict in central Africa.",
+    "engineering": "Capacitors in phones and laptops, implants.",
+    "geological": "Coltan and tantalite ores.",
+    "chemical": "Highly corrosion resistant.",
+    "land": "No significant land issue in the UK."
+   },
+   "briefing_text": {
+    "nature": "Coltan and tantalite ores.",
+    "climate": "Capacitors in power electronics.",
+    "pollution": "Coltan mining in central Africa is linked to conflict; it is a regulated 'conflict mineral'.",
+    "manufacturing": "Capacitors, surgical implants, chemical plant, superalloys.",
+    "health": "Very low toxicity; biocompatible.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Anders Ekeberg in 1802; named after Tantalus. Stable."
+   }
+  },
+  {
+   "z": 74,
+   "symbol": "W",
+   "name": "Tungsten",
+   "weight": "183.84",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 6,
+   "period": 6,
+   "group": 6,
+   "short": "Hardest-wearing tools and fusion reactor walls. Ammunition tungsten can move in some soils.",
+   "contexts": {
+    "environmental": "Tungsten in ammunition can be mobile in some soils.",
+    "engineering": "Cutting tools (tungsten carbide), filaments, armour.",
+    "geological": "Wolframite and scheelite; Hemerdon mine in Devon.",
+    "chemical": "Very dense, very hard carbides.",
+    "land": "Military ranges may hold tungsten."
+   },
+   "briefing_text": {
+    "nature": "Wolframite and scheelite; mined at Hemerdon, Devon.",
+    "climate": "Tungsten tooling, and tungsten in fusion reactor walls.",
+    "pollution": "Tungsten from ammunition can be mobile in some soils.",
+    "manufacturing": "Tungsten carbide cutting tools, filaments, armour, heavy alloys.",
+    "health": "Low toxicity; hard-metal dust (with cobalt) causes lung disease.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Isolated by the Elhuyar brothers in 1783; symbol W from 'wolfram'. Stable."
+   }
+  },
+  {
+   "z": 75,
+   "symbol": "Re",
+   "name": "Rhenium",
+   "weight": "186.21",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 7,
+   "period": 6,
+   "group": 7,
+   "short": "Jet-engine alloys and refinery catalysts. The last stable element discovered, in 1925.",
+   "contexts": {
+    "environmental": "Little environmental data.",
+    "engineering": "Superalloys for turbine blades, refinery catalysts.",
+    "geological": "By-product of molybdenum.",
+    "chemical": "Very high melting point.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "By-product of molybdenum and copper mining.",
+    "climate": "Superalloys for efficient jet engines; refinery catalysts.",
+    "pollution": "Little data.",
+    "manufacturing": "Turbine blades, catalysts, thermocouples.",
+    "health": "Low toxicity data.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Noddack, Tacke and Berg in 1925, the last stable element found; named after the Rhine. Stable (rhenium-187 is very weakly radioactive)."
+   }
+  },
+  {
+   "z": 76,
+   "symbol": "Os",
+   "name": "Osmium",
+   "weight": "190.23",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 8,
+   "period": 6,
+   "group": 8,
+   "short": "Densest natural element. Its volatile tetroxide is highly toxic.",
+   "contexts": {
+    "environmental": "Osmium tetroxide is highly toxic.",
+    "engineering": "Hard alloys for pen nibs and contacts.",
+    "geological": "With platinum ores.",
+    "chemical": "Forms volatile toxic tetroxide.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With platinum ores; the densest natural element.",
+    "climate": "No role.",
+    "pollution": "Osmium tetroxide is volatile and very toxic.",
+    "manufacturing": "Hard alloys for pen nibs and contacts; staining in microscopy.",
+    "health": "Osmium tetroxide damages eyes and lungs.",
+    "hazards": "Osmium tetroxide: Acute Tox. 1 (inhalation), Skin Corr. 1B (UN2471).",
+    "discovery": "Discovered by Smithson Tennant in 1803; from Greek 'osme', smell. Stable."
+   }
+  },
+  {
+   "z": 77,
+   "symbol": "Ir",
+   "name": "Iridium",
+   "weight": "192.22",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 9,
+   "period": 6,
+   "group": 9,
+   "short": "Scarce catalyst for green-hydrogen electrolysers. Marks the asteroid impact layer 66 million years ago.",
+   "contexts": {
+    "environmental": "Little environmental data; extremely scarce.",
+    "engineering": "Catalyst in PEM electrolysers for hydrogen, spark plugs.",
+    "geological": "With platinum ores; an iridium layer marks the dinosaur-killing impact.",
+    "chemical": "Very unreactive.",
+    "land": "No significant land issue."
+   },
+   "briefing_text": {
+    "nature": "With platinum ores; an iridium-rich layer marks the asteroid impact 66 million years ago.",
+    "climate": "Catalyst in PEM electrolysers for green hydrogen; supply is very small.",
+    "pollution": "Little data.",
+    "manufacturing": "Electrolysers, spark plugs, crucibles; iridium-192 for industrial radiography.",
+    "health": "Low toxicity; iridium-192 sources are a radiation hazard.",
+    "hazards": "Powder is flammable.",
+    "discovery": "Discovered by Smithson Tennant in 1803; from Greek 'iris', rainbow. Stable."
+   }
+  },
+  {
+   "z": 78,
+   "symbol": "Pt",
+   "name": "Platinum",
+   "weight": "195.08",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 10,
+   "period": 6,
+   "group": 10,
+   "short": "Catalysts and fuel cells. Collects in roadside soils; its salts cause asthma in workers.",
+   "contexts": {
+    "environmental": "Platinum from catalytic converters accumulates on roadsides.",
+    "engineering": "Diesel catalysts, fuel cells, electrodes, jewellery.",
+    "geological": "South Africa's Bushveld complex dominates.",
+    "chemical": "Excellent catalyst; very unreactive.",
+    "land": "Roadside soils show platinum-group enrichment."
+   },
+   "briefing_text": {
+    "nature": "South Africa's Bushveld complex dominates; also Russia.",
+    "climate": "Diesel catalysts and fuel cells.",
+    "pollution": "Platinum-group metals build up in roadside dust and soils.",
+    "manufacturing": "Catalysts, fuel cells, electrodes, jewellery, cancer drugs (cisplatin).",
+    "health": "Platinum salts cause asthma in workers.",
+    "hazards": "Soluble platinum salts are respiratory sensitisers; WEL 0.002 mg/m³ (EH40).",
+    "discovery": "Used in pre-Columbian South America; described in Europe by Antonio de Ulloa in 1748; from Spanish 'platina', little silver. Stable."
+   }
+  },
+  {
+   "z": 79,
+   "symbol": "Au",
+   "name": "Gold",
+   "weight": "196.97",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 11,
+   "period": 6,
+   "group": 11,
+   "short": "Electronics and reserves. Mining moves vast rock and can use mercury or cyanide; gold prospects in the Sperrins remain a planning issue.",
+   "contexts": {
+    "environmental": "Small-scale mining uses mercury; large mines move huge volumes of rock.",
+    "engineering": "Electronics contacts, dentistry, reserves.",
+    "geological": "Veins and placers; gold prospects in the Sperrins (Curraghinalt, Co. Tyrone).",
+    "chemical": "Very unreactive; dissolves in aqua regia and cyanide.",
+    "land": "Proposed gold mining in the Sperrins has been a long-running planning issue."
+   },
+   "briefing_text": {
+    "nature": "Native gold in veins and placers; prospects in the Sperrins, Co. Tyrone.",
+    "climate": "Electronics; little direct role.",
+    "pollution": "Small-scale mining uses mercury; cyanide leaching and large waste volumes at big mines.",
+    "manufacturing": "Electronics contacts, dentistry, jewellery, reserves.",
+    "health": "Low toxicity; gold compounds once treated arthritis.",
+    "hazards": "Not classified as metal.",
+    "discovery": "Known since prehistory; symbol Au from Latin 'aurum'. Stable."
+   }
+  },
+  {
+   "z": 80,
+   "symbol": "Hg",
+   "name": "Mercury",
+   "weight": "200.59",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 6,
+   "col": 12,
+   "period": 6,
+   "group": 12,
+   "short": "Global pollutant from coal and mining that builds up in fish. Being phased out under the Minamata Convention.",
+   "contexts": {
+    "environmental": "Mercury from coal burning and mining becomes methylmercury and builds up in fish.",
+    "engineering": "Being phased out under the Minamata Convention: thermometers, lamps, dental amalgam.",
+    "geological": "Cinnabar ore.",
+    "chemical": "Vapour is toxic; methylmercury is a neurotoxin.",
+    "land": "Old chlor-alkali plants and instrument works can leave contamination."
+   },
+   "briefing_text": {
+    "nature": "Cinnabar ore; released naturally by volcanoes.",
+    "climate": "Coal burning is a main source of mercury emissions.",
+    "pollution": "Mercury turns to methylmercury in water and builds up in fish; a global pollutant under the Minamata Convention.",
+    "manufacturing": "Being phased out: thermometers, lamps, dental amalgam, chlor-alkali cells.",
+    "health": "Vapour and methylmercury damage the nervous system, especially in unborn children.",
+    "hazards": "Mercury: Repr. 1B, Acute Tox. 2 (inhalation), STOT RE 1. UN2809.",
+    "discovery": "Known in antiquity; symbol Hg from Greek 'hydrargyrum', liquid silver. Stable."
+   }
+  },
+  {
+   "z": 81,
+   "symbol": "Tl",
+   "name": "Thallium",
+   "weight": "204.38",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 6,
+   "col": 13,
+   "period": 6,
+   "group": 13,
+   "short": "Highly toxic metal released by smelting and coal. Once used as rat poison.",
+   "contexts": {
+    "environmental": "Released from smelting and coal combustion.",
+    "engineering": "Specialised optics and electronics.",
+    "geological": "In sulfide ores.",
+    "chemical": "Very toxic; mimics potassium in the body.",
+    "land": "No significant land issue in NI."
+   },
+   "briefing_text": {
+    "nature": "In sulfide ores and some coals.",
+    "climate": "No role.",
+    "pollution": "Released by smelting and coal burning.",
+    "manufacturing": "Specialised optics and electronics; formerly rat poison.",
+    "health": "Very toxic; causes hair loss and nerve damage.",
+    "hazards": "Thallium compounds: Acute Tox. 2. UN1707.",
+    "discovery": "Discovered by William Crookes in 1861 by its green spectral line; from Greek 'thallos', green shoot. Stable."
+   }
+  },
+  {
+   "z": 82,
+   "symbol": "Pb",
+   "name": "Lead",
+   "weight": "207.2",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 6,
+   "col": 14,
+   "period": 6,
+   "group": 14,
+   "short": "Lead-acid batteries. Legacy of petrol, paint, pipes and shot in soils; no safe level for children.",
+   "contexts": {
+    "environmental": "Lead from petrol, paint and shot built up in soils; no safe level for children.",
+    "engineering": "Lead-acid batteries, radiation shielding, roofing.",
+    "geological": "Galena ore; historic lead mining in Ireland and the UK.",
+    "chemical": "Neurotoxin; lead pipes still exist in older housing.",
+    "land": "Shooting grounds, old orchards and urban soils can be lead-contaminated."
+   },
+   "briefing_text": {
+    "nature": "Galena ore; historic mining in Ireland and Britain.",
+    "climate": "Lead-acid batteries for vehicles and back-up power.",
+    "pollution": "Lead from petrol, paint, pipes and shot built up in soils and dust; there is no safe level for children.",
+    "manufacturing": "Batteries, radiation shielding, roofing, cable sheathing.",
+    "health": "Neurotoxin; lowers IQ in children; raises blood pressure.",
+    "hazards": "Lead: Repr. 1A; lead compounds Repr. 1A, STOT RE 2. Control of Lead at Work Regulations apply.",
+    "discovery": "Used since about 7000 BC; symbol Pb from Latin 'plumbum' (hence plumber). Stable."
+   }
+  },
+  {
+   "z": 83,
+   "symbol": "Bi",
+   "name": "Bismuth",
+   "weight": "208.98",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 6,
+   "col": 15,
+   "period": 6,
+   "group": 15,
+   "short": "Low-toxicity replacement for lead in shot, solder and plumbing.",
+   "contexts": {
+    "environmental": "Much less toxic than lead.",
+    "engineering": "Lead-free solders, pharmaceuticals, fire sprinkler alloys.",
+    "geological": "By-product of lead and copper refining; on the UK critical minerals list.",
+    "chemical": "Least toxic heavy metal.",
+    "land": "Used in lead-free shot."
+   },
+   "briefing_text": {
+    "nature": "By-product of lead and copper refining.",
+    "climate": "No significant role.",
+    "pollution": "Low toxicity makes it a replacement for lead in shot, solder and plumbing.",
+    "manufacturing": "Lead-free solder, medicines (indigestion remedies), cosmetics, fire sprinkler alloys.",
+    "health": "Low toxicity for a heavy metal.",
+    "hazards": "Not usually classified.",
+    "discovery": "Known in the 1400s; recognised as an element by Claude Geoffroy in 1753. Effectively stable (bismuth-209 half-life about 2 × 10¹⁹ years)."
+   }
+  },
+  {
+   "z": 84,
+   "symbol": "Po",
+   "name": "Polonium",
+   "weight": "[209]",
+   "category": "post-transition",
+   "category_label": "Post-transition metal",
+   "row": 6,
+   "col": 16,
+   "period": 6,
+   "group": 16,
+   "short": "Intensely radioactive. Forms from radon decay and delivers much of radon's lung dose; present in tobacco smoke.",
+   "contexts": {
+    "environmental": "Polonium-210 forms from radon decay and contributes to radon's lung dose.",
+    "engineering": "Static eliminators; historically neutron sources.",
+    "geological": "Trace in uranium ores.",
+    "chemical": "Alpha emitter; extremely toxic if taken in.",
+    "land": "Present wherever radon decays."
+   },
+   "briefing_text": {
+    "nature": "Traces in uranium ores; polonium-210 forms from radon decay and is in tobacco smoke.",
+    "climate": "No role.",
+    "pollution": "Polonium-210 from radon decay contributes to radon's lung dose.",
+    "manufacturing": "Static eliminators; formerly neutron triggers.",
+    "health": "Extremely toxic if swallowed or inhaled, because of its intense alpha radiation.",
+    "hazards": "Radioactive; IRR applies.",
+    "discovery": "Discovered by Marie and Pierre Curie in 1898; named after Poland. No stable isotope; polonium-209 half-life about 125 years, polonium-210 138 days."
+   }
+  },
+  {
+   "z": 85,
+   "symbol": "At",
+   "name": "Astatine",
+   "weight": "[210]",
+   "category": "halogen",
+   "category_label": "Halogen",
+   "row": 6,
+   "col": 17,
+   "period": 6,
+   "group": 17,
+   "short": "Rarest natural element, lasting hours. Studied for targeted cancer therapy.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Studied for targeted cancer therapy.",
+    "geological": "Fleeting traces in uranium and thorium decay.",
+    "chemical": "Highly radioactive halogen.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "The rarest naturally occurring element: well under a gram in the Earth's crust at any time.",
+    "climate": "No role.",
+    "pollution": "None.",
+    "manufacturing": "Astatine-211 is studied for targeted alpha cancer therapy.",
+    "health": "Radioactive; concentrates in the thyroid like iodine.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at Berkeley in 1940 by Corson, MacKenzie and Segrè; from Greek 'astatos', unstable. Longest-lived isotope, astatine-210, half-life about 8 hours."
+   }
+  },
+  {
+   "z": 86,
+   "symbol": "Rn",
+   "name": "Radon",
+   "weight": "[222]",
+   "category": "noble-gas",
+   "category_label": "Noble gas",
+   "row": 6,
+   "col": 18,
+   "period": 6,
+   "group": 18,
+   "short": "Radioactive gas from the ground; the main radiation dose in UK homes and a cause of lung cancer. Airtight retrofits can trap it.",
+   "contexts": {
+    "environmental": "Radon is a radioactive gas that seeps from the ground into buildings. Breathing its decay products over years raises the risk of lung cancer, especially for smokers. Outdoors it disperses harmlessly; indoors it can build up.",
+    "engineering": "Radon protection in new buildings uses a gas-resistant membrane, with a sump or ventilated sub-floor in higher-risk areas. Existing buildings are fixed with a radon sump and fan or better under-floor ventilation. Making buildings more airtight to save energy can raise indoor radon unless ventilation is designed in.",
+    "geological": "Radon-222 comes from the decay of uranium in rocks and soils, via radium. Levels follow geology; Northern Ireland's radon potential map (UKHSA, GSNI and BGS) shows the areas affected. Radon also dissolves in groundwater, so private wells can carry it.",
+    "chemical": "Group 18, period 6; the heaviest naturally occurring noble gas. Chemically almost inert. Radon-222 has a half-life of 3.8 days and decays through short-lived polonium, lead and bismuth isotopes that stick to dust and lodge in the lungs.",
+    "land": "Whether a site is in a radon affected area decides what protection a new building needs under the Building Regulations (Northern Ireland). Workplaces in affected areas should test, and employers must act where annual averages exceed 300 Bq/m³ under the Ionising Radiations Regulations (Northern Ireland) 2017."
+   },
+   "briefing_text": {
+    "nature": "Seeps from uranium-bearing rocks and soil; dissolves in groundwater.",
+    "climate": "Not a greenhouse gas; used as a tracer of land air; airtight retrofits can raise indoor levels.",
+    "pollution": "Indoor radon is the main source of radiation dose to most people in the UK.",
+    "manufacturing": "No industrial use of note.",
+    "health": "Long-term exposure causes lung cancer, especially in smokers.",
+    "hazards": "See the radon briefing safety tab.",
+    "discovery": "Discovered by Friedrich Ernst Dorn in 1900. No stable isotope; radon-222 half-life 3.8 days."
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH does not cover the radiation hazard of radon; the Ionising Radiations Regulations (Northern Ireland) 2017 do. Radioactive substances also fall outside CLP classification.",
+    "classes": [
+     [
+      "Radon",
+      "No CLP classification (radioactive substances are outside CLP). Regulated as a source of ionising radiation."
+     ]
+    ],
+    "wels": [
+     [
+      "Workplaces (IRR NI 2017)",
+      "Reference level 300 Bq/m³ annual average; employers must act above it"
+     ],
+     [
+      "Homes (UKHSA)",
+      "Action level 200 Bq/m³; target level 100 Bq/m³"
+     ],
+     [
+      "UK average in homes",
+      "about 20 Bq/m³ (UKHSA)"
+     ]
+    ],
+    "un": [
+     [
+      "No specific UN number",
+      "Radon is not consigned as a substance. Any radioactive material in transport is Class 7, e.g. UN2910 (excepted package). Passive radon test detectors are not dangerous goods.",
+      "7 (if any)"
+     ]
+    ],
+    "risks": "Radon is colourless, odourless and tasteless: only a test shows the level. The risk is long-term lung cancer, not acute poisoning. Smokers exposed to radon face a much higher risk than non-smokers."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Uranium-238 and radium-226",
+      "the parents of radon in rocks and soil"
+     ],
+     [
+      "Radon progeny: polonium-218, lead-214, bismuth-214, polonium-214",
+      "the short-lived decay products that deliver the lung dose"
+     ],
+     [
+      "Lead-210 and polonium-210",
+      "longer-lived decay products in soils and dust"
+     ],
+     [
+      "Thoron (radon-220)",
+      "a short-lived radon isotope from thorium"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Radon has no industrial compounds",
+      "it is almost chemically inert"
+     ],
+     [
+      "Building materials",
+      "some stone and phosphogypsum carry radium; most UK materials are low"
+     ]
+    ],
+    "climate": [
+     [
+      "No climate effect",
+      "radon is not a greenhouse gas"
+     ],
+     [
+      "Atmospheric tracer",
+      "because it comes only from land, radon is used by scientists to track air masses and check greenhouse gas estimates"
+     ],
+     [
+      "Energy retrofits",
+      "sealing homes without ventilation can raise indoor radon"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/11/radon-the-gas-from-the-ground-a-tighter-house-can-trap/",
+   "pdf": "/assets/briefings/elements/radon-briefing.pdf",
+   "post_live_from": "2026-12-01T12:30:00Z"
+  },
+  {
+   "z": 87,
+   "symbol": "Fr",
+   "name": "Francium",
+   "weight": "[223]",
+   "category": "alkali",
+   "category_label": "Alkali metal",
+   "row": 7,
+   "col": 1,
+   "period": 7,
+   "group": 1,
+   "short": "So unstable that only about 30 grams exist in the crust at any moment. No environmental role.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Fleeting traces in uranium ores.",
+    "chemical": "Half-life of minutes.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Fleeting traces in uranium ores; perhaps 30 grams in the whole crust at any moment.",
+    "climate": "No role.",
+    "pollution": "None.",
+    "manufacturing": "Research only; never seen in visible amounts.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Discovered by Marguerite Perey at the Curie Institute in 1939; named after France. Longest-lived isotope, francium-223, half-life 22 minutes."
+   }
+  },
+  {
+   "z": 88,
+   "symbol": "Ra",
+   "name": "Radium",
+   "weight": "[226]",
+   "category": "alkaline-earth",
+   "category_label": "Alkaline earth metal",
+   "row": 7,
+   "col": 2,
+   "period": 7,
+   "group": 2,
+   "short": "Parent of radon in rocks and soil. Old luminous-dial works left contaminated land.",
+   "contexts": {
+    "environmental": "Radium in rocks and soil decays to radon gas.",
+    "engineering": "Historic luminous paint; medical isotopes.",
+    "geological": "In uranium-bearing rocks such as granite.",
+    "chemical": "Behaves like barium; radioactive.",
+    "land": "Old luminous-dial works left radium contamination at some sites."
+   },
+   "briefing_text": {
+    "nature": "In uranium-bearing rocks; the parent of radon.",
+    "climate": "No role.",
+    "pollution": "Old luminous-dial works and some industrial sites have radium contamination.",
+    "manufacturing": "Formerly luminous paint and cancer treatment; radium-223 is used for prostate cancer.",
+    "health": "Radioactive; deposits in bone. The 'Radium Girls' who painted dials suffered bone cancers.",
+    "hazards": "Radioactive; IRR applies.",
+    "discovery": "Discovered by Marie and Pierre Curie in 1898; from Latin 'radius', ray. Radium-226 half-life 1,600 years."
+   }
+  },
+  {
+   "z": 89,
+   "symbol": "Ac",
+   "name": "Actinium",
+   "weight": "[227]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 3,
+   "period": 7,
+   "group": null,
+   "short": "Radioactive; used in targeted cancer therapy. No environmental role of note.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Actinium-225 for targeted cancer therapy.",
+    "geological": "Traces in uranium ores.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Traces in uranium ores.",
+    "climate": "No role.",
+    "pollution": "None of note.",
+    "manufacturing": "Actinium-225 for targeted alpha cancer therapy.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Discovered by André-Louis Debierne in 1899; from Greek 'aktis', ray. Actinium-227 half-life about 22 years."
+   }
+  },
+  {
+   "z": 90,
+   "symbol": "Th",
+   "name": "Thorium",
+   "weight": "232.04",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 4,
+   "period": 7,
+   "group": null,
+   "short": "Weakly radioactive, more common than uranium; possible future nuclear fuel. Gives off thoron gas.",
+   "contexts": {
+    "environmental": "Thorium in rocks contributes to background radiation and thoron gas.",
+    "engineering": "Proposed thorium reactors; heat-resistant ceramics.",
+    "geological": "Monazite sands; more abundant than uranium.",
+    "chemical": "Radioactive; long half-life.",
+    "land": "Monazite processing leaves radioactive residues."
+   },
+   "briefing_text": {
+    "nature": "Monazite sand and granites; about three times as common as uranium.",
+    "climate": "Proposed fuel for thorium reactors.",
+    "pollution": "Monazite processing leaves radioactive residues; thorium decay gives thoron gas.",
+    "manufacturing": "Gas mantles (formerly), heat-resistant ceramics, research reactors.",
+    "health": "Weakly radioactive; dust in lungs raises cancer risk.",
+    "hazards": "Radioactive; IRR applies.",
+    "discovery": "Discovered by Berzelius in 1829; named after Thor. Thorium-232 half-life 14 billion years."
+   }
+  },
+  {
+   "z": 91,
+   "symbol": "Pa",
+   "name": "Protactinium",
+   "weight": "231.04",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 5,
+   "period": 7,
+   "group": null,
+   "short": "Rare and highly toxic. Used to date ocean sediments.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Traces in uranium ores.",
+    "chemical": "Radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Traces in uranium ores.",
+    "climate": "No role.",
+    "pollution": "None of note.",
+    "manufacturing": "Research; used in dating ocean sediments.",
+    "health": "Highly toxic and radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Identified by Fajans and Göhring in 1913; protactinium-231 isolated by Hahn and Meitner in 1917. Protactinium-231 half-life about 33,000 years."
+   }
+  },
+  {
+   "z": 92,
+   "symbol": "U",
+   "name": "Uranium",
+   "weight": "238.03",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 6,
+   "period": 7,
+   "group": null,
+   "short": "Fuel for low-carbon nuclear power and the source of radon in granite and shale. Toxic to kidneys.",
+   "contexts": {
+    "environmental": "Uranium in granite and shale is the source of radon gas.",
+    "engineering": "Nuclear fuel; depleted uranium in armour.",
+    "geological": "Uraninite; enriched in granites.",
+    "chemical": "Weakly radioactive; chemically toxic to kidneys.",
+    "land": "Radon-affected areas follow uranium-bearing geology."
+   },
+   "briefing_text": {
+    "nature": "Uraninite; enriched in granites and some shales; source of radon.",
+    "climate": "Nuclear power is low-carbon electricity.",
+    "pollution": "Mining waste, depleted uranium and long-lived nuclear waste.",
+    "manufacturing": "Nuclear fuel; depleted uranium in armour and counterweights.",
+    "health": "Chemically toxic to kidneys; weakly radioactive.",
+    "hazards": "Radioactive; Acute Tox. 2 (inhalation, ingestion); Class 7 in transport.",
+    "discovery": "Identified by Martin Klaproth in 1789; named after Uranus. Radioactivity found by Becquerel in 1896. Uranium-238 half-life 4.5 billion years."
+   }
+  },
+  {
+   "z": 93,
+   "symbol": "Np",
+   "name": "Neptunium",
+   "weight": "[237]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 7,
+   "period": 7,
+   "group": null,
+   "short": "First element beyond uranium. A long-lived part of nuclear waste that matters for deep disposal.",
+   "contexts": {
+    "environmental": "A long-lived component of nuclear waste.",
+    "engineering": "By-product in reactors.",
+    "geological": "Trace in uranium ores.",
+    "chemical": "Radioactive.",
+    "land": "Relevant to deep disposal of waste."
+   },
+   "briefing_text": {
+    "nature": "Traces in uranium ores from neutron capture.",
+    "climate": "By-product of nuclear power.",
+    "pollution": "Neptunium-237 is a long-lived part of high-level nuclear waste and matters for deep disposal.",
+    "manufacturing": "Made in reactors; used to produce plutonium-238 for space power.",
+    "health": "Radioactive and toxic.",
+    "hazards": "Radioactive; IRR applies.",
+    "discovery": "Made at Berkeley in 1940 by McMillan and Abelson, the first element beyond uranium; named after Neptune. Neptunium-237 half-life 2.1 million years."
+   }
+  },
+  {
+   "z": 94,
+   "symbol": "Pu",
+   "name": "Plutonium",
+   "weight": "[244]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 8,
+   "period": 7,
+   "group": null,
+   "short": "Nuclear fuel and weapons material. Sellafield discharges left traces in Irish Sea sediments.",
+   "contexts": {
+    "environmental": "Plutonium from Sellafield discharges is measurable in Irish Sea sediments.",
+    "engineering": "Nuclear fuel (MOX), space power sources.",
+    "geological": "Made in reactors.",
+    "chemical": "Radioactive and toxic.",
+    "land": "Long-term waste disposal question."
+   },
+   "briefing_text": {
+    "nature": "Essentially absent; tiny natural traces and fallout from weapons tests.",
+    "climate": "Can be recycled as MOX nuclear fuel.",
+    "pollution": "Discharges from Sellafield left plutonium in Irish Sea sediments; the UK holds a large civil plutonium stockpile.",
+    "manufacturing": "Nuclear fuel and weapons; plutonium-238 powers deep-space probes.",
+    "health": "Highly toxic if inhaled; lodges in bone and lungs.",
+    "hazards": "Radioactive; fissile material is tightly controlled.",
+    "discovery": "Made at Berkeley in 1940–41 by Seaborg and colleagues; named after Pluto. Plutonium-244 half-life about 80 million years; plutonium-239 24,000 years."
+   }
+  },
+  {
+   "z": 95,
+   "symbol": "Am",
+   "name": "Americium",
+   "weight": "[243]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 9,
+   "period": 7,
+   "group": null,
+   "short": "In household smoke detectors, which need proper disposal; also soil-moisture gauges.",
+   "contexts": {
+    "environmental": "Small amounts in waste; long-lived.",
+    "engineering": "Ionisation smoke detectors.",
+    "geological": "Made in reactors.",
+    "chemical": "Alpha emitter.",
+    "land": "Smoke-detector disposal rules."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "By-product of nuclear power.",
+    "pollution": "A long-lived part of nuclear waste; old smoke detectors need correct disposal.",
+    "manufacturing": "Ionisation smoke detectors (americium-241); neutron sources for soil-moisture and oil-well gauges.",
+    "health": "Radioactive; harmful if taken into the body.",
+    "hazards": "Radioactive; sealed sources regulated.",
+    "discovery": "Made at Chicago in 1944 by Seaborg's team; named after the Americas. Americium-243 half-life about 7,400 years; americium-241 432 years."
+   }
+  },
+  {
+   "z": 96,
+   "symbol": "Cm",
+   "name": "Curium",
+   "weight": "[247]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 10,
+   "period": 7,
+   "group": null,
+   "short": "Alpha source on Mars rovers. Part of long-lived nuclear waste.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Space power and research.",
+    "geological": "Made in reactors.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "By-product of nuclear power.",
+    "pollution": "Part of long-lived nuclear waste.",
+    "manufacturing": "Alpha sources in instruments, including X-ray spectrometers on Mars rovers.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at Berkeley in 1944 by Seaborg, James and Ghiorso; named after Marie and Pierre Curie. Curium-247 half-life about 16 million years."
+   }
+  },
+  {
+   "z": 97,
+   "symbol": "Bk",
+   "name": "Berkelium",
+   "weight": "[247]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 11,
+   "period": 7,
+   "group": null,
+   "short": "Made in milligram amounts to build heavier elements. No environmental role.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Made in reactors.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Made in milligram amounts in research reactors; used as a target to make heavier elements, including tennessine.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at Berkeley in 1949; named after Berkeley. Berkelium-247 half-life about 1,400 years."
+   }
+  },
+  {
+   "z": 98,
+   "symbol": "Cf",
+   "name": "Californium",
+   "weight": "[251]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 12,
+   "period": 7,
+   "group": null,
+   "short": "Neutron sources for borehole logging and reactor start-up. Sealed sources must be controlled.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Neutron sources for reactor start-up and moisture gauges.",
+    "geological": "Made in reactors.",
+    "chemical": "Strong neutron emitter.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "Sealed neutron sources must be controlled and disposed of properly.",
+    "manufacturing": "Californium-252 neutron sources start up reactors, find oil and water in boreholes and check aircraft parts.",
+    "health": "Strong neutron emitter; radioactive.",
+    "hazards": "Radioactive; sealed sources regulated.",
+    "discovery": "Made at Berkeley in 1950; named after California. Californium-251 half-life about 900 years; californium-252 2.6 years."
+   }
+  },
+  {
+   "z": 99,
+   "symbol": "Es",
+   "name": "Einsteinium",
+   "weight": "[252]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 13,
+   "period": 7,
+   "group": null,
+   "short": "Found in the debris of the first hydrogen bomb in 1952. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Made in reactors.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; made in microgram amounts.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Found in 1952 in debris from the first hydrogen bomb test ('Ivy Mike'); named after Albert Einstein. Einsteinium-252 half-life about 470 days."
+   }
+  },
+  {
+   "z": 100,
+   "symbol": "Fm",
+   "name": "Fermium",
+   "weight": "[257]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 14,
+   "period": 7,
+   "group": null,
+   "short": "Also from that 1952 bomb debris; the heaviest element reactors can make. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Made in reactors.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; the heaviest element that can be made by neutron capture in reactors.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Found in the same 1952 'Ivy Mike' debris; named after Enrico Fermi. Fermium-257 half-life about 100 days."
+   }
+  },
+  {
+   "z": 101,
+   "symbol": "Md",
+   "name": "Mendelevium",
+   "weight": "[258]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 15,
+   "period": 7,
+   "group": null,
+   "short": "Named after the table's creator; first made 17 atoms at a time. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Made in accelerators.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; made a few atoms at a time.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at Berkeley in 1955, at first 17 atoms; named after Dmitri Mendeleev. Mendelevium-258 half-life about 51 days."
+   }
+  },
+  {
+   "z": 102,
+   "symbol": "No",
+   "name": "Nobelium",
+   "weight": "[259]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 16,
+   "period": 7,
+   "group": null,
+   "short": "Named after Alfred Nobel; lasts about an hour. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Made in accelerators.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Claimed in Stockholm in 1957 and confirmed at Dubna in the 1960s; named after Alfred Nobel. Nobelium-259 half-life about 1 hour."
+   }
+  },
+  {
+   "z": 103,
+   "symbol": "Lr",
+   "name": "Lawrencium",
+   "weight": "[262]",
+   "category": "actinide",
+   "category_label": "Actinide",
+   "row": 9,
+   "col": 17,
+   "period": 7,
+   "group": null,
+   "short": "Last of the actinides, named after the inventor of the cyclotron. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence of note.",
+    "engineering": "Research only.",
+    "geological": "Made in accelerators.",
+    "chemical": "Highly radioactive.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only.",
+    "health": "Radioactive.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at Berkeley in 1961 (with later Dubna work); named after Ernest Lawrence, inventor of the cyclotron. Lawrencium-266 half-life about 11 hours."
+   }
+  },
+  {
+   "z": 104,
+   "symbol": "Rf",
+   "name": "Rutherfordium",
+   "weight": "[267]",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 7,
+   "col": 4,
+   "period": 7,
+   "group": 4,
+   "short": "First superheavy element; its atoms last about an hour at most. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only. The first transactinide: its chemistry was tested one atom at a time and behaves like hafnium.",
+    "health": "Never made in amounts that could affect anyone.",
+    "hazards": "Radioactive; exists for about an hour at most.",
+    "discovery": "Reported at Dubna (1964) and Berkeley (1969); named after Ernest Rutherford. Rutherfordium-267 half-life about 1–2 hours."
+   }
+  },
+  {
+   "z": 105,
+   "symbol": "Db",
+   "name": "Dubnium",
+   "weight": "[268]",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 7,
+   "col": 5,
+   "period": 7,
+   "group": 5,
+   "short": "Named after Dubna in Russia; its longest-lived form lasts about a day. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; single-atom chemistry shows it behaves like tantalum and niobium.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive.",
+    "discovery": "Reported at Dubna (1968) and Berkeley (1970); named after Dubna, home of the Joint Institute for Nuclear Research. Dubnium-268 half-life about a day."
+   }
+  },
+  {
+   "z": 106,
+   "symbol": "Sg",
+   "name": "Seaborgium",
+   "weight": "[269]",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 7,
+   "col": 6,
+   "period": 7,
+   "group": 6,
+   "short": "Named after Glenn Seaborg while he was alive; lasts minutes. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; behaves like tungsten in single-atom experiments.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; minutes at most.",
+    "discovery": "Made at Berkeley in 1974; named after Glenn Seaborg, the first element named after a living person. Longest-lived isotopes last minutes."
+   }
+  },
+  {
+   "z": 107,
+   "symbol": "Bh",
+   "name": "Bohrium",
+   "weight": "[270]",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 7,
+   "col": 7,
+   "period": 7,
+   "group": 7,
+   "short": "Named after Niels Bohr; lasts about a minute. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; behaves like rhenium.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at GSI, Darmstadt, in 1981; named after Niels Bohr. Longest-lived isotopes last about a minute."
+   }
+  },
+  {
+   "z": 108,
+   "symbol": "Hs",
+   "name": "Hassium",
+   "weight": "[269]",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 7,
+   "col": 8,
+   "period": 7,
+   "group": 8,
+   "short": "Named after the German state of Hesse; lasts seconds. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; forms a volatile tetroxide like osmium, measured one atom at a time.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; seconds.",
+    "discovery": "Made at GSI in 1984; named after Hesse, the German state. Longest-lived isotopes last about 10 seconds."
+   }
+  },
+  {
+   "z": 109,
+   "symbol": "Mt",
+   "name": "Meitnerium",
+   "weight": "[278]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 9,
+   "period": 7,
+   "group": 9,
+   "short": "Named after Lise Meitner, co-discoverer of fission; lasts seconds. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; its chemistry has not been studied.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; seconds.",
+    "discovery": "Made at GSI in 1982; named after Lise Meitner, co-discoverer of nuclear fission. Longest-lived isotopes last a few seconds."
+   }
+  },
+  {
+   "z": 110,
+   "symbol": "Ds",
+   "name": "Darmstadtium",
+   "weight": "[281]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 10,
+   "period": 7,
+   "group": 10,
+   "short": "Named after Darmstadt; lasts seconds. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; seconds.",
+    "discovery": "Made at GSI in 1994; named after Darmstadt. Longest-lived isotope lasts about 10 seconds."
+   }
+  },
+  {
+   "z": 111,
+   "symbol": "Rg",
+   "name": "Roentgenium",
+   "weight": "[282]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 11,
+   "period": 7,
+   "group": 11,
+   "short": "Named after the discoverer of X-rays; a heavier relative of gold. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; predicted to be a heavier relative of gold.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at GSI in 1994; named after Wilhelm Röntgen, discoverer of X-rays. Longest-lived isotopes last up to a couple of minutes."
+   }
+  },
+  {
+   "z": 112,
+   "symbol": "Cn",
+   "name": "Copernicium",
+   "weight": "[285]",
+   "category": "transition",
+   "category_label": "Transition metal",
+   "row": 7,
+   "col": 12,
+   "period": 7,
+   "group": 12,
+   "short": "Named after Copernicus; may be as volatile as mercury. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; single-atom experiments suggest it is unusually volatile, like mercury.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive.",
+    "discovery": "Made at GSI in 1996; named after Nicolaus Copernicus. Copernicium-285 half-life about 30 seconds."
+   }
+  },
+  {
+   "z": 113,
+   "symbol": "Nh",
+   "name": "Nihonium",
+   "weight": "[286]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 13,
+   "period": 7,
+   "group": 13,
+   "short": "First element discovered in Asia, named after Japan. Lasts seconds.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; seconds.",
+    "discovery": "Made at RIKEN, Japan, from 2004; the first element discovered in Asia, named after Nihon (Japan). Longest-lived isotope lasts about 10 seconds."
+   }
+  },
+  {
+   "z": 114,
+   "symbol": "Fl",
+   "name": "Flerovium",
+   "weight": "[289]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 14,
+   "period": 7,
+   "group": 14,
+   "short": "Named after a Russian laboratory; lasts seconds. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; experiments test whether it behaves like a metal or a volatile, near-noble element.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; seconds.",
+    "discovery": "Made at Dubna from 1998–99 with Livermore; named after the Flerov Laboratory. Longest-lived isotopes last a few seconds."
+   }
+  },
+  {
+   "z": 115,
+   "symbol": "Mc",
+   "name": "Moscovium",
+   "weight": "[290]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 15,
+   "period": 7,
+   "group": 15,
+   "short": "Named after the Moscow region; lasts under a second. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; under a second.",
+    "discovery": "Made at Dubna from 2003 with Livermore; named after the Moscow region. Longest-lived isotope lasts under a second."
+   }
+  },
+  {
+   "z": 116,
+   "symbol": "Lv",
+   "name": "Livermorium",
+   "weight": "[293]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 16,
+   "period": 7,
+   "group": 16,
+   "short": "Named after a Californian laboratory; lasts a fraction of a second. Research only.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; fractions of a second.",
+    "discovery": "Made at Dubna in 2000 with Livermore; named after Lawrence Livermore National Laboratory. Longest-lived isotope lasts well under a second."
+   }
+  },
+  {
+   "z": 117,
+   "symbol": "Ts",
+   "name": "Tennessine",
+   "weight": "[294]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 17,
+   "period": 7,
+   "group": 17,
+   "short": "Named after Tennessee, where its target material was made; lasts hundredths of a second.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; made by firing calcium at berkelium from Oak Ridge.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; hundredths of a second.",
+    "discovery": "Made at Dubna in 2010 with Oak Ridge and Vanderbilt; named after Tennessee. Longest-lived isotope lasts tens of milliseconds."
+   }
+  },
+  {
+   "z": 118,
+   "symbol": "Og",
+   "name": "Oganesson",
+   "weight": "[294]",
+   "category": "unknown",
+   "category_label": "Properties not yet known",
+   "row": 7,
+   "col": 18,
+   "period": 7,
+   "group": 18,
+   "short": "Heaviest known element; only a handful of atoms ever made, each lasting under a millisecond.",
+   "contexts": {
+    "environmental": "No environmental presence: atoms exist for seconds or less.",
+    "engineering": "No engineering use; research into the limits of the periodic table.",
+    "geological": "Does not occur in nature.",
+    "chemical": "Chemistry predicted rather than measured for most of these elements.",
+    "land": "No land use."
+   },
+   "briefing_text": {
+    "nature": "Absent from nature.",
+    "climate": "No role.",
+    "pollution": "None: it exists only in tiny amounts in research labs.",
+    "manufacturing": "Research only; only a handful of atoms have ever been made. Predicted to be a solid, unlike the other noble gases.",
+    "health": "Never made in harmful amounts.",
+    "hazards": "Radioactive; under a millisecond.",
+    "discovery": "Made at Dubna in 2002–06 with Livermore; named after Yuri Oganessian, the second element named after a living person. Oganesson-294 half-life under a millisecond. It completes period 7 and the table as it stands."
+   }
+  }
+ ]
+}

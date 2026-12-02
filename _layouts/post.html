@@ -6,6 +6,7 @@ layout: default
   <h1 class="page-title">{{ page.title }}</h1>
   <p class="meta">
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>
+    {%- if page.last_modified_at %} · <span class="updated">Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: '%-d %B %Y' }}</time></span>{% endif %}
     {% if page.tags.size > 0 %} · {{ page.tags | join: ' · ' }}{% endif %}
   </p>
   <div class="prose">
@@ -14,5 +15,6 @@ layout: default
   <aside class="post-cta">
     <p><strong>Want to talk this through for your business?</strong>
     <a href="{{ '/contact/' | relative_url }}">Get in touch</a>.</p>
+    {% if site.x and site.x != "" %}<p>New briefings and CBAM dates: follow <a href="{{ site.x }}" rel="noopener">{{ site.x_handle }}</a> on X.</p>{% endif %}
   </aside>
 </article>
