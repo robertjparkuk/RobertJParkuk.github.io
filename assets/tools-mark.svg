@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Robert J. Park Tools">
-  <!-- A jigsaw piece split like the Robert J. Park mark: ink on the left, red on the right -->
-  <defs>
-    <clipPath id="piece">
-      <path d="M22 30 H46 C46 30 44 24 44 20 C44 12 52 8 60 8 C68 8 76 12 76 20 C76 24 74 30 74 30 H98 V54 C98 54 104 52 108 52 C116 52 118 58 118 64 C118 70 116 76 108 76 C104 76 98 74 98 74 V98 H74 C74 98 76 92 76 88 C76 81 68 78 60 78 C52 78 44 81 44 88 C44 92 46 98 46 98 H22 V74 C22 74 16 76 12 76 C4 76 2 70 2 64 C2 58 4 52 12 52 C16 52 22 54 22 54 Z"/>
-    </clipPath>
-  </defs>
-  <g clip-path="url(#piece)">
-    <rect x="0" y="0" width="60" height="120" fill="#1B1817"/>
-    <rect x="60" y="0" width="60" height="120" fill="#B3121B"/>
+  <!-- The Robert J. Park split-circle mark (assets/brand/mark.svg), centred in a square for tool headers, tiles and favicons -->
+  <g transform="translate(10 0)" fill-rule="evenodd">
+    <path fill="#A61C1C" d="M 53.667969 10 C 26.050781 10 3.667969 32.386719 3.667969 60 C 3.667969 87.613281 26.050781 110 53.667969 110 L 53.667969 101.332031 C 30.839844 101.332031 12.332031 82.828125 12.332031 60 C 12.332031 37.171875 30.839844 18.667969 53.667969 18.667969 Z M 53.667969 10 "/>
+    <path fill="#1A1A1A" d="M 60 97 C 80.433594 97 97 80.433594 97 60 C 97 39.566406 80.433594 23 60 23 L 60 31.667969 C 75.648438 31.667969 88.332031 44.351562 88.332031 60 C 88.332031 75.648438 75.648438 88.332031 60 88.332031 Z M 60 97 "/>
+    <path fill="#A61C1C" d="M 56 115 L 58 115 L 58 5.332031 L 56 5.332031 Z M 56 115 "/>
   </g>
 </svg>

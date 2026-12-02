@@ -3,8 +3,41 @@ layout: page
 title: Learn
 permalink: /learn/
 lead: Plain-English explainers on carbon, from the terms people mix up to the rules that put a price on them. Each one has a diagram, worked examples from different sectors, and the standards and laws behind it, with the date they were last checked.
-description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, offsets, and the rules behind them."
+description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, offsets, the rules behind them, an interactive periodic table of every element and a map of 169 future technologies."
 ---
+
+## Terra Firma: briefings on land
+
+A briefing on land in Northern Ireland every fortnight, from peat and soil to mud, rocks and beaches, each with a free Young Explorer pack for schools and community groups. Start with [The Language of Land]({{ '/terra-firma/the-language-of-land/' | relative_url }}): townlands, titles and the free tools to look up your own place. Then [Peat and the Bog]({{ '/terra-firma/peat-and-the-bog/' | relative_url }}), with its [Young Explorer pack]({{ '/young-explorer/peat-and-the-bog/' | relative_url }}). [See what is coming up and when]({{ '/terra-firma/' | relative_url }}).
+
+## The elements
+
+<figure class="learn-figure"><a href="{{ '/tools/periodic-table.html' | relative_url }}"><img src="{{ '/assets/learn/periodic-table.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type, with phosphorus, nitrogen, sulfur, fluorine, antimony, magnesium, carbon and radon outlined in red" loading="lazy"></a><figcaption>Click the table to open the interactive version.</figcaption></figure>
+
+The [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}) has a short briefing on all 118 elements, from hydrogen to oganesson. Hover over an element for what it means for climate, greenhouse gases, the air, land, soil, water and health. Click it for where it occurs in nature, its part in pollution, how it is made and used, its health effects and hazards, and how it was discovered.
+
+Each element is getting its own deep-dive page too, with its quirks and its part in climate, soil, engineering, politics and commerce, starting with those most tied to our work: [see the element deep dives]({{ '/learn/elements/' | relative_url }}). You can add what you know on every page.
+
+Read [why I built it]({{ '/blog/2026/11/a-briefing-on-every-element/' | relative_url }}), or find it with the other [dashboards]({{ '/dashboards/' | relative_url }}).
+
+[The law on every element]({{ '/learn/elements/law/' | relative_url }}) gives a legal briefing on all 118: where each comes from, how it must be handled, how it forms compounds, and its effects on climate, carbon and the environment, with the law in Northern Ireland, the UK and, under the Windsor Framework, the EU. The same briefing appears as "Law and handling" on each element's deep-dive page.
+
+Eight elements have a full briefing of their own, with safety and COSHH notes, UN numbers and the compounds you meet in nature, manufacturing and the climate. Download them as PDFs:
+
+- [Phosphorus]({{ '/assets/briefings/elements/phosphorus-briefing.pdf' | relative_url }}): the nutrient behind Lough Neagh's algal blooms
+- [Nitrogen]({{ '/assets/briefings/elements/nitrogen-briefing.pdf' | relative_url }}): ammonia, nitrate and nitrous oxide
+- [Sulfur]({{ '/assets/briefings/elements/sulfur-briefing.pdf' | relative_url }}): from acid rain to crop nutrient and slurry gas
+- [Fluorine]({{ '/assets/briefings/elements/fluorine-briefing.pdf' | relative_url }}): F-gases, PFAS and fluoride
+- [Antimony]({{ '/assets/briefings/elements/antimony-briefing.pdf' | relative_url }}): the critical mineral nobody has heard of
+- [Magnesium]({{ '/assets/briefings/elements/magnesium-briefing.pdf' | relative_url }}): chlorophyll, grass tetany and rock weathering
+- [Carbon]({{ '/assets/briefings/elements/carbon-briefing.pdf' | relative_url }}): the element we count
+- [Radon]({{ '/assets/briefings/elements/radon-briefing.pdf' | relative_url }}): the gas from the ground a tighter house can trap
+
+## Future technologies
+
+The [future technologies map]({{ '/tools/future-technologies.html' | relative_url }}) sets out 169 environmental and energy technologies that people are working on today, in a laboratory, a pilot plant or a working site, and a good many of them in Northern Ireland. They build up in thirteen maps of thirteen, from the most enabling near-term technologies to frontier ideas that cannot yet run at useful scale. Arrows show which technologies make others more relevant, practical, cost-beneficial or necessary. General information, not advice.
+
+Hover over a technology for a three-line description; click it for a short article on what it is, where it stands, the Northern Ireland angle, the law and consents, what you can do now, what is not yet verified, and the sources. The articles were researched in November 2026 from primary and official sources where they exist. Where a law line has been checked against the legislation, that is a research check, not legal advice.
 
 ## Explainers
 
@@ -40,6 +73,7 @@ Test yourself once you have read the explainers. All of these run in your browse
 
 ## Go further
 
+- [The interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}): every element, with its environmental, engineering, geological, chemical and land context.
 - [The Scopes Map]({{ '/tools/scopes-map.html' | relative_url }}): Scope 1, 2 and 3 on one diagram, with all fifteen Scope 3 categories.
 - [Is my part or chemical a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}): the commodity codes that most often catch NI manufacturers.
 - [All tools]({{ '/tools/' | relative_url }}) and [dashboards]({{ '/dashboards/' | relative_url }}).

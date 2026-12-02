@@ -1,0 +1,74 @@
+# Builds and deploys the site with GitHub Actions, and fetches the Climate now
+# figures (data/live/latest.json) into the build. Nothing is committed back to
+# the repo, so the nightly refresh adds no commits.
+#
+# Replaces publish-scheduled-posts.yml (29 November 2026). Its times are kept
+# below so future-dated posts still go live on time.
+#
+# ONE-OFF SETTING, needed the moment this is merged:
+#   Settings > Pages > Build and deployment > Source: "GitHub Actions".
+# Then open the Actions tab, choose "Deploy site" and press "Run workflow" once.
+#
+# Times are UTC:
+#   01:00 nightly data refresh (1am GMT; 2am in summer, BST)
+#   07:35, 10:05, 11:05, 12:05 daily; 17:05 Fridays; 06:05 Tuesdays (scheduled posts)
+
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 1 * * *"
+    - cron: "35 7 * * *"
+    - cron: "5 10 * * *"
+    - cron: "5 11 * * *"
+    - cron: "5 12 * * *"
+    - cron: "5 17 * * 5"
+    - cron: "5 6 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the Climate now figures (keeps the last good values if a source fails)
+        continue-on-error: true
+        run: |
+          pip install --quiet pandas odfpy
+          python3 _scripts/live/fetch_live.py --out data/live/latest.json
+
+      - name: Refresh the list of tools, dashboards and puzzles for the Site Index and search
+        continue-on-error: true
+        run: python3 _scripts/site_index/build.py
+
+      - name: Build with Jekyll (same action GitHub Pages uses)
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

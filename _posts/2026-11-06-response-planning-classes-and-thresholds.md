@@ -9,8 +9,9 @@ closed: 2026-11-06
 submitted: 2026-11-05
 outcome: awaited
 pdf: /assets/consultations/2026-11-dfi-development-management-classes-thresholds-response.pdf
-image: /assets/photos/plant-room.jpg
+image: /assets/creatives/2026-11-dfi-development-management-classes-thresholds-response/card-1200x627.jpg
 description: "224, 100, 59, 67: who answers Northern Ireland's consultations? Then the substance: I support DfI's redesign of the major development classes, but ask it to go further: 20 MW for generation as in Scotland, a Scottish-style rule for extensions, COMAH instead of gigawatt-hours for hydrogen, and a clock on Department referrals."
+card: /assets/creatives/2026-11-dfi-development-management-classes-thresholds-response/card-1200x627.jpg
 ---
 224 responses to the draft Climate Action Plan. 100 to the Just Transition Commission. 59 to the adaptation programme. 67 to the Peatland Strategy. My response to the Department for Infrastructure opens by asking why returns like these are received so calmly by officials and elected members, and whether that is by design or by default. Then it turns to the substance.
 

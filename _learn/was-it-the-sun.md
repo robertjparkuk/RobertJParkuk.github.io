@@ -1,12 +1,12 @@
 ---
 title: "Was it the Sun? The solar cycle and climate"
 answer: "The Sun drives our weather and has changed the climate in the past, but it is not behind the warming since the mid-20th century. Satellites have measured the Sun's output since 1978 and found no upward trend, while temperatures have risen, and the upper atmosphere has cooled, which a brighter Sun would not do."
-description: "Is the Sun causing global warming? The 11-year solar cycle, what satellites have measured since 1978, the stratosphere fingerprint, where the Sun really does shape our winters, and a word about my friend Piers Corbyn."
+description: "Is the Sun causing global warming? The 11-year solar cycle, what satellites have measured since 1978, the stratosphere fingerprint, the carbon-isotope proof that the extra CO₂ is fossil, where the Sun really does shape our winters, and a word about my friend Piers Corbyn."
 theme: "Is it true?"
 order: 4
 level: "Introductory"
 read_time: "11-minute"
-checked: 2026-11-17
+checked: 2026-11-30
 ---
 
 “It's the Sun, stupid” is one of the oldest objections to man-made climate change, and it is not a silly one. The Sun supplies almost all the energy in the climate system. Its activity rises and falls on an 11-year cycle. It has been linked, with good evidence, to cold winters in Europe. So it deserves a proper hearing, with the measurements.
@@ -63,6 +63,18 @@ There is a second test, and it is the elegant one. A brighter Sun and extra gree
 Satellites and weather balloons show the second pattern: warming at the surface, cooling in the stratosphere. A 2023 study led by Ben Santer found the cooling of the middle and upper stratosphere makes the human fingerprint about five times easier to detect.
 
 To be fair to the detail: the cooling of the **lower** stratosphere from 1979 to the mid-1990s was mainly caused by the loss of ozone, not CO₂. The CO₂ signal is clearest higher up. (For why CO₂ behaves this way, see [Why is everything counted as “carbon”?]({{ '/learn/why-everything-is-carbon/' | relative_url }}).)
+
+## The fingerprint in the carbon itself {#fossil-fingerprint}
+
+A second fingerprint shows where the extra carbon dioxide came from. Carbon comes in three natural forms, or isotopes: ordinary carbon-12, slightly heavier carbon-13, and radioactive **carbon-14**. Carbon-14 is made all the time in the upper air and decays with a half-life of about 5,700 years. Anything that has sat underground for millions of years, such as coal, oil and gas, has none left.
+
+- **Carbon-14 is being diluted.** If the extra CO₂ came from volcanoes, the oceans or living plants, the air's share of carbon-14 would hold steady. It has fallen, because the added carbon contains none. Hans Suess first measured this in tree rings in 1955, which is why it is called the **Suess effect**. Atomic bomb tests in the 1950s and 1960s briefly doubled carbon-14 in the air. That spike has now mixed into the oceans and plants, so fossil fuels are again the main reason carbon-14 keeps falling (Graven, Keeling and Rogelj, 2020).
+- **Carbon-13 is falling too.** Plants take up carbon-12 a little more readily, so coal, oil and gas, made from ancient plants, are low in carbon-13. As they burn, the air's carbon-13 share drops, and it has been dropping for as long as it has been measured.
+- **Oxygen is falling in step.** Burning uses oxygen, and measurements since 1989 show the air's oxygen falling at the rate the fuel burnt would predict. Volcanic CO₂ would not take oxygen with it.
+
+The IPCC's 2021 assessment draws on these isotopes, the measured fall in oxygen and the higher CO₂ readings in the industrial north, and calls it **unequivocal** that the rise in CO₂, methane and nitrous oxide since industry began is caused by human activity.
+
+**Why the running total matters.** Methane mostly breaks down within about 12 years. Carbon dioxide is not destroyed in the air; it is shared out between the air, the oceans and plants, and part of each tonne is still in the air centuries later. That is why the warming follows the **total** emitted since 1750, not just this year's emissions, and why Britain's early coal still counts. See [CO₂e and global warming potential]({{ '/learn/co2e-and-global-warming-potential/' | relative_url }}) for how long each gas lasts and how strongly it warms, and the [Climate now dashboard]({{ '/tools/dashboards/climate-now.html#who-emitted' | relative_url }}) for who emitted what since 1750.
 
 ### Think of a dimmer switch and a duvet
 
@@ -149,11 +161,12 @@ Previous: [Why is everything counted as “carbon”?]({{ '/learn/why-everything
 
 ## Sources
 
-Checked 17 November 2026.
+Checked 17 November 2026; carbon isotope section added and checked 30 November 2026.
 
 - **Solar output and trend:** NASA, [Is the Sun causing global warming?](https://science.nasa.gov/climate-change/faq/is-the-sun-causing-global-warming) (updated 23 October 2024) · NOAA Climate.gov, [Climate change: incoming sunlight](https://climate.gov/news-features/understanding-climate/climate-change-incoming-sunlight) (1,361 W/m²; about 0.1% over the cycle; about 0.01 °C from brightening since pre-industrial).
 - **IPCC figures:** IPCC, [AR6 WG1 Summary for Policymakers](https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM_Stand_Alone.pdf), A.1.3 (human and natural contributions; ozone depletion and lower-stratosphere cooling) · AR6 WG1 Chapter 7, Table 7.8 (solar effective radiative forcing, 0.01 W/m²) · [AR6 WG1 FAQ 3.1](https://www.ipcc.ch/report/ar6/wg1/downloads/faqs/IPCC_AR6_WGI_FAQ_Chapter_03.pdf).
 - **Solar Cycle 25:** NASA Scientific Visualization Studio, [solar maximum announcement, 15 October 2024](https://svs.gsfc.nasa.gov/14683/) · Royal Observatory of Belgium (SIDC), [Solar cycle 25 reached its maximum in October 2024](https://sidc.be/article/solar-cycle-25-reached-its-maximum-october-2024).
+- **Carbon isotopes and oxygen:** IPCC, [AR6 WG1 Chapter 5](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/) (Executive Summary: increase of CO₂, CH₄ and N₂O "unequivocal", lines of evidence including isotopes; Figure 5.6, O₂/N₂ decline) · Graven, Keeling and Rogelj 2020, "Changes to carbon isotopes in atmospheric CO₂ over the industrial era and into the future", *Global Biogeochemical Cycles* 34, [doi:10.1029/2019GB006170](https://doi.org/10.1029/2019GB006170) · Suess 1955, "Radiocarbon concentration in modern wood", *Science* 122, 415–417 (cited from memory; the paper itself not opened, to verify).
 - **Stratosphere fingerprint:** Santer et al. 2023, PNAS, [doi:10.1073/pnas.2300758120](https://doi.org/10.1073/pnas.2300758120) (read via a news report; the paper itself not opened).
 - **Sun and winters:** Ineson et al. 2011, *Nature Geoscience* 4, 753–757, [doi:10.1038/ngeo1282](https://doi.org/10.1038/ngeo1282) · Imperial College, [Solar variability helps explain cold winters](https://imperial.ac.uk/news/102866/solar-variability-helps-explain-cold-winters), 10 October 2011.
 - **Northern Ireland:** [Climate Change Act (Northern Ireland) 2022](https://www.legislation.gov.uk/nia/2022/31/contents). The examples are illustrative; the statement that NI projections point to wetter winters and more intense rain follows the Met Office UK Climate Projections (UKCP18) but was not re-checked today.
