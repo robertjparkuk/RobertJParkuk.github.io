@@ -10,7 +10,7 @@ description: "Terms of business and complaints for Robert J Park Consultancy, La
 
 ## Who I am
 
-{{ site.trading_name }} is the trading name of Robert John Park, a sole trader, {{ site.address }}, Northern Ireland. Email [{{ site.email }}](mailto:{{ site.email }}), work mobile {{ site.phone }}. ICO registration {{ site.ico }}. {% if site.vat_registered %}VAT registered.{% else %}VAT registration is in process.{% endif %}
+{{ site.trading_name }} is the trading name of Robert John Park, a sole trader, {{ site.address }}, Northern Ireland. Email [{{ site.email }}](mailto:{{ site.email }}), work mobile {{ site.phone }}. ICO registration {{ site.ico }}. {% if site.vat_registered %}VAT registration {{ site.vat_number }}.{% else %}VAT registration is in process.{% endif %}
 
 ## Business clients only
 

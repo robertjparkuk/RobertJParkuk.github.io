@@ -8,7 +8,7 @@ Every change made because something is not yet in place is listed here, with the
 |---|---|---|
 | `pi_cover` | Professional indemnity cover is bound and the certificate is in hand | Working-with page says cover is held. Together with `aml_supervised`, the CBAM advice products |
 | `aml_supervised` | HMRC anti-money-laundering supervision is in place, or a professional adviser confirms in writing that it is not needed | Together with `pi_cover`, the CBAM advice products: the Readiness Review, short written answers, Importer Readiness, first return and the CBAM Desk subscription, with their buttons and prices across the site |
-| `vat_registered` | HMRC confirms VAT registration | CBAM Desk terms read "All prices exclude VAT, which is charged at the prevailing rate" |
+| `vat_registered` | HMRC confirms VAT registration (**cleared 30 Nov 2026**: HMRC letter of 21 Nov, VAT registration 533 9743 66, effective 1 Oct 2026; switched on in v0.80.0) | Footer, Terms and CBAM Desk terms show the VAT number and read "All prices exclude VAT, which is charged at the prevailing rate"; schema carries vatID |
 
 ## How to flip one
 

@@ -18,14 +18,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 ## How a page is built here
 
 - **Pages and posts** (`.md` files with front matter at the top) use the site layout, with header, navigation and footer.
-- **Tools** (`tools/*.html`, `puzzles/*.html`) are self-contained HTML files with no front matter, so Jekyll copies them as they are. Each one carries its own branding, and its brand line links back to the home page.
+- **Tools** (`tools/*.html`, `puzzles/*.html`, `guides/*.html`) are self-contained HTML files with no front matter, so Jekyll copies them as they are. Each one carries its own branding, and its brand line links back to the home page. Run `python3 _scripts/tools_brand.py .` after adding or editing one; list it in `_data/tools.yml` and take its picture with `python3 _scripts/tools_thumbs.py . <slug>`.
 - **`_snippets/`** holds copy-and-paste code for links and embeds. Jekyll doesn't publish folders whose names start with an underscore.
 
 ---
 
 ## Changelog
 
-### v0.78.0 — 3 December 2026 (merge scheduled 20:00): Terra Firma 02, The Living Skin
+### v0.81.0 — 3 December 2026 (merged 20:00 as scheduled): Terra Firma 02, The Living Skin
 
 *Robert, 2 December 2026 (WORK, Terra Firma chat): "schedule the pull for 8pm Thursday".*
 
@@ -35,6 +35,109 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Print buttons added to the 00 and 01 posts and the Young Explorer 01 page.
 - `_data/terra_firma.yml`: issue 02 published.
 - Short link `/go/soil` with preview tags; social cards in `assets/creatives/2026-12-terra-firma-02-the-living-skin/` and `…young-explorer-02-the-living-skin/`.
+
+### v0.80.0 — 2 December 2026: VAT registration live; cold chain PDFs; food-law and cyber review; swede and turnip
+
+- **VAT:** `vat_registered: true` and new `vat_number: "533 9743 66"` in `_config.yml` (HMRC letter of 21 November 2026, effective 1 October 2026). Footer and Terms now show the VAT registration number and "All prices exclude VAT, which is charged at the prevailing rate"; the CBAM Desk terms switch automatically. Schema gains `vatID` (GB533974366). LAUNCH-GATES.md records the gate as cleared. PI and AML gates unchanged, so prices stay hidden.
+- **Cold chain post:** food-safety and cyber-reporting passages rewritten after a review against primary sources (Food Hygiene Regulations (NI) 2006 Sch. 4; Quick-Frozen Foodstuffs (No.2) Regulations (NI) 2007 Sch. 2; Regulation 178/2002 Art. 19; NIS Regulations 2018; Cyber Security and Resilience Bill stage; NIS2 Art. 23 and Annex II). New download line linking both PDFs.
+- **PDFs:** `assets/briefings/cold-chain-briefing-2026-12.pdf` (12 pp) and `assets/briefings/fruit-veg-footprint-nutrition-2026-12.pdf` (13 pp), final versions dated 2 December 2026.
+- **Fruit and veg dashboard:** new "Swede or turnip? The names and the varieties" box (swede is the NI "turnip"; varieties of each, from RHS and Teagasc), a link to it and to the PDF under the title; the Reposition card now reads "Swede, which most people in NI call a turnip".
+
+### v0.79.2 — 2 December 2026: v0.38.0 and v0.39.0 merged, services switched off
+
+*Robert, 2 December 2026 (WORK chat): "a" — merge both as built, with the readers and the digest switched off until set up.*
+
+- **Switched off:** `READER_BASE` and `BILL_API` stay empty, so the Carbon Jigsaw shows no bill reader and the two new tools offer no upload. New `_config.yml` switches `readers_live: false` and `digest_live: false`: the privacy page shows its document-reader and weekly-digest sections only when one is set to true. Privacy page dated 2 December 2026, otherwise as on main (app and Peat Checker wording kept).
+- **Workflows:** the Friday digest and monthly chemical-list schedules are commented out (run by hand from the Actions tab, or uncomment to switch on). The digest needs the `ANTHROPIC_API_KEY` secret first.
+- **Tools grid:** Safety Data Sheet Checker (UK list loaded; EU list to follow) and Site Report Reader (invented example only) added to `_data/tools.yml` with thumbnails. The weekly digest gets a card once `digest_live` is on.
+- To switch the readers on: deploy `workers/bill-reader/` (README there), set the address in the three tools, then set `readers_live: true`.
+
+### v0.79.1 — 2 December 2026 (built 17 November): Safety Data Sheet Checker and Site Report Reader
+
+*Robert's instruction, 17 Nov 05:28: "Start both safety and land." Builds on v0.37.0 and v0.38.0 (merge those first). Awaiting Robert's merge.*
+
+**Safety Data Sheet Checker** (`tools/sds-checker.html`)
+- Type or paste CAS numbers (works now, no AI), or upload a safety data sheet once `READER_BASE` is set. Checks each substance against the EU REACH Candidate List (applies in NI) and the UK REACH Candidate List (GB), marks "NI only" and "GB only" differences, and flags known or possible PFAS, F-gases (EU 2024/573 in NI) and CBAM chemicals (from the site's own CBAM lookup). Validates CAS check digits. Explains the Article 31, 33 and 7(2) duties that apply under both regimes. Flags a safety data sheet issued before the latest list update. Opens on an invented example.
+- Lists: `_scripts/chem/build_lists.py` writes `data/chem/svhc-uk.json`, `svhc-eu.json` and `lists.json`. The UK list downloads from HSE (357 rows, latest additions 19 October 2026). ECHA blocks automated downloads, so the EU list needs the Excel export saved by hand as `data/chem/sources/echa-candidate-list.xlsx` (steps in that folder's README). Until then the page says the EU list isn't loaded.
+- `.github/workflows/chem-lists.yml`: monthly HSE refresh (opens a PR); rebuilds and commits to the branch on any PR that changes the source file or builder.
+
+**Site Report Reader** (`tools/site-report-reader.html`)
+- Upload a desk study, site investigation, risk assessment, remediation strategy or verification report (PDF, up to 20 MB) once `READER_BASE` is set. Returns a one-page summary: report details, site history, contaminants, pollutant linkages with the report's own risk ratings, investigation, results above screening values, ground gas, groundwater, conclusions, recommendations, remediation, guidance cited and limitations. Location is town and council area only; no names or street addresses. Rule-based "Questions to ask", including the NI position that Part III of the 1997 Order is not commenced. Opens on an invented example site.
+
+**Worker** (`workers/bill-reader/`): new `/sds` (Haiku) and `/site` (Sonnet) routes with their own schemas and prompts, separate daily limits (site reports 3 a day), one shared monthly cap. README updated.
+
+**Privacy page**: the bill reader section becomes "The document readers" (anchor `#readers`; `#bill-reader` still works), covering all three. Carbon Jigsaw privacy line updates itself when the bill reader is switched on.
+
+**Tools page**: entries for both new tools.
+
+**Brand** (Robert's instruction, 17 Nov 17:49: "use my brand"): both new tools follow the Robert J. Park Brand design system. Supplied logo files in the header (full lockup, compact on phones) over a rule-red hairline; DejaVu Sans throughout, now self-hosted as `assets/fonts/dejavu-sans.woff` and `dejavu-sans-bold.woff` (Latin subset, licence alongside, declared in `fonts.css`); brand-red, ink and ink-muted only, light theme only; section headings with the round red bullet; tables with ink header rows and zebra rows; one highlight panel per page; numbered dots for the site reader's questions; status shown in words (Listed / Not listed, risk ratings as written) with the key item in brand-red bold, so no greens, ambers or coloured pills; footer "Robert J. Park · Larne, Northern Ireland".
+
+### v0.79.0 — 2 December 2026 (built 17 November): bill reader, weekly digest, privacy update
+
+*Robert's instruction, 17 Nov 05:15: "Update privacy policy. Do the bill scanner. Do the weekly regulatory digest." Builds on v0.37.0 (merge that first). Awaiting Robert's merge.*
+
+**Bill reader (Carbon Jigsaw)** — off until switched on
+- `workers/bill-reader/`: Cloudflare Worker that sends one bill (photo or PDF) to Claude (`claude-haiku-5-5`) and returns only the figures: kWh, litres, m³, billing period, supplier. Checks the page's origin, caps 5 bills per visitor a day (salted IP hash, deleted after 2 days) and 1,000 a month, 4 MB limit, logging off, stores nothing. Set-up steps in `workers/bill-reader/README.md`.
+- `tools/carbon-jigsaw.html`: "Read it from a photo or PDF of my bill" on the Electricity, Natural gas, Oil and LPG, and Water pieces. Needs a consent tick for each bill; photos are shrunk to 1,600 px in the browser first. Fills the fields, matches the supplier to the NI fuel mix list, works out months from the billing period, adds oil dockets to the running total, and refuses a bill uploaded to the wrong piece. Hidden until `BILL_API` is set near the top of the script.
+- `workers` excluded from the Jekyll build.
+
+**Weekly digest**
+- `_scripts/digest/build_digest.py`: one edition per sector from `horizon.json` and `consultations.json`. Claude (`claude-sonnet-5-5`) picks and words up to six coming items and five consultations; every date, link and source comes from the data, and any sentence with a number not in its source item is replaced by the source text. `--dry-run` builds without Claude.
+- `.github/workflows/weekly-digest.yml`: Fridays 16:35 UTC; opens a pull request `digest/YYYY-MM-DD` for review. Needs repo secret `ANTHROPIC_API_KEY` and "Allow GitHub Actions to create and approve pull requests".
+- Sectors in `_data/digest_sectors.json` (eight). New `digest` collection (`/digest/:name/`), layout `_layouts/digest.html`, index `digest.md` (`/digest/`), and an RSS feed per sector at `/digest/<sector>.xml`.
+- Email: `digest_signup_url` in `_config.yml`, empty for now. When set, sign-up links appear on the digest pages and the email section of the privacy page switches on.
+- `tools.md`: Weekly digest entry.
+
+**Privacy page**
+- Rewritten lead and short version; new sections on the bill reader (what goes where, Cloudflare, Anthropic's 30-day deletion and no training, US processing, consent as lawful basis, cover personal details first) and the weekly digest (conditional email section). Updated 17 November 2026.
+
+### v0.37.0 — 17 November 2026: NI market-based electricity in the Carbon Jigsaw
+
+### v0.78.0 — 2 December 2026: Tools page as a grid with pictures (merged on Robert's 'merge all')
+
+*Merged 2 December 2026 on Robert's "merge all". Brought up to date with main: the six tools added since 17 November (Carbon Ready Reckoner, F-gas checker, Quarry Restoration Chooser, Peat Checker, the periodic table and the future technologies map) are now cards in `_data/tools.yml`, all 24 thumbnails were retaken, and the app line is back on the page. This release's header changes to the tool, puzzle and guide pages were dropped in favour of the v0.76.1 split-circle headers already on main. `_scripts/tools_thumbs.py` accepts `CHROME_PATH`.*
+
+*Robert's instruction, 17 Nov 05:09: update every place in the Tools section where the brand is needed, including the circle and the font; lay Tools out like the Dashboards grid, with a static picture for each. Awaiting Robert's merge.*
+
+**Changed**
+- `tools.md`: rebuilt on the Dashboards card grid (same `dash-*` styles): 19 cards in five groups (Check where you stand, CBAM, Maps and trackers, Puzzles and quizzes, Guides), each with a 640×400 picture, summary, dated or typed meta line and its extra links (sample bills, site plans, worksheet). Cards are listed in the new `_data/tools.yml`. The lead no longer says "Facts are as at 18 October 2026"; dates now sit on each card where the tool states one.
+- All 16 standalone pages listed on Tools (`tools/*.html`, `tools/farm-data-checker/`, `puzzles/*.html`, `guides/*.html`): the half-filled circle and the jigsaw in the brand line replaced by the real split-circle mark (red outer arc and rule, ink inner arc; reverse red #E0484A and white in dark mode); favicon now the brand mark (three pages had none); tool red #B3121B → brand red #A61C1C, ink #1B1817 → #1A1A1A, dark-mode red #E5484D → #E0484A; headings in Source Sans 3 bold, as on the main site, instead of Fraunces. The farm checker already carried the full logo, so only its heading font changed.
+- `tools/carbon-jigsaw.html`: the jigsaw logo's dark half now follows the text colour, so it shows in dark mode.
+- `tools/which-eu-rules-apply.html`: question panels and result cards were white in dark mode; they now use the page background.
+- `_scripts/dashboards/eu_rules_tool.py`: runs its output through `tools_brand.apply()` and carries the dark-mode panel fix, so the Friday rebuild keeps both.
+
+**Added**
+- `_scripts/tools_brand.py`: applies and checks the brand on every page listed on Tools; stops if the jigsaw mark, Fraunces or #B3121B is left. Safe to run again.
+- `_scripts/tools_thumbs.py`: takes the Tools pictures from `_data/tools.yml` (1280×800 light mode, saved at 640×400). Jekyll pages are shot from a close preview of the page layout.
+- `assets/tools/`: 18 pictures. The Dashboards card reuses the CBAM Exposure Tracker picture.
+
+**Not changed (for a later decision)**
+- The dashboards in `tools/dashboards/` and the home-page tool tiles still use the jigsaw mark, #B3121B and Fraunces headings. `tools_brand.apply()` can be added to the dashboard builders in the same way if wanted.
+
+**Checked**
+- Jekyll is not installable in this workspace (RubyGems blocked), so the grid was checked from a faithful preview with the real style sheet at 1280px and 390px: no horizontal scroll. The PR check builds the real page.
+- Every tool page in light and dark mode after the change; regenerating the EU rules tool gives the same file. No personal number, github.io address, Google Fonts or outside script added.
+
+### v0.77.3 — 2 December 2026: NI market-based electricity in the Carbon Jigsaw
+
+*Robert's instruction, 17 Nov 05:04 ("Build it"): a Scope 2 checker using NI supplier fuel mix figures, added to the Carbon Jigsaw. Awaiting Robert's merge.*
+
+- `tools/carbon-jigsaw.html`: the Electricity piece now asks who supplies your electricity (the eight NI suppliers in the Utility Regulator's 2024 Fuel Mix Disclosure, plus "Other or don't know", which uses the all-island average of 163 g/kWh). It shows a market-based figure next to the location-based DESNZ figure, the difference, and what a 100% renewable supplier would change. The Scope 2 tile in the results shows both.
+- New "Why two electricity figures?" note: location- versus market-based, why NI uses the all-island grid, CO₂-only and certificate caveats, link to the report.
+- Replaces the old "backed by renewable certificates?" question. Worked example now uses Power NI (256 g/kWh): market-based 56.7 t against 29.0 t location-based.
+- Supplier figures sit in one `FMD` block at the top of the script. **Annual update:** when the UR publishes the 2025 report (expected late 2026), change `year`, `published`, `url`, `allIsland` and the supplier list, and the 2024 wording in the page footnote.
+- Source: Utility Regulator, *Fuel Mix Disclosure and CO2 Emissions 2024* (Nov 2025), Table 2 and section 4.3.
+- `tools.md`: Carbon Jigsaw description mentions market-based electricity.
+
+### v0.77.2 — 2 December 2026: EU law dashboard weekly housekeeping of 27 November (PATCH, merged on Robert's 'merge all')
+
+- `tools/dashboards/eu-law-windsor-framework.html` and `tools/which-eu-rules-apply.html`: as at 27 November 2026; past dates rolled off the "Coming up" timeline. Rebuilt with `_scripts/dashboards/eu_build.py` after merging main, so the dark-mode mark (v0.76.1) and the 26 November SPS text note are kept.
+
+### v0.77.1 — 2 December 2026: NI Consultations Monitor weekly refresh of 27 November (PATCH, merged on Robert's 'merge all')
+
+- `data/dashboards/ni-consultations/consultations.json`: 13 consultations added (C458–C470; 468 in all), 3 rolled to closed – awaiting response (C022, C381, C421), and 3 responses recorded (C223 DfI Road Maintenance Strategy; C127 DAERA animal welfare reforms; C092 DAERA draft Air Quality (Amendment) Regulations).
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 27 November 2026 and a CHANGES line added; page and CSV rebuilt (108 open, 27 closing in the next 14 days, 13 open with high relevance).
+- Council pages could not be opened by this week's run, so no new council consultations were added.
 
 ### v0.77.0 — 2 December 2026: cold chain post, fruit and veg dashboard, F-gas checker, refrigerant leaks
 
