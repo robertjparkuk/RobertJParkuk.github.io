@@ -25,6 +25,17 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.81.0 — 3 December 2026 (merged 20:00 as scheduled): Terra Firma 02, The Living Skin
+
+*Robert, 2 December 2026 (WORK, Terra Firma chat): "schedule the pull for 8pm Thursday".*
+
+- New post `/terra-firma/the-living-skin/` (dated 3 Dec 2026 20:00) for World Soil Day: sections 1–10 plus Annexes A–D (Can soil burn?, glossary, soil and the law, almanac), 14 brand figures in `assets/terra-firma/2026-12/`.
+- New Young Explorer page `/young-explorer/the-living-skin/`: twelve boxed activities, safety box, curriculum links.
+- PDFs in two editions from now on (global rule): screen and print. New: Terra Firma 02 and Young Explorer 02 (screen and print). Rebuilt with the split-circle branding, 8 pt minimum figure text and fixed figure numbering: Terra Firma 00 and 01 and Young Explorer 01 (screen), with new print versions; Terra Firma 01 gains an almanac.
+- Print buttons added to the 00 and 01 posts and the Young Explorer 01 page.
+- `_data/terra_firma.yml`: issue 02 published.
+- Short link `/go/soil` with preview tags; social cards in `assets/creatives/2026-12-terra-firma-02-the-living-skin/` and `…young-explorer-02-the-living-skin/`.
+
 ### v0.80.0 — 2 December 2026: VAT registration live; cold chain PDFs; food-law and cyber review; swede and turnip
 
 - **VAT:** `vat_registered: true` and new `vat_number: "533 9743 66"` in `_config.yml` (HMRC letter of 21 November 2026, effective 1 October 2026). Footer and Terms now show the VAT registration number and "All prices exclude VAT, which is charged at the prevailing rate"; the CBAM Desk terms switch automatically. Schema gains `vatID` (GB533974366). LAUNCH-GATES.md records the gate as cleared. PI and AML gates unchanged, so prices stay hidden.

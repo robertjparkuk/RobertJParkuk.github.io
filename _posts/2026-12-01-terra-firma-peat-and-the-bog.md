@@ -12,7 +12,7 @@ description: "Peat covers about an eighth of Northern Ireland and holds more tha
 
 Peat covers about an eighth of Northern Ireland and holds more than half of its soil carbon. Most of it has been drained, cut or burnt, and it is leaking. This first Terra Firma briefing sets out what peat is, the numbers that matter, wet versus drained chemistry, fire, the Garron Plateau and the water we drink, the law, and what it means for farmers, councils, businesses and households.
 
-<p class="actions"><a class="btn" href="{{ '/assets/terra-firma/2026-12-terra-firma-01-peat-and-the-bog.pdf' | relative_url }}">Download the briefing (PDF)</a> <a class="btn-ghost" href="{{ '/young-explorer/peat-and-the-bog/' | relative_url }}">Young Explorer pack for schools</a> <a class="btn-ghost" href="{{ '/terra-firma/' | relative_url }}">The Terra Firma series</a></p>
+<p class="actions"><a class="btn" href="{{ '/assets/terra-firma/2026-12-terra-firma-01-peat-and-the-bog.pdf' | relative_url }}">Download the briefing (PDF, screen)</a> <a class="btn-ghost" href="{{ '/assets/terra-firma/2026-12-terra-firma-01-peat-and-the-bog-print.pdf' | relative_url }}">Print version (PDF)</a> <a class="btn-ghost" href="{{ '/young-explorer/peat-and-the-bog/' | relative_url }}">Young Explorer pack for schools</a> <a class="btn-ghost" href="{{ '/terra-firma/' | relative_url }}">The Terra Firma series</a></p>
 
 <div class="answer-box" markdown="1">
 <p class="answer-label">In short</p>
