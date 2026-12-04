@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.81.1 — 4 December 2026: NI Consultations Monitor weekly refresh of 4 December (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 8 consultations added (C471–C478; 476 in all). One is high relevance (Ards & North Down A21 Comber to Newtownards greenway pre-application consultation, closes 22 Jan), three medium (Utility Regulator fuel security licence modifications, closes 29 Jan, and domestic consumers on non-domestic energy contracts, closes 1 Feb; HMRC Plastic Packaging Tax chemical recycling draft legislation, closes 21 Dec), four low. 11 rolled to closed – awaiting response (C018–C021, C394, C395, C399, C414, C422, C423, C435). 1 response recorded (C172 DfI 2026 Speed Limit Review response report). Closing dates corrected for C024 (DfE biomethane RFI, 3 Dec) and C460 (DoJ magistrates' sentencing jurisdiction, 18 Feb 2027).
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 4 December 2026 and a CHANGES line added; page and CSV rebuilt (105 open, 30 closing in the next 14 days, 13 open with high relevance).
+- Most council consultation pages and the GOV.UK open-consultations list could not be opened by this week's run, so coverage of new council and UK Government consultations is partial.
+
 ### v0.81.0 — 3 December 2026 (merged 20:00 as scheduled): Terra Firma 02, The Living Skin
 
 *Robert, 2 December 2026 (WORK, Terra Firma chat): "schedule the pull for 8pm Thursday".*
