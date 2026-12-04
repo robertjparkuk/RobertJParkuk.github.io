@@ -13,6 +13,8 @@ element: Ni
 
 [See Nickel in the interactive periodic table]({{ '/tools/periodic-table.html#ni' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Nickel has a full briefing in the *Batteries and storage* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/nickel-stainless-steel-long-range-batteries-and-an-itchy-rash/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/nickel-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Nickel-rich battery cathodes give electric vehicles more range. New nickel mining in South-East Asia has cleared forest and burned coal.

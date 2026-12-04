@@ -44,8 +44,8 @@ def page(z, sym, name, wt, cat):
     comp = '\n'.join(f'| {esc(a)} | {esc(c)} |' for a, c in d['compounds'])
     feat = ''
     if sym in F:
-        feat = (f"\n**Full briefing:** {name} is one of the eight *Elements of the land* briefings, with COSHH, exposure limits, UN numbers "
-                f"and the rules in Northern Ireland. [Download the PDF]({{{{ '{F[sym]['pdf']}' | relative_url }}}}).\n")
+        feat = (f"\n**Full briefing:** {name} has a full briefing in the *{F[sym]['series']}* series, with COSHH, exposure limits, UN numbers "
+                f"and the rules in Northern Ireland. [Read the briefing]({{{{ '{F[sym]['post']}' | relative_url }}}}) or [download the PDF]({{{{ '{F[sym]['pdf']}' | relative_url }}}}).\n")
     ni = f"\n## In Northern Ireland\n\n{d['ni']}\n" if d.get('ni') else ''
     extra = ''.join(f"\n## {h}\n\n{d[k]}\n" for k, h in (('engineering', 'Engineering'), ('politics', 'Politics and trade'), ('commerce', 'Commerce')) if d.get(k))
     quirk = f"\n## Quirks\n\n{d['quirks']}\n" if d.get('quirks') else ''

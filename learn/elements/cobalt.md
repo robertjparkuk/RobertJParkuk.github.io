@@ -13,6 +13,8 @@ element: Co
 
 [See Cobalt in the interactive periodic table]({{ '/tools/periodic-table.html#co' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Cobalt has a full briefing in the *Batteries and storage* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/cobalt-the-blue-metal-in-batteries-blades-and-b12/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/cobalt-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Cobalt stabilises many lithium-ion cathodes and goes into turbine superalloys. Battery makers are cutting it out where they can.

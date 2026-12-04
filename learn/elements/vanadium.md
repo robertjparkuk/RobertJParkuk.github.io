@@ -13,6 +13,8 @@ element: V
 
 [See Vanadium in the interactive periodic table]({{ '/tools/periodic-table.html#v' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Vanadium has a full briefing in the *Batteries and storage* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/vanadium-four-colours-one-element-and-the-flow-battery/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/vanadium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Vanadium redox flow batteries store renewable power for hours and last decades.
