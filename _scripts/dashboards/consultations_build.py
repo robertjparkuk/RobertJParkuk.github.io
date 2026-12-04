@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, 'build.py'), encoding='utf-8').read()
 exec(src[:src.index('\nD = {}')])  # helpers (esc, tile, csv_href) and CSS only
 
-AS_AT = '27 November 2026'
+AS_AT = '4 December 2026'
 WINDOW_FROM = '22 April 2025'
 TODAY = dt.datetime.strptime(AS_AT, '%d %B %Y')
 DATA = os.path.join(ROOT, 'data', 'dashboards', 'ni-consultations')
@@ -23,6 +23,7 @@ rows = json.load(open(os.path.join(DATA, 'consultations.json'), encoding='utf-8'
 access = json.load(open(os.path.join(DATA, 'council_access.json'), encoding='utf-8'))
 
 CHANGES = [  # newest first: date, what changed
+    ('4 Dec 2026', 'Weekly refresh: 8 added (476 in all), including the A21 Comber to Newtownards greenway pre-application consultation, two Utility Regulator consultations on fuel security licence changes and domestic consumers on non-domestic energy contracts, and HMRC draft legislation on chemical recycling in Plastic Packaging Tax; 11 rolled to closed, including the DfI pavement and footway parking regulations; DfI’s 2026 Speed Limit Review response report recorded; closing dates corrected for DfE’s biomethane request for information and added for DoJ’s magistrates’ sentencing consultation. Most council pages could not be opened this week.'),
     ('27 Nov 2026', 'Weekly refresh: 13 added (468 in all), including DfC’s Grosvenor Road and Sandy Row public realm scheme in Belfast, the future of Magherafelt Courthouse, DfE’s domestic energy efficiency and low carbon heat programme for owner occupiers, an electricity generation licence for Ards Battery Storage, the Utility Regulator’s draft 2027/28 work programme and DfT’s proposals to extend the Renewable Transport Fuel Obligation; 3 rolled to closed; responses recorded for DfI’s Road Maintenance Strategy, DAERA’s animal welfare policy reforms and the draft Air Quality (Amendment) Regulations. Council pages could not be checked this week.'),
     ('20 Nov 2026', 'Weekly refresh: 17 added (455 in all), including DfI abandonment orders for a footway at Tobar Fold, Cullybackey and part of Railway Road car park in Derry, loading bay and parking changes in Magherafelt, Omagh and Derry, DAERA’s draft invasive species pathway action plans, a DfC call for evidence on local government legislation and the Utility Regulator’s firm access consultation (now closing 22 January); 11 rolled to closed; the Black Paths engagement now open; responses recorded for the construction products General Safety Requirement and two Translink equality impact assessments.'),
  ('13 Nov 2026', 'Weekly refresh: 17 added (437 in all), including the DfI regulations on pavement and footway parking, Derry’s £45m Central Riverfront project, a DAERA anchoring ban for the Outer Belfast Lough Marine Conservation Zone and the Housing Executive’s draft Irish Traveller Accommodation Strategy; 9 rolled to closed; DAERA’s final Nature Recovery Strategy and consultation report recorded as the response; Strabane Canal Basin now closes 11 December; dates corrected for 5 other records.'),
