@@ -30,7 +30,7 @@ F['Li'] = dict(
   coshh="COSHH applies to lithium compounds. Lithium metal is a laboratory and industrial material; the risk most workplaces meet is a damaged or overheating lithium battery, which needs a fire-risk assessment rather than a COSHH one.",
   classes=[
    ("Lithium (metal)", "Water-react. 1 H260 (in contact with water releases flammable gases which may ignite spontaneously); Skin Corr. 1B H314; EUH014 (reacts violently with water). Harmonised (CLP Annex VI, index 003-001-00-4)."),
-   ("Lithium hydroxide, lithium carbonate, lithium chloride", "No harmonised entry in force at 4 December 2026. The draft 24th ATP to CLP (notified to the WTO on 27 November 2025) would classify all three Repr. 1A H360FD (may damage fertility or the unborn child) and Lact. H362; no Official Journal publication was found on 4 December 2026, and a transition period of around 18 months would follow adoption. Suppliers classify lithium hydroxide as corrosive. Check ECHA and the supplier's safety data sheet."),
+   ("Lithium hydroxide, lithium carbonate, lithium chloride", "No harmonised entry in force at 4 December 2026. The draft 24th ATP to CLP (notified to the WTO on 27 November 2025) would classify all three Repr. 1A H360FD (may damage fertility or the unborn child) and Lact. H362; no Official Journal publication was found on 4 December 2026, and a transition period of around 18 months would follow adoption. The GB mandatory classification list has no entry for them either (HSE list, edition 8, checked 4 December 2026). Suppliers classify lithium hydroxide as corrosive. Check ECHA and the supplier's safety data sheet."),
   ],
   wels=[
    ("Lithium hydride", "0.02 mg/m³ STEL (15-minute); no 8-hour limit"),
@@ -246,7 +246,7 @@ F['V'] = dict(
   coshh="COSHH applies, especially to vanadium pentoxide dust in catalyst handling, boiler cleaning (oil-fired plant ash) and flow-battery electrolyte production.",
   classes=[
    ("Vanadium (metal)", "No harmonised CLP entry. Check the supplier's safety data sheet."),
-   ("Vanadium pentoxide", "Carc. 1B H350 (may cause cancer); Muta. 2 H341; Repr. 2 H361fd; Lact. H362; Acute Tox. 2 H330 (fatal if inhaled); Acute Tox. 3 H301; STOT SE 3 H335; STOT RE 1 H372; Aquatic Chronic 2 H411. Signal word Danger. Harmonised (CLP Annex VI, index 023-001-00-8), as replaced by Delegated Regulation (EU) 2022/692, applying from 23 November 2023. Great Britain keeps its own list (GB MCL): check it for GB supplies."),
+   ("Vanadium pentoxide", "Carc. 1B H350 (may cause cancer); Muta. 2 H341; Repr. 2 H361fd; Lact. H362; Acute Tox. 2 H330 (fatal if inhaled); Acute Tox. 3 H301; STOT SE 3 H335; STOT RE 1 H372; Aquatic Chronic 2 H411. Signal word Danger. Harmonised (CLP Annex VI, index 023-001-00-8), as replaced by Delegated Regulation (EU) 2022/692, applying from 23 November 2023. The GB mandatory classification list carries the same entry (Secretary of State decision 23 September 2023, in legal effect 20 October 2023, compliance from 20 April 2025)."),
   ],
   wels=[
    ("Vanadium pentoxide", "0.05 mg/m³ LTEL"),

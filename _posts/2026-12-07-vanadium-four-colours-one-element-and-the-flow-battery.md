@@ -45,7 +45,7 @@ Vanadium is not a recognised plant nutrient. Steel slags used as aggregate or so
 
 ## Health
 
-Vanadium pentoxide dust irritates the eyes and lungs; boilermakers cleaning oil-fired plant have long suffered a cough and a greenish tongue from it. Since November 2023 it has been classified in the EU, and so in Northern Ireland, as a presumed human carcinogen (see below).
+Vanadium pentoxide dust irritates the eyes and lungs; boilermakers cleaning oil-fired plant have long suffered a cough and a greenish tongue from it. Since late 2023 it has been classified as a presumed human carcinogen in both the EU (and so Northern Ireland) and Great Britain (see below).
 
 ## Why it matters in Northern Ireland
 
@@ -55,7 +55,7 @@ Vanadium pentoxide dust irritates the eyes and lungs; boilermakers cleaning oil-
 
 ## The rules (as at 4 December 2026)
 
-- **Classification:** vanadium pentoxide is a presumed human carcinogen (Carc. 1B) and fatal if inhaled (Acute Tox. 2) under its CLP Annex VI entry, as replaced by Commission Delegated Regulation (EU) 2022/692 and applying from 23 November 2023. It is also a suspected mutagen and reproductive toxicant, may harm breastfed babies, and damages the lungs through repeated exposure. CLP applies in Northern Ireland under the Windsor Framework; Great Britain keeps its own mandatory classification list, so check it for GB supplies.
+- **Classification:** vanadium pentoxide is a presumed human carcinogen (Carc. 1B) and fatal if inhaled (Acute Tox. 2) under its CLP Annex VI entry, as replaced by Commission Delegated Regulation (EU) 2022/692 and applying from 23 November 2023. It is also a suspected mutagen and reproductive toxicant, may harm breastfed babies, and damages the lungs through repeated exposure. CLP applies in Northern Ireland under the Windsor Framework. Great Britain made the same classification in its own mandatory list: legal effect from 20 October 2023, with suppliers compliant by 20 April 2025 ([HSE, GB MCL List](https://www.hse.gov.uk/chemical-classification/classification/mcl-list.htm)). So the carcinogen label now applies on both sides of the Irish Sea.
 - **Workplace:** COSHH; EH40 limit 0.05 mg/m³ for vanadium pentoxide.
 - **Transport:** vanadium pentoxide (UN2862) and vanadyl sulfate (UN2931) are toxic dangerous goods.
 
@@ -72,7 +72,7 @@ COSHH applies, especially to vanadium pentoxide dust in catalyst handling, boile
 | Form | Classification (CLP) |
 |---|---|
 | Vanadium (metal) | No harmonised CLP entry. Check the supplier's safety data sheet. |
-| Vanadium pentoxide | Carc. 1B H350 (may cause cancer); Muta. 2 H341; Repr. 2 H361fd; Lact. H362; Acute Tox. 2 H330 (fatal if inhaled); Acute Tox. 3 H301; STOT SE 3 H335; STOT RE 1 H372; Aquatic Chronic 2 H411. Signal word Danger. Harmonised (CLP Annex VI, index 023-001-00-8), as replaced by Delegated Regulation (EU) 2022/692, applying from 23 November 2023. Great Britain keeps its own list (GB MCL): check it for GB supplies. |
+| Vanadium pentoxide | Carc. 1B H350 (may cause cancer); Muta. 2 H341; Repr. 2 H361fd; Lact. H362; Acute Tox. 2 H330 (fatal if inhaled); Acute Tox. 3 H301; STOT SE 3 H335; STOT RE 1 H372; Aquatic Chronic 2 H411. Signal word Danger. Harmonised (CLP Annex VI, index 023-001-00-8), as replaced by Delegated Regulation (EU) 2022/692, applying from 23 November 2023. The GB mandatory classification list carries the same entry (Secretary of State decision 23 September 2023, in legal effect 20 October 2023, compliance from 20 April 2025). |
 
 | Substance | Workplace exposure limit (EH40/2005) |
 |---|---|
@@ -153,6 +153,7 @@ COSHH applies, especially to vanadium pentoxide dust in catalyst handling, boile
 
 ## Sources
 
+- HSE, [GB mandatory classification and labelling list](https://www.hse.gov.uk/chemical-classification/classification/mcl-list.htm) (entry 023-001-00-8; list checked 4 December 2026).
 - EirGrid and SONI, [Annual Renewable Energy Constraint and Curtailment Report 2025](https://cms.eirgrid.ie/sites/default/files/publications/Annual-Renewable-Constraint-and-Curtailment-Report-2025-V1.0.pdf) (May 2026).
 - [Commission Delegated Regulation (EU) 2022/692](https://eur-lex.europa.eu/eli/reg_del/2022/692/oj) (18th ATP to CLP), applying from 23 November 2023; ECHA Risk Assessment Committee, [opinion on divanadium pentaoxide](https://poisoncentres.echa.europa.eu/documents/10162/6c9565dd-6350-5498-4d9d-b239ddbc88c8) (10 December 2020).
 - HSE, [EH40/2005](https://www.hse.gov.uk/pubns/books/eh40.htm) (4th edition, 2020); [CLP Annex VI](https://eur-lex.europa.eu/eli/reg/2008/1272/oj); UNECE, [ADR 2025](https://unece.org/transport/standards/transport/dangerous-goods/adr-2025-agreement-concerning-international-carriage).
