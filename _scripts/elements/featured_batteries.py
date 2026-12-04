@@ -6,9 +6,9 @@ Checked 4 December 2026 against:
 - CLP Regulation (EC) No 1272/2008, Annex VI (harmonised entries), as reported by
   ECHA's C&L Inventory and the Annex VI table; cobalt as updated by the 14th ATP.
 - UN Model Regulations / ADR 2025 dangerous goods list.
-Where no harmonised CLP entry exists, the text says so. Vanadium pentoxide: the
-current Annex VI entry is given, with ECHA RAC's December 2020 opinion noted; the
-adopting ATP was not re-read on 4 December 2026, so the text tells readers to check.
+Where no harmonised CLP entry exists, the text says so. Vanadium pentoxide: Annex VI
+entry as replaced by Commission Delegated Regulation (EU) 2022/692 (18th ATP), applying
+from 23 November 2023, re-read on EUR-Lex on 4 December 2026.
 """
 
 CHECKED_B1 = "4 December 2026"
@@ -30,7 +30,7 @@ F['Li'] = dict(
   coshh="COSHH applies to lithium compounds. Lithium metal is a laboratory and industrial material; the risk most workplaces meet is a damaged or overheating lithium battery, which needs a fire-risk assessment rather than a COSHH one.",
   classes=[
    ("Lithium (metal)", "Water-react. 1 H260 (in contact with water releases flammable gases which may ignite spontaneously); Skin Corr. 1B H314; EUH014 (reacts violently with water). Harmonised (CLP Annex VI, index 003-001-00-4)."),
-   ("Lithium hydroxide, lithium carbonate", "No harmonised entry; suppliers classify lithium hydroxide as corrosive. Check the supplier's safety data sheet."),
+   ("Lithium hydroxide, lithium carbonate, lithium chloride", "No harmonised entry in force found on 4 December 2026 (unverified against the latest ATP). ECHA's Risk Assessment Committee has backed classifying them Repr. 1A (may damage fertility or the unborn child), and an EU amendment is in progress. Suppliers classify lithium hydroxide as corrosive. Check ECHA and the supplier's safety data sheet."),
   ],
   wels=[
    ("Lithium hydride", "0.02 mg/m³ STEL (15-minute); no 8-hour limit"),
@@ -85,11 +85,12 @@ F['Na'] = dict(
   un=[
    ("UN1428", "Sodium", "4.3"),
    ("UN3292", "Batteries, containing sodium, or cells, containing sodium", "4.3"),
-   ("UN3551", "Sodium ion batteries with organic electrolyte", "9"),
+   ("UN3551", "Sodium ion batteries with organic electrolyte (new in ADR 2025)", "9"),
+   ("UN3552", "Sodium ion batteries contained in equipment, or packed with equipment, with organic electrolyte (new in ADR 2025)", "9"),
    ("UN1823", "Sodium hydroxide, solid", "8"),
    ("UN1824", "Sodium hydroxide solution", "8"),
   ],
-  risks="Sodium metal reacts violently with water, giving hydrogen and caustic soda, and is stored under oil. Caustic soda burns skin and eyes; in dairies and food plants it is the chemical most often behind eye injuries during cleaning.",
+  risks="Sodium metal reacts violently with water, giving hydrogen and caustic soda, and is stored under oil. Caustic soda burns skin and eyes; in dairies and food plants it is a common cause of eye injuries during cleaning.",
  ),
  compounds=dict(
   nature=[("Sodium chloride (NaCl)", "rock salt and sea salt; the main salt in seawater"),
@@ -120,7 +121,7 @@ F['Co'] = dict(
   coshh="COSHH applies. Cobalt is a respiratory and skin sensitiser and the metal is now classed as a presumed human carcinogen, so exposure to cobalt dust in grinding, hardmetal work and battery recycling must be prevented or kept as low as reasonably practicable.",
   classes=[
    ("Cobalt (metal)", "Carc. 1B H350; Muta. 2 H341; Repr. 1B H360F; Resp. Sens. 1 H334; Skin Sens. 1 H317; Aquatic Chronic 4 H413. Harmonised (CLP Annex VI, index 027-001-00-9, as updated by the 14th ATP)."),
-   ("Cobalt sulphate, cobalt dichloride", "Carc. 1B H350i (by inhalation); Muta. 2 H341; Repr. 1B H360F; Acute Tox. 4 H302; Resp. Sens. 1 H334; Skin Sens. 1 H317; very toxic to aquatic life. Harmonised (CLP Annex VI)."),
+   ("Cobalt sulfate, cobalt dichloride", "Carc. 1B H350i (by inhalation); Muta. 2 H341; Repr. 1B H360F; Acute Tox. 4 H302; Resp. Sens. 1 H334; Skin Sens. 1 H317; very toxic to aquatic life. Harmonised (CLP Annex VI)."),
   ],
   wels=[
    ("Cobalt and cobalt compounds (as Co)", "0.1 mg/m³ LTEL. Carc (cobalt dichloride and sulphate), Sen"),
@@ -133,12 +134,12 @@ F['Co'] = dict(
   risks="Cobalt dust causes asthma and 'hard metal lung disease'; soluble cobalt salts are carcinogenic by inhalation. Fine cobalt powder can burn. Swallowed in large amounts, cobalt damages the heart and thyroid.",
  ),
  compounds=dict(
-  nature=[("Cobaltite and carrollite", "cobalt-bearing sulphide ores"),
+  nature=[("Cobaltite and carrollite", "cobalt-bearing sulfide ores"),
           ("Cobalt in copper-cobalt ores", "the Central African Copperbelt"),
           ("Vitamin B12 (cobalamin)", "the only vitamin with a metal atom at its centre")],
   manufacturing=[("Lithium cobalt oxide (LiCoO₂)", "cathode for phones and laptops"),
                  ("Nickel-manganese-cobalt oxide (NMC)", "cathode for many electric cars"),
-                 ("Cobalt sulphate", "battery chemical feedstock"),
+                 ("Cobalt sulfate", "battery chemical feedstock"),
                  ("Cobalt-chromium alloys", "hip and knee implants"),
                  ("Cobalt blue (CoAl₂O₄)", "pigment for glass and ceramics")],
   climate=[("Electric cars", "cobalt in NMC cells"),
@@ -153,19 +154,20 @@ F['Ni'] = dict(
  pdf='/assets/briefings/elements/nickel-briefing.pdf',
  env="Nickel occurs naturally in soils and water, especially over basalt and other mafic rocks. Soluble nickel compounds are toxic to aquatic life, and nickel mining and processing, particularly from laterite ores in Indonesia, carry heavy carbon and deforestation footprints. Drinking water in Northern Ireland has a legal limit for nickel.",
  eng="Most nickel goes into stainless steel. A growing share goes into nickel-rich battery cathodes (NMC and NCA), which store more energy per kilogram, giving electric cars longer range. Nickel is also used in plating, superalloys, coins and catalysts, and in older nickel-cadmium and nickel-metal hydride batteries.",
- geo="Nickel is mined from sulphide ores (Canada, Russia, Australia) and laterites (Indonesia, the Philippines, New Caledonia). It was added to the UK critical minerals list in 2024. The Antrim basalts carry more nickel than average crust, a background level to bear in mind when testing soils.",
+ geo="Nickel is mined from sulfide ores (Canada, Russia, Australia) and laterites (Indonesia, the Philippines, New Caledonia). It was added to the UK critical minerals list in 2024. The Antrim basalts carry more nickel than average crust, a background level to bear in mind when testing soils.",
  chem="Group 10, period 4: a transition metal with configuration [Ar] 3d⁸ 4s². Its d electrons let it switch between +2, +3 and +4 in a battery cathode, and give green colours to nickel(II) salts. Nickel resists corrosion because a thin oxide film protects its surface, which is why it is the backbone of stainless steel. Nickel is also magnetic, one of only three elements that are at room temperature.",
  land="Plants need tiny amounts of nickel for the enzyme urease. On serpentine and some basalt soils, natural nickel can be high. Sewage sludge and some industrial wastes add nickel, so its spreading on land is controlled.",
  future="High-nickel cathodes for long-range cars and trucks; nickel-hydrogen and nickel-iron batteries for long-life storage; nickel catalysts for electrolysers making hydrogen; recycling to meet the EU minimum recycled content (6% from August 2031).",
  safety=dict(
-  coshh="COSHH applies. Nickel is the commonest cause of contact allergy, so skin contact matters as much as breathing dust or fume; nickel compounds in welding fume and plating are carcinogens.",
+  coshh="COSHH applies. Nickel is the most common cause of contact allergy in Europe, so skin contact matters as much as breathing dust or fume; nickel compounds in welding fume and plating are carcinogens.",
   classes=[
    ("Nickel (metal)", "Carc. 2 H351; STOT RE 1 H372; Skin Sens. 1 H317. Harmonised (CLP Annex VI); nickel powder also Aquatic Chronic 3 H412."),
-   ("Nickel sulphate, nickel oxides", "Carcinogenic by inhalation (Carc. 1A) and sensitising. Harmonised (CLP Annex VI); check the specific entry."),
+   ("Nickel sulfate", "Carc. 1A H350i (by inhalation); Muta. 2 H341; Repr. 1B H360D; STOT RE 1 H372; Resp. Sens. 1 H334; Skin Sens. 1 H317; harmful if swallowed or inhaled; very toxic to aquatic life. Harmonised (CLP Annex VI)."),
+   ("Nickel oxides", "Carc. 1A H350i (by inhalation); STOT RE 1 H372; Skin Sens. 1 H317. Harmonised (CLP Annex VI)."),
   ],
   wels=[
    ("Nickel, water-soluble compounds (as Ni)", "0.1 mg/m³ LTEL. Sk, Carc (nickel oxides and sulphides), Sen (nickel sulphate)"),
-   ("Nickel and water-insoluble nickel compounds (as Ni)", "0.5 mg/m³ LTEL. Sk, Carc, Sen"),
+   ("Nickel and water-insoluble nickel compounds (as Ni)", "0.5 mg/m³ LTEL. Sk, Carc (nickel oxides and sulphides), Sen (nickel sulphate)"),
    ("Tetracarbonylnickel (as Ni)", "0.24 mg/m³ STEL"),
   ],
   un=[
@@ -176,11 +178,11 @@ F['Ni'] = dict(
   risks="Nickel allergy from jewellery, buckles and tools is lifelong once acquired. Nickel tetracarbonyl, a gas met only in specialist refining, is one of the most toxic industrial chemicals. Fine nickel catalysts can ignite in air.",
  ),
  compounds=dict(
-  nature=[("Pentlandite ((Fe,Ni)₉S₈)", "the main nickel sulphide ore"),
+  nature=[("Pentlandite ((Fe,Ni)₉S₈)", "the main nickel sulfide ore"),
           ("Garnierite and limonite", "laterite ores in the tropics"),
           ("Nickel in meteorites", "iron-nickel alloy from space")],
   manufacturing=[("Stainless steel (typically 8–10% Ni)", "food plants, dairies, kitchens"),
-                 ("Nickel sulphate (NiSO₄)", "battery chemical and electroplating"),
+                 ("Nickel sulfate (NiSO₄)", "battery chemical and electroplating"),
                  ("NMC and NCA cathodes", "nickel-rich lithium-ion cells"),
                  ("Nickel-metal hydride (NiMH)", "hybrid-car and rechargeable AA batteries"),
                  ("Nickel catalysts", "hydrogenating fats; electrolysers")],
@@ -195,11 +197,11 @@ F['Mn'] = dict(
  post='/blog/2026/12/manganese-the-quiet-metal-in-steel-soil-and-batteries/',
  pdf='/assets/briefings/elements/manganese-briefing.pdf',
  env="Manganese is a natural part of soils and waters. In Northern Ireland's upland and peaty catchments, dissolved manganese and iron are common in raw water and must be removed at treatment works, or they stain laundry and fittings black. Manganese in welding fume and dust affects the nervous system.",
- eng="About 90% of manganese goes into steel, where it removes sulphur and oxygen and adds strength. It is the cathode in ordinary alkaline batteries (manganese dioxide) and in lithium-ion chemistries such as lithium manganese oxide, NMC and lithium manganese iron phosphate (LMFP). Manganese-rich cathodes are a cheaper route away from cobalt.",
+ eng="About 90% of manganese goes into steel, where it removes sulfur and oxygen and adds strength. It is the cathode in ordinary alkaline batteries (manganese dioxide) and in lithium-ion chemistries such as lithium manganese oxide, NMC and lithium manganese iron phosphate (LMFP). Manganese-rich cathodes are a cheaper route away from cobalt.",
  geo="Manganese ore comes mainly from South Africa, Gabon and Australia. Manganese nodules on the deep-sea floor hold vast amounts, but mining them is contested. Manganese is on the UK 2024 critical minerals list.",
  chem="Group 7, period 4: a transition metal with configuration [Ar] 3d⁵ 4s². A half-filled d shell gives manganese the widest range of oxidation states of the first-row metals, from +2 to +7: pale pink Mn²⁺, black MnO₂ (+4) and deep purple permanganate (+7). That flexibility is why manganese is useful in batteries and as an oxidant in water treatment.",
  land="Manganese is an essential plant nutrient. Deficiency shows on limed, light and high-organic-matter soils as interveinal yellowing, especially in cereals, potatoes and sugar beet; waterlogged acid soils can release too much. In livestock, manganese is a trace mineral in feed.",
- future="Manganese-rich and cobalt-free lithium-ion cathodes (LMFP, lithium-rich manganese); sodium-ion cathodes using manganese; manganese in zinc-manganese and aqueous grid batteries; high-purity manganese sulphate refining.",
+ future="Manganese-rich and cobalt-free lithium-ion cathodes (LMFP, lithium-rich manganese); sodium-ion cathodes using manganese; manganese in zinc-manganese and aqueous grid batteries; high-purity manganese sulfate refining.",
  safety=dict(
   coshh="COSHH applies, particularly to welding fume, which contains manganese. HSE treats mild steel welding fume as a carcinogen, and manganese in it can cause a Parkinson-like illness after long exposure.",
   classes=[
@@ -211,10 +213,9 @@ F['Mn'] = dict(
   ],
   un=[
    ("UN1490", "Potassium permanganate", "5.1"),
-   ("UN3028", "Batteries, dry, containing potassium hydroxide solid (alkaline manganese cells, where regulated)", "8"),
    ("UN3480", "Lithium ion batteries (LMO, NMC and LMFP cells)", "9"),
   ],
-  risks="Long-term inhalation of manganese fume or dust can cause manganism, with tremor and mood changes. Potassium permanganate is a strong oxidiser that can start fires with organic material and stains skin brown.",
+  risks="Long-term inhalation of manganese fume or dust can cause manganism, with tremor and mood changes. Ordinary alkaline (zinc-manganese dioxide) cells are not normally dangerous goods in transport. Potassium permanganate is a strong oxidiser that can start fires with organic material and stains skin brown.",
  ),
  compounds=dict(
   nature=[("Pyrolusite (MnO₂)", "the main manganese ore"),
@@ -222,7 +223,7 @@ F['Mn'] = dict(
           ("Deep-sea manganese nodules", "also rich in nickel, cobalt and copper")],
   manufacturing=[("Ferromanganese and silicomanganese", "alloys added to steel"),
                  ("Electrolytic manganese dioxide (EMD)", "alkaline battery cathodes"),
-                 ("Manganese sulphate (MnSO₄)", "battery feedstock and fertiliser"),
+                 ("Manganese sulfate (MnSO₄)", "battery feedstock and fertiliser"),
                  ("Lithium manganese oxide (LiMn₂O₄)", "power-tool and some car cells"),
                  ("Potassium permanganate (KMnO₄)", "water treatment and disinfection")],
   climate=[("Cobalt-free cathodes", "lower cost and supply risk"),
@@ -245,7 +246,7 @@ F['V'] = dict(
   coshh="COSHH applies, especially to vanadium pentoxide dust in catalyst handling, boiler cleaning (oil-fired plant ash) and flow-battery electrolyte production.",
   classes=[
    ("Vanadium (metal)", "No harmonised CLP entry. Check the supplier's safety data sheet."),
-   ("Vanadium pentoxide", "Current Annex VI entry (index 023-001-00-8) includes Muta. 2 H341, Repr. 2 H361d, Acute Tox. 4 H332 and H302, STOT SE 3 H335, STOT RE 1 H372 and Aquatic Chronic 2 H411. In December 2020 ECHA's Risk Assessment Committee recommended adding Carc. 1B H350 and Lact. H362 and making acute toxicity more severe. Check the current Annex VI entry and the supplier's safety data sheet."),
+   ("Vanadium pentoxide", "Carc. 1B H350 (may cause cancer); Muta. 2 H341; Repr. 2 H361fd; Lact. H362; Acute Tox. 2 H330 (fatal if inhaled); Acute Tox. 3 H301; STOT SE 3 H335; STOT RE 1 H372; Aquatic Chronic 2 H411. Signal word Danger. Harmonised (CLP Annex VI, index 023-001-00-8), as replaced by Delegated Regulation (EU) 2022/692, applying from 23 November 2023. Great Britain keeps its own list (GB MCL): check it for GB supplies."),
   ],
   wels=[
    ("Vanadium pentoxide", "0.05 mg/m³ LTEL"),
@@ -263,7 +264,7 @@ F['V'] = dict(
           ("Vanadium in crude oil", "ends up in fuel-oil ash")],
   manufacturing=[("Ferrovanadium", "alloy added to high-strength steel"),
                  ("Vanadium pentoxide (V₂O₅)", "sulfuric acid catalyst; battery feedstock"),
-                 ("Vanadyl sulphate (VOSO₄)", "flow-battery electrolyte"),
+                 ("Vanadyl sulfate (VOSO₄)", "flow-battery electrolyte"),
                  ("Ti-6Al-4V", "the workhorse titanium alloy for aircraft and implants")],
   climate=[("Long-duration storage", "flow batteries for wind and solar"),
            ("Lighter, stronger steel", "less steel for the same job"),

@@ -228,11 +228,11 @@ def vanadium():
     for i, (ion, ox, col, nm) in enumerate(sw):
         x = 40 + i * 175
         o.append(f'<rect x="{x}" y="62" width="150" height="70" rx="8" fill="{col}"/>')
-        o.append(T(x + 75, 100, ion, 20, '#fff', 700, 'middle'))
+        o.append(T(x + 75, 100, ion, 20, INK if nm == 'yellow' else '#fff', 700, 'middle'))
         o.append(T(x + 75, 150, f'{nm} · oxidation state {ox}', 12, INK, 400, 'middle'))
         if i < 3:
             o.append(f'<line x1="{x+152}" y1="97" x2="{x+173}" y2="97" stroke="{MUTED}" stroke-width="1.5" marker-end="url(#ar)"/>')
-    o.append(T(40, 170, 'Each step removes one electron. The d electrons absorb different colours of light at each step, so the solution changes colour.', 12.5, MUTED))
+    o.append(T(40, 170, 'Each step removes one electron, and the solution changes colour: d electrons absorb light up to blue VO²⁺; yellow VO₂⁺ absorbs by charge transfer.', 12.5, MUTED))
     # flow battery
     o.append(f'<rect x="60" y="210" width="130" height="140" rx="10" fill="#d9cdea" stroke="{INK}"/>')
     o.append(T(125, 270, 'Tank: V²⁺/V³⁺', 13, INK, 700, 'middle')); o.append(T(125, 288, 'negative side', 11.5, MUTED, 400, 'middle'))
@@ -316,7 +316,7 @@ def em():
         lab = {1e4: '10 km', 1e2: '100 m', 1: '1 m', 1e-2: '1 cm', 1e-4: '0.1 mm', 1e-6: '1 µm', 1e-8: '10 nm', 1e-10: '0.1 nm', 1e-12: '1 pm'}[lam]
         o.append(f'<line x1="{X(lam):.1f}" y1="{sy+34}" x2="{X(lam):.1f}" y2="{sy+40}" stroke="{INK}"/>')
         o.append(T(X(lam), sy + 52, lab, 10.5, MUTED, 400, 'middle'))
-    marks = [(None, 'Mains electricity, 50 Hz: about 6,000 km (off the scale)'), (6e3, 'Induction hob, ~20–100 kHz: a few kilometres'),
+    marks = [(None, 'Mains electricity, 50 Hz: about 6,000 km (off the scale)'), (6e3, 'Induction hob, ~20–100 kHz: about 3–15 km'),
              (2e3, 'Wireless phone charging (Qi), ~100–200 kHz'), (0.33, 'Mobile phones, ~0.7–3.5 GHz: ~10–40 cm'),
              (0.12, 'Microwave oven and Wi-Fi, 2.45 GHz: 12 cm'), (1e-5, 'Heat you feel from a radiator: ~10 µm'),
              (5.89e-7, 'Old sodium street lamps: 589 nm'), (3e-7, 'Sunburn (UV-B): ~280–315 nm'), (5e-11, 'Medical X-ray: ~0.01–0.1 nm')]
@@ -383,7 +383,7 @@ def timeline():
     W = 780; rowh = 30; top = 86; H = top + len(EVENTS) * rowh + 50
     o = head(W, H, 'Two centuries of the electric age', 'Timeline from 1800 to 2027: ' + '; '.join(f'{a}: {b}' for a, b in EVENTS) + '.')
     o.append(T(24, 38, 'Two centuries of the electric age', 20, INK, 700))
-    o.append(T(24, 58, 'From a stack of zinc and copper discs to batteries you must be able to replace yourself. Red: the last 25–30 years.', 12.5, MUTED))
+    o.append(T(24, 58, 'From a stack of zinc and copper discs to batteries you must be able to replace yourself. Red: since 2000.', 12.5, MUTED))
     lx = 120
     o.append(f'<line x1="{lx}" y1="{top-8}" x2="{lx}" y2="{top + (len(EVENTS)-1)*rowh + 8}" stroke="{RULE}" stroke-width="3"/>')
     for i, (yr, lab) in enumerate(EVENTS):

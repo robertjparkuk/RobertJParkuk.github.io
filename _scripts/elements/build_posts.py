@@ -22,10 +22,60 @@ NAMES = {e[1]: e[2] for e in ELEMENTS}
 HERE = os.path.dirname(__file__)
 
 # One-off papers that open a batch.
-PAPERS = [dict(tmpl='_electric-dreams', slug='living-in-electric-dreams', date='2026-12-07', time='06:30:00',
-               checked=CHECKED_B1, series=SERIES_B1, title='Living in Electric Dreams',
-               post='/blog/2026/12/living-in-electric-dreams/',
-               pdf='/assets/briefings/elements/living-in-electric-dreams.pdf')]
+PAPERS = [dict(tmpl='_electric-dreams', slug='together-in-electric-dreams', date='2026-12-07', time='06:30:00',
+               checked=CHECKED_B1, series=SERIES_B1, title='Together in Electric Dreams',
+               post='/blog/2026/12/together-in-electric-dreams/',
+               pdf='/assets/briefings/elements/together-in-electric-dreams.pdf')]
+
+# Further reading: other posts on the site, by file stem in _posts/ (titles and URLs read from the posts themselves).
+RELATED = {
+ 'Li': ['2026-11-02-the-end-of-the-paper-trail-digital-waste-tracking', '2026-11-02-gold-in-the-bin', '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of', '2026-12-07-together-in-electric-dreams', '2026-12-07-sodium-the-salt-that-could-power-the-grid', '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12',
+        '2026-11-27-fluorine-in-your-fridge-your-frying-pan-and-your-teeth', '2026-11-24-phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough',
+        '2026-11-30-carbon-the-element-we-count', '2026-11-02-northern-irelands-waste-bill', '2026-11-09-focus-on-transport-fleet-november-2026',
+        '2026-10-25-a-dashboard-for-eu-law-and-the-windsor-framework'],
+ 'Na': ['2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash', '2026-11-02-northern-irelands-waste-bill', '2026-12-07-together-in-electric-dreams', '2026-12-07-lithium-the-lightest-metal-and-the-heart-of-the-battery', '2026-12-07-vanadium-four-colours-one-element-and-the-flow-battery',
+        '2026-11-02-the-price-of-a-separate-grid', '2026-12-04-focus-on-quarrying-cement-minerals-december-2026', '2026-10-24-focus-on-food-and-drink-processing-october-2026',
+        '2026-11-02-lough-neagh-and-the-price-of-clean-water', '2026-11-29-magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers'],
+ 'Co': ['2026-11-02-focus-on-agriculture-november-2026', '2026-11-29-magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers', '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries', '2026-12-07-together-in-electric-dreams', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash', '2026-12-07-lithium-the-lightest-metal-and-the-heart-of-the-battery',
+        '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-11-21-fewer-sheep-dearer-lamb-northern-ireland',
+        '2026-11-21-beef-life-cycle-northern-ireland', '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of', '2026-10-25-a-dashboard-for-eu-law-and-the-windsor-framework'],
+ 'Ni': ['2026-11-21-the-2027-cbam-horizon', '2026-12-07-together-in-electric-dreams', '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries',
+        '2026-10-16-contaminated-land-in-northern-ireland', '2026-12-01-terra-firma-the-language-of-land', '2026-11-02-lough-neagh-and-the-price-of-clean-water',
+        '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-12-03-focus-on-engineering-fabrication-december-2026',
+        '2026-10-24-focus-on-food-and-drink-processing-october-2026', '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer'],
+ 'Mn': ['2026-12-07-lithium-the-lightest-metal-and-the-heart-of-the-battery', '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer', '2026-12-03-terra-firma-the-living-skin', '2026-12-07-together-in-electric-dreams', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash', '2026-12-07-vanadium-four-colours-one-element-and-the-flow-battery',
+        '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-11-21-the-2027-cbam-horizon',
+        '2026-11-02-lough-neagh-and-the-price-of-clean-water', '2026-11-21-potatoes-in-northern-ireland-seed-soil-and-the-sps-deal',
+        '2026-11-29-magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers'],
+ 'V':  ['2026-12-07-lithium-the-lightest-metal-and-the-heart-of-the-battery', '2026-11-09-focus-on-construction-building-november-2026', '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer', '2026-12-07-together-in-electric-dreams', '2026-12-07-sodium-the-salt-that-could-power-the-grid', '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries',
+        '2026-11-02-the-price-of-a-separate-grid', '2026-11-26-sulfur-acid-rains-ingredient-now-a-fertiliser-we-buy', '2026-12-04-focus-on-quarrying-cement-minerals-december-2026',
+        '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-11-21-the-2027-cbam-horizon'],
+ 'paper': ['2026-11-02-gold-in-the-bin', '2026-11-21-the-2027-cbam-horizon', '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of', '2026-12-07-lithium-the-lightest-metal-and-the-heart-of-the-battery', '2026-12-07-sodium-the-salt-that-could-power-the-grid',
+        '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash',
+        '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries', '2026-12-07-vanadium-four-colours-one-element-and-the-flow-battery',
+        '2026-11-30-carbon-the-element-we-count', '2026-11-27-fluorine-in-your-fridge-your-frying-pan-and-your-teeth',
+        '2026-11-24-phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough', '2026-11-02-the-price-of-a-separate-grid',
+        '2026-11-27-the-irish-sea-nuclear-fish-and-power', '2026-11-09-focus-on-transport-fleet-november-2026', '2026-12-03-the-cold-chain-energy-carbon-and-cyber-risk',
+        '2026-11-02-northern-irelands-waste-bill', '2026-10-25-a-dashboard-for-eu-law-and-the-windsor-framework'],
+}
+
+def further(key):
+    o = ['## Further reading on this site', '']
+    for stem in RELATED[key]:
+        y, m = stem[:4], stem[5:7]; slug = stem[11:]
+        path = os.path.join(ROOT, '_posts', stem + '.md')
+        if os.path.exists(path):
+            title = re.search(r'^title: "(.*)"$', open(path, encoding='utf-8').read(3000), re.M).group(1)
+        elif stem == '2026-12-07-together-in-electric-dreams':
+            title = 'Together in Electric Dreams: batteries, magnets and the electric age'
+        else:
+            raise SystemExit(f'missing related post {stem}')
+        o.append(f"- [{title}]({{{{ '/blog/{y}/{m}/{slug}/' | relative_url }}}})")
+    o.append("- [A briefing on every element: the interactive periodic table]({{ '/blog/2026/11/a-briefing-on-every-element/' | relative_url }}) and [the table itself]({{ '/tools/periodic-table.html' | relative_url }})")
+    return '\n'.join(o) + '\n\n'
+
+def set_further(t, key):
+    return re.sub(r'## Further reading on this site\n.*?(?=## )', lambda m: further(key), t, count=1, flags=re.S)
 
 def listing(names):
     return ', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]
@@ -115,11 +165,11 @@ if __name__ == '__main__':
             t = t.replace('## The chemistry and physics\n', '## The chemistry and physics\n\n' + atom(sym) + '\n', 1)
         n_series = len(series_members(sym))
         t = t.replace('{{FOOTER}}', footer(NAMES[sym], f['pdf'], f['series'], f['checked'], n_series))
-        if f.get('batch', 0) >= 1: t = finish(t)
+        if f.get('batch', 0) >= 1: t = finish(set_further(t, sym))
         write(t, f['date'], slug)
     for p in PAPERS:
         t = open(os.path.join(HERE, 'posts', f"{p['tmpl']}.md.tmpl"), encoding='utf-8').read()
         t = fill(t, p['date'], p['time'], p['checked'])
         n_series = len([k for k in F if F[k]['series'] == p['series']])
         t = t.replace('{{FOOTER}}', footer(p['title'], p['pdf'], p['series'], p['checked'], n_series))
-        write(finish(t), p['date'], p['slug'])
+        write(finish(set_further(t, 'paper')), p['date'], p['slug'])

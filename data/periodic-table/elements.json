@@ -96,8 +96,8 @@
       "Water-react. 1 H260 (in contact with water releases flammable gases which may ignite spontaneously); Skin Corr. 1B H314; EUH014 (reacts violently with water). Harmonised (CLP Annex VI, index 003-001-00-4)."
      ],
      [
-      "Lithium hydroxide, lithium carbonate",
-      "No harmonised entry; suppliers classify lithium hydroxide as corrosive. Check the supplier's safety data sheet."
+      "Lithium hydroxide, lithium carbonate, lithium chloride",
+      "No harmonised entry in force found on 4 December 2026 (unverified against the latest ATP). ECHA's Risk Assessment Committee has backed classifying them Repr. 1A (may damage fertility or the unborn child), and an EU amendment is in progress. Suppliers classify lithium hydroxide as corrosive. Check ECHA and the supplier's safety data sheet."
      ]
     ],
     "wels": [
@@ -865,7 +865,12 @@
      ],
      [
       "UN3551",
-      "Sodium ion batteries with organic electrolyte",
+      "Sodium ion batteries with organic electrolyte (new in ADR 2025)",
+      "9"
+     ],
+     [
+      "UN3552",
+      "Sodium ion batteries contained in equipment, or packed with equipment, with organic electrolyte (new in ADR 2025)",
       "9"
      ],
      [
@@ -879,7 +884,7 @@
       "8"
      ]
     ],
-    "risks": "Sodium metal reacts violently with water, giving hydrogen and caustic soda, and is stored under oil. Caustic soda burns skin and eyes; in dairies and food plants it is the chemical most often behind eye injuries during cleaning."
+    "risks": "Sodium metal reacts violently with water, giving hydrogen and caustic soda, and is stored under oil. Caustic soda burns skin and eyes; in dairies and food plants it is a common cause of eye injuries during cleaning."
    },
    "compounds": {
     "nature": [
@@ -1638,7 +1643,7 @@
      ],
      [
       "Vanadium pentoxide",
-      "Current Annex VI entry (index 023-001-00-8) includes Muta. 2 H341, Repr. 2 H361d, Acute Tox. 4 H332 and H302, STOT SE 3 H335, STOT RE 1 H372 and Aquatic Chronic 2 H411. In December 2020 ECHA's Risk Assessment Committee recommended adding Carc. 1B H350 and Lact. H362 and making acute toxicity more severe. Check the current Annex VI entry and the supplier's safety data sheet."
+      "Carc. 1B H350 (may cause cancer); Muta. 2 H341; Repr. 2 H361fd; Lact. H362; Acute Tox. 2 H330 (fatal if inhaled); Acute Tox. 3 H301; STOT SE 3 H335; STOT RE 1 H372; Aquatic Chronic 2 H411. Signal word Danger. Harmonised (CLP Annex VI, index 023-001-00-8), as replaced by Delegated Regulation (EU) 2022/692, applying from 23 November 2023. Great Britain keeps its own list (GB MCL): check it for GB supplies."
      ]
     ],
     "wels": [
@@ -1691,7 +1696,7 @@
       "sulfuric acid catalyst; battery feedstock"
      ],
      [
-      "Vanadyl sulphate (VOSO₄)",
+      "Vanadyl sulfate (VOSO₄)",
       "flow-battery electrolyte"
      ],
      [
@@ -1763,7 +1768,7 @@
    "short": "Steel and battery metal and a plant micronutrient. Dissolves in waterlogged and peaty ground, staining water supplies.",
    "contexts": {
     "environmental": "Manganese is a natural part of soils and waters. In Northern Ireland's upland and peaty catchments, dissolved manganese and iron are common in raw water and must be removed at treatment works, or they stain laundry and fittings black. Manganese in welding fume and dust affects the nervous system.",
-    "engineering": "About 90% of manganese goes into steel, where it removes sulphur and oxygen and adds strength. It is the cathode in ordinary alkaline batteries (manganese dioxide) and in lithium-ion chemistries such as lithium manganese oxide, NMC and lithium manganese iron phosphate (LMFP). Manganese-rich cathodes are a cheaper route away from cobalt.",
+    "engineering": "About 90% of manganese goes into steel, where it removes sulfur and oxygen and adds strength. It is the cathode in ordinary alkaline batteries (manganese dioxide) and in lithium-ion chemistries such as lithium manganese oxide, NMC and lithium manganese iron phosphate (LMFP). Manganese-rich cathodes are a cheaper route away from cobalt.",
     "geological": "Manganese ore comes mainly from South Africa, Gabon and Australia. Manganese nodules on the deep-sea floor hold vast amounts, but mining them is contested. Manganese is on the UK 2024 critical minerals list.",
     "chemical": "Group 7, period 4: a transition metal with configuration [Ar] 3d⁵ 4s². A half-filled d shell gives manganese the widest range of oxidation states of the first-row metals, from +2 to +7: pale pink Mn²⁺, black MnO₂ (+4) and deep purple permanganate (+7). That flexibility is why manganese is useful in batteries and as an oxidant in water treatment.",
     "land": "Manganese is an essential plant nutrient. Deficiency shows on limed, light and high-organic-matter soils as interveinal yellowing, especially in cereals, potatoes and sugar beet; waterlogged acid soils can release too much. In livestock, manganese is a trace mineral in feed."
@@ -1803,17 +1808,12 @@
       "5.1"
      ],
      [
-      "UN3028",
-      "Batteries, dry, containing potassium hydroxide solid (alkaline manganese cells, where regulated)",
-      "8"
-     ],
-     [
       "UN3480",
       "Lithium ion batteries (LMO, NMC and LMFP cells)",
       "9"
      ]
     ],
-    "risks": "Long-term inhalation of manganese fume or dust can cause manganism, with tremor and mood changes. Potassium permanganate is a strong oxidiser that can start fires with organic material and stains skin brown."
+    "risks": "Long-term inhalation of manganese fume or dust can cause manganism, with tremor and mood changes. Ordinary alkaline (zinc-manganese dioxide) cells are not normally dangerous goods in transport. Potassium permanganate is a strong oxidiser that can start fires with organic material and stains skin brown."
    },
    "compounds": {
     "nature": [
@@ -1840,7 +1840,7 @@
       "alkaline battery cathodes"
      ],
      [
-      "Manganese sulphate (MnSO₄)",
+      "Manganese sulfate (MnSO₄)",
       "battery feedstock and fertiliser"
      ],
      [
@@ -1939,7 +1939,7 @@
       "Carc. 1B H350; Muta. 2 H341; Repr. 1B H360F; Resp. Sens. 1 H334; Skin Sens. 1 H317; Aquatic Chronic 4 H413. Harmonised (CLP Annex VI, index 027-001-00-9, as updated by the 14th ATP)."
      ],
      [
-      "Cobalt sulphate, cobalt dichloride",
+      "Cobalt sulfate, cobalt dichloride",
       "Carc. 1B H350i (by inhalation); Muta. 2 H341; Repr. 1B H360F; Acute Tox. 4 H302; Resp. Sens. 1 H334; Skin Sens. 1 H317; very toxic to aquatic life. Harmonised (CLP Annex VI)."
      ]
     ],
@@ -1972,7 +1972,7 @@
     "nature": [
      [
       "Cobaltite and carrollite",
-      "cobalt-bearing sulphide ores"
+      "cobalt-bearing sulfide ores"
      ],
      [
       "Cobalt in copper-cobalt ores",
@@ -1993,7 +1993,7 @@
       "cathode for many electric cars"
      ],
      [
-      "Cobalt sulphate",
+      "Cobalt sulfate",
       "battery chemical feedstock"
      ],
      [
@@ -2041,7 +2041,7 @@
    "contexts": {
     "environmental": "Nickel occurs naturally in soils and water, especially over basalt and other mafic rocks. Soluble nickel compounds are toxic to aquatic life, and nickel mining and processing, particularly from laterite ores in Indonesia, carry heavy carbon and deforestation footprints. Drinking water in Northern Ireland has a legal limit for nickel.",
     "engineering": "Most nickel goes into stainless steel. A growing share goes into nickel-rich battery cathodes (NMC and NCA), which store more energy per kilogram, giving electric cars longer range. Nickel is also used in plating, superalloys, coins and catalysts, and in older nickel-cadmium and nickel-metal hydride batteries.",
-    "geological": "Nickel is mined from sulphide ores (Canada, Russia, Australia) and laterites (Indonesia, the Philippines, New Caledonia). It was added to the UK critical minerals list in 2024. The Antrim basalts carry more nickel than average crust, a background level to bear in mind when testing soils.",
+    "geological": "Nickel is mined from sulfide ores (Canada, Russia, Australia) and laterites (Indonesia, the Philippines, New Caledonia). It was added to the UK critical minerals list in 2024. The Antrim basalts carry more nickel than average crust, a background level to bear in mind when testing soils.",
     "chemical": "Group 10, period 4: a transition metal with configuration [Ar] 3d⁸ 4s². Its d electrons let it switch between +2, +3 and +4 in a battery cathode, and give green colours to nickel(II) salts. Nickel resists corrosion because a thin oxide film protects its surface, which is why it is the backbone of stainless steel. Nickel is also magnetic, one of only three elements that are at room temperature.",
     "land": "Plants need tiny amounts of nickel for the enzyme urease. On serpentine and some basalt soils, natural nickel can be high. Sewage sludge and some industrial wastes add nickel, so its spreading on land is controlled."
    },
@@ -2056,15 +2056,19 @@
    },
    "featured": true,
    "safety": {
-    "coshh": "COSHH applies. Nickel is the commonest cause of contact allergy, so skin contact matters as much as breathing dust or fume; nickel compounds in welding fume and plating are carcinogens.",
+    "coshh": "COSHH applies. Nickel is the most common cause of contact allergy in Europe, so skin contact matters as much as breathing dust or fume; nickel compounds in welding fume and plating are carcinogens.",
     "classes": [
      [
       "Nickel (metal)",
       "Carc. 2 H351; STOT RE 1 H372; Skin Sens. 1 H317. Harmonised (CLP Annex VI); nickel powder also Aquatic Chronic 3 H412."
      ],
      [
-      "Nickel sulphate, nickel oxides",
-      "Carcinogenic by inhalation (Carc. 1A) and sensitising. Harmonised (CLP Annex VI); check the specific entry."
+      "Nickel sulfate",
+      "Carc. 1A H350i (by inhalation); Muta. 2 H341; Repr. 1B H360D; STOT RE 1 H372; Resp. Sens. 1 H334; Skin Sens. 1 H317; harmful if swallowed or inhaled; very toxic to aquatic life. Harmonised (CLP Annex VI)."
+     ],
+     [
+      "Nickel oxides",
+      "Carc. 1A H350i (by inhalation); STOT RE 1 H372; Skin Sens. 1 H317. Harmonised (CLP Annex VI)."
      ]
     ],
     "wels": [
@@ -2074,7 +2078,7 @@
      ],
      [
       "Nickel and water-insoluble nickel compounds (as Ni)",
-      "0.5 mg/m³ LTEL. Sk, Carc, Sen"
+      "0.5 mg/m³ LTEL. Sk, Carc (nickel oxides and sulphides), Sen (nickel sulphate)"
      ],
      [
       "Tetracarbonylnickel (as Ni)",
@@ -2104,7 +2108,7 @@
     "nature": [
      [
       "Pentlandite ((Fe,Ni)₉S₈)",
-      "the main nickel sulphide ore"
+      "the main nickel sulfide ore"
      ],
      [
       "Garnierite and limonite",
@@ -2121,7 +2125,7 @@
       "food plants, dairies, kitchens"
      ],
      [
-      "Nickel sulphate (NiSO₄)",
+      "Nickel sulfate (NiSO₄)",
       "battery chemical and electroplating"
      ],
      [

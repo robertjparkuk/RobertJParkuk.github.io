@@ -16,14 +16,14 @@ Sodium metal is soft, silvery and violently reactive. Sodium chloride, common sa
 
 - **Number 11**, group 1 (the alkali metals), period 3.
 - **The sixth most abundant element in the Earth's crust**, and the main positive ion in seawater.
-- **Sodium compounds** (named "sodium (compounds)") are on the UK 2024 critical minerals list ([British Geological Survey, November 2024](https://www.bgs.ac.uk/news/uk-2024-criticality-assessment/)).
+- **Sodium compounds** (mainly soda ash) are on the UK critical minerals list, drawn from the 2024 Criticality Assessment ([GOV.UK, critical minerals technical annex](https://www.gov.uk/government/publications/uk-critical-minerals-strategy/critical-minerals-technical-annex) (November 2025, updated January 2026)).
 
 ## The chemistry and physics
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/atom-na.svg' | relative_url }}" alt="Sodium drawn as electron shells 2, 8, 1, with electronegativity 0.93, covalent radius 166 pm and standard potential -2.71 V compared with other elements." loading="lazy"><figcaption>Sodium: the atom behind the briefing. How hard it holds its electrons, how big it is, and how readily it gives electrons up.</figcaption></figure>
 
 - **Lithium's bigger brother.** Sodium sits directly below lithium. It has the same single outer electron, now in a 3s orbital, outside a closed shell shaped like neon's. It gives that electron away just as readily (electronegativity 0.93).
-- **Bigger ion, lower voltage.** Na⁺ is about 102 picometres across against 76 for Li⁺, and sodium's standard potential is about −2.71 V against lithium's −3.04 V. The bigger ion does not fit between graphite layers, so sodium-ion cells use "hard carbon", a disordered carbon with wider gaps. The lower voltage and heavier atom mean sodium cells store roughly a third less energy per kilogram than good lithium-ion cells.
+- **Bigger ion, lower voltage.** Na⁺ has a radius of about 102 picometres against 76 for Li⁺, and sodium's standard potential is about −2.71 V against lithium's −3.04 V. The bigger ion does not fit between graphite layers, so sodium-ion cells use "hard carbon", a disordered carbon with wider gaps. The lower voltage and heavier atom mean sodium cells store roughly a third less energy per kilogram than good lithium-ion cells.
 - **Aluminium on both sides.** Sodium does not alloy with aluminium at low voltage, so both current collectors can be aluminium foil rather than copper on one side. That saves cost and lets cells be stored and shipped at zero volts.
 - **Flame test.** Heat sodium and it glows bright yellow-orange at 589 nm. That is the colour of old sodium street lamps.
 
@@ -35,13 +35,13 @@ Sodium metal is soft, silvery and violently reactive. Sodium chloride, common sa
 
 ## Soil, water and land
 
-- **Road salt.** Rock salt is mined at Kilroot, near Carrickfergus, and spread on Northern Ireland's roads every winter. It raises sodium and chloride in roadside soils and streams.
-- **Drinking water.** Sodium is a regulated parameter in drinking water, with an indicator value of 200 mg/l in the Water Supply (Water Quality) Regulations (Northern Ireland) 2017.
+- **Road salt.** Rock salt is mined at Kilroot, near Carrickfergus, and spread on Northern Ireland's roads every winter by DfI Roads. It raises sodium and chloride in roadside soils and streams.
+- **Drinking water.** Sodium is a regulated parameter in drinking water, with a prescribed maximum of 200 mg/l at consumers' taps under the Water Supply (Water Quality) Regulations (Northern Ireland) 2017.
 - **Soil structure.** Too much sodium disperses clay, sealing the surface and slowing drainage. It is a problem after sea flooding and where salty effluents are spread.
 
 ## Agri-food
 
-Livestock need sodium, and salt licks are standard. Grass with enough sodium is more palatable. In food processing, sodium hydroxide (caustic soda) is the main cleaning chemical in dairies and food plants, and the commonest cause of chemical eye injuries there.
+Livestock need sodium, and salt licks are standard. Grass with enough sodium is more palatable. In food processing, sodium hydroxide (caustic soda) is the main cleaning chemical in dairies and food plants, and a common cause of chemical eye injuries during cleaning.
 
 ## Why it matters in Northern Ireland
 
@@ -51,7 +51,7 @@ Livestock need sodium, and salt licks are standard. Grass with enough sodium is 
 
 ## The rules (as at 4 December 2026)
 
-- **Batteries:** Regulation (EU) 2023/1542 in Northern Ireland. Sodium-ion batteries now have their own UN numbers for transport (UN3551 and UN3552).
+- **Batteries:** Regulation (EU) 2023/1542 in Northern Ireland. Sodium-ion batteries now have their own UN numbers for transport (UN3551 and UN3552, new in ADR 2025).
 - **Water:** Water Supply (Water Quality) Regulations (Northern Ireland) 2017.
 - **Workplace:** COSHH for caustic soda, bleach and other sodium compounds.
 
@@ -81,11 +81,12 @@ COSHH applies to sodium compounds such as sodium hydroxide (caustic soda) and so
 |---|---|---|
 | UN1428 | Sodium | 4.3 |
 | UN3292 | Batteries, containing sodium, or cells, containing sodium | 4.3 |
-| UN3551 | Sodium ion batteries with organic electrolyte | 9 |
+| UN3551 | Sodium ion batteries with organic electrolyte (new in ADR 2025) | 9 |
+| UN3552 | Sodium ion batteries contained in equipment, or packed with equipment, with organic electrolyte (new in ADR 2025) | 9 |
 | UN1823 | Sodium hydroxide, solid | 8 |
 | UN1824 | Sodium hydroxide solution | 8 |
 
-**Risks of the element itself.** Sodium metal reacts violently with water, giving hydrogen and caustic soda, and is stored under oil. Caustic soda burns skin and eyes; in dairies and food plants it is the chemical most often behind eye injuries during cleaning.
+**Risks of the element itself.** Sodium metal reacts violently with water, giving hydrogen and caustic soda, and is stored under oil. Caustic soda burns skin and eyes; in dairies and food plants it is a common cause of eye injuries during cleaning.
 
 *Classification and limits change. Always work from the supplier's current safety data sheet and your own COSHH assessment.*
 
@@ -109,19 +110,31 @@ COSHH applies to sodium compounds such as sodium hydroxide (caustic soda) and so
 
 - **For buyers of storage:** sodium-ion is worth a quote where space is not tight and fire safety, cold performance and cost matter.
 - **For dairies and food plants:** caustic soda is the chemical to manage first under COSHH: eye protection, eyewash and dilution controls.
-- **For councils:** road salt is a pollution source as well as a safety measure; targeted gritting saves money and streams.
+- **For DfI Roads, councils and site managers:** road salt is a pollution source as well as a safety measure; targeted gritting saves money and streams.
 
 ## Further reading on this site
 
-- [Living in Electric Dreams: batteries, magnets and the electric age]({{ '/blog/2026/12/living-in-electric-dreams/' | relative_url }})
+- [Cobalt: the blue metal in batteries, blades and B12]({{ '/blog/2026/12/cobalt-the-blue-metal-in-batteries-blades-and-b12/' | relative_url }})
+- [Nickel: stainless steel, long-range batteries and an itchy rash]({{ '/blog/2026/12/nickel-stainless-steel-long-range-batteries-and-an-itchy-rash/' | relative_url }})
+- [Northern Ireland's waste bill]({{ '/blog/2026/11/northern-irelands-waste-bill/' | relative_url }})
+- [Together in Electric Dreams: batteries, magnets and the electric age]({{ '/blog/2026/12/together-in-electric-dreams/' | relative_url }})
 - [Lithium: the lightest metal and the heart of the battery]({{ '/blog/2026/12/lithium-the-lightest-metal-and-the-heart-of-the-battery/' | relative_url }})
+- [Vanadium: four colours, one element and the flow battery]({{ '/blog/2026/12/vanadium-four-colours-one-element-and-the-flow-battery/' | relative_url }})
+- [The price of a separate grid]({{ '/blog/2026/11/the-price-of-a-separate-grid/' | relative_url }})
+- [Focus on Quarrying, Cement & Minerals: 4 December 2026]({{ '/blog/2026/12/focus-on-quarrying-cement-minerals-december-2026/' | relative_url }})
+- [Focus on Food & Drink Processing: 24 October 2026]({{ '/blog/2026/10/focus-on-food-and-drink-processing-october-2026/' | relative_url }})
+- [Lough Neagh and the price of clean water]({{ '/blog/2026/11/lough-neagh-and-the-price-of-clean-water/' | relative_url }})
+- [Magnesium: the metal in every leaf and the cause of grass staggers]({{ '/blog/2026/11/magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers/' | relative_url }})
+- [A briefing on every element: the interactive periodic table]({{ '/blog/2026/11/a-briefing-on-every-element/' | relative_url }}) and [the table itself]({{ '/tools/periodic-table.html' | relative_url }})
 
 ## Almanac
 
-- **Anode.** The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite.
-- **Cathode.** The electrode that takes in electrons while a battery discharges (the positive terminal). Lithium-ion cathodes are metal oxides or phosphates.
+- **ADR.** The European agreement on carrying dangerous goods by road; it uses the UN numbers and classes.
+- **Anode.** The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite; in sodium-ion cells, hard carbon.
+- **Cathode.** The electrode that takes in electrons while a battery discharges (the positive terminal). Lithium- and sodium-ion cathodes are metal oxides, phosphates or related compounds.
 - **Closed shell.** An electron shell with every place filled. Atoms with closed outer shells, the noble gases, barely react.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
+- **Cobalamin (vitamin B12).** The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set by the British Geological Survey's criticality assessment (2024).
@@ -129,9 +142,9 @@ COSHH applies to sodium compounds such as sodium hydroxide (caustic soda) and so
 - **Electrolyte.** The material between the electrodes that lets ions through but not electrons.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
 - **Hard carbon.** A disordered form of carbon with wide gaps, used as the anode in sodium-ion cells.
-- **Ion.** An atom or group of atoms with an electric charge because it has lost or gained electrons, e.g. Li⁺.
+- **Ion.** An atom or group of atoms with an electric charge because it has lost or gained electrons, e.g. Li⁺ or Na⁺.
 - **s, p, d and f blocks.** Regions of the periodic table named after the sub-shell being filled: s (2 electrons), p (6), d (10) and f (14).
-- **Shell.** A layer of electrons around the nucleus. Each shell is made up of s, p, d and f sub-shells (orbitals).
+- **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
 - **Standard electrode potential.** The voltage of a half-reaction against hydrogen under standard conditions. The more negative it is, the more readily the metal gives up electrons.
 - **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.
 - **UN number.** The four-digit number given to a dangerous good for transport under the UN Model Regulations.

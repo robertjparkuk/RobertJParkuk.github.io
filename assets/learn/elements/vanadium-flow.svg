@@ -18,9 +18,9 @@
 <text x="465.0" y="150.0" font-size="12" font-weight="400" fill="#1a1a1a" text-anchor="middle" >blue · oxidation state +4</text>
 <line x1="542" y1="97" x2="563" y2="97" stroke="#5a5a5a" stroke-width="1.5" marker-end="url(#ar)"/>
 <rect x="565" y="62" width="150" height="70" rx="8" fill="#e0b000"/>
-<text x="640.0" y="100.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >VO₂⁺</text>
+<text x="640.0" y="100.0" font-size="20" font-weight="700" fill="#1a1a1a" text-anchor="middle" >VO₂⁺</text>
 <text x="640.0" y="150.0" font-size="12" font-weight="400" fill="#1a1a1a" text-anchor="middle" >yellow · oxidation state +5</text>
-<text x="40.0" y="170.0" font-size="12.5" font-weight="400" fill="#5a5a5a" text-anchor="start" >Each step removes one electron. The d electrons absorb different colours of light at each step, so the solution changes colour.</text>
+<text x="40.0" y="170.0" font-size="12.5" font-weight="400" fill="#5a5a5a" text-anchor="start" >Each step removes one electron, and the solution changes colour: d electrons absorb light up to blue VO²⁺; yellow VO₂⁺ absorbs by charge transfer.</text>
 <rect x="60" y="210" width="130" height="140" rx="10" fill="#d9cdea" stroke="#1a1a1a"/>
 <text x="125.0" y="270.0" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle" >Tank: V²⁺/V³⁺</text>
 <text x="125.0" y="288.0" font-size="11.5" font-weight="400" fill="#5a5a5a" text-anchor="middle" >negative side</text>

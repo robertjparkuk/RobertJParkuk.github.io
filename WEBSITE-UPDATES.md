@@ -27,13 +27,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ### v0.82.0 — 4 December 2026 (pull request, for Robert to merge): element compendium, batch 1, Batteries and storage
 
-*Robert, 4 December 2026 (WORK): "Do it in the batches. One pull request." and "Call it living an electric dreams".*
+*Robert, 4 December 2026 (WORK): "Do it in the batches. One pull request."; the paper's title per Robert at 21:50: "it should be together in Electric Dreams".*
 
-- **New paper:** *Living in Electric Dreams: batteries, magnets and the electric age* (`/blog/2026/12/living-in-electric-dreams/`). It covers electrons, shells, electronegativity and size; how batteries work; single-use against rechargeable; magnetism and electromagnetic radiation; induction, from the hob and the cast-iron pan to wireless charging, contactless cards and foundries; and the battery rules in Northern Ireland. Screen and print PDFs.
+- **New paper:** *Together in Electric Dreams: batteries, magnets and the electric age* (`/blog/2026/12/together-in-electric-dreams/`). It covers electrons, shells, electronegativity and size; how batteries work; single-use against rechargeable; magnetism and electromagnetic radiation; induction, from the hob and the cast-iron pan to wireless charging, contactless cards and foundries; and the battery rules in Northern Ireland. Screen and print PDFs.
 - **Six new element briefings, dated 7 December:** lithium, sodium, cobalt, nickel, manganese and vanadium. Each has the chemistry and physics, an atom card, safety (CLP, EH40, UN numbers), compounds, future uses and an almanac. Screen and print PDFs.
 - **Infographics** in `assets/learn/elements/`: periodic trends (the linking graphic), electronegativity against size, lithium-ion cell, vanadium colours and flow battery, cell voltages, the electromagnetic spectrum, induction hob, electric-age timeline, and six atom cards.
 - **Interactive periodic table:** the 14 briefed elements are now grouped by series, with links to each briefing, PDF and print PDF. The elements data has `series` and `pdf_print` fields, and the deep pages link the online briefing.
 - **Scripts generalised:** `featured.py` merges batch files; `build_posts.py`, `build_pdfs.py` and `build_table.py` work from `F` rather than a hard-coded eight. New: `graphics.py` and `almanac.py`.
+- **Panel review (4 December 2026, before merge):** four panels (chemistry, law and safety, house style, NI relevance) reviewed the paper and all six briefings, and their fixes are applied. Vanadium pentoxide is now shown as Carc. 1B under Delegated Regulation (EU) 2022/692, applying from 23 November 2023. GB regime is named. Passport scope and due diligence threshold are stated. The cobalt colour and cycle-life text and the nickel/stainless passive-film text are corrected, and manganese oxidation states fixed. NI drinking-water terms corrected, DfI Roads named as gritter, UN3552 added and UN3028 removed. Critical minerals now cite the GOV.UK technical annex. Each briefing has a wider almanac and links to related posts.
 - **Short links:** `/go/lithium/`, `/go/sodium/`, `/go/cobalt/`, `/go/nickel/`, `/go/manganese/`, `/go/vanadium/` and `/go/electric-dreams/`.
 
 ### v0.81.0 — 3 December 2026 (merged 20:00 as scheduled): Terra Firma 02, The Living Skin

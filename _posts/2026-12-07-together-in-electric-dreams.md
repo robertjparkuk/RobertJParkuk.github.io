@@ -1,5 +1,5 @@
 ---
-title: "Living in Electric Dreams: batteries, magnets and the electric age"
+title: "Together in Electric Dreams: batteries, magnets and the electric age"
 date: 2026-12-07 06:30:00 +0000
 tags: ["Elements", "Learn", "Batteries", "Energy storage", "Electromagnetism", "Induction", "Electrification", "Northern Ireland"]
 image: /assets/learn/elements/periodic-trends.png
@@ -8,7 +8,7 @@ description: "A plain-English paper on the electric age: why some elements give 
 
 *A battery is chemistry pretending to be electricity. An induction hob is electricity pretending to be fire. This paper explains both, and why the elements we use to do it now matter to Northern Ireland.*
 
-The title nods to a 1984 synth-pop hit about falling for a computer. Forty years on, much of what we carry, drive and cook with runs on stored electrons and changing magnetic fields. This is the opening paper of the *Batteries and storage* batch of the element compendium. It links the six element briefings in the batch: [lithium]({{ '/blog/2026/12/lithium-the-lightest-metal-and-the-heart-of-the-battery/' | relative_url }}), [sodium]({{ '/blog/2026/12/sodium-the-salt-that-could-power-the-grid/' | relative_url }}), [cobalt]({{ '/blog/2026/12/cobalt-the-blue-metal-in-batteries-blades-and-b12/' | relative_url }}), [nickel]({{ '/blog/2026/12/nickel-stainless-steel-long-range-batteries-and-an-itchy-rash/' | relative_url }}), [manganese]({{ '/blog/2026/12/manganese-the-quiet-metal-in-steel-soil-and-batteries/' | relative_url }}) and [vanadium]({{ '/blog/2026/12/vanadium-four-colours-one-element-and-the-flow-battery/' | relative_url }}).
+The title borrows from *Together in Electric Dreams*, Giorgio Moroder and Philip Oakey's 1984 hit from the film *Electric Dreams*, about a man, a woman and a computer that falls for her. Forty years on, much of what we carry, drive and cook with runs on stored electrons and changing magnetic fields. This is the opening paper of the *Batteries and storage* batch of the element compendium. It links the six element briefings in the batch: [lithium]({{ '/blog/2026/12/lithium-the-lightest-metal-and-the-heart-of-the-battery/' | relative_url }}), [sodium]({{ '/blog/2026/12/sodium-the-salt-that-could-power-the-grid/' | relative_url }}), [cobalt]({{ '/blog/2026/12/cobalt-the-blue-metal-in-batteries-blades-and-b12/' | relative_url }}), [nickel]({{ '/blog/2026/12/nickel-stainless-steel-long-range-batteries-and-an-itchy-rash/' | relative_url }}), [manganese]({{ '/blog/2026/12/manganese-the-quiet-metal-in-steel-soil-and-batteries/' | relative_url }}) and [vanadium]({{ '/blog/2026/12/vanadium-four-colours-one-element-and-the-flow-battery/' | relative_url }}).
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/electric-timeline.svg' | relative_url }}" alt="A vertical timeline of the electric age from Volta's pile in 1800 to user-replaceable portable batteries in the EU from 18 February 2027; events since 2000 are in red." loading="lazy"><figcaption>Two centuries of the electric age.</figcaption></figure>
 
@@ -16,12 +16,12 @@ The title nods to a 1984 synth-pop hit about falling for a computer. Forty years
 
 Everything in this paper comes down to electrons, and to how tightly each kind of atom holds them.
 
-- **Shells and orbitals.** Electrons sit in shells around the nucleus. Each shell has sub-shells called s, p, d and f, which hold 2, 6, 10 and 14 electrons. The periodic table is laid out by which sub-shell is filling: the s-block on the left, the p-block on the right, the d-block (transition metals) in the middle, and the f-block (lanthanides and actinides) underneath.
-- **Closed shells are content.** The noble gases (helium, neon, argon, krypton, xenon, radon) have full outer shells. They neither give nor take electrons, which is why they barely react.
+- **Shells and sub-shells.** Electrons sit in shells around the nucleus. Shells contain sub-shells called s, p, d and f, which hold 2, 6, 10 and 14 electrons (the first shell has only s; d sub-shells appear from the third shell, f from the fourth). The periodic table is laid out by which sub-shell is filling: the s-block on the left, the p-block on the right, the d-block (transition metals) in the middle, and the f-block (lanthanides and actinides) underneath.
+- **Closed shells are content.** The noble gases (helium, neon, argon, krypton, xenon, radon) have full outer shells. They rarely give or take electrons, which is why they barely react (xenon is the notable exception).
 - **One electron over: lithium.** Lithium has a closed inner shell and one lonely electron outside it. It gives that electron away easily, so it is strongly **electropositive**.
 - **One electron short: fluorine.** Fluorine is one electron short of a full shell, and it pulls electrons in harder than any other element. It is the most **electronegative** element (3.98 on the Pauling scale, against lithium's 0.98).
 - **Across a period:** more protons pull the same shell tighter, so atoms shrink and electronegativity rises.
-- **Down a group:** each new shell sits further out, shielded by the ones inside. Atoms get bigger, the outer electrons are held more loosely, and the electron cloud becomes soft and "floppy". Chemists call this **polarisability**: a big cloud is easily pushed out of shape by a neighbouring charge. It is why caesium is so reactive and why iodine and xenon do chemistry that small atoms cannot.
+- **Down a group:** each new shell sits further out, shielded by the ones inside. Atoms get bigger, the outer electrons are held more loosely, and the electron cloud becomes soft and "floppy". Chemists call this **polarisability**: a big cloud is easily pushed out of shape by a neighbouring charge. It is part of why iodine and xenon do chemistry that small atoms cannot; caesium's loosely held outer electron makes it the most reactive metal of all.
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/periodic-trends.svg' | relative_url }}" alt="The periodic table coloured by s, p, d and f blocks, with arrows showing electronegativity rising towards fluorine and atoms growing larger towards caesium; noble gases outlined in purple; lithium, sodium, vanadium, manganese, cobalt and nickel outlined in red." loading="lazy"><figcaption>The periodic table in one picture: blocks, closed shells, pull and size. The batch elements are outlined in red.</figcaption></figure>
 
@@ -35,7 +35,7 @@ The d-block metals (vanadium, manganese, iron, cobalt, nickel) have partly fille
 
 A battery cell has two electrodes, one that wants to give electrons away and one that wants to take them, kept apart by an electrolyte. The electrolyte lets charged atoms (ions) through but not electrons. The only way the electrons can get from one side to the other is through your phone, your drill or your car's motor. That flow is the current.
 
-- **Voltage** is the difference in "pull" between the two electrodes. Lithium gives electrons away more readily than any other metal (standard potential about −3.04 V), which is why lithium cells reach about 3.6–3.7 V and most others manage 1.2–2 V.
+- **Voltage** is the difference in "pull" between the two electrodes. Lithium has the most negative standard electrode potential of any metal (about −3.04 V), which is why lithium cells reach about 3.6–3.7 V and most others manage 1.2–2 V.
 - **Capacity** is how many electrons the electrodes can store and release, which depends on how many atoms there are and how light they are. Lithium is the lightest metal, so lithium cells store a lot per kilogram.
 - **Packs** join cells in series to raise voltage (a car pack may run at 400 or 800 V) and in parallel to raise capacity.
 
@@ -45,7 +45,7 @@ A battery cell has two electrodes, one that wants to give electrons away and one
 
 **Single-use (primary)** cells run their chemistry one way. When the zinc in an alkaline AA is used up, it is finished. They are cheap, hold their charge for years on a shelf, and suit low-drain devices: remote controls, clocks, smoke alarms with sealed ten-year lithium cells, hearing aids (zinc-air) and car keys (lithium coin cells).
 
-**Rechargeable (secondary)** cells can run their chemistry backwards when you push current in. Lead-acid has started cars since the nineteenth century. Nickel-metal hydride replaced most nickel-cadmium. Lithium-ion now powers almost everything portable: phones, laptops, power tools, e-bikes, e-scooters and electric vehicles.
+**Rechargeable (secondary)** cells can run their chemistry backwards when you push current in. Lead-acid, invented in 1859, has started cars since the 1910s. Nickel-metal hydride replaced most nickel-cadmium. Lithium-ion now powers almost everything portable: phones, laptops, power tools, e-bikes, e-scooters and electric vehicles.
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/battery-voltages.svg' | relative_url }}" alt="Bar chart of typical voltage per cell: alkaline 1.5 V, zinc-air 1.4 V, lithium coin 3.0 V, lithium-thionyl chloride 3.6 V, nickel-metal hydride 1.2 V, lead-acid 2.0 V, LFP 3.2 V, sodium-ion 3.1 V, lithium-ion 3.7 V, vanadium flow 1.26 V." loading="lazy"><figcaption>One cell, one voltage: the chemistry decides.</figcaption></figure>
 
@@ -57,9 +57,11 @@ A battery cell has two electrodes, one that wants to give electrons away and one
 | Nickel-manganese-cobalt (NMC), nickel-cobalt-aluminium (NCA) | long-range electric cars | lithium, nickel, manganese, cobalt |
 | Lithium iron phosphate (LFP) | cheaper cars, buses, home and grid storage | lithium, iron, phosphorus |
 | Sodium-ion | grid storage, small cars (emerging) | sodium, manganese or iron, hard carbon |
-| Lead-acid | car starter batteries, back-up power | lead, sulphuric acid |
+| Lead-acid | car starter batteries, back-up power | lead, sulfuric acid |
 | Nickel-metal hydride | rechargeable AAs, many hybrid cars | nickel, rare earths |
 | Vanadium redox flow | long-duration grid storage | vanadium |
+
+Most lithium-ion cells, whatever the cathode, also use a graphite anode: graphite is one of the four minerals named in the EU battery due diligence rules.
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/vanadium-flow.svg' | relative_url }}" alt="Four swatches of vanadium in solution, violet, green, blue and yellow, and a flow battery with two tanks pumped through a cell stack with a membrane." loading="lazy"><figcaption>Vanadium can be four colours, and a flow battery uses them to store power for hours.</figcaption></figure>
 
@@ -104,46 +106,62 @@ The same physics turns up all over the place:
 
 ## 5. The electric age, and Northern Ireland
 
-In the last 25–30 years, lithium-ion cells (first sold in 1991), cheap power electronics and strong rare-earth magnets have moved electricity into places it never reached before: into our pockets, onto our roads, into our kitchens and onto the grid. The 2019 Nobel Prize in Chemistry went to the three chemists behind the lithium-ion battery.
+Since 1991, when Sony sold the first lithium-ion cells, those cells, cheap power electronics and strong rare-earth magnets have moved electricity into places it never reached before: into our pockets, onto our roads, into our kitchens and onto the grid. The 2019 Nobel Prize in Chemistry went to the three chemists behind the lithium-ion battery.
 
 For Northern Ireland the electric age raises some specific points:
 
-- **Two rulebooks.** The EU Batteries Regulation (2023/1542) has applied in Northern Ireland since 18 February 2024 under the Windsor Framework, while Great Britain keeps its own battery regulations ([GOV.UK](https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland), checked 4 December 2026). A firm selling battery products both sides of the Irish Sea may need to meet both.
-- **Replaceable batteries from 18 February 2027.** Under Article 11 of the EU regulation, portable batteries in products placed on the market must be removable and replaceable by the end user, with some derogations, and light-transport batteries by an independent professional. The Commission added further derogations in Delegated Regulation (EU) 2026/1770 ([UL summary](https://www.ul.com/news/eu-expands-portable-battery-removability-derogations); check the Official Journal text for your product).
-- **Battery passports and due diligence.** Digital passports for electric-vehicle and large industrial batteries start on 18 February 2027; due diligence on cobalt, lithium, nickel and graphite from 18 August 2027.
+- **Two rulebooks.** The EU Batteries Regulation (2023/1542) has applied in Northern Ireland since 18 February 2024 under the Windsor Framework, enforced through the Batteries (Placing on the Market) (Northern Ireland) Regulations 2026. Great Britain still applies the Batteries and Accumulators (Placing on the Market) Regulations 2008, and the UK Government plans to consult on an aligned UK-wide regime ([GOV.UK](https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland), page updated 17 October 2026, checked 4 December 2026).
+- **Replaceable batteries from 18 February 2027.** Under Article 11 of the EU regulation, portable batteries in products placed on the market must be removable and replaceable by the end user, and batteries in light means of transport (e-bikes, e-scooters) by an independent professional. There are derogations: Delegated Regulation (EU) 2026/1770, in force from 11 November 2026, adds items such as sealed wearables, devices used in water and some toys ([UL summary](https://www.ul.com/news/eu-expands-portable-battery-removability-derogations), secondary; check the [Official Journal text](https://eur-lex.europa.eu/eli/reg_del/2026/1770/oj) for your product).
+- **Battery passports and due diligence.** A digital passport is needed from 18 February 2027 for each light-transport battery, each electric-vehicle battery and each industrial battery over 2 kWh. Supply-chain due diligence on cobalt, lithium, nickel and graphite follows from 18 August 2027 (postponed by Regulation (EU) 2025/1561). It applies to larger firms: the regulation sets a net-turnover threshold of €40 million, and GOV.UK notes the Commission is considering changes to the thresholds.
 - **Single-use vapes**, each with a lithium cell, have been banned from sale in Northern Ireland since 1 June 2025 ([DAERA](https://www.daera-ni.gov.uk/news/single-use-vapes-ban-comes-effect-today)).
-- **Fires in the waste stream.** Lithium batteries hidden in household and commercial waste start fires in bin lorries and recycling plants. Take batteries and electricals to a council recycling centre or shop take-back point.
-- **Storage for a windy island.** Northern Ireland regularly turns down wind on windy nights. Batteries (lithium-ion now, sodium-ion and vanadium flow increasingly) let that power be used later.
+- **Fires in the waste stream.** Lithium batteries hidden in household and commercial waste are a known cause of fires in bin lorries and recycling plants. Take batteries and electricals to a council recycling centre or a shop take-back point.
+- **Storage for a windy island.** Wind output is regularly turned down ("dispatched down") on the all-island system when it cannot be used; EirGrid and SONI publish the figures each year. Batteries (lithium-ion now, sodium-ion and vanadium flow increasingly) let that power be used later.
 - **Induction and heat.** Induction hobs and heat pumps are part of electrifying homes; their running costs depend on the electricity tariff, and Northern Ireland's prices sit in the all-island market, not Great Britain's.
 
 ## What this means
 
-- **For manufacturers and importers:** check every product with a battery against the February 2027 removability rules and the labelling, passport and due diligence timetable, under both the EU and GB regimes.
+- **For manufacturers and importers:** check whether products you place on the Northern Ireland or EU market need redesigning for the February 2027 removability rules, and whether the labelling, passport and due diligence duties reach you. Goods sold only in Great Britain still follow the 2008 GB rules for now.
 - **For councils and waste operators:** battery fires are a site-safety and insurance issue now; separate collection and public messages matter.
 - **For buyers of storage:** ask which chemistry, why, and how it will be recycled.
-- **For anyone with an induction hob:** if a magnet sticks to the pan, it will work.
+- **For anyone with an induction hob:** if a magnet sticks firmly to the base, the pan should work.
 
 ## Further reading on this site
 
+- [Gold in the bin]({{ '/blog/2026/11/gold-in-the-bin/' | relative_url }})
+- [The 2027 CBAM horizon: the transition for Northern Ireland's goods]({{ '/blog/2026/11/the-2027-cbam-horizon/' | relative_url }})
+- [Antimony: the critical mineral nobody has heard of]({{ '/blog/2026/11/antimony-the-critical-mineral-nobody-has-heard-of/' | relative_url }})
 - [Lithium: the lightest metal and the heart of the battery]({{ '/blog/2026/12/lithium-the-lightest-metal-and-the-heart-of-the-battery/' | relative_url }})
 - [Sodium: the salt that could power the grid]({{ '/blog/2026/12/sodium-the-salt-that-could-power-the-grid/' | relative_url }})
 - [Cobalt: the blue metal in batteries, blades and B12]({{ '/blog/2026/12/cobalt-the-blue-metal-in-batteries-blades-and-b12/' | relative_url }})
 - [Nickel: stainless steel, long-range batteries and an itchy rash]({{ '/blog/2026/12/nickel-stainless-steel-long-range-batteries-and-an-itchy-rash/' | relative_url }})
 - [Manganese: the quiet metal in steel, soil and batteries]({{ '/blog/2026/12/manganese-the-quiet-metal-in-steel-soil-and-batteries/' | relative_url }})
 - [Vanadium: four colours, one element and the flow battery]({{ '/blog/2026/12/vanadium-four-colours-one-element-and-the-flow-battery/' | relative_url }})
-- [The interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }})
+- [Carbon: the element we count]({{ '/blog/2026/11/carbon-the-element-we-count/' | relative_url }})
+- [Fluorine: in your fridge, your frying pan and your teeth]({{ '/blog/2026/11/fluorine-in-your-fridge-your-frying-pan-and-your-teeth/' | relative_url }})
+- [Phosphorus: the nutrient that fed the farms and fouled the lough]({{ '/blog/2026/11/phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough/' | relative_url }})
+- [The price of a separate grid]({{ '/blog/2026/11/the-price-of-a-separate-grid/' | relative_url }})
+- [The Irish Sea: nuclear, fish and power]({{ '/blog/2026/11/the-irish-sea-nuclear-fish-and-power/' | relative_url }})
+- [Focus on Transport & Fleet: 9 November 2026]({{ '/blog/2026/11/focus-on-transport-fleet-november-2026/' | relative_url }})
+- [The cold chain: energy, carbon and cyber risk in freezing and chilling food]({{ '/blog/2026/12/the-cold-chain-energy-carbon-and-cyber-risk/' | relative_url }})
+- [Northern Ireland's waste bill]({{ '/blog/2026/11/northern-irelands-waste-bill/' | relative_url }})
+- [A dashboard for EU law and the Windsor Framework]({{ '/blog/2026/10/a-dashboard-for-eu-law-and-the-windsor-framework/' | relative_url }})
+- [A briefing on every element: the interactive periodic table]({{ '/blog/2026/11/a-briefing-on-every-element/' | relative_url }}) and [the table itself]({{ '/tools/periodic-table.html' | relative_url }})
 
 ## Almanac
 
-- **Anode.** The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite.
-- **Battery passport.** A digital record of a battery's make-up, origin and carbon footprint, required for electric-vehicle and large industrial batteries in the EU from 18 February 2027.
+- **Anode.** The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite; in sodium-ion cells, hard carbon.
+- **Battery passport.** A digital record of a battery's make-up, origin and carbon footprint, required in the EU (and Northern Ireland) from 18 February 2027 for light-transport, electric-vehicle and industrial batteries over 2 kWh.
 - **Capacity.** How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.
-- **Cathode.** The electrode that takes in electrons while a battery discharges (the positive terminal). Lithium-ion cathodes are metal oxides or phosphates.
+- **Cathode.** The electrode that takes in electrons while a battery discharges (the positive terminal). Lithium- and sodium-ion cathodes are metal oxides, phosphates or related compounds.
 - **Closed shell.** An electron shell with every place filled. Atoms with closed outer shells, the noble gases, barely react.
+- **Cobalamin (vitamin B12).** The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
+- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set by the British Geological Survey's criticality assessment (2024).
+- **Derogation.** An exception written into a law, here for products whose batteries need not be user-replaceable.
 - **Domain (magnetic).** A small region of a magnetic material where the electron magnets all point the same way.
 - **Due diligence.** Checks a company must make on its supply chain. The EU Batteries Regulation requires them for cobalt, lithium, nickel and graphite from 18 August 2027.
 - **Eddy current.** A loop of electric current induced inside a piece of metal by a changing magnetic field. It heats the metal.
+- **Electrode.** A conductor where electrons enter or leave a cell: the anode or the cathode.
 - **Electrolyte.** The material between the electrodes that lets ions through but not electrons.
 - **Electromagnetic radiation.** Light in its widest sense: linked electric and magnetic fields travelling together, from radio waves to gamma rays.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
@@ -152,20 +170,22 @@ For Northern Ireland the electric age raises some specific points:
 - **Flow battery.** A battery that stores its energy in liquids held in tanks and pumped past a membrane. Bigger tanks give more hours of storage.
 - **Frequency.** How many times a wave or current repeats each second, measured in hertz (Hz). 1 kHz = 1,000 Hz; 1 GHz = a billion Hz.
 - **Hard carbon.** A disordered form of carbon with wide gaps, used as the anode in sodium-ion cells.
+- **Hysteresis.** Energy lost as heat each time a magnetic material is magnetised one way and then the other.
 - **Induction.** Making an electric current in a conductor with a changing magnetic field (Faraday, 1831).
-- **Ion.** An atom or group of atoms with an electric charge because it has lost or gained electrons, e.g. Li⁺.
+- **Ion.** An atom or group of atoms with an electric charge because it has lost or gained electrons, e.g. Li⁺ or Na⁺.
 - **LFP, NMC, NCA, LCO, LMFP.** Lithium-ion cathode chemistries: lithium iron phosphate; nickel-manganese-cobalt; nickel-cobalt-aluminium; lithium cobalt oxide; lithium manganese iron phosphate.
+- **LMT battery.** A battery for a light means of transport, such as an e-bike or e-scooter.
 - **Long-duration storage.** Storage that can deliver power for many hours or days, not just minutes.
 - **Pauling scale.** The most common scale of electronegativity, devised by Linus Pauling.
+- **Placing on the market.** The first time a product is made available for sale or use in a market; most product rules bite at that point.
 - **Polarisability.** How easily an atom's electron cloud is pushed out of shape. Big atoms with loosely held outer electrons are the most polarisable.
 - **Primary and secondary cells.** Primary cells are single-use; secondary cells are rechargeable.
 - **Qi.** The common standard for wireless (inductive) phone charging, from the Wireless Power Consortium.
-- **REACH.** The EU chemicals regulation (EC) No 1907/2006; Annex XVII lists restrictions such as nickel release from jewellery.
 - **Redox.** Reduction and oxidation together: one thing gains electrons as another loses them. Every battery runs on a redox reaction.
 - **s, p, d and f blocks.** Regions of the periodic table named after the sub-shell being filled: s (2 electrons), p (6), d (10) and f (14).
-- **Shell.** A layer of electrons around the nucleus. Each shell is made up of s, p, d and f sub-shells (orbitals).
+- **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
+- **Skin effect.** The way an alternating current crowds into a thin layer near a conductor's surface, more so at high frequency and in magnetic metals.
 - **Standard electrode potential.** The voltage of a half-reaction against hydrogen under standard conditions. The more negative it is, the more readily the metal gives up electrons.
-- **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.
 - **Transformer.** Two coils sharing a changing magnetic field, used to step voltage up or down without the wires touching.
 - **Volt.** The unit of electrical "push" (potential difference).
 - **Wavelength.** The distance between one crest of a wave and the next. 1 nanometre (nm) = a billionth of a metre; 1 picometre (pm) = a trillionth.
@@ -184,4 +204,4 @@ Regulatory statements checked 4 December 2026. Physical values are standard refe
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Living in Electric Dreams* (PDF)]({{ '/assets/briefings/elements/living-in-electric-dreams.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/living-in-electric-dreams-print.pdf' | relative_url }}). This is part of the *Batteries and storage* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 4 December 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Together in Electric Dreams* (PDF)]({{ '/assets/briefings/elements/together-in-electric-dreams.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/together-in-electric-dreams-print.pdf' | relative_url }}). This is part of the *Batteries and storage* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 4 December 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

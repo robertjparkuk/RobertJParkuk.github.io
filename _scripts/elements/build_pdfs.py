@@ -59,7 +59,7 @@ def post_path(url):
     slug = url.rstrip('/').split('/')[-1]
     return glob.glob(os.path.join(ROOT, '_posts', f'*-{slug}.md'))[0]
 
-def parts(url):
+def parts(url, keep_further=True):
     s = open(post_path(url), encoding='utf-8').read()
     fm, body = s.split('---', 2)[1], s.split('---', 2)[2]
     title = re.search(r'^title: "(.*)"$', fm, re.M).group(1)
@@ -67,14 +67,14 @@ def parts(url):
     body = re.sub(r"<img src=\"\{\{ '([^']+)' \| relative_url \}\}\"", lambda m: f'<img src="file://{ROOT}{m.group(1)}"', body)
     body = re.sub(r"\{\{ '([^']+)' \| relative_url \}\}", r'https://robertjpark.co.uk\1', body)
     body = body.split('\n---\n')[0]
-    body = re.sub(r'## Further reading on this site.*?(?=\n## )', '', body, flags=re.S)
+    if not keep_further: body = re.sub(r'## Further reading on this site.*?(?=\n## )', '', body, flags=re.S)
     first = re.search(r'^\*(.+)\*\s*$', body.strip().split('\n')[0])
     lead = first.group(1) if first else ''
     if first: body = body.strip().split('\n', 1)[1]
     return title, lead, body
 
 def doc(url, meta, eyebrow, table_sym, checked, version):
-    title, lead, body = parts(url)
+    title, lead, body = parts(url, keep_further=table_sym not in LAND)
     h = markdown.markdown(body, extensions=['tables', 'md_in_html'])
     for hid in ('Sources', 'Safety and handling', 'Almanac'):
         h = h.replace(f'<h2>{hid}</h2>', f'<h2 id="{hid.lower().replace(" ", "-")}">{hid}</h2>')
