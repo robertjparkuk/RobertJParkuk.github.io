@@ -13,6 +13,8 @@ element: Na
 
 [See Sodium in the interactive periodic table]({{ '/tools/periodic-table.html#na' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Sodium has a full briefing in the *Batteries and storage* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/sodium-the-salt-that-could-power-the-grid/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/sodium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Soda ash for glass releases CO₂. Sodium-ion batteries avoid lithium and cobalt and suit grid storage.

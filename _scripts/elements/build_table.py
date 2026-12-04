@@ -12,7 +12,7 @@ import sys, os, json, base64, html, re
 sys.path.insert(0, os.path.dirname(__file__))
 from base import ELEMENTS, CATEGORY_LABEL, position, period_group
 from contexts import C
-from featured import F, CHECKED
+from featured import F, CHECKED, series_members
 from hover import H as HOVER
 from briefings_a import B as BA
 from briefings_b import B as BB
@@ -38,7 +38,7 @@ SHORT_SUPERHEAVY = {
 }
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
-FEATURED = ['P', 'N', 'S', 'F', 'Sb', 'Mg', 'C', 'Rn']
+FEATURED = list(F)
 
 RED, INK, MUTED, RULE = '#a61c1c', '#1a1a1a', '#5a5a5a', '#d6cfcb'
 TINT = {  # quiet category tints so the picked-out element stands out in red
@@ -61,7 +61,8 @@ def data():
             e['featured'] = True
             e['contexts'] = dict(environmental=f['env'], engineering=f['eng'], geological=f['geo'], chemical=f['chem'], land=f['land'])
             e['safety'] = f['safety']; e['compounds'] = f['compounds']
-            e['briefing_url'] = f['post']; e['pdf'] = f['pdf']
+            e['briefing_url'] = f['post']; e['pdf'] = f['pdf']; e['series'] = f['series']
+            e['pdf_print'] = f['pdf'].replace('.pdf', '-print.pdf') if f.get('batch', 0) >= 1 else None
             slug = f['post'].rstrip('/').split('/')[-1]
             import glob
             src = glob.glob(os.path.join(ROOT, '_posts', f'*-{slug}.md'))
@@ -89,8 +90,8 @@ def svg(pick=None, embed_font=True):
     o.append(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
     title = 'The periodic table of the elements'
     o.append(f'<text x="{x0}" y="44" font-size="26" font-weight="700" fill="{INK}">{title}</text>')
-    sub = ('Elements of the land · climate, soil, agri-food and the atmosphere' if not pick
-           else f'Elements of the land · {html.escape(els[pick][2])} picked out in red; the rest of the series outlined')
+    sub = ('Element compendium · climate, soil, energy, industry, agri-food and the atmosphere' if not pick
+           else f"{html.escape(F[pick]['series'])} · {html.escape(els[pick][2])} picked out in red; the rest of the series outlined")
     o.append(f'<text x="{x0}" y="70" font-size="15" fill="{MUTED}">{sub}</text>')
     # brand: the actual logo file (assets/brand/logo.svg), embedded
     logo = base64.b64encode(open(os.path.join(ROOT, 'assets/brand/logo.svg'), 'rb').read()).decode()
@@ -98,7 +99,7 @@ def svg(pick=None, embed_font=True):
 
     def cell(z, sym, name, wt, cat, x, y):
         picked = sym == pick
-        series = sym in FEATURED and not picked and pick is not None
+        series = pick is not None and not picked and sym in series_members(pick)
         fill = RED if picked else TINT[cat]
         stroke = RED if (picked or series or (pick is None and sym in FEATURED)) else RULE
         sw = 2.5 if (series or (pick is None and sym in FEATURED)) else 1
@@ -144,9 +145,9 @@ def svg(pick=None, embed_font=True):
         for i, l in enumerate(lines[:3]):
             o.append(f'<text x="{px+150}" y="{py+108+i*22}" font-size="17" fill="{INK}">{html.escape(l)}</text>')
     else:
-        o.append(f'<text x="{px+10}" y="{py+40}" font-size="17" fill="{INK}">Outlined in red: the eight elements in the series —</text>')
-        o.append(f'<text x="{px+10}" y="{py+64}" font-size="17" fill="{INK}">phosphorus, nitrogen, sulfur, fluorine, antimony,</text>')
-        o.append(f'<text x="{px+10}" y="{py+88}" font-size="17" fill="{INK}">magnesium, carbon and radon.</text>')
+        o.append(f'<text x="{px+10}" y="{py+40}" font-size="17" fill="{INK}">Outlined in red: the {len(FEATURED)} elements with full briefings</text>')
+        o.append(f'<text x="{px+10}" y="{py+64}" font-size="17" fill="{INK}">(safety, COSHH, exposure limits and UN numbers).</text>')
+        o.append(f'<text x="{px+10}" y="{py+88}" font-size="17" fill="{INK}">The compendium grows batch by batch.</text>')
     # legend
     ly = H - 52; lx = x0
     for cat in ['alkali','alkaline-earth','transition','post-transition','metalloid','nonmetal','halogen','noble-gas','lanthanide','actinide']:

@@ -13,7 +13,7 @@ element: S
 
 [See Sulfur in the interactive periodic table]({{ '/tools/periodic-table.html#s' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
-**Full briefing:** Sulfur is one of the eight *Elements of the land* briefings, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Download the PDF]({{ '/assets/briefings/elements/sulfur-briefing.pdf' | relative_url }}).
+**Full briefing:** Sulfur has a full briefing in the *Elements of the land* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/11/sulfur-acid-rains-ingredient-now-a-fertiliser-we-buy/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/sulfur-briefing.pdf' | relative_url }}).
 
 ## Climate and carbon
 

@@ -352,3 +352,21 @@ F['Rn'] = dict(
            ("Energy retrofits", "sealing homes without ventilation can raise indoor radon")],
  ),
 )
+
+# ---- Compendium batches (December 2026 onwards) -------------------------
+# The first eight keep their November dates and wording; later batches carry
+# their own series name, check date and publication date.
+SERIES_LAND = "Elements of the land"
+LAND_DATES = dict(P='2026-11-24', N='2026-11-25', S='2026-11-26', F='2026-11-27',
+                  Sb='2026-11-28', Mg='2026-11-29', C='2026-11-30', Rn='2026-12-01')
+for _s, _d in LAND_DATES.items():
+    F[_s].setdefault('series', SERIES_LAND); F[_s].setdefault('date', _d)
+    F[_s].setdefault('checked', CHECKED); F[_s].setdefault('batch', 0)
+
+from featured_batteries import F as _B1, CHECKED_B1
+for _s, _v in _B1.items():
+    _v.setdefault('checked', CHECKED_B1); F[_s] = _v
+
+def series_members(sym):
+    s = F[sym]['series']
+    return [k for k in F if F[k]['series'] == s]
