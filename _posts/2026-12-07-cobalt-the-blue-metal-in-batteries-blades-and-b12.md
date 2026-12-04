@@ -10,7 +10,7 @@ description: "Cobalt explained: why its d-electrons hold battery cathodes togeth
 
 <figure class="learn-figure"><img src="{{ '/assets/learn/periodic-table-co.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type. Cobalt is picked out in red with its atomic number, symbol, atomic weight and a one-line description. The other 5 elements in this series (lithium, sodium, nickel, manganese and vanadium) are outlined in red." loading="lazy"><figcaption>Cobalt in the full periodic table. <a href="{{ '/tools/periodic-table.html' | relative_url }}">Open the interactive table</a> to explore every element.</figcaption></figure>
 
-Cobalt is a hard, grey, magnetic metal. Most of it is mined as a by-product of copper and nickel, and the Democratic Republic of the Congo is by far the largest producer (USGS Mineral Commodity Summaries). Battery makers have spent a decade trying to use less of it.
+Cobalt is a hard, grey, magnetic metal. Most of it is mined as a by-product of copper and nickel, and the Democratic Republic of the Congo mined an estimated 73% of the world's cobalt in 2025 ([USGS Mineral Commodity Summaries 2026](https://pubs.usgs.gov/publication/mcs2026); figure as reported in secondary coverage of the USGS table). China refines most of it. Battery makers have spent a decade trying to use less of it.
 
 ## The element in one minute
 
@@ -155,6 +155,7 @@ COSHH applies. Cobalt is a respiratory and skin sensitiser and the metal is now 
 
 ## Sources
 
+- U.S. Geological Survey, [USGS Mineral Commodity Summaries 2026](https://pubs.usgs.gov/publication/mcs2026), cobalt chapter (February 2026).
 - [Commission Delegated Regulation (EU) 2020/217](https://eur-lex.europa.eu/eli/reg_del/2020/217/oj) (14th ATP to CLP).
 - [Regulation (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj); [EUR-Lex summary](https://eur-lex.europa.eu/summary/EN/4704179); NI Assembly Windsor Framework Democratic Scrutiny Committee, [Regulation (EU) 2025/1561](https://www.niassembly.gov.uk/globalassets/committee-blocks/windsor-framework-democratic-scrutiny-committee/reg-eu-20251561/annex-b-em-reg-eu-2025-1561-battery.pdf).
 - ECHA, [C&L Inventory: cobalt](https://echa.europa.eu/information-on-chemicals/cl-inventory-database/-/discli/substance/external/100.028.325) (14th ATP).

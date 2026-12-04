@@ -49,7 +49,7 @@ Vanadium pentoxide dust irritates the eyes and lungs; boilermakers cleaning oil-
 
 ## Why it matters in Northern Ireland
 
-- **Wind curtailment.** Northern Ireland regularly turns down wind when the all-island system cannot use it. Long-duration storage, including flow batteries, is one answer.
+- **Wind turned down.** In 2025, 19.0% of available renewable energy in Northern Ireland was dispatched down, mostly because of network constraints ([EirGrid and SONI's *Annual Renewable Energy Constraint and Curtailment Report 2025*](https://cms.eirgrid.ie/sites/default/files/publications/Annual-Renewable-Constraint-and-Curtailment-Report-2025-V1.0.pdf) (May 2026)). Long-duration storage, including flow batteries, is one answer.
 - **Storage policy.** Long-duration storage is a live question in all-island electricity market and network planning.
 - **Batteries** follow the EU Batteries Regulation in Northern Ireland ([GOV.UK](https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland)).
 
@@ -153,6 +153,7 @@ COSHH applies, especially to vanadium pentoxide dust in catalyst handling, boile
 
 ## Sources
 
+- EirGrid and SONI, [Annual Renewable Energy Constraint and Curtailment Report 2025](https://cms.eirgrid.ie/sites/default/files/publications/Annual-Renewable-Constraint-and-Curtailment-Report-2025-V1.0.pdf) (May 2026).
 - [Commission Delegated Regulation (EU) 2022/692](https://eur-lex.europa.eu/eli/reg_del/2022/692/oj) (18th ATP to CLP), applying from 23 November 2023; ECHA Risk Assessment Committee, [opinion on divanadium pentaoxide](https://poisoncentres.echa.europa.eu/documents/10162/6c9565dd-6350-5498-4d9d-b239ddbc88c8) (10 December 2020).
 - HSE, [EH40/2005](https://www.hse.gov.uk/pubns/books/eh40.htm) (4th edition, 2020); [CLP Annex VI](https://eur-lex.europa.eu/eli/reg/2008/1272/oj); UNECE, [ADR 2025](https://unece.org/transport/standards/transport/dangerous-goods/adr-2025-agreement-concerning-international-carriage).
 - GOV.UK, [EU Batteries Regulations in Northern Ireland](https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland); British Geological Survey, [UK 2024 Criticality Assessment](https://www.bgs.ac.uk/news/uk-2024-criticality-assessment/).

@@ -30,7 +30,7 @@ Nickel is a tough, silvery metal that resists corrosion and keeps its strength w
 ## Climate and energy
 
 - **Long-range batteries.** NMC 811 (80% nickel, 10% manganese, 10% cobalt) and NCA cathodes give electric cars and trucks their range.
-- **A heavy footprint.** Indonesia is now the largest producer (USGS Mineral Commodity Summaries); much of its laterite ore is processed with coal-fired power, and mining has cleared forest.
+- **A heavy footprint.** Indonesia mined about two-thirds of the world's nickel in 2025 ([USGS Mineral Commodity Summaries 2026](https://pubs.usgs.gov/publication/mcs2026); share as reported in secondary coverage of the USGS table); much of its laterite ore is processed with coal-fired power, and mining has cleared forest.
 - **Recycling.** The EU Batteries Regulation requires 6% recycled nickel in EV, industrial and starter batteries from August 2031, rising to 15% from August 2036, and 90% nickel recovery from waste batteries by the end of 2027 ([EUR-Lex summary](https://eur-lex.europa.eu/summary/EN/4704179)).
 - **Hydrogen.** Nickel catalysts are used in alkaline electrolysers for green hydrogen.
 
@@ -108,7 +108,7 @@ COSHH applies. Nickel is the most common cause of contact allergy in Europe, so 
 
 ## What this means
 
-- **For fabricators and welders:** since February 2019 HSE has expected all welding fume, mild steel included, to be controlled by local exhaust ventilation, with respiratory protection for any remaining exposure; general ventilation alone is not enough.
+- **For fabricators and welders:** since February 2019 HSE and HSENI have expected all welding fume, mild steel included, to be controlled by local exhaust ventilation, with respiratory protection for any remaining exposure; general ventilation alone is not enough.
 - **For stainless fabricators and importers:** stainless goods are iron and steel under EU CBAM, and UK CBAM starts on 1 January 2027; see [Bolts, brackets and tanks]({{ '/blog/2026/12/bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer/' | relative_url }}).
 - **For landowners and councils:** use basalt background values before calling nickel a contaminant.
 - **For product designers:** keep nickel-plated parts away from long skin contact.
@@ -163,6 +163,7 @@ COSHH applies. Nickel is the most common cause of contact allergy in Europe, so 
 
 ## Sources
 
+- U.S. Geological Survey, [USGS Mineral Commodity Summaries 2026](https://pubs.usgs.gov/publication/mcs2026), nickel chapter (February 2026); HSENI, [Welding fume reclassified as carcinogenic](https://www.hseni.gov.uk/news/welding-fume-reclassified-carcinogenic) (11 February 2019).
 - [Regulation (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj); [EUR-Lex summary](https://eur-lex.europa.eu/summary/EN/4704179); GOV.UK, [EU Batteries Regulations in Northern Ireland](https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland).
 - [The Water Supply (Water Quality) Regulations (Northern Ireland) 2017](https://www.legislation.gov.uk/nisr/2017/212/contents).
 - British Geological Survey, [Tellus](https://www.bgs.ac.uk/geology-projects/tellus/) and [UK 2024 Criticality Assessment](https://www.bgs.ac.uk/news/uk-2024-criticality-assessment/).

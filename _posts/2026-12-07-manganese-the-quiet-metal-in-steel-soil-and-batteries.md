@@ -15,7 +15,7 @@ Manganese is a hard, brittle, grey metal that is almost never used on its own. I
 ## The element in one minute
 
 - **Number 25**, group 7, period 4. A transition metal.
-- **Most of it, around nine-tenths, goes into steel** (USGS Mineral Commodity Summaries).
+- **More than 90% of the world's manganese goes into steel;** batteries take almost 5% and rising ([USGS Minerals Yearbook 2023, manganese](https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-manganese.pdf)).
 - **On the UK critical minerals list,** drawn from the 2024 Criticality Assessment and adopted in the Government's Critical Minerals Strategy ([GOV.UK technical annex](https://www.gov.uk/government/publications/uk-critical-minerals-strategy/critical-minerals-technical-annex), November 2025, updated January 2026).
 
 ## The chemistry and physics
@@ -46,7 +46,7 @@ Long-term breathing of manganese fume and dust, mainly from welding, can cause m
 ## Why it matters in Northern Ireland
 
 - **Water costs.** Removing manganese adds to the cost of treating upland water, which in Northern Ireland is largely met from public funds; businesses pay through non-domestic tariffs.
-- **Engineering.** Welding is common across Northern Ireland's fabrication sector; since February 2019 HSE has treated all welding fume, mild steel included, as a carcinogen and expects local exhaust ventilation indoors (check HSENI guidance for NI sites).
+- **Engineering.** Welding is common across Northern Ireland's fabrication sector; since February 2019 HSE has treated all welding fume, mild steel included, as a carcinogen and expects local exhaust ventilation indoors; HSENI took the same position for Northern Ireland on 11 February 2019 and has inspected engineering firms on it since 2022 ([HSENI](https://www.hseni.gov.uk/news/welding-fume-reclassified-carcinogenic)).
 - **Batteries** follow the EU Batteries Regulation in Northern Ireland ([GOV.UK](https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland)).
 
 ## The rules (as at 4 December 2026)

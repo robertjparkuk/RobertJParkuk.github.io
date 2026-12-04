@@ -284,7 +284,7 @@ def em():
              'Bottom: the electromagnetic spectrum by wavelength from kilometre-long radio waves to gamma rays, with markers for an induction hob, '
              'wireless phone charging, mains electricity, mobile phones and Wi-Fi, microwave ovens, infrared, visible light, the sodium street-lamp line, ultraviolet and X-rays.')
     arrow_defs(o)
-    o.append(T(24, 38, 'Electricity and its "evil sister": together they make light', 20, INK, 700))
+    o.append(T(24, 38, 'Electricity and its twin, magnetism: together they make light', 20, INK, 700))
     o.append(T(24, 58, 'A changing electric field makes a magnetic field, and a changing magnetic field makes an electric field. Together they travel as a wave.', 12.5, MUTED))
     # wave
     x0, xc, L = 60, 150, 600

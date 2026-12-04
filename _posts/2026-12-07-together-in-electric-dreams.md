@@ -65,9 +65,9 @@ Most lithium-ion cells, whatever the cathode, also use a graphite anode: graphit
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/vanadium-flow.svg' | relative_url }}" alt="Four swatches of vanadium in solution, violet, green, blue and yellow, and a flow battery with two tanks pumped through a cell stack with a membrane." loading="lazy"><figcaption>Vanadium can be four colours, and a flow battery uses them to store power for hours.</figcaption></figure>
 
-## 3. Magnetism: electricity's evil sister
+## 3. Magnetism: electricity's twin
 
-Every electron is a tiny magnet as well as a tiny charge. In most materials the electrons pair up and their magnetism cancels. In iron, cobalt and nickel, some d electrons stay unpaired and line up with their neighbours in regions called domains. Line the domains up and you have a magnet. Add neodymium, from the f-block, and you get the strongest permanent magnets we know, in electric-car motors, wind turbines and earbuds (the rare-earth briefings come in a later batch).
+Like Luke and Leia, electricity and magnetism were separated at birth and only later found to be twins. Every electron is a tiny magnet as well as a tiny charge. In most materials the electrons pair up and their magnetism cancels. In iron, cobalt and nickel, some d electrons stay unpaired and line up with their neighbours in regions called domains. Line the domains up and you have a magnet. Add neodymium, from the f-block, and you get the strongest permanent magnets we know, in electric-car motors, wind turbines and earbuds (the rare-earth briefings come in a later batch).
 
 Electricity and magnetism are two sides of one thing:
 
@@ -115,7 +115,7 @@ For Northern Ireland the electric age raises some specific points:
 - **Battery passports and due diligence.** A digital passport is needed from 18 February 2027 for each light-transport battery, each electric-vehicle battery and each industrial battery over 2 kWh. Supply-chain due diligence on cobalt, lithium, nickel and graphite follows from 18 August 2027 (postponed by Regulation (EU) 2025/1561). It applies to larger firms: the regulation sets a net-turnover threshold of €40 million, and GOV.UK notes the Commission is considering changes to the thresholds.
 - **Single-use vapes**, each with a lithium cell, have been banned from sale in Northern Ireland since 1 June 2025 ([DAERA](https://www.daera-ni.gov.uk/news/single-use-vapes-ban-comes-effect-today)).
 - **Fires in the waste stream.** Lithium batteries hidden in household and commercial waste are a known cause of fires in bin lorries and recycling plants. Take batteries and electricals to a council recycling centre or a shop take-back point.
-- **Storage for a windy island.** Wind output is regularly turned down ("dispatched down") on the all-island system when it cannot be used; EirGrid and SONI publish the figures each year. Batteries (lithium-ion now, sodium-ion and vanadium flow increasingly) let that power be used later.
+- **Storage for a windy island.** In 2025, 19.0% of available renewable energy in Northern Ireland was turned down ("dispatched down"), against 10.4% in Ireland, mostly because the network could not carry it ([EirGrid and SONI's *Annual Renewable Energy Constraint and Curtailment Report 2025*](https://cms.eirgrid.ie/sites/default/files/publications/Annual-Renewable-Constraint-and-Curtailment-Report-2025-V1.0.pdf) (May 2026)). Batteries (lithium-ion now, sodium-ion and vanadium flow increasingly) let more of that power be stored and used later.
 - **Induction and heat.** Induction hobs and heat pumps are part of electrifying homes; their running costs depend on the electricity tariff, and Northern Ireland's prices sit in the all-island market, not Great Britain's.
 
 ## What this means
@@ -197,6 +197,7 @@ For Northern Ireland the electric age raises some specific points:
 - GOV.UK, [EU Batteries Regulations in Northern Ireland](https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland).
 - [The Environmental Protection (Single-use Vapes) Regulations (Northern Ireland) 2024](https://www.legislation.gov.uk/nisr/2024/212); DAERA, [single-use vapes ban comes into effect](https://www.daera-ni.gov.uk/news/single-use-vapes-ban-comes-effect-today).
 - The Nobel Prize, [Chemistry 2019](https://www.nobelprize.org/prizes/chemistry/2019/summary/).
+- EirGrid and SONI, [Annual Renewable Energy Constraint and Curtailment Report 2025](https://cms.eirgrid.ie/sites/default/files/publications/Annual-Renewable-Constraint-and-Curtailment-Report-2025-V1.0.pdf) (May 2026).
 - Royal Society of Chemistry, [periodic table](https://www.rsc.org/periodic-table) (electron configurations, electronegativity, radii).
 - Secondary source with primary data: UL Solutions summary of Delegated Regulation (EU) 2026/1770; primary: the Official Journal text above.
 

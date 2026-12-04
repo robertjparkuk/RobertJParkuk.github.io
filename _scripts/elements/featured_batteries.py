@@ -30,7 +30,7 @@ F['Li'] = dict(
   coshh="COSHH applies to lithium compounds. Lithium metal is a laboratory and industrial material; the risk most workplaces meet is a damaged or overheating lithium battery, which needs a fire-risk assessment rather than a COSHH one.",
   classes=[
    ("Lithium (metal)", "Water-react. 1 H260 (in contact with water releases flammable gases which may ignite spontaneously); Skin Corr. 1B H314; EUH014 (reacts violently with water). Harmonised (CLP Annex VI, index 003-001-00-4)."),
-   ("Lithium hydroxide, lithium carbonate, lithium chloride", "No harmonised entry in force found on 4 December 2026 (unverified against the latest ATP). ECHA's Risk Assessment Committee has backed classifying them Repr. 1A (may damage fertility or the unborn child), and an EU amendment is in progress. Suppliers classify lithium hydroxide as corrosive. Check ECHA and the supplier's safety data sheet."),
+   ("Lithium hydroxide, lithium carbonate, lithium chloride", "No harmonised entry in force at 4 December 2026. The draft 24th ATP to CLP (notified to the WTO on 27 November 2025) would classify all three Repr. 1A H360FD (may damage fertility or the unborn child) and Lact. H362; no Official Journal publication was found on 4 December 2026, and a transition period of around 18 months would follow adoption. Suppliers classify lithium hydroxide as corrosive. Check ECHA and the supplier's safety data sheet."),
   ],
   wels=[
    ("Lithium hydride", "0.02 mg/m³ STEL (15-minute); no 8-hour limit"),
