@@ -13,6 +13,8 @@ element: Nb
 
 [See Niobium in the interactive periodic table]({{ '/tools/periodic-table.html#nb' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Niobium has a full briefing in the *Magnets, fuel cells and the rare earths* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/niobium-a-pinch-in-the-steel-the-mri-magnet-and-the-fast-charging-battery/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/niobium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Lighter, stronger steel for cars and pipelines; superconducting magnets.

@@ -18,9 +18,11 @@ Writes to assets/learn/elements/:
 import sys, os, base64, html, math
 sys.path.insert(0, os.path.dirname(__file__))
 from base import ELEMENTS, position
-from featured_batteries import PHYS
+from featured_batteries import PHYS as _PHYS1
+from featured_magnets import PHYS2
+PHYS = {**_PHYS1, **PHYS2}
 
-ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
+ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--') and not a.isdigit()), '.'))
 RED, INK, MUTED, RULE, PALE, BLUE = '#a61c1c', '#1a1a1a', '#5a5a5a', '#d6cfcb', '#faf3f3', '#2f5d8a'
 NAMES = {e[1]: e for e in ELEMENTS}
 e = html.escape
@@ -66,8 +68,9 @@ def atom_card(sym):
     cx, cy = 150, 195; n = len(p['shells'])
     o.append(f'<circle cx="{cx}" cy="{cy}" r="16" fill="{RED}"/>')
     o.append(T(cx, cy + 5, sym, 14, '#fff', 700, 'middle'))
+    step = 26 if n <= 4 else (21 if n == 5 else 18)
     for i, k in enumerate(p['shells']):
-        r = 30 + i * 26
+        r = 30 + i * step
         outer = i == n - 1
         o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{RED if outer else RULE}" stroke-width="{1.6 if outer else 1}"/>')
         for j in range(k):
@@ -91,7 +94,7 @@ def atom_card(sym):
     bar(156, 'Covalent radius (pm)', p['rcov'], 50, 250, [(57, 'F 57'), (128, 'Li 128'), (166, 'Na'), (244, 'Cs 244')], f"{p['rcov']} pm")
     bar(220, f"Standard potential, {p['couple']} (V)", p['e0'], -3.2, 1.0,
         [(-3.04, 'Li −3.04'), (-1.66, 'Al'), (0, 'H₂ 0'), (0.34, 'Cu'), (0.8, 'Ag')], f"{p['e0']:+.2f} V".replace('-', '−'))
-    o.append(T(x, 296, f"Ion in batteries and salts: {p['ion']}, about {p['rion']} pm across (Shannon, 6-coordinate).", 12, INK))
+    o.append(T(x, 296, f"{p.get('ionlabel', 'Ion in batteries and salts')}: {p['ion']}, about {p['rion']} pm across (Shannon, 6-coordinate).", 12, INK))
     return foot(o, W, H, 'Sources: Pauling; Cordero et al. 2008; Shannon 1976; potentials at 25 °C.')
 
 # ------------------------------------------------------- linking trends graphic
@@ -395,8 +398,13 @@ def timeline():
 
 if __name__ == '__main__':
     out = os.path.join(ROOT, 'assets/learn/elements'); os.makedirs(out, exist_ok=True)
-    batch = list(PHYS)
-    files = {f'atom-{s.lower()}.svg': atom_card(s) for s in PHYS}
+    if '--batch' in sys.argv and sys.argv[sys.argv.index('--batch') + 1] == '2':
+        import graphics_magnets
+        for n, svg in graphics_magnets.build().items():
+            open(os.path.join(out, n), 'w', encoding='utf-8').write(svg); print(n)
+        sys.exit(0)
+    batch = list(_PHYS1)
+    files = {f'atom-{s.lower()}.svg': atom_card(s) for s in _PHYS1}
     files.update({'periodic-trends.svg': trends(batch), 'en-vs-size.svg': en_size(batch), 'li-ion-cell.svg': li_cell(),
                   'vanadium-flow.svg': vanadium(), 'battery-voltages.svg': voltages(), 'em-spectrum.svg': em(),
                   'induction-hob.svg': induction(), 'electric-timeline.svg': timeline()})

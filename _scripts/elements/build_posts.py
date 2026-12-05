@@ -5,6 +5,7 @@ the website tool all say the same thing.
 
   python3 _scripts/elements/build_posts.py <repo_root>          # compendium batches (batch >= 1) and papers
   python3 _scripts/elements/build_posts.py <repo_root> --all    # also rebuild the first eight
+  python3 _scripts/elements/build_posts.py <repo_root> --batch 2  # only one batch and its paper
 
 Template placeholders: {{DATE}} {{CHECKED}} {{FIGURE}} {{SAFETY}} {{COMPOUNDS}} {{FOOTER}}
 and {{IMG:file|alt text|caption}} for an infographic in assets/learn/elements/.
@@ -12,12 +13,15 @@ and {{IMG:file|alt text|caption}} for an infographic in assets/learn/elements/.
 import sys, os, re
 sys.path.insert(0, os.path.dirname(__file__))
 from featured import F, CHECKED, series_members, SERIES_LAND
-from featured_batteries import PHYS, CHECKED_B1, SERIES_B1
+from featured_batteries import PHYS as _PHYS1, CHECKED_B1, SERIES_B1
+from featured_magnets import PHYS2, CHECKED_B2, SERIES_B2, DATE_B2
+PHYS = {**_PHYS1, **PHYS2}
 from almanac import A
 from base import ELEMENTS
 
-ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--')), '.'))
+ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--') and not a.isdigit()), '.'))
 ALL = '--all' in sys.argv
+ONLY = int(sys.argv[sys.argv.index('--batch') + 1]) if '--batch' in sys.argv else None
 NAMES = {e[1]: e[2] for e in ELEMENTS}
 HERE = os.path.dirname(__file__)
 
@@ -25,7 +29,11 @@ HERE = os.path.dirname(__file__)
 PAPERS = [dict(tmpl='_electric-dreams', slug='together-in-electric-dreams', date='2026-12-07', time='06:30:00',
                checked=CHECKED_B1, series=SERIES_B1, title='Together in Electric Dreams',
                post='/blog/2026/12/together-in-electric-dreams/',
-               pdf='/assets/briefings/elements/together-in-electric-dreams.pdf')]
+               pdf='/assets/briefings/elements/together-in-electric-dreams.pdf', batch=1, related='paper'),
+          dict(tmpl='_opposites-attract', slug='opposites-attract-magnets-fuel-cells-and-the-rare-earths', date=DATE_B2, time='06:30:00',
+               checked=CHECKED_B2, series=SERIES_B2, title='Opposites Attract',
+               post='/blog/2026/12/opposites-attract-magnets-fuel-cells-and-the-rare-earths/',
+               pdf='/assets/briefings/elements/opposites-attract.pdf', batch=2, related='paper2')]
 
 # Further reading: other posts on the site, by file stem in _posts/ (titles and URLs read from the posts themselves).
 RELATED = {
@@ -57,7 +65,44 @@ RELATED = {
         '2026-11-24-phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough', '2026-11-02-the-price-of-a-separate-grid',
         '2026-11-27-the-irish-sea-nuclear-fish-and-power', '2026-11-09-focus-on-transport-fleet-november-2026', '2026-12-03-the-cold-chain-energy-carbon-and-cyber-risk',
         '2026-11-02-northern-irelands-waste-bill', '2026-10-25-a-dashboard-for-eu-law-and-the-windsor-framework'],
+ # Batch 2: Magnets, fuel cells and the rare earths
+ 'Sc': ['2026-12-14-opposites-attract-magnets-fuel-cells-and-the-rare-earths', '2026-12-14-zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth', '2026-12-14-cerium-the-cheap-rare-earth-that-cleans-exhausts-and-polishes-glass', '2026-12-14-lanthanum-the-catalyst-the-hybrid-battery-and-the-clay-that-locks-up-phosphorus',
+        '2026-12-14-niobium-a-pinch-in-the-steel-the-mri-magnet-and-the-fast-charging-battery', '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of', '2026-11-02-the-price-of-a-separate-grid', '2026-12-07-together-in-electric-dreams',
+        '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-11-30-carbon-the-element-we-count'],
+ 'La': ['2026-12-14-opposites-attract-magnets-fuel-cells-and-the-rare-earths', '2026-12-14-cerium-the-cheap-rare-earth-that-cleans-exhausts-and-polishes-glass', '2026-12-14-neodymium-the-magnet-in-the-wind-turbine-and-the-electric-motor', '2026-11-24-phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough',
+        '2026-11-02-lough-neagh-and-the-price-of-clean-water', '2026-11-09-fertiliser-a-small-tax-a-big-bill-and-a-lough', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash', '2026-12-07-lithium-the-lightest-metal-and-the-heart-of-the-battery',
+        '2026-11-09-focus-on-transport-fleet-november-2026', '2026-11-02-gold-in-the-bin'],
+ 'Ce': ['2026-12-14-opposites-attract-magnets-fuel-cells-and-the-rare-earths', '2026-12-14-lanthanum-the-catalyst-the-hybrid-battery-and-the-clay-that-locks-up-phosphorus', '2026-12-14-neodymium-the-magnet-in-the-wind-turbine-and-the-electric-motor', '2026-12-14-zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth',
+        '2026-11-25-nitrogen-from-the-air-through-the-cow-into-the-lough-and-the-sky', '2026-11-09-focus-on-transport-fleet-november-2026', '2026-11-02-gold-in-the-bin', '2026-11-30-carbon-the-element-we-count'],
+ 'Nb': ['2026-12-14-opposites-attract-magnets-fuel-cells-and-the-rare-earths', '2026-12-14-scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter', '2026-12-07-vanadium-four-colours-one-element-and-the-flow-battery', '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries',
+        '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer', '2026-11-21-the-2027-cbam-horizon', '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-11-05-focus-on-metals-manufacturing-november-2026',
+        '2026-11-09-focus-on-construction-building-november-2026', '2026-12-07-together-in-electric-dreams'],
+ 'Zr': ['2026-12-14-opposites-attract-magnets-fuel-cells-and-the-rare-earths', '2026-12-14-scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter', '2026-12-14-samarium-the-magnet-that-keeps-its-strength-when-hot', '2026-12-14-cerium-the-cheap-rare-earth-that-cleans-exhausts-and-polishes-glass',
+        '2026-11-27-the-irish-sea-nuclear-fish-and-power', '2026-12-04-focus-on-quarrying-cement-minerals-december-2026', '2026-11-09-focus-on-construction-building-november-2026', '2026-12-03-focus-on-engineering-fabrication-december-2026'],
+ 'Nd': ['2026-12-14-opposites-attract-magnets-fuel-cells-and-the-rare-earths', '2026-12-14-samarium-the-magnet-that-keeps-its-strength-when-hot', '2026-12-14-lanthanum-the-catalyst-the-hybrid-battery-and-the-clay-that-locks-up-phosphorus', '2026-12-07-together-in-electric-dreams',
+        '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-11-02-the-price-of-a-separate-grid', '2026-11-02-gold-in-the-bin', '2026-11-02-northern-irelands-waste-bill', '2026-11-09-focus-on-transport-fleet-november-2026',
+        '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of', '2026-10-25-a-dashboard-for-eu-law-and-the-windsor-framework'],
+ 'Sm': ['2026-12-14-opposites-attract-magnets-fuel-cells-and-the-rare-earths', '2026-12-14-neodymium-the-magnet-in-the-wind-turbine-and-the-electric-motor', '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-12-14-zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth',
+        '2026-11-27-the-irish-sea-nuclear-fish-and-power', '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of', '2026-12-07-together-in-electric-dreams', '2026-12-03-focus-on-engineering-fabrication-december-2026'],
+ 'paper2': ['2026-12-07-together-in-electric-dreams', '2026-12-14-scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter', '2026-12-14-lanthanum-the-catalyst-the-hybrid-battery-and-the-clay-that-locks-up-phosphorus',
+        '2026-12-14-cerium-the-cheap-rare-earth-that-cleans-exhausts-and-polishes-glass', '2026-12-14-niobium-a-pinch-in-the-steel-the-mri-magnet-and-the-fast-charging-battery',
+        '2026-12-14-zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth', '2026-12-14-neodymium-the-magnet-in-the-wind-turbine-and-the-electric-motor',
+        '2026-12-14-samarium-the-magnet-that-keeps-its-strength-when-hot', '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of',
+        '2026-11-27-the-irish-sea-nuclear-fish-and-power', '2026-11-02-the-price-of-a-separate-grid', '2026-11-24-phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough',
+        '2026-11-21-the-2027-cbam-horizon', '2026-11-30-carbon-the-element-we-count', '2026-11-02-gold-in-the-bin', '2026-10-25-a-dashboard-for-eu-law-and-the-windsor-framework'],
 }
+
+def _tmpl_titles():
+    t = {}
+    for sym, f in F.items():
+        if f.get('batch', 0) >= 1:
+            stem = f"{f['date']}-{f['post'].rstrip('/').split('/')[-1]}"
+            src = open(os.path.join(HERE, 'posts', f'{sym.lower()}.md.tmpl'), encoding='utf-8').read(3000)
+            t[stem] = re.search(r'^title: "(.*)"$', src, re.M).group(1)
+    for p in PAPERS:
+        src = open(os.path.join(HERE, 'posts', f"{p['tmpl']}.md.tmpl"), encoding='utf-8').read(3000)
+        t[f"{p['date']}-{p['slug']}"] = re.search(r'^title: "(.*)"$', src, re.M).group(1)
+    return t
 
 def further(key):
     o = ['## Further reading on this site', '']
@@ -66,8 +111,8 @@ def further(key):
         path = os.path.join(ROOT, '_posts', stem + '.md')
         if os.path.exists(path):
             title = re.search(r'^title: "(.*)"$', open(path, encoding='utf-8').read(3000), re.M).group(1)
-        elif stem == '2026-12-07-together-in-electric-dreams':
-            title = 'Together in Electric Dreams: batteries, magnets and the electric age'
+        elif stem in _tmpl_titles():
+            title = _tmpl_titles()[stem]
         else:
             raise SystemExit(f'missing related post {stem}')
         o.append(f"- [{title}]({{{{ '/blog/{y}/{m}/{slug}/' | relative_url }}}})")
@@ -157,6 +202,7 @@ def write(t, date, slug):
 if __name__ == '__main__':
     for sym, f in F.items():
         if f.get('batch', 0) < 1 and not ALL: continue
+        if ONLY is not None and f.get('batch', 0) != ONLY: continue
         t = open(os.path.join(HERE, 'posts', f'{sym.lower()}.md.tmpl'), encoding='utf-8').read()
         slug = f['post'].rstrip('/').split('/')[-1]
         t = fill(t, f['date'], '07:30:00', f['checked'])
@@ -168,8 +214,9 @@ if __name__ == '__main__':
         if f.get('batch', 0) >= 1: t = finish(set_further(t, sym))
         write(t, f['date'], slug)
     for p in PAPERS:
+        if ONLY is not None and p['batch'] != ONLY: continue
         t = open(os.path.join(HERE, 'posts', f"{p['tmpl']}.md.tmpl"), encoding='utf-8').read()
         t = fill(t, p['date'], p['time'], p['checked'])
         n_series = len([k for k in F if F[k]['series'] == p['series']])
         t = t.replace('{{FOOTER}}', footer(p['title'], p['pdf'], p['series'], p['checked'], n_series))
-        write(finish(set_further(t, 'paper')), p['date'], p['slug'])
+        write(finish(set_further(t, p['related'])), p['date'], p['slug'])

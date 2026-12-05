@@ -5,6 +5,7 @@ Text is the blog post itself (front matter and site-only markup removed).
 Rendered with Chromium (Playwright) using the site's own fonts.
 
   python3 _scripts/elements/build_pdfs.py <repo_root>
+  python3 _scripts/elements/build_pdfs.py <repo_root> --batch 2   # one batch and its paper
 """
 import sys, os, re, html, glob, asyncio, markdown
 from playwright.async_api import async_playwright
@@ -14,7 +15,8 @@ from build_posts import PAPERS
 from base import ELEMENTS
 
 ALL = '--all' in sys.argv
-ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--')), '.'))
+ONLY = int(sys.argv[sys.argv.index('--batch') + 1]) if '--batch' in sys.argv else None
+ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--') and not a.isdigit()), '.'))
 FONT = 'file://' + os.path.join(ROOT, 'assets/fonts')
 LOGO = 'file://' + os.path.join(ROOT, 'assets/brand/logo.svg')
 NAMES = {e[1]: (e[0], e[2]) for e in ELEMENTS}
@@ -108,10 +110,12 @@ def jobs():
             out.append((F[sym]['post'], F[sym]['pdf'], f'Elements of the land · briefing {i} of 8<br>{name} (element {z})',
                         'Learning briefing · Climate · Soil · Land · Agri-food · Atmosphere', sym, CHECKED, ['screen']))
     for p in PAPERS:
+        if ONLY is not None and p['batch'] != ONLY: continue
         out.append((p['post'], p['pdf'], f"{p['series']} · opening paper<br>Element compendium",
                     'Element compendium · Paper · Chemistry · Physics · Energy', None, p['checked'], ['screen', 'print']))
     series = {}
     for sym, f in F.items():
+        if ONLY is not None and f.get('batch', 0) != ONLY: continue
         if f.get('batch', 0) >= 1: series.setdefault(f['series'], []).append(sym)
     for sname, syms in series.items():
         for i, sym in enumerate(syms, 1):
