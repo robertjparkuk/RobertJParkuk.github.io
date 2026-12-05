@@ -13,6 +13,8 @@ element: Nd
 
 [See Neodymium in the interactive periodic table]({{ '/tools/periodic-table.html#nd' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Neodymium has a full briefing in the *Magnets, fuel cells and the rare earths* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/neodymium-the-magnet-in-the-wind-turbine-and-the-electric-motor/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/neodymium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Neodymium-iron-boron magnets drive most wind turbines and EV motors.

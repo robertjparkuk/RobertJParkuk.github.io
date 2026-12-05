@@ -13,6 +13,8 @@ element: Zr
 
 [See Zirconium in the interactive periodic table]({{ '/tools/periodic-table.html#zr' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Zirconium has a full briefing in the *Magnets, fuel cells and the rare earths* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/zirconium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Zirconium alloy tubes hold the fuel in nuclear reactors.

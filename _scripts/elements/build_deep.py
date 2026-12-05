@@ -20,10 +20,11 @@ from deep_a import D as DA
 from deep_b import D as DB
 from deep_c import D as DC
 from deep_supp import S as SUPP
+from deep_d import D as DD
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
 BRIEF = {**BA, **BB, **BC, **BD}
-DEEP = {**DA, **DB, **DC}
+DEEP = {**DA, **DB, **DC, **DD}
 for _k, _v in SUPP.items():
     DEEP[_k] = {**DEEP[_k], **_v}
 CHECKED = '21 November 2026'

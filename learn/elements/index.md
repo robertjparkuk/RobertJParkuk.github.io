@@ -6,7 +6,7 @@ lead: "A plain-English page on each element: what it means for climate and carbo
 description: "Deep dives on the chemical elements for Northern Ireland: climate, carbon, land, soil, water, health and remarkable compounds, with a way to add what you know."
 ---
 
-59 of 118 pages are up so far, starting with the elements most tied to climate, land, soil and health. The rest follow in batches. For a quick look at every element, use the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}).
+62 of 118 pages are up so far, starting with the elements most tied to climate, land, soil and health. The rest follow in batches. For a quick look at every element, use the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}).
 
 **Know something about an element?** Every page has a box to send in what you have seen, measured or learned. Contributions are checked against a source before they go up, and credited by name if you want.
 
@@ -68,12 +68,12 @@ description: "Deep dives on the chemical elements for Northern Ireland: climate,
 | 54 | Xe | Xenon *(coming soon)* | Inert gas for lamps, satellite thrusters and anaesthesia. No climate effect. |
 | 55 | Cs | [Caesium]({{ '/learn/elements/caesium/' | relative_url }}) | Defines the second in atomic clocks. Caesium-137 from Chernobyl lingered in upland soils and sheep for decades. |
 | 56 | Ba | [Barium]({{ '/learn/elements/barium/' | relative_url }}) | Barite weights drilling mud. Soluble barium salts are toxic; barium sulfate is safe. |
-| 57 | La | Lanthanum *(coming soon)* | Hybrid-car batteries and refinery catalysts. Lanthanum clay is used to lock up phosphorus in lakes. |
-| 58 | Ce | Cerium *(coming soon)* | Most common rare earth; catalysts and glass polishing. Nanoparticles from fuel additives are studied as pollutants. |
+| 57 | La | [Lanthanum]({{ '/learn/elements/lanthanum/' | relative_url }}) | Hybrid-car batteries and refinery catalysts. Lanthanum clay is used to lock up phosphorus in lakes. |
+| 58 | Ce | [Cerium]({{ '/learn/elements/cerium/' | relative_url }}) | Most common rare earth; catalysts and glass polishing. Nanoparticles from fuel additives are studied as pollutants. |
 | 59 | Pr | Praseodymium *(coming soon)* | Magnet metal for EV motors and wind turbines. Rare earth processing leaves acidic and radioactive waste. |
 | 60 | Nd | [Neodymium]({{ '/learn/elements/neodymium/' | relative_url }}) | The strongest magnets, in most wind turbines and EV motors. Supply and processing are concentrated in China. |
 | 61 | Pm | Promethium *(coming soon)* | Radioactive rare earth almost absent from nature. No environmental role. |
-| 62 | Sm | Samarium *(coming soon)* | Heat-resistant magnets and a cancer-treatment isotope. Comes with rare earth mining impacts. |
+| 62 | Sm | [Samarium]({{ '/learn/elements/samarium/' | relative_url }}) | Heat-resistant magnets and a cancer-treatment isotope. Comes with rare earth mining impacts. |
 | 63 | Eu | Europium *(coming soon)* | Phosphors for efficient lighting and screens, and anti-forgery marks on euro notes. Little environmental data. |
 | 64 | Gd | Gadolinium *(coming soon)* | MRI contrast agent that passes through sewage works into rivers; studied for refrigeration without F-gases. |
 | 65 | Tb | Terbium *(coming soon)* | Keeps magnets working in EV motors and wind turbines. Mined mainly from clays in southern China. |
