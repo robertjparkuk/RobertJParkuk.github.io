@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Slurry to Gas: how much biogas is in your slurry?</title>
+<meta name="description" content="A rough calculator for Northern Ireland farms: turn herd size or tonnes of dairy slurry into biogas, energy and the nitrogen and phosphorus that stay in the digestate. Uses AFBI Hillsborough figures and shows its working. By Robert J. Park.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/slurry-to-gas.html">
+<meta property="og:title" content="Slurry to Gas calculator">
+<meta property="og:description" content="Herd size in; biogas, energy and digestate nutrients out. AFBI figures, working shown.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/slurry-to-gas.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--paper:#FFFFFF;--ink:#1B1817;--muted:#5F5856;--rule:#DDD6D2;--tint:#F6F4F2;--red:#B3121B;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;--body:'Source Sans 3','Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#171413;--ink:#F1ECE9;--muted:#B3AAA6;--rule:#3A3332;--tint:#221E1D;--red:#E5484D;color-scheme:dark}}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;padding:24px max(16px,env(safe-area-inset-left,0px)) 48px}
+.wrap{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:26px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.brand b{color:var(--red)}
+.top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}.top nav a{color:var(--muted);text-decoration:none}
+a{color:var(--red)}
+h1{font-family:var(--display);font-size:clamp(32px,5vw,50px);line-height:1.05;margin:8px 0 0}
+h2{font-family:var(--display);font-size:clamp(23px,3vw,31px);line-height:1.1;margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0}
+.lede{margin:0;color:var(--muted);max-width:68ch;font-size:19px}
+.sec{display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--ink);padding-top:18px}
+.note{font-size:14.5px;color:var(--muted);max-width:78ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:16px}
+fieldset{border:1px solid var(--rule);border-radius:8px;padding:14px 16px;margin:0;display:flex;flex-direction:column;gap:12px}
+legend{font-weight:700;padding:0 6px}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+label small{font-weight:400;color:var(--muted)}
+input[type=number]{font:inherit;padding:8px 10px;border:2px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);width:100%;max-width:14rem}
+.chk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}.chk input{margin-top:5px;accent-color:var(--red);width:18px;height:18px;flex:none}
+.radio{display:flex;gap:18px;flex-wrap:wrap}.radio label{flex-direction:row;align-items:center;gap:8px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:12px}
+.tile{background:var(--tint);border-top:4px solid var(--red);padding:12px 14px;border-radius:6px}
+.tile b{display:block;font-family:var(--display);font-size:30px;line-height:1.1}
+.tile span{font-size:14px;color:var(--muted)}
+.work{background:var(--tint);border-radius:8px;padding:14px 16px;font-family:var(--mono);font-size:14px;white-space:pre-wrap;margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cta{border:2px solid var(--ink);border-radius:8px;padding:16px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.btn{display:inline-block;font-weight:700;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff;padding:8px 14px;border-radius:6px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.small{font-size:14px;color:var(--muted)}
+@media print{.top nav,.cta{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img src="/assets/tools-mark.svg" alt="" width="30" height="30"></picture>Robert J. <b>Park</b> · Tools</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+
+<div>
+<p class="eyebrow">Free tool · Northern Ireland · first estimate only</p>
+<h1>Slurry to Gas</h1>
+<p class="lede">How much biogas is in a winter's dairy slurry, how that compares with a grid-scale plant, and what stays behind for the soil. Your figures stay in your browser.</p>
+</div>
+
+<section class="sec" aria-labelledby="h-in">
+<h2 id="h-in">1. Your slurry</h2>
+<form id="f" class="grid" onsubmit="return false">
+<fieldset>
+ <legend>How much?</legend>
+ <div class="radio" role="radiogroup" aria-label="How to enter slurry">
+  <label><input type="radio" name="mode" value="cows" checked> By herd</label>
+  <label><input type="radio" name="mode" value="tonnes"> By tonnes</label>
+ </div>
+ <div id="byCows">
+  <label>Dairy cows <input id="cows" type="number" min="0" step="1" value="100" inputmode="numeric"></label>
+  <label style="margin-top:10px">Days housed a year <small>when slurry is collected</small><input id="days" type="number" min="0" max="365" step="1" value="180" inputmode="numeric"></label>
+  <label style="margin-top:10px">Slurry per cow per day, kg <small>AFBI: 66 kg for a 550 kg cow</small><input id="kg" type="number" min="0" step="1" value="66" inputmode="numeric"></label>
+ </div>
+ <div id="byTonnes" hidden>
+  <label>Tonnes of dairy slurry a year <small>1 m³ is about 1 tonne</small><input id="tonnes" type="number" min="0" step="1" value="1200" inputmode="numeric"></label>
+ </div>
+</fieldset>
+<fieldset>
+ <legend>Assumptions you can change</legend>
+ <label>Biogas per tonne, m³ <small>AFBI measured 15.5; 16–20 where solids are above 6%</small><input id="yield" type="number" min="5" max="30" step="0.5" value="15.5" inputmode="decimal"></label>
+ <label class="chk"><input id="silage" type="checkbox"><span><b>Add grass silage</b> at the ratio AFBI tested (about 0.75 t of silage to 20 t of slurry). AFBI found 32% more biogas and 20% more methane.</span></label>
+ <p class="note">Other feedstocks (pig slurry, poultry litter, food waste) behave differently and are not covered here.</p>
+</fieldset>
+</form>
+</section>
+
+<section class="sec" aria-labelledby="h-out" aria-live="polite">
+<h2 id="h-out">2. A first estimate</h2>
+<div class="out">
+ <div class="tile"><b id="o-t">1,188 t</b><span>slurry a year</span></div>
+ <div class="tile"><b id="o-gas">18,414 m³</b><span>biogas a year</span></div>
+ <div class="tile"><b id="o-mwh">102 MWh</b><span>gross energy in the gas</span></div>
+ <div class="tile"><b id="o-net">65 MWh</b><span>left after heating the digester to 37 °C</span></div>
+ <div class="tile"><b id="o-share">0.4%</b><span>of a median NI grid project (27 GWh a year)</span></div>
+ <div class="tile"><b id="o-n">3.1 t N</b><span>nitrogen still in the digestate</span></div>
+ <div class="tile"><b id="o-p">0.62 t P</b><span>phosphorus still in the digestate</span></div>
+</div>
+<pre class="work" id="work" aria-label="Working">100 cows × 66 kg × 180 days ÷ 1,000 = 1,188 t slurry
+1,188 t × 15.5 m³/t = 18,414 m³ biogas
+18,414 m³ × 5.55 kWh/m³ = 102 MWh gross
+1,188 t × 31 kWh/t heat = 37 MWh → 65 MWh net
+102 MWh ÷ 27,000 MWh = 0.4% of a median project
+1,188 t × 2.6 kg N/t = 3.1 t N;  × 1.2 kg P₂O₅/t × 0.436 = 0.62 t P</pre>
+<p class="note"><b>Read it as a rough guide, not a design.</b> Real yields swing with dry matter, diet, storage time and how the plant is run. "Gross energy" is the energy in the methane before any losses in an engine, boiler or upgrader. The calculator does not tell you whether a project is viable, fundable or permitted.</p>
+</section>
+
+<section class="sec" aria-labelledby="h-mean">
+<h2 id="h-mean">3. What the numbers mean</h2>
+<div class="grid">
+ <div><h3 style="margin:0 0 4px;font-size:18px">Scale</h3><p style="margin:0">Would-be producers told the gas network operators their median project was 27 GWh a year. On AFBI's figures that is the housed slurry of about 26,000 dairy cows if slurry were the only feedstock. That is why grid projects add silage or food waste, and why the Executive's consultation prefers shared hubs.</p></div>
+ <div><h3 style="margin:0 0 4px;font-size:18px">Nutrients</h3><p style="margin:0">Digestion takes carbon out as methane and carbon dioxide. The nitrogen and phosphorus stay. More of the nitrogen ends up as ammonium, which crops take up quickly and which is lost to the air more easily, so low-emission spreading matters. Phosphorus leaves the farm only if solids are separated and exported.</p></div>
+ <div><h3 style="margin:0 0 4px;font-size:18px">Rules</h3><p style="margin:0">Under the Nutrient Action Programme Regulations (NI) 2019, digestate needs a nutrient analysis before it is spread. New regulations for 2027–2030 are proposed and not yet law (as at 6 December 2026). Keep digestate off peat: use the <a href="/tools/peat-checker.html">Peat Checker</a>.</p></div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="h-fig">
+<h2 id="h-fig">4. The figures behind it</h2>
+<div style="overflow-x:auto"><table>
+<tr><th>Figure</th><th>Value</th><th>Source</th></tr>
+<tr><td>Slurry from a 550 kg dairy cow</td><td>66 kg a day at 8% dry matter</td><td>AFBI, <a href="https://www.afbini.gov.uk/article/3-potential-performance-farm-anaerobic-digestion-northern-ireland">Potential performance of on-farm AD in NI</a></td></tr>
+<tr><td>Biogas from dairy slurry</td><td>15.5 m³ and 86 kWh per tonne (72 g/kg dry matter); 5.55 kWh per m³</td><td>AFBI Hillsborough digester, <a href="https://www.afbini.gov.uk/article/anaerobic-digestion">performance summary</a></td></tr>
+<tr><td>Heat to hold the digester at 37 °C</td><td>about 31 kWh per tonne</td><td>AFBI Hillsborough</td></tr>
+<tr><td>Grass silage co-digestion</td><td>biogas +32%, methane +20%</td><td>AFBI co-digestion trial, phase 1</td></tr>
+<tr><td>Median planned grid project</td><td>27 GWh a year</td><td>NI gas network operators' <a href="https://gasnetworks.ie/docs/corporate/gas-regulation/NI-Biomethane-Northern-Irelands-Potential-Request-for-Information-Results.pdf">Request for Information</a> (industry survey)</td></tr>
+<tr><td>Nutrients in cattle slurry at 6% dry matter</td><td>2.6 kg N and 1.2 kg P₂O₅ per m³ (0.52 kg P)</td><td>AHDB RB209 standard values, as published by <a href="https://www.daera-ni.gov.uk/news/benefits-organic-manure-slurry-analysis">DAERA/CAFRE</a> (11 Apr 2025). Your own analysis will differ.</td></tr>
+</table></div>
+<p class="note">With silage ticked, energy is scaled by the 20% rise in methane, since methane carries the energy. Nutrients added by the silage are not counted.</p>
+</section>
+
+<section class="sec" aria-labelledby="h-next">
+<h2 id="h-next">5. Next</h2>
+<div class="cta">
+ <div><b>The biomethane consultation closes at 5pm on 15 December 2026.</b> Even a short reply on hubs, feedstocks and connection costs tells officials what farms need.</div>
+ <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/blog/focus-on-agriculture-december-2026/">Read the briefing</a><a class="btn ghost" href="/tools/dashboards/ni-biomethane-nutrients.html">Dashboard</a><a class="btn ghost" href="/contact/">Book a free first call</a></div>
+</div>
+<p class="small">General information and a first estimate only; not engineering, legal, tax or investment advice. Take professional advice before committing money. AI was used to lay out this page and check the arithmetic; figures were checked against the sources listed. Checked 6 December 2026. Robert J. Park · Environment · Carbon · Public Affairs · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
+</section>
+</div>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},KWH_M3=86/15.5,HEAT=31,MED=27000,N=2.6,P2O5=1.2,PF=0.436;
+  function n(v,d){return (+v).toLocaleString('en-GB',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+  function val(i){var v=parseFloat($(i).value);return isFinite(v)&&v>0?v:0}
+  function upd(){
+    var mode=document.querySelector('input[name=mode]:checked').value,byC=mode==='cows';
+    $('byCows').hidden=!byC;$('byTonnes').hidden=byC;
+    var t=byC?val('cows')*val('kg')*val('days')/1000:val('tonnes'),y=val('yield'),s=$('silage').checked;
+    var gas=t*y*(s?1.32:1),mwh=t*y*KWH_M3*(s?1.20:1)/1000,heat=t*HEAT/1000,net=Math.max(0,mwh-heat);
+    var share=100*mwh/MED,tn=t*N/1000,tp=t*P2O5*PF/1000;
+    $('o-t').textContent=n(t)+' t';$('o-gas').textContent=n(gas)+' m³';$('o-mwh').textContent=n(mwh)+' MWh';
+    $('o-net').textContent=n(net)+' MWh';$('o-share').textContent=n(share,share<10?1:0)+'%';
+    $('o-n').textContent=n(tn,1)+' t N';$('o-p').textContent=n(tp,2)+' t P';
+    var L=[];
+    L.push(byC?n(val('cows'))+' cows × '+n(val('kg'))+' kg × '+n(val('days'))+' days ÷ 1,000 = '+n(t)+' t slurry':n(t)+' t slurry (entered)');
+    L.push(n(t)+' t × '+n(y,1)+' m³/t'+(s?' × 1.32 (silage)':'')+' = '+n(gas)+' m³ biogas');
+    L.push(n(t)+' t × '+n(y,1)+' m³/t × 5.55 kWh/m³'+(s?' × 1.20 (silage: methane)':'')+' = '+n(mwh)+' MWh gross');
+    L.push(n(t)+' t × 31 kWh/t heat = '+n(heat)+' MWh → '+n(net)+' MWh net');
+    L.push(n(mwh)+' MWh ÷ 27,000 MWh = '+n(share,share<10?1:0)+'% of a median project');
+    L.push(n(t)+' t × 2.6 kg N/t = '+n(tn,1)+' t N;  × 1.2 kg P₂O₅/t × 0.436 = '+n(tp,2)+' t P');
+    $('work').textContent=L.join('\n');
+  }
+  $('f').addEventListener('input',upd);$('f').addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
