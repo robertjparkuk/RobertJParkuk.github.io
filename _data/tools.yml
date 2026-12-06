@@ -153,6 +153,12 @@
       thumb: /assets/tools/future-technologies.jpg
       summary: "169 environmental and energy technologies in thirteen maps, from the near term to the frontier, each with a sourced article, its Northern Ireland angle and the law that applies."
       meta: "Map"
+    - title: "The World Then and Now"
+      cta: "Open The World Then and Now"
+      page: /tools/world-then-and-now.html
+      thumb: /assets/tools/world-then-and-now.jpg
+      summary: "Nine pictures of a changing planet. Slide between NASA satellite views of the Aral Sea, Lake Urmia and the Amazon in 2000 and 2026, then explore warming stripes, CO₂, Arctic ice, satellites, launch sites and wind-assisted ships, each with its story and source."
+      meta: "Position as at 6 December 2026"
     - title: "ESG Regime Tracker"
       cta: "Open the ESG Regime Tracker"
       page: /tools/esg-regime-tracker.html

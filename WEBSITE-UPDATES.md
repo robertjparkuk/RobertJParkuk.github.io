@@ -25,6 +25,22 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.83.0 — 6 December 2026 (pull request, for Robert to merge): The World Then and Now
+
+*Robert, 6 December 2026 (WORK): "Build a set of tools 'The World Then and Now' ... make them beautiful with stories"; then "1. All? 2. Yes. 3. Yes" (all six tools, plus the NASA picture sliders as a pull request).*
+
+- **New tool:** `/tools/world-then-and-now.html`, one self-contained page with nine visual pieces, each with a short story and its source.
+  - **Seen from space (three then-and-now sliders):** the Aral Sea (19 Aug 2000 and 19 Aug 2026), Lake Urmia (20 Aug 2000 and 20 Aug 2026) and Rondônia in the Brazilian Amazon (30 Jul 2000 and 5 Aug 2026). NASA Terra MODIS true-colour imagery from NASA GIBS. The six pictures are in `assets/tools/then-now/` and are served from this site, so the privacy page's "no other third parties" statement still holds.
+  - **The planet's barcode:** warming stripes 1880 to 2025 (NASA GISTEMP v4, read direct from NASA on 6 Dec 2026).
+  - **A million molecules:** CO₂ then and now (NOAA GML Mauna Loa annual means, read direct from NOAA on 6 Dec 2026).
+  - **The shrinking cap:** Arctic September sea ice by thirds of the satellite record (NSIDC).
+  - **The crowded sky:** working satellites, 1957 to November 2026 (UCS; CelesTrak).
+  - **Roads to orbit:** 31 land launch sites by year of first successful orbital launch (GCAT launch list, read 6 Dec 2026, CC BY 4.0).
+  - **The sails come back:** wind-assisted cargo ships, 2022 to 2026, with the industry forecast for 2027 (IWSA).
+- **Tools page:** card added under "Maps and trackers" in `_data/tools.yml`; thumbnail `assets/tools/world-then-and-now.jpg`.
+- **Licences:** checked 6 December 2026; register in the WORK project (`Work-files/world-then-and-now-licence-register-2026-12-06.md`). All sources used allow reuse with credit; credits are at the foot of the tool.
+- **Not source-checked (general knowledge, for Robert to accept or cut):** the Aral Sea, Lake Urmia and Rondônia story text; the sailing-ship history line; Kwajalein's 2008 date for its first ground-launched orbital flight (GCAT's own first entry there is an air launch in 2000).
+
 ### v0.82.0 — 4 December 2026 (pull request, for Robert to merge): element compendium, batch 1, Batteries and storage
 
 *Robert, 4 December 2026 (WORK): "Do it in the batches. One pull request."; the paper's title per Robert at 21:50: "it should be together in Electric Dreams".*
