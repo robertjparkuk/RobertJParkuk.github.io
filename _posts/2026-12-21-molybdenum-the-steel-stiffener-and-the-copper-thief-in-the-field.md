@@ -149,21 +149,28 @@ COSHH applies to molybdenum oxide and compound dusts in catalyst, pigment and al
 - **ATP.** Adaptation to Technical Progress: an amendment that updates the CLP classification list.
 - **Austenitic.** A form of stainless steel, made with nickel, that is tough, non-magnetic and easy to weld.
 - **Carcinogen (Carc. 1A, 1B, 2).** CLP hazard classes for cancer: 1A known in humans, 1B presumed in humans, 2 suspected.
+- **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
+- **Chromium(VI).** Chromium in its +6 oxidation state, as chromates and chromium trioxide: a strong oxidiser, soluble in water, and a human carcinogen.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
 - **Cobalamin (vitamin B12).** The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
+- **Creep.** Slow deformation of a metal held under load at high temperature. Molybdenum and other alloying elements make steel resist it.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electrode.** A conductor where electrons enter or leave a cell: the anode or the cathode.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
+- **Ferroalloy.** An alloy of iron with a high share of another element, such as chromium or molybdenum, used to add that element to steel.
+- **Heat treatment.** Heating and cooling a metal in a set way to change its crystal structure and so its hardness, strength or toughness.
 - **Oxidation state.** The charge an atom would have if all its bonds were ionic. Transition metals can take several.
+- **Passive film.** A very thin oxide layer that forms on a metal surface and protects it from further corrosion.
 - **Rumen.** The first and largest stomach of cattle and sheep, where microbes digest grass.
 - **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
 - **Standard electrode potential.** The voltage of a half-reaction against hydrogen under standard conditions. The more negative it is, the more readily the metal gives up electrons.
 - **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.
 - **STOT RE / SE.** Specific target organ toxicity after repeated (RE) or single (SE) exposure: a CLP hazard class.
 - **Superalloy.** A heat- and corrosion-resistant alloy, often based on nickel or cobalt, used in jet engines and gas turbines.
+- **Thiomolybdate.** Compounds of molybdenum and sulphur formed in the rumen that bind copper and cause copper deficiency in cattle and sheep.
 - **UN number.** The four-digit number given to a dangerous good for transport under the UN Model Regulations.
 - **Volt.** The unit of electrical "push" (potential difference).
 - **Wavelength.** The distance between one crest of a wave and the next. 1 nanometre (nm) = a billionth of a metre; 1 picometre (pm) = a trillionth.

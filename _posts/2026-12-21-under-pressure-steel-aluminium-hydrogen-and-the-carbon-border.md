@@ -137,14 +137,35 @@ A carbon footprint on a datasheet and the "embedded emissions" in CBAM are not t
 ## Almanac
 
 - **Anode.** The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite; in sodium-ion cells, hard carbon.
+- **Basic oxygen furnace (BOF).** The vessel in which oxygen is blown through molten blast-furnace iron, with some scrap, to burn off excess carbon and make steel.
+- **Blast furnace.** A tall shaft furnace in which coke burns to carbon monoxide that reduces iron ore to molten iron.
 - **Capacity.** How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.
+- **Carbon price relief.** A deduction from a CBAM charge for a carbon price already paid where the goods were made, if it can be evidenced.
 - **Cathode.** The electrode that takes in electrons while a battery discharges (the positive terminal). Lithium- and sodium-ion cathodes are metal oxides, phosphates or related compounds.
+- **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
+- **Chromium(VI).** Chromium in its +6 oxidation state, as chromates and chromium trioxide: a strong oxidiser, soluble in water, and a human carcinogen.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
 - **Cradle to gate.** A life-cycle boundary that counts everything from extraction to the factory gate, but not use or disposal.
+- **Cryolite.** Sodium aluminium fluoride, Na₃AlF₆. Molten, it dissolves alumina in an aluminium smelter cell at about 960 °C.
+- **Default values (CBAM).** Emission figures set by the authorities for each kind of CBAM good, used when an importer cannot obtain verified actual data from the producer.
+- **Direct reduced iron (DRI).** Iron made by taking the oxygen out of ore pellets with gas or hydrogen while they stay solid, then usually melted in an electric arc furnace.
+- **Electric arc furnace (EAF).** A furnace that melts scrap steel or direct reduced iron with an electric arc between graphite electrodes.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
+- **Ellingham diagram.** A chart of the free energy of forming metal oxides against temperature. It shows which reducing agent can take the oxygen from which oxide, and above what temperature.
+- **Embedded emissions.** In CBAM, the greenhouse gases released in making a good (and, for some goods, its precursors), counted per tonne of product.
+- **Ferroalloy.** An alloy of iron with a high share of another element, such as chromium or molybdenum, used to add that element to steel.
+- **Hall–Héroult process.** The electrolysis of alumina dissolved in molten cryolite with carbon anodes, used to make all primary aluminium since 1886.
+- **Heat treatment.** Heating and cooling a metal in a set way to change its crystal structure and so its hardness, strength or toughness.
+- **Indirect emissions.** Emissions from generating the electricity a process uses. In EU CBAM they are counted only for cement and fertilisers; UK CBAM has delayed them to 2029.
+- **Kroll process.** The batch process that makes titanium metal: titanium tetrachloride reduced by molten magnesium in a sealed retort, giving titanium sponge.
+- **Low Carbon Hydrogen Standard.** The UK government standard for counting hydrogen's production emissions; hydrogen qualifies as low carbon at no more than 20 g CO₂e per MJ (lower heating value).
+- **Passive film.** A very thin oxide layer that forms on a metal surface and protects it from further corrosion.
 - **Rare earth elements.** The fifteen lanthanides plus scandium and yttrium. Light rare earths run from lanthanum to samarium or europium; heavy ones from gadolinium to lutetium, with yttrium.
+- **Reducing agent.** A substance that takes oxygen from, or gives electrons to, another, such as carbon monoxide or hydrogen reducing iron ore.
 - **s, p, d and f blocks.** Regions of the periodic table named after the sub-shell being filled: s (2 electrons), p (6), d (10) and f (14).
 - **Standard electrode potential.** The voltage of a half-reaction against hydrogen under standard conditions. The more negative it is, the more readily the metal gives up electrons.
+- **Stoichiometry.** The arithmetic of a balanced chemical equation: how many moles, and so how many grams, of each substance react and form.
+- **UK ETS.** The UK Emissions Trading Scheme, the cap-and-trade carbon market for heavy industry, power and aviation; its price underpins the UK CBAM rate.
 - **Wavelength.** The distance between one crest of a wave and the next. 1 nanometre (nm) = a billionth of a metre; 1 picometre (pm) = a trillionth.
 - **Windsor Framework.** The 2023 UK–EU arrangement under which some EU rules, including the Batteries Regulation and CLP, apply in Northern Ireland.
 

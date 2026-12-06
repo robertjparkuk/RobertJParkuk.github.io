@@ -161,22 +161,30 @@ COSHH applies to aluminium dust from grinding and polishing and to welding fume.
 ## Almanac
 
 - **Anode.** The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite; in sodium-ion cells, hard carbon.
+- **Anodising.** Thickening the natural oxide film on aluminium electrically, for wear and corrosion resistance or to take a dye.
 - **Capacity.** How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.
 - **Cathode.** The electrode that takes in electrons while a battery discharges (the positive terminal). Lithium- and sodium-ion cathodes are metal oxides, phosphates or related compounds.
+- **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
+- **Cryolite.** Sodium aluminium fluoride, Na₃AlF₆. Molten, it dissolves alumina in an aluminium smelter cell at about 960 °C.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
+- **Ellingham diagram.** A chart of the free energy of forming metal oxides against temperature. It shows which reducing agent can take the oxygen from which oxide, and above what temperature.
+- **Hall–Héroult process.** The electrolysis of alumina dissolved in molten cryolite with carbon anodes, used to make all primary aluminium since 1886.
+- **Indirect emissions.** Emissions from generating the electricity a process uses. In EU CBAM they are counted only for cement and fertilisers; UK CBAM has delayed them to 2029.
 - **Inhalable and respirable fractions.** Dust that can be breathed in, and the finer part of it that reaches the deep lung.
 - **Ion.** An atom or group of atoms with an electric charge because it has lost or gained electrons, e.g. Li⁺ or Na⁺.
 - **Laterite.** A deeply weathered tropical soil or rock; a major ore of nickel.
+- **Passive film.** A very thin oxide layer that forms on a metal surface and protects it from further corrosion.
 - **Pyrophoric.** Able to catch fire spontaneously in air, as fine zirconium or cerium powder can.
 - **s, p, d and f blocks.** Regions of the periodic table named after the sub-shell being filled: s (2 electrons), p (6), d (10) and f (14).
 - **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
 - **Standard electrode potential.** The voltage of a half-reaction against hydrogen under standard conditions. The more negative it is, the more readily the metal gives up electrons.
 - **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.
+- **Stoichiometry.** The arithmetic of a balanced chemical equation: how many moles, and so how many grams, of each substance react and form.
 - **UN number.** The four-digit number given to a dangerous good for transport under the UN Model Regulations.
 - **Volt.** The unit of electrical "push" (potential difference).
 - **Wavelength.** The distance between one crest of a wave and the next. 1 nanometre (nm) = a billionth of a metre; 1 picometre (pm) = a trillionth.

@@ -149,14 +149,19 @@ DSEAR (in Northern Ireland, the Dangerous Substances and Explosive Atmospheres R
 
 ## Almanac
 
+- **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
+- **Direct reduced iron (DRI).** Iron made by taking the oxygen out of ore pellets with gas or hydrogen while they stay solid, then usually melted in an electric arc furnace.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electrolyser.** A device that splits water into hydrogen and oxygen using electricity. A solid oxide electrolyser is a solid oxide fuel cell run in reverse.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
+- **Hydrogen embrittlement.** Loss of toughness when hydrogen atoms get into a metal, especially high-strength steel, which can then crack under load.
 - **Long-duration storage.** Storage that can deliver power for many hours or days, not just minutes.
+- **Low Carbon Hydrogen Standard.** The UK government standard for counting hydrogen's production emissions; hydrogen qualifies as low carbon at no more than 20 g CO₂e per MJ (lower heating value).
+- **Reducing agent.** A substance that takes oxygen from, or gives electrons to, another, such as carbon monoxide or hydrogen reducing iron ore.
 - **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
 - **Standard electrode potential.** The voltage of a half-reaction against hydrogen under standard conditions. The more negative it is, the more readily the metal gives up electrons.
 - **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.

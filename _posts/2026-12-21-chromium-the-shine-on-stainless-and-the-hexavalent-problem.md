@@ -148,14 +148,19 @@ COSHH applies, with extra duties for chromium(VI): it is a carcinogen, so exposu
 
 - **ATP.** Adaptation to Technical Progress: an amendment that updates the CLP classification list.
 - **Carcinogen (Carc. 1A, 1B, 2).** CLP hazard classes for cancer: 1A known in humans, 1B presumed in humans, 2 suspected.
+- **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
+- **Chromium(VI).** Chromium in its +6 oxidation state, as chromates and chromium trioxide: a strong oxidiser, soluble in water, and a human carcinogen.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
+- **Embedded emissions.** In CBAM, the greenhouse gases released in making a good (and, for some goods, its precursors), counted per tonne of product.
+- **Ferroalloy.** An alloy of iron with a high share of another element, such as chromium or molybdenum, used to add that element to steel.
+- **Passive film.** A very thin oxide layer that forms on a metal surface and protects it from further corrosion.
 - **Primary and secondary cells.** Primary cells are single-use; secondary cells are rechargeable.
-- **REACH.** The EU chemicals regulation (EC) No 1907/2006; Annex XVII lists restrictions such as nickel release from jewellery.
+- **REACH.** The EU regulation on the registration, evaluation, authorisation and restriction of chemicals; EU REACH applies in Northern Ireland and UK REACH in Great Britain.
 - **s, p, d and f blocks.** Regions of the periodic table named after the sub-shell being filled: s (2 electrons), p (6), d (10) and f (14).
 - **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
 - **Skin and respiratory sensitiser (Sen, Skin Sens., Resp. Sens.).** A substance that can cause an allergy after exposure, such as nickel on skin or cobalt dust in the lungs.

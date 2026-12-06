@@ -175,21 +175,34 @@ COSHH applies to welding, cutting and grinding fume. HSE's position since 2019 i
 ## Almanac
 
 - **ATP.** Adaptation to Technical Progress: an amendment that updates the CLP classification list.
+- **Basic oxygen furnace (BOF).** The vessel in which oxygen is blown through molten blast-furnace iron, with some scrap, to burn off excess carbon and make steel.
+- **Blast furnace.** A tall shaft furnace in which coke burns to carbon monoxide that reduces iron ore to molten iron.
 - **Carcinogen (Carc. 1A, 1B, 2).** CLP hazard classes for cancer: 1A known in humans, 1B presumed in humans, 2 suspected.
+- **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
+- **Chromium(VI).** Chromium in its +6 oxidation state, as chromates and chromium trioxide: a strong oxidiser, soluble in water, and a human carcinogen.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **Curie temperature.** The temperature above which a ferromagnet loses its permanent magnetism because heat scrambles the alignment of its atoms.
+- **Default values (CBAM).** Emission figures set by the authorities for each kind of CBAM good, used when an importer cannot obtain verified actual data from the producer.
+- **Direct reduced iron (DRI).** Iron made by taking the oxygen out of ore pellets with gas or hydrogen while they stay solid, then usually melted in an electric arc furnace.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
+- **Electric arc furnace (EAF).** A furnace that melts scrap steel or direct reduced iron with an electric arc between graphite electrodes.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
+- **Ellingham diagram.** A chart of the free energy of forming metal oxides against temperature. It shows which reducing agent can take the oxygen from which oxide, and above what temperature.
+- **Embedded emissions.** In CBAM, the greenhouse gases released in making a good (and, for some goods, its precursors), counted per tonne of product.
 - **Ferromagnetic.** Able to be strongly magnetised, as iron, cobalt and nickel are at room temperature.
+- **Heat treatment.** Heating and cooling a metal in a set way to change its crystal structure and so its hardness, strength or toughness.
 - **Laterite.** A deeply weathered tropical soil or rock; a major ore of nickel.
 - **Local exhaust ventilation (LEV).** Extraction that captures fume or dust at source before it reaches the worker's breathing zone.
 - **Long-duration storage.** Storage that can deliver power for many hours or days, not just minutes.
+- **Martensite.** A hard, strained crystal form of steel made by cooling it quickly from the austenite (face-centred cubic) range, trapping carbon.
 - **s, p, d and f blocks.** Regions of the periodic table named after the sub-shell being filled: s (2 electrons), p (6), d (10) and f (14).
 - **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
 - **Standard electrode potential.** The voltage of a half-reaction against hydrogen under standard conditions. The more negative it is, the more readily the metal gives up electrons.
 - **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.
+- **Stoichiometry.** The arithmetic of a balanced chemical equation: how many moles, and so how many grams, of each substance react and form.
+- **UK ETS.** The UK Emissions Trading Scheme, the cap-and-trade carbon market for heavy industry, power and aviation; its price underpins the UK CBAM rate.
 - **UN number.** The four-digit number given to a dangerous good for transport under the UN Model Regulations.
 - **Volt.** The unit of electrical "push" (potential difference).
 - **Windsor Framework.** The 2023 UK–EU arrangement under which some EU rules, including the Batteries Regulation and CLP, apply in Northern Ireland.

@@ -25,6 +25,17 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.84.0 — 6 December 2026 (pull request, for Robert to merge after #172; publishes 21 December): element compendium, batch 3, Under pressure: the CBAM metals and hydrogen
+
+*Robert, 6 December 2026 (WORK): "Start batch 3 now and in the pane let me have a colum to comment in to add scope or thoughts. Same style as other element briefigs with lots on infograms and visuals, with the chemiustry, physics and sources".*
+
+- **New paper:** *Under Pressure: steel, aluminium, hydrogen and the carbon border* (`/blog/2026/12/under-pressure-steel-aluminium-hydrogen-and-the-carbon-border/`). Why metals sit in oxides and what it costs to get them out (Ellingham chart); steel routes and the chemistry floor; the aluminium smelter; titanium and chromium; crystals and passive films; hydrogen; supply; carbon footprints and how CBAM counts embedded emissions; UK and EU CBAM and Northern Ireland. Screen and print PDFs.
+- **Six new element briefings, dated 21 December:** hydrogen, iron and steel, aluminium, chromium, titanium and molybdenum, in the batch 2 format (worked examples, demand, carbon footprint table, NI angle, rules as at 6 December 2026, safety, compounds, almanac). Screen and print PDFs.
+- **Infographics** in `assets/learn/elements/`: periodic trends with batch 3 outlined (SVG and PNG), a simplified Ellingham diagram, steel routes, the Hall–Héroult cell, hydrogen carbon by route, iron's crystal phases, passive oxide films, carbon per kilogram, UK and EU CBAM side by side, supply concentration, and six atom cards.
+- **Deep pages** for the six elements now link their briefings; **almanac** gains 27 terms (CBAM, embedded emissions, default values, Ellingham diagram, Kroll and Hall–Héroult processes, martensite and others).
+- **Interactive periodic table:** batch 3 grouped as its own series; the lede names the new paper.
+- **Short links:** `/go/hydrogen/`, `/go/iron/`, `/go/aluminium/`, `/go/chromium/`, `/go/titanium/`, `/go/molybdenum/`, `/go/under-pressure/`.
+
 ### v0.83.0 — 5 December 2026 (pull request, for Robert to merge): element compendium, batch 2, Magnets, fuel cells and the rare earths
 
 *Robert, 5 December 2026 (WORK): "Yes start batch 2 here. Full worked examples of use and future use/demand. Carbon footprints and sources. Same style as Batch 1".*
