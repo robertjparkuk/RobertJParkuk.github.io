@@ -37,7 +37,7 @@ Antimony hardens lead so battery grids and bullets keep their shape.
 
 ## Politics and trade
 
-On the UK critical minerals list. China has controlled exports since September 2024; its US ban was suspended to 27 November 2026.
+On the UK critical minerals list. China has controlled exports since September 2024; its US ban is suspended to 27 January 2027 (extended 24 November 2026).
 
 ## Commerce
 

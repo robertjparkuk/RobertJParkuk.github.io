@@ -13,6 +13,8 @@ element: Sc
 
 [See Scandium in the interactive periodic table]({{ '/tools/periodic-table.html#sc' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Scandium has a full briefing in the *Magnets, fuel cells and the rare earths* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/scandium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Scandium-stabilised zirconia is used in solid oxide fuel cells.

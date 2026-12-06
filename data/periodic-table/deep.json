@@ -191,9 +191,21 @@
 "url": "/learn/elements/barium/",
 "quirks": "Bologna stone, a barium mineral, was the first known glow-in-the-dark material, in 1603."
 },
+"La": {
+"url": "/learn/elements/lanthanum/",
+"quirks": "It gave its name to the whole lanthanide row, yet its 4f shell is empty."
+},
+"Ce": {
+"url": "/learn/elements/cerium/",
+"quirks": "Ferrocerium sparks so readily that it is the 'flint' in lighters and fire-steels."
+},
 "Nd": {
 "url": "/learn/elements/neodymium/",
 "quirks": "Neodymium glass is used in welding goggles and makes things look different under different light."
+},
+"Sm": {
+"url": "/learn/elements/samarium/",
+"quirks": "Samarium-149 builds up in nuclear fuel and absorbs neutrons so strongly that reactors must allow for it."
 },
 "Ta": {
 "url": "/learn/elements/tantalum/",

@@ -38,6 +38,19 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Footer VAT line:** already fixed in v0.80.0.
 - **Not in this release:** the sausage dashboard's "mid-2027", the ESG tracker's other rows, the two guides, the antimony and gallium pages, the fracking Bill status, the cross-page figures, the neutrality set and website terms.
 
+### v0.83.0 — 5 December 2026 (pull request, for Robert to merge): element compendium, batch 2, Magnets, fuel cells and the rare earths
+
+*Robert, 5 December 2026 (WORK): "Yes start batch 2 here. Full worked examples of use and future use/demand. Carbon footprints and sources. Same style as Batch 1".*
+
+- **New paper:** *Opposites Attract: magnets, fuel cells and the rare earths* (`/blog/2026/12/opposites-attract-magnets-fuel-cells-and-the-rare-earths/`). It covers what a rare earth is, the lanthanide contraction and the balance problem; magnetism from electron spin to coercivity and Curie temperature; solid oxide fuel cells; microalloying with niobium and scandium; neutron absorption; supply concentration and China's export controls; carbon footprints and the allocation trap; and Northern Ireland. Screen and print PDFs.
+- **Seven new element briefings, dated 14 December:** scandium, lanthanum, cerium, niobium, zirconium, neodymium and samarium. New sections compared with batch 1: worked examples with the sums shown, demand now and next, and a carbon footprint table with sources and allocation basis. Each also has the chemistry and physics, an atom card, safety (CLP, EH40, UN numbers), compounds, future uses and an almanac. Screen and print PDFs.
+- **Infographics** in `assets/learn/elements/`: periodic trends with batch 2 outlined (SVG and PNG), the rare earth row with 2025 oxide prices, a solid oxide fuel cell, neutron absorption, rare earths in a wind turbine, supply concentration, carbon per kilogram, and seven atom cards.
+- **Deep pages:** new pages for lanthanum, cerium and samarium; scandium, zirconium, niobium and neodymium deep pages now link their briefings. 62 of 118 deep pages are up.
+- **Interactive periodic table:** batch 2 grouped as its own series, with briefing, PDF and print-PDF links; the lede names the new paper.
+- **Scripts:** new `featured_magnets.py` (batch 2 data, `CHECKED_B2`, `SERIES_B2`, `PHYS2`), `graphics_magnets.py` and `deep_d.py`; `featured.py` merges batch 2; `build_posts.py`, `build_pdfs.py` and `graphics.py` take `--batch 2` so earlier batches are not rebuilt; the almanac gains 32 terms.
+- **Short links:** `/go/scandium/`, `/go/lanthanum/`, `/go/cerium/`, `/go/niobium/`, `/go/zirconium/`, `/go/neodymium/`, `/go/samarium/` and `/go/opposites-attract/`.
+- **Checked 5 December 2026:** USGS Mineral Commodity Summaries 2026; IEA rare earths (2026); JRC wind turbine material intensities; EH40/2005 (4th edition) on hse.gov.uk; CLP Annex VI (only zirconium powder has harmonised entries in this batch); ADR 2025 entries for cerium and zirconium; MOFCOM/GAC Announcement No. 18 of 2025 status as reported by USGS; Regulation (EU) 2024/1252; GOV.UK critical minerals technical annex.
+
 ### v0.82.0 — 4 December 2026 (pull request, for Robert to merge): element compendium, batch 1, Batteries and storage
 
 *Robert, 4 December 2026 (WORK): "Do it in the batches. One pull request."; the paper's title per Robert at 21:50: "it should be together in Electric Dreams".*
