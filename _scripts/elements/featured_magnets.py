@@ -23,7 +23,7 @@ F = {}
 def _p(slug): return f'/blog/2026/12/{slug}/'
 def _pdf(name): return f'/assets/briefings/elements/{name}-briefing.pdf'
 
-NO_HARM = "No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet."
+NO_HARM = "No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify, and most notify the metal powder as a flammable solid: check the supplier's safety data sheet."
 
 F['Sc'] = dict(
  series=SERIES_B2, batch=2, date=DATE_B2,

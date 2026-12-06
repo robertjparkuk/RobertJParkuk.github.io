@@ -92,7 +92,7 @@ COSHH applies to niobium dust and fume in alloy making, powder metallurgy and ma
 
 | Form | Classification (CLP) |
 |---|---|
-| Niobium (metal), niobium pentoxide, ferroniobium | No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet. |
+| Niobium (metal), niobium pentoxide, ferroniobium | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify, and most notify the metal powder as a flammable solid: check the supplier's safety data sheet. |
 
 | Substance | Workplace exposure limit (EH40/2005) |
 |---|---|
@@ -143,6 +143,7 @@ COSHH applies to niobium dust and fume in alloy making, powder metallurgy and ma
 ## Almanac
 
 - **Anode.** The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite; in sodium-ion cells, hard carbon.
+- **ATP.** Adaptation to Technical Progress: an amendment that updates the CLP classification list.
 - **Capacity.** How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.

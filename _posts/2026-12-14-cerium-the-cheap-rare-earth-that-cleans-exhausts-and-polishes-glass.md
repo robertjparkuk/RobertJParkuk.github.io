@@ -89,7 +89,7 @@ COSHH applies to cerium oxide polishing dust and slurries and to cerium salts. T
 
 | Form | Classification (CLP) |
 |---|---|
-| Cerium (metal), cerium dioxide | No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet. |
+| Cerium (metal), cerium dioxide | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify, and most notify the metal powder as a flammable solid: check the supplier's safety data sheet. |
 
 | Substance | Workplace exposure limit (EH40/2005) |
 |---|---|
@@ -141,6 +141,7 @@ COSHH applies to cerium oxide polishing dust and slurries and to cerium salts. T
 
 - **ADR.** The European agreement on carrying dangerous goods by road; it uses the UN numbers and classes.
 - **Allocation (life-cycle assessment).** How a life-cycle study shares the burden of a process that makes several products at once, usually by mass or by market value. The choice can change a result several times over.
+- **ATP.** Adaptation to Technical Progress: an amendment that updates the CLP classification list.
 - **Balance problem.** The mismatch between the proportions in which rare earths occur in ore and the proportions the market wants, which leaves some (cerium, lanthanum) in surplus.
 - **Capacity.** How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.

@@ -103,7 +103,7 @@ COSHH applies to rare earth dusts in magnet grinding and recycling. There is no 
 
 | Form | Classification (CLP) |
 |---|---|
-| Neodymium (metal), neodymium oxide | No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet. |
+| Neodymium (metal), neodymium oxide | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify, and most notify the metal powder as a flammable solid: check the supplier's safety data sheet. |
 | NdFeB magnet alloy | No harmonised entry. Check the supplier's safety data sheet. |
 
 | Substance | Workplace exposure limit (EH40/2005) |
@@ -158,6 +158,7 @@ COSHH applies to rare earth dusts in magnet grinding and recycling. There is no 
 
 - **ADR.** The European agreement on carrying dangerous goods by road; it uses the UN numbers and classes.
 - **Anisotropy (magnetocrystalline).** A crystal's preference for being magnetised along one direction. Strong anisotropy makes a permanent magnet hard to demagnetise.
+- **ATP.** Adaptation to Technical Progress: an amendment that updates the CLP classification list.
 - **Capacity.** How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
 - **Cobalamin (vitamin B12).** The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.

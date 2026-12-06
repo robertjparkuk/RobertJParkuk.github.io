@@ -86,7 +86,7 @@ COSHH applies to samarium and cobalt dusts in magnet manufacture and grinding. C
 
 | Form | Classification (CLP) |
 |---|---|
-| Samarium (metal), samarium oxide | No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet. |
+| Samarium (metal), samarium oxide | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify, and most notify the metal powder as a flammable solid: check the supplier's safety data sheet. |
 | Samarium–cobalt alloy | Classify for its cobalt content: cobalt metal is Carc. 1B H350, Muta. 2 H341, Repr. 1B H360F, Resp. Sens. 1 H334, Skin Sens. 1 H317 (EU CLP Annex VI, 14th ATP, applying in Northern Ireland; in Great Britain check the GB mandatory classification list). |
 
 | Substance | Workplace exposure limit (EH40/2005) |
