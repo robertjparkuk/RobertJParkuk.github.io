@@ -25,6 +25,18 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.85.0 — 6 December 2026 (pull request, for Robert to merge): Bill Tracker, Westminster and the NI Assembly
+
+*Robert, 5–6 December 2026 (WORK): "create a tool on the website for following the Bill … pulling information directly from the parliament website and hansard"; "Try to go with Option A. Can we include the Assembly too?"; "1. Approved … 3. Cloudflare for now then set up sub domain later? 4. Yes weekly as fall back. API updates daily when parliament is sitting."*
+
+- `tools/bill-tracker.html` (new): live stages, amendments (search, decision, stage, topic), Hansard contributions and documents for the European Partnership Bill (Bills API id 4337); NI Assembly business diary, plenary business, questions and the Official Report; a Topics view linking each topic to my own posts and dashboards. Built to follow any other Bill by adding it to `CONFIG.bills`.
+- `workers/parliament-relay/` (new): read-only Cloudflare Worker. Parliament's Bills and Hansard APIs and the Assembly's data service refuse requests from other websites (tested from robertjpark.co.uk, 5 December 2026), so the page reads them through this. Cached 10 minutes; saves a fallback copy on weekday evenings when a House or the Assembly sat, and every Sunday.
+- **Not live until the relay is deployed.** Until `relay:` in the page's `CONFIG` is set, the page says live data is unavailable and links every section to the official source. Set-up steps: `workers/parliament-relay/README.md`.
+- Kept apart from the Lord Moylan amendment work: the page shows only what Parliament and the Assembly publish.
+- `_data/tools.yml`: listed under "Maps and trackers"; thumbnail `assets/tools/bill-tracker.jpg` (taken with sample data, as the relay isn't live yet).
+- `privacy.md`: one paragraph on the relay.
+- Not run: `_scripts/tools_brand.py`. On current `main` it rewrites 24 other tool pages (mark, favicon, fonts), so it looks out of step with the live pages; the new page copies the live dashboards' markup instead. Worth a separate look.
+
 ### v0.84.0 — 6 December 2026 (pull request, for Robert to merge): panel fixes of 23 and 30 November, and who you contract with
 
 *Robert, 6 December 2026 (WORK): "On the website - build it!"*

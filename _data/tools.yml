@@ -135,6 +135,12 @@
 - group: "Maps and trackers"
   intro: "The rules and the reporting landscape on one page, so you can see how the pieces fit."
   items:
+    - title: "Bill Tracker: Westminster and the NI Assembly"
+      cta: "Open the Bill Tracker"
+      page: /tools/bill-tracker.html
+      thumb: /assets/tools/bill-tracker.jpg
+      summary: "Follow the European Partnership Bill and the Northern Ireland Assembly live: stages, amendments, Hansard, plenary business, questions and the Official Report, searchable by topic and linked to my own briefings."
+      meta: "Live from Parliament and the Assembly"
     - title: "The Scopes Map"
       cta: "Open the Scopes Map"
       page: /tools/scopes-map.html

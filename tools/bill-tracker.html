@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bill Tracker: Westminster and the NI Assembly | Robert J. Park</title>
+<meta name="description" content="Follow the European Partnership Bill and Northern Ireland Assembly business live: stages, amendments, Hansard and the Official Report, searchable by topic.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/bill-tracker.html">
+<meta property="og:title" content="Bill Tracker: Westminster and the NI Assembly">
+<meta property="og:description" content="Live stages, amendments and debates from Parliament and the Northern Ireland Assembly, searchable by topic.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/bill-tracker.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{
+  --bg:#FFFFFF; --fg:#1B1817; --muted:#5F5856; --panel:#F6F4F2; --line:#DDD6D2;
+  --ok:#2F7A3B; --warn:#B5650F; --bad:#B3121B; --red:#B3121B;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif; --sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --r:8px; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#171413; --fg:#F1ECE9; --muted:#B3AAA6; --panel:#221E1D; --line:#3A3332;
+  --ok:#7FC48A; --warn:#E9A55A; --bad:#F0787C; --red:#E5484D; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.45;
+  padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+a{color:var(--red)}
+.site-top,.wrap,.site-foot{max-width:72rem;margin-left:auto;margin-right:auto}
+.site-top{margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.site-top nav a{color:var(--muted);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2}
+h1{font-size:clamp(28px,4vw,40px);margin:0 0 8px}
+h2{font-size:22px;margin:32px 0 10px}
+h3{font-size:18px;margin:0 0 6px}
+.lede{color:var(--muted);max-width:52rem;margin:0}
+.banner{border:1px solid var(--line);border-left:4px solid var(--warn);background:var(--panel);border-radius:var(--r);padding:10px 14px;margin:16px 0;font-size:15px}
+.banner.ok{border-left-color:var(--ok)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0 4px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-size:15px;padding:8px 14px;border:1px solid var(--line);border-bottom:none;border-radius:var(--r) var(--r) 0 0;background:var(--panel);color:var(--fg);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--bg);border-color:var(--red);color:var(--red);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:12px;margin:14px 0}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.tile .lab{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.tile .big{font-family:var(--serif);font-size:26px;margin-top:4px}
+.tile .sub{font-size:14px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:10px 0}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.timeline li{display:grid;grid-template-columns:7.5rem 5.5rem 1fr;gap:10px;align-items:baseline;padding:6px 10px;border-radius:6px}
+.timeline li.done{color:var(--muted)}
+.timeline li.next{background:var(--panel);border:1px solid var(--red)}
+.timeline .h{font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:10px 0}
+.controls label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);gap:3px}
+input,select{font:inherit;font-size:15px;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:10rem}
+input[type=search]{min-width:min(100%,20rem)}
+button.go{font:inherit;font-size:15px;padding:7px 14px;border-radius:6px;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer}
+button.lnk{font:inherit;font-size:14px;background:none;border:none;color:var(--red);cursor:pointer;padding:0;text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{font:inherit;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--red);color:var(--red);font-weight:600}
+.results{list-style:none;margin:0;padding:0}
+.results>li{border-top:1px solid var(--line);padding:10px 2px}
+.meta{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);margin:2px 4px 0 0;color:var(--muted)}
+.dec-Agreed,.dec-AgreedOnDivision{color:var(--ok)}
+.dec-Disagreed,.dec-NegativedOnDivision{color:var(--bad)}
+.amtext{font-size:15px;margin:8px 0 0;padding:8px 12px;border-left:3px solid var(--line)}
+.amtext p{margin:2px 0}
+.count{font-size:14px;color:var(--muted);margin:6px 0}
+.more{margin-top:10px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:12px}
+.topic h3 a{text-decoration:none}
+.topic ul{margin:6px 0 0;padding-left:1.1em;font-size:15px}
+.cta{border:1px solid var(--red);border-radius:var(--r);padding:14px 16px;margin:28px 0}
+.note{font-size:14px;color:var(--muted)}
+.site-foot{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+[hidden]{display:none!important}
+@media (max-width:600px){.timeline li{grid-template-columns:1fr}}
+@media print{.site-top nav,.tabs,.controls,.chips,button{display:none}}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img src="/assets/tools-mark.svg" alt="" width="30" height="30"></picture>Robert J. <b>Park</b> · Tools</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+
+<main class="wrap" id="main">
+  <h1>Bill Tracker</h1>
+  <p class="lede">Follow a Bill at Westminster and the business of the Northern Ireland Assembly, read live from Parliament and the Assembly. Search the amendments, the debates and the questions, or pick a topic to see what touches it and where I have written about it.</p>
+  <div id="status" class="banner" role="status" aria-live="polite">Loading live data…</div>
+
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" id="t-wm" aria-controls="p-wm" aria-selected="true">Westminster</button>
+    <button role="tab" id="t-ni" aria-controls="p-ni" aria-selected="false">NI Assembly</button>
+    <button role="tab" id="t-top" aria-controls="p-top" aria-selected="false">Topics</button>
+    <button role="tab" id="t-about" aria-controls="p-about" aria-selected="false">About the data</button>
+  </div>
+
+  <!-- WESTMINSTER -->
+  <section id="p-wm" role="tabpanel" aria-labelledby="t-wm">
+    <div class="controls">
+      <label>Bill
+        <select id="billPick"></select>
+      </label>
+    </div>
+    <div id="billHead"></div>
+    <div class="tiles" id="billTiles"></div>
+
+    <h2>Stages</h2>
+    <ol class="timeline" id="stages"><li>Loading…</li></ol>
+
+    <h2>Amendments</h2>
+    <p class="note">Amendments as tabled and published by Parliament, with each decision as Parliament records it.</p>
+    <form class="controls" id="amForm">
+      <label>Search the text <input type="search" id="amQ" placeholder="e.g. cider, fisheries, Northern Ireland"></label>
+      <label>Stage <select id="amStage"><option value="">All stages with amendments</option></select></label>
+      <label>Decision
+        <select id="amDec">
+          <option value="All">Any</option><option value="NoDecision">Not yet decided</option><option value="Agreed">Agreed</option>
+          <option value="Disagreed">Disagreed</option><option value="Withdrawn">Withdrawn</option><option value="NotMoved">Not moved</option>
+          <option value="NegativedOnDivision">Negatived on division</option><option value="AgreedOnDivision">Agreed on division</option>
+        </select>
+      </label>
+      <button class="go" type="submit">Search</button>
+    </form>
+    <div class="chips" id="amTopics" aria-label="Filter amendments by topic"></div>
+    <p class="count" id="amCount"></p>
+    <ul class="results" id="amList"></ul>
+    <div class="more"><button class="lnk" id="amMore" hidden>Show more</button></div>
+
+    <h2>Debates in Hansard</h2>
+    <form class="controls" id="hsForm">
+      <label>Search Hansard <input type="search" id="hsQ"></label>
+      <label>House <select id="hsHouse"><option value="">Both</option><option>Commons</option><option>Lords</option></select></label>
+      <button class="go" type="submit">Search</button>
+    </form>
+    <p class="count" id="hsCount"></p>
+    <ul class="results" id="hsList"></ul>
+
+    <h2>Documents</h2>
+    <ul class="results" id="pubs"></ul>
+  </section>
+
+  <!-- NI ASSEMBLY -->
+  <section id="p-ni" role="tabpanel" aria-labelledby="t-ni" hidden>
+    <p class="note">The Assembly publishes plenary business, questions and the Official Report as data, but not Bills; Bill stages appear here as plenary business. For a Bill's full record see the <a href="https://www.niassembly.gov.uk/assembly-business/legislation/" rel="noopener">Assembly's legislation pages</a>.</p>
+    <h2>Coming up</h2>
+    <ul class="results" id="niDiary"><li>Loading…</li></ul>
+
+    <h2>Plenary business</h2>
+    <form class="controls" id="niPlForm">
+      <label>Search titles and text <input type="search" id="niPlQ" placeholder="e.g. Bill, nutrients, Lough Neagh"></label>
+      <label>Type <select id="niPlType"><option value="">Any</option></select></label>
+      <label>From <input type="date" id="niFrom"></label>
+      <label>To <input type="date" id="niTo"></label>
+      <button class="go" type="submit">Search</button>
+    </form>
+    <p class="count" id="niPlCount"></p>
+    <ul class="results" id="niPlList"></ul>
+
+    <h2>Assembly questions</h2>
+    <form class="controls" id="niQForm">
+      <label>Search questions <input type="search" id="niQQ" placeholder="e.g. Nutrients Action Programme"></label>
+      <button class="go" type="submit">Search</button>
+    </form>
+    <div class="chips" id="niQChips"></div>
+    <p class="count" id="niQCount"></p>
+    <ul class="results" id="niQList"></ul>
+    <div class="more"><button class="lnk" id="niQMore" hidden>Show more</button></div>
+
+    <h2>Official Report (Hansard)</h2>
+    <form class="controls" id="niHForm">
+      <label>Sitting <select id="niHDate"></select></label>
+      <label>Words to find <input type="search" id="niHQ" placeholder="e.g. Windsor Framework"></label>
+      <button class="go" type="submit">Search this sitting</button>
+    </form>
+    <p class="count" id="niHCount"></p>
+    <ul class="results" id="niHList"></ul>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="p-top" role="tabpanel" aria-labelledby="t-top" hidden>
+    <p class="note">Each topic counts the amendments on the selected Bill that mention it, and links to what I have written on it. Pick a topic to filter the amendments.</p>
+    <div class="grid2" id="topicGrid"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="p-about" role="tabpanel" aria-labelledby="t-about" hidden>
+    <h2>Where the data comes from</h2>
+    <ul>
+      <li><a href="https://bills-api.parliament.uk/" rel="noopener">Parliament's Bills API</a>: Bills, stages, sittings, amendments and documents.</li>
+      <li><a href="https://hansard-api.parliament.uk/" rel="noopener">Parliament's Hansard API</a>: debates and contributions in both Houses.</li>
+      <li><a href="https://data.niassembly.gov.uk/" rel="noopener">Northern Ireland Assembly open data</a>: the business diary, plenary business, questions and the Official Report.</li>
+    </ul>
+    <p>Your browser reads these through a small read-only relay that I run, because the services do not let other websites read them directly. The relay keeps each answer for ten minutes. If a service is down, it shows the last saved copy and says so at the top of the page; copies are saved on evenings when either House or the Assembly sat, and every Sunday.</p>
+    <p>Topic tags are mine. They are made by matching words in the published text, so they can miss things or catch things that are only passing mentions. Nothing here is legal advice; for the authoritative text always follow the link to Parliament or the Assembly.</p>
+    <p>This page sets no cookies and sends nothing about you except the request itself.</p>
+    <p class="note">Contains Parliamentary information licensed under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" rel="noopener">Open Parliament Licence v3.0</a>. Contains Northern Ireland Assembly information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener">Open Government Licence v3.0</a>.</p>
+  </section>
+
+  <section class="cta">
+    <p><strong>Need to know what a Bill means for your business?</strong></p>
+    <p>I follow legislation at Westminster and Stormont for Northern Ireland manufacturers, councils and trade bodies, and help them respond. <a href="/contact/">Book a free first call</a> or see <a href="/services/">what I do</a>.</p>
+  </section>
+</main>
+
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Live data from UK Parliament and the Northern Ireland Assembly. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- Settings ---------- */
+var CONFIG = {
+  // The relay's address. Set once the Cloudflare Worker is deployed.
+  // For testing, ?relay=https://... in the page address overrides it.
+  relay: "https://rjp-parliament-relay.REPLACE.workers.dev",
+  bills: [
+    { id: 4337, name: "European Partnership Bill", note: "Bill 193, 2026-27" }
+  ],
+  hansardFrom: "2026-11-26",      // first reading of the default Bill
+  showSponsors: true,             // name the Members who tabled amendments, as Parliament does
+  niQuickSearches: ["Nutrients Action Programme", "European Partnership", "Windsor Framework", "Lough Neagh", "biomethane", "phosphorus", "Climate Change Act"]
+};
+
+/* Topics: keyword rules for tagging, and links to my own published pages. */
+var TOPICS = [
+  { id:"sps", label:"Food, farming and the SPS deal", kw:["sanitary","phytosanitary","SPS","food safety","food law","hygiene","official control","border control"],
+    links:[["The SPS deal: what it means for Northern Ireland","/blog/2026/11/the-sps-deal-what-it-means-for-northern-ireland/"],["NI SPS and food trade dashboard","/tools/dashboards/ni-sps-food-trade.html"],["The second UK-EU summit","/blog/2026/11/the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take/"]] },
+  { id:"carbon", label:"Emissions trading and CBAM", kw:["emissions trading","ETS","carbon border","CBAM","greenhouse gas","allowance","carbon price"],
+    links:[["The carbon deal: what changes for NI and GB","/blog/2026/11/the-carbon-deal-what-changes-for-northern-ireland-and-great-britain/"],["The 2028 ETS horizon","/blog/2026/11/the-2028-ets-horizon/"],["The 2027 CBAM horizon","/blog/2026/11/the-2027-cbam-horizon/"],["CBAM Desk","/cbam-desk/"]] },
+  { id:"ni", label:"Northern Ireland and the Windsor Framework", kw:["Northern Ireland","Windsor Framework","Stormont","Assembly","devolved","Ireland/Northern Ireland"],
+    links:[["EU law and the Windsor Framework dashboard","/tools/dashboards/eu-law-windsor-framework.html"],["Which EU rules apply to me?","/tools/which-eu-rules-apply.html"]] },
+  { id:"livestock", label:"Livestock, meat and animal health", kw:["animal health","livestock","cattle","bovine","sheep","pig","poultry","meat","veterinary","animal welfare","slaughter"],
+    links:[["Beef life cycle in NI","/blog/2026/11/beef-life-cycle-northern-ireland/"],["Pork life cycle in NI","/blog/2026/11/pork-life-cycle-northern-ireland/"],["Fewer sheep, dearer lamb","/blog/2026/11/fewer-sheep-dearer-lamb-northern-ireland/"],["NI poultry and phosphorus","/blog/2026/11/low-carbon-meat-high-phosphorus-problem-ni-poultry/"],["Game meat, field to plate","/blog/2026/11/game-meat-northern-ireland-field-to-plate/"]] },
+  { id:"fish", label:"Fish, shellfish and the sea", kw:["fish","fishery","fisheries","shellfish","bivalve","aquaculture","seafood","herring","marine"],
+    links:[["Caught here, landed elsewhere: NI seafood","/blog/2026/11/caught-here-landed-elsewhere-ni-seafood/"],["The Irish Sea: nuclear, fish and power","/blog/2026/11/the-irish-sea-nuclear-fish-and-power/"]] },
+  { id:"plants", label:"Plants, seeds and plant health", kw:["plant health","plant pest","seed","propagating","plant reproductive","potato","tree","forest","hedge","horticultur"],
+    links:[["Potatoes: seed, soil and the SPS deal","/blog/2026/11/potatoes-in-northern-ireland-seed-soil-and-the-sps-deal/"],["Who cuts the hedge?","/blog/2026/11/who-cuts-the-hedge-northern-ireland/"]] },
+  { id:"nutrients", label:"Fertiliser, nutrients and water quality", kw:["fertiliser","fertilizer","nitrate","phosphorus","phosphate","slurry","nutrient","water quality","Lough Neagh","manure"],
+    links:[["Fertiliser: a small tax, a big bill and a lough","/blog/2026/11/fertiliser-a-small-tax-a-big-bill-and-a-lough/"],["Phosphorus: fed the farms, fouled the lough","/blog/2026/11/phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough/"],["Lough Neagh and cyanobacteria","/learn/lough-neagh-and-cyanobacteria/"],["The slurry vote, 56 to 14","/blog/2026/11/the-slurry-vote-56-to-14/"]] },
+  { id:"chem", label:"Pesticides, chemicals and PFAS", kw:["pesticide","plant protection product","biocid","PFAS","chemical","residue","maximum residue","contaminant"],
+    links:[["Forever chemicals: two rulebooks","/blog/2026/11/forever-chemicals-two-rulebooks/"],["Two refrigerant rulebooks, one small market","/blog/2026/11/two-refrigerant-rulebooks-one-small-market/"]] },
+  { id:"fooddrink", label:"Food and drink makers", kw:["labelling","food information","additive","food contact","cider","perry","wine","spirit","dairy","cheese","composition","marketing standard"],
+    links:[["Focus on food and drink processing","/blog/2026/10/focus-on-food-and-drink-processing-october-2026/"],["The cold chain: energy, carbon and cyber risk","/blog/2026/12/the-cold-chain-energy-carbon-and-cyber-risk/"]] },
+  { id:"money", label:"Money, fees and Parliament's control", kw:["fee","charge","payment","money","financial","Treasury","report to Parliament","affirmative","negative procedure","scrutiny","laid before"],
+    links:[["When did your voice on a consultation last get heard?","/blog/2026/11/when-did-your-voice-on-a-consultation-last-get-heard/"],["NI consultations monitor","/tools/dashboards/ni-consultations-monitor.html"]] },
+  { id:"energy", label:"Energy and biomethane", kw:["energy","electricity","gas","biomethane","renewable","grid","hydrogen"],
+    links:[["Biomethane business case response","/public-sector/consultation-responses/biomethane-business-case/"],["The price of a separate grid","/blog/2026/11/the-price-of-a-separate-grid/"],["Electricity prices dashboard","/tools/dashboards/electricity-prices.html"]] }
+];
+
+/* ---------- Helpers ---------- */
+var qs = new URLSearchParams(location.search);
+var RELAY = (qs.get("relay") || CONFIG.relay).replace(/\/$/, "");
+var relayReady = !/REPLACE/.test(RELAY);
+var snapshotNotes = [];
+function $(id){ return document.getElementById(id); }
+function el(tag, attrs, kids){
+  var e = document.createElement(tag);
+  if (attrs) for (var k in attrs){ if (k === "text") e.textContent = attrs[k]; else if (k === "html") e.innerHTML = attrs[k]; else e.setAttribute(k, attrs[k]); }
+  (kids || []).forEach(function(c){ if (c != null) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+  return e;
+}
+function link(text, href){ return el("a", { href: href, rel: "noopener", text: text }); }
+function fmtDate(s){ if (!s) return ""; var d = new Date(s); return isNaN(d) ? s : d.toLocaleDateString("en-GB", { day:"numeric", month:"short", year:"numeric" }); }
+function iso(d){ return d.toISOString().slice(0, 10); }
+function plain(html){ var d = document.createElement("div"); d.innerHTML = html || ""; return d.textContent || ""; }
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function arr(x){ return x == null ? [] : Array.isArray(x) ? x : [x]; }
+function status(msg, ok){ var s = $("status"); s.textContent = msg; s.className = "banner" + (ok ? " ok" : ""); }
+
+function get(path){
+  if (!relayReady) return Promise.reject(new Error("relay not set"));
+  return fetch(RELAY + path).then(function(r){
+    var src = r.headers.get("X-RJP-Source");
+    if (src === "snapshot"){ snapshotNotes.push(fmtDate(r.headers.get("X-RJP-Saved"))); showSnapshot(); }
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r.json();
+  });
+}
+function showSnapshot(){
+  status("One of the services is not answering just now, so some of this page shows the last saved copy (saved " + snapshotNotes[snapshotNotes.length - 1] + "). Follow the links to Parliament or the Assembly for the latest.");
+}
+function failed(listId, what, href){
+  var ul = $(listId); ul.innerHTML = "";
+  ul.appendChild(el("li", null, ["Could not load " + what + " just now. ", link("Open it on the official site", href), "."]));
+}
+
+function tagTopics(text){
+  var t = " " + (text || "").toLowerCase() + " ";
+  return TOPICS.filter(function(tp){
+    return tp.kw.some(function(k){
+      var kk = k.toLowerCase();
+      return k.length <= 4 ? new RegExp("[^a-z]" + kk.replace(/[^a-z]/g, "") + "[^a-z]").test(t) : t.indexOf(kk) > -1;
+    });
+  }).map(function(tp){ return tp.id; });
+}
+
+/* ---------- Tabs ---------- */
+var tabs = ["wm","ni","top","about"];
+tabs.forEach(function(t){
+  $("t-" + t).addEventListener("click", function(){ showTab(t); });
+});
+function showTab(t){
+  tabs.forEach(function(x){
+    $("t-" + x).setAttribute("aria-selected", x === t ? "true" : "false");
+    $("p-" + x).hidden = x !== t;
+  });
+  if (t === "ni" && !niLoaded) loadNI();
+}
+
+/* ---------- Westminster ---------- */
+var bill = null, stages = [], amAll = [], amShown = 0, amTopic = null;
+
+CONFIG.bills.forEach(function(b, i){ $("billPick").appendChild(el("option", { value: i, text: b.name + " (" + b.note + ")" })); });
+$("billPick").addEventListener("change", function(){ loadBill(CONFIG.bills[+this.value]); });
+
+function loadBill(b){
+  bill = b; amTopic = null;
+  var billUrl = "https://bills.parliament.uk/bills/" + b.id;
+  $("hsQ").value = b.name;
+  Promise.all([ get("/bills/Bills/" + b.id), get("/bills/Bills/" + b.id + "/Stages") ]).then(function(res){
+    var info = res[0]; stages = (res[1].items || []);
+    $("billHead").innerHTML = "";
+    $("billHead").appendChild(el("div", { "class":"card" }, [
+      el("h3", null, [link(info.shortTitle, billUrl)]),
+      el("p", { "class":"meta", text: plain(info.longTitle) }),
+      el("p", { "class":"meta", text: "Sponsored by " + arr(info.sponsors).map(function(s){ return s.member && s.member.name; }).filter(Boolean).join(", ") + " · Originated in the " + info.originatingHouse + " · Last updated by Parliament " + fmtDate(info.lastUpdate) })
+    ]));
+    renderStages(info);
+    $("amStage").innerHTML = '<option value="">All stages with amendments</option>';
+    stages.forEach(function(s){ $("amStage").appendChild(el("option", { value: s.id, text: s.house + ": " + s.description })); });
+    loadAmendments();
+    if (relayReady && !snapshotNotes.length) status("Live data from UK Parliament and the Northern Ireland Assembly, read " + new Date().toLocaleString("en-GB", { dateStyle:"medium", timeStyle:"short" }) + ".", true);
+  }).catch(function(){
+    noRelay();
+    $("stages").innerHTML = ""; $("stages").appendChild(el("li", null, [link("See the Bill's stages on the Parliament website", billUrl)]));
+  });
+  loadHansard();
+  get("/bills/Bills/" + b.id + "/Publications").then(function(p){
+    var ul = $("pubs"); ul.innerHTML = "";
+    arr(p.publications).forEach(function(x){
+      var url = (x.links && x.links[0] && x.links[0].url) || billUrl;
+      ul.appendChild(el("li", null, [link(x.title, url), el("div", { "class":"meta", text: (x.publicationType && x.publicationType.name) + " · " + fmtDate(x.displayDate) })]));
+    });
+  }).catch(function(){ failed("pubs", "the Bill's documents", "https://bills.parliament.uk/bills/" + b.id + "/publications"); });
+}
+
+function renderStages(info){
+  var ol = $("stages"); ol.innerHTML = "";
+  var today = iso(new Date()), nextMarked = false, nextStage = null;
+  stages.forEach(function(s){
+    var dates = arr(s.stageSittings).map(function(x){ return x.date.slice(0, 10); });
+    var last = dates[dates.length - 1] || "";
+    var cls = last && last < today ? "done" : "";
+    if (!nextMarked && (!last || last >= today)){ cls = "next"; nextMarked = true; nextStage = s; }
+    ol.appendChild(el("li", { "class": cls }, [
+      el("span", { text: dates.length ? dates.map(fmtDate).join(", ") : "Date not set" }),
+      el("span", { "class":"h", text: s.house }),
+      el("span", { text: s.description })
+    ]));
+  });
+  var t = $("billTiles"); t.innerHTML = "";
+  function tile(lab, big, sub){ t.appendChild(el("div", { "class":"tile" }, [el("div", { "class":"lab", text: lab }), el("div", { "class":"big", text: big }), el("div", { "class":"sub", text: sub || "" })])); }
+  tile("Now in", info.currentHouse, info.currentStage ? info.currentStage.description : "");
+  if (nextStage){
+    var d = arr(nextStage.stageSittings)[0];
+    var days = d ? Math.round((new Date(d.date.slice(0,10)) - new Date(today)) / 864e5) : null;
+    tile("Next", d ? (days === 0 ? "Today" : days === 1 ? "Tomorrow" : days + " days") : "Not set", nextStage.house + ": " + nextStage.description + (d ? ", " + fmtDate(d.date) : ""));
+  }
+  tile("Stages so far", String(stages.length), "as listed by Parliament");
+}
+
+function loadAmendments(){
+  var q = $("amQ").value.trim(), dec = $("amDec").value, only = $("amStage").value;
+  var list = only ? stages.filter(function(s){ return String(s.id) === only; }) : stages;
+  $("amCount").textContent = "Searching…"; $("amList").innerHTML = ""; $("amMore").hidden = true;
+  var params = "?Take=200&Decision=" + encodeURIComponent(dec) + (q ? "&SearchTerm=" + encodeURIComponent(q) : "");
+  Promise.all(list.map(function(s){
+    return get("/bills/Bills/" + bill.id + "/Stages/" + s.id + "/Amendments" + params).then(function(r){
+      return arr(r.items).map(function(a){ a._stage = s; return a; });
+    }).catch(function(){ return []; });
+  })).then(function(parts){
+    amAll = [].concat.apply([], parts);
+    amAll.forEach(function(a){ a._topics = tagTopics(arr(a.summaryText).map(plain).join(" ")); });
+    renderTopicChips(); renderTopicGrid();
+    amShown = 0; renderAmendments();
+  });
+}
+
+function filteredAm(){ return amTopic ? amAll.filter(function(a){ return a._topics.indexOf(amTopic) > -1; }) : amAll; }
+
+function renderAmendments(){
+  var list = filteredAm(), ul = $("amList");
+  if (amShown === 0) ul.innerHTML = "";
+  if (!list.length){
+    $("amCount").textContent = amAll.length ? "No amendments match that topic." : "No amendments have been published for this Bill yet" + ($("amQ").value ? " that match your search" : "") + ".";
+    return;
+  }
+  var next = list.slice(amShown, amShown + 25);
+  next.forEach(function(a){
+    var s = a._stage;
+    var href = "https://bills.parliament.uk/bills/" + bill.id + "/stages/" + s.id + "/amendments/" + a.amendmentId;
+    var who = CONFIG.showSponsors ? arr(a.sponsors).map(function(m){ return m.name + (m.party ? " (" + m.party + ")" : ""); }).join(", ") : "";
+    var li = el("li", null, [
+      el("h3", null, [link((a.marshalledListText || "Amendment") + (arr(a.summaryText)[1] ? ": " + plain(a.summaryText[1]).replace(/[“”"]/g, "") : ""), href)]),
+      el("div", { "class":"meta" }, [
+        s.house + " · " + s.description + " · ",
+        el("span", { "class": "dec-" + a.decision, text: (a.decisionExplanation || a.decision) }),
+        who ? " · Tabled by " + who : ""
+      ]),
+      el("div", null, a._topics.map(function(id){ var tp = TOPICS.filter(function(x){ return x.id === id; })[0]; return el("span", { "class":"tag", text: tp.label }); })),
+    ]);
+    var btn = el("button", { "class":"lnk", type:"button", text:"Show text" });
+    btn.addEventListener("click", function(){
+      if (btn.dataset.open){ li.querySelector(".amtext").remove(); btn.textContent = "Show text"; delete btn.dataset.open; return; }
+      btn.textContent = "Loading…";
+      get("/bills/Bills/" + bill.id + "/Stages/" + s.id + "/Amendments/" + a.amendmentId).then(function(d){
+        var box = el("div", { "class":"amtext" });
+        arr(d.amendmentLines).forEach(function(l){
+          var p = el("p"); p.style.marginLeft = (l.indentation || 0) * 1.2 + "em";
+          p.innerHTML = (l.hangingIndentation ? esc(l.hangingIndentation) + " " : "") + sanitise(l.text);
+          box.appendChild(p);
+        });
+        if (d.explanatoryText) box.appendChild(el("p", { "class":"meta", html: "<em>" + sanitise(d.explanatoryText) + "</em>" }));
+        li.appendChild(box); btn.textContent = "Hide text"; btn.dataset.open = "1";
+      }).catch(function(){ btn.textContent = "Text not available here: open the link above"; });
+    });
+    li.appendChild(btn);
+    ul.appendChild(li);
+  });
+  amShown += next.length;
+  $("amCount").textContent = "Showing " + amShown + " of " + list.length + " amendments" + (amTopic ? " on this topic" : "") + ".";
+  $("amMore").hidden = amShown >= list.length;
+}
+// Keep only simple formatting from Parliament's text.
+function sanitise(h){ return esc(plain(h)).replace(/^$/, "") ; }
+
+$("amMore").addEventListener("click", renderAmendments);
+$("amForm").addEventListener("submit", function(e){ e.preventDefault(); loadAmendments(); });
+
+function renderTopicChips(){
+  var box = $("amTopics"); box.innerHTML = "";
+  var all = el("button", { "class":"chip", type:"button", "aria-pressed": amTopic ? "false" : "true", text:"All topics" });
+  all.addEventListener("click", function(){ amTopic = null; renderTopicChips(); amShown = 0; renderAmendments(); });
+  box.appendChild(all);
+  TOPICS.forEach(function(tp){
+    var n = amAll.filter(function(a){ return a._topics.indexOf(tp.id) > -1; }).length;
+    if (!n) return;
+    var c = el("button", { "class":"chip", type:"button", "aria-pressed": amTopic === tp.id ? "true" : "false", text: tp.label + " (" + n + ")" });
+    c.addEventListener("click", function(){ amTopic = tp.id; renderTopicChips(); amShown = 0; renderAmendments(); });
+    box.appendChild(c);
+  });
+}
+
+function renderTopicGrid(){
+  var g = $("topicGrid"); g.innerHTML = "";
+  TOPICS.forEach(function(tp){
+    var n = amAll.filter(function(a){ return a._topics.indexOf(tp.id) > -1; }).length;
+    var h = el("a", { href:"#amTopics", text: tp.label });
+    h.addEventListener("click", function(e){ e.preventDefault(); amTopic = tp.id; showTab("wm"); renderTopicChips(); amShown = 0; renderAmendments(); $("amTopics").scrollIntoView(); });
+    g.appendChild(el("div", { "class":"card topic" }, [
+      el("h3", null, [h]),
+      el("div", { "class":"meta", text: n + " amendment" + (n === 1 ? "" : "s") + " on " + (bill ? bill.name : "this Bill") }),
+      el("ul", null, tp.links.map(function(l){ return el("li", null, [el("a", { href: l[1], text: l[0] })]); }))
+    ]));
+  });
+}
+
+function loadHansard(){
+  var q = $("hsQ").value.trim() || bill.name, house = $("hsHouse").value;
+  var p = "/hansard/search/contributions/Spoken.json?queryParameters.searchTerm=" + encodeURIComponent('"' + q.replace(/"/g, "") + '"') +
+          "&queryParameters.startDate=" + CONFIG.hansardFrom + "&queryParameters.orderBy=SittingDateDesc&queryParameters.take=20" +
+          (house ? "&queryParameters.house=" + house : "");
+  $("hsCount").textContent = "Searching…"; $("hsList").innerHTML = "";
+  get(p).then(function(r){
+    var items = arr(r.Results);
+    var n = (r.TotalResultCount || items.length); $("hsCount").textContent = n + " spoken contribution" + (n === 1 ? "" : "s") + " since " + fmtDate(CONFIG.hansardFrom) + (items.length < (r.TotalResultCount || 0) ? "; the latest 20 shown." : ".");
+    items.forEach(function(c){
+      var href = "https://hansard.parliament.uk/" + c.House + "/" + c.SittingDate.slice(0,10) + "/debates/" + c.DebateSectionExtId + "/debate";
+      var txt = (c.ContributionTextFull || c.ContributionText || "").trim();
+      $("hsList").appendChild(el("li", null, [
+        el("h3", null, [link(c.DebateSection, href)]),
+        el("div", { "class":"meta", text: c.House + " · " + fmtDate(c.SittingDate) + " · " + c.AttributedTo }),
+        el("p", { text: txt.length > 320 ? txt.slice(0, 320).replace(/\s+\S*$/, "") + "…" : txt })
+      ]));
+    });
+  }).catch(function(){ failed("hsList", "Hansard", "https://hansard.parliament.uk/search?searchTerm=" + encodeURIComponent(q)); $("hsCount").textContent = ""; });
+}
+$("hsForm").addEventListener("submit", function(e){ e.preventDefault(); loadHansard(); });
+
+/* ---------- NI Assembly ---------- */
+var niLoaded = false, niPlenary = [], niQ = [], niQShown = 0;
+function loadNI(){
+  niLoaded = true;
+  var today = new Date(), to = new Date(Date.now() + 21 * 864e5), from = new Date(Date.now() - 60 * 864e5);
+  $("niFrom").value = iso(from); $("niTo").value = iso(to);
+
+  get("/nia/plenary.asmx/GetBusinessDiary_JSON?startDate=" + iso(today) + "&endDate=" + iso(to)).then(function(d){
+    var items = arr(d.BusinessDiary && d.BusinessDiary.DiaryItem).filter(function(i){ return /Sitting of the Assembly/i.test(i.EventType) || /Agriculture|Environment|Economy|Infrastructure|Executive Office|Finance/i.test(i.OrganisationName); });
+    var ul = $("niDiary"); ul.innerHTML = "";
+    if (!items.length) ul.appendChild(el("li", { text: "No plenary sittings or relevant committee meetings in the next three weeks." }));
+    items.slice(0, 20).forEach(function(i){
+      ul.appendChild(el("li", null, [
+        el("strong", { text: (i.EventType === "Sitting of the Assembly" ? "Plenary sitting" : i.OrganisationName.trim()) }),
+        el("div", { "class":"meta", text: i.Weekday + " " + fmtDate(i.EventDate) + (i.StartTime ? ", " + i.StartTime.slice(11,16) : "") + " · " + (i.Address || "") })
+      ]));
+    });
+  }).catch(function(){ failed("niDiary", "the business diary", "https://www.niassembly.gov.uk/assembly-business/business-diary/"); });
+
+  loadNIPlenary();
+  niQuickChips();
+
+  get("/nia/hansard.asmx/GetAllHansardReports_JSON").then(function(d){
+    var reps = arr(d.AllHansardComponentsList && d.AllHansardComponentsList.HansardComponent).slice(0, 40);
+    var sel = $("niHDate"); sel.innerHTML = "";
+    reps.forEach(function(r){ sel.appendChild(el("option", { value: r.PlenaryDate.slice(0,10) + "|" + r.ReportDocId, text: fmtDate(r.PlenaryDate) })); });
+  }).catch(function(){ failed("niHList", "the Official Report", "https://aims.niassembly.gov.uk/officialreport/officialreport.aspx"); });
+}
+
+function loadNIPlenary(){
+  $("niPlCount").textContent = "Searching…"; $("niPlList").innerHTML = "";
+  get("/nia/plenary.asmx/GetPlenaryItemsPlenaryDate_JSON?startDate=" + $("niFrom").value + "&endDate=" + $("niTo").value).then(function(d){
+    niPlenary = arr(d.PlenaryList && d.PlenaryList.Plenary);
+    var types = {}; niPlenary.forEach(function(p){ types[p.PlenaryType] = 1; });
+    var sel = $("niPlType"), cur = sel.value; sel.innerHTML = '<option value="">Any</option>';
+    Object.keys(types).sort().forEach(function(t){ sel.appendChild(el("option", { value: t, text: t })); });
+    sel.value = cur; renderNIPlenary();
+  }).catch(function(){ failed("niPlList", "plenary business", "https://aims.niassembly.gov.uk/plenary/search.aspx"); $("niPlCount").textContent = ""; });
+}
+function renderNIPlenary(){
+  var q = $("niPlQ").value.trim().toLowerCase(), type = $("niPlType").value;
+  var list = niPlenary.filter(function(p){
+    return (!type || p.PlenaryType === type) && (!q || ((p.Title || "") + " " + (p.Text || "")).toLowerCase().indexOf(q) > -1);
+  }).sort(function(a, b){ return (b.PlenaryDate || "").localeCompare(a.PlenaryDate || ""); });
+  var ul = $("niPlList"); ul.innerHTML = "";
+  $("niPlCount").textContent = list.length + " item" + (list.length === 1 ? "" : "s") + " between " + fmtDate($("niFrom").value) + " and " + fmtDate($("niTo").value) + ".";
+  list.slice(0, 60).forEach(function(p){
+    var href = "https://aims.niassembly.gov.uk/plenary/details.aspx?&ses=0&doc=" + encodeURIComponent(p.DocumentID) + "&pn=0&sid=vd";
+    var tags = tagTopics((p.Title || "") + " " + (p.Text || ""));
+    ul.appendChild(el("li", null, [
+      el("h3", null, [link(p.Title || p.PlenaryType, href)]),
+      el("div", { "class":"meta", text: p.PlenaryType + (p.MotionCategory ? " (" + p.MotionCategory + ")" : "") + " · for " + fmtDate(p.PlenaryDate) + " · tabled " + fmtDate(p.TabledDate) }),
+      el("div", null, tags.map(function(id){ return el("span", { "class":"tag", text: TOPICS.filter(function(x){ return x.id === id; })[0].label }); }))
+    ]));
+  });
+}
+$("niPlForm").addEventListener("submit", function(e){ e.preventDefault(); loadNIPlenary(); });
+$("niPlType").addEventListener("change", renderNIPlenary);
+
+function niQuickChips(){
+  var box = $("niQChips"); box.innerHTML = "";
+  CONFIG.niQuickSearches.forEach(function(s){
+    var c = el("button", { "class":"chip", type:"button", text: s });
+    c.addEventListener("click", function(){ $("niQQ").value = s; searchNIQ(); });
+    box.appendChild(c);
+  });
+}
+function searchNIQ(){
+  var q = $("niQQ").value.trim(); if (!q) return;
+  $("niQCount").textContent = "Searching…"; $("niQList").innerHTML = ""; $("niQMore").hidden = true;
+  get("/nia/questions.asmx/GetQuestionsBySearchText_JSON?searchText=" + encodeURIComponent(q)).then(function(d){
+    niQ = arr(d.QuestionsList && d.QuestionsList.Question).sort(function(a, b){ return (b.TabledDate || "").localeCompare(a.TabledDate || ""); });
+    niQShown = 0; renderNIQ();
+  }).catch(function(){ failed("niQList", "Assembly questions", "https://aims.niassembly.gov.uk/questions/search.aspx"); $("niQCount").textContent = ""; });
+}
+function renderNIQ(){
+  var next = niQ.slice(niQShown, niQShown + 20);
+  next.forEach(function(x){
+    var href = "https://aims.niassembly.gov.uk/questions/printquestionsummary.aspx?docid=" + encodeURIComponent(x.DocumentId);
+    var t = (x.QuestionText || "").trim();
+    $("niQList").appendChild(el("li", null, [
+      el("h3", null, [link(x.Reference, href)]),
+      el("div", { "class":"meta", text: (x.QOralAnswerRequested === "true" ? "Oral" : "Written") + " question · tabled " + fmtDate(x.TabledDate) }),
+      el("p", { text: t.length > 300 ? t.slice(0, 300).replace(/\s+\S*$/, "") + "…" : t })
+    ]));
+  });
+  niQShown += next.length;
+  $("niQCount").textContent = niQ.length ? "Showing " + niQShown + " of " + niQ.length + " questions, newest first." : "No questions found.";
+  $("niQMore").hidden = niQShown >= niQ.length;
+}
+$("niQForm").addEventListener("submit", function(e){ e.preventDefault(); searchNIQ(); });
+$("niQMore").addEventListener("click", renderNIQ);
+
+$("niHForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var v = $("niHDate").value.split("|"), date = v[0], doc = v[1], q = $("niHQ").value.trim().toLowerCase();
+  var reportUrl = "https://aims.niassembly.gov.uk/officialreport/report.aspx?&eveDate=" + date.replace(/-/g, "/") + "&docID=" + doc;
+  $("niHCount").textContent = "Reading the report…"; $("niHList").innerHTML = "";
+  get("/nia/hansard.asmx/GetHansardComponentsByPlenaryDate_JSON?plenaryDate=" + date).then(function(d){
+    var comps = arr(d.AllHansardComponentsList && d.AllHansardComponentsList.HansardComponent);
+    var heads = comps.filter(function(c){ return /Header/i.test(c.ComponentType); });
+    var hits = q ? comps.filter(function(c){ return (c.ComponentText || "").toLowerCase().indexOf(q) > -1; }) : heads;
+    $("niHCount").innerHTML = "";
+    $("niHCount").appendChild(document.createTextNode((q ? hits.length + " passage" + (hits.length === 1 ? "" : "s") + " mention “" + q + "”" : "Items of business") + " on " + fmtDate(date) + ". "));
+    $("niHCount").appendChild(link("Read the full report", reportUrl));
+    hits.slice(0, 40).forEach(function(c){
+      var t = (c.ComponentText || "").trim();
+      $("niHList").appendChild(el("li", null, [
+        c.MemberName || c.ComponentHeader ? el("div", { "class":"meta", text: [c.MemberName, c.ComponentType].filter(Boolean).join(" · ") }) : null,
+        el("p", { text: t.length > 400 ? t.slice(0, 400).replace(/\s+\S*$/, "") + "…" : t })
+      ]));
+    });
+  }).catch(function(){ failed("niHList", "that sitting's report", reportUrl); $("niHCount").textContent = ""; });
+});
+
+/* ---------- Start ---------- */
+function noRelay(){
+  status("Live data is not available just now. Every section links to the official source instead: the Bill on the Parliament website, Hansard, and the Assembly's AIMS portal.");
+}
+renderTopicGrid();
+loadBill(CONFIG.bills[0]);
+if (qs.get("tab") && tabs.indexOf(qs.get("tab")) > -1) showTab(qs.get("tab"));
+})();
+</script>
+</body>
+</html>

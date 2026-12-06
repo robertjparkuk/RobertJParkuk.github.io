@@ -36,6 +36,8 @@ Local storage is covered by the same rules as cookies (the Privacy and Electroni
 
 The other tools and guides don't save anything.
 
+The [Bill Tracker]({{ '/tools/bill-tracker.html' | relative_url }}) saves nothing either. It reads Parliament's and the Northern Ireland Assembly's public data through a small relay I run on Cloudflare, because those services can't be read directly from another website. The relay passes on only the search you make, keeps no logs and sets no cookies; Cloudflare handles the connection, including your IP address, under [its own privacy policy](https://www.cloudflare.com/privacypolicy/).
+
 ## The installable web app (Carbon Ready – Two Regimes)
 
 If you add [Carbon Ready – Two Regimes]({{ '/app/' | relative_url }}) to your home screen, your browser keeps copies of some of this site's own pages, styles and fonts on your device so the tools open without a connection. Those copies are this site's public pages only. Nothing you enter is included, and nothing is sent to me or to anyone else. Removing the app from your device, or clearing the site's data in your browser settings, deletes the copies. If you use your phone's keyboard microphone to dictate into a tool, the speech is handled by your phone's own software under your phone maker's privacy terms, not by this site.

@@ -1,0 +1,19 @@
+name = "rjp-parliament-relay"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Only public parliamentary data passes through; no need to keep request logs.
+[observability]
+enabled = false
+
+# Weekday evenings: save a copy only if the Commons, the Lords or the Assembly sat that day.
+# Sunday morning: save a copy regardless (the weekly fallback). Times are UTC.
+[triggers]
+crons = ["30 22 * * 1-5", "0 6 * * 0"]
+
+# Last good copy of the tracker's core requests, served if a service is down.
+# Create with: npx wrangler kv namespace create SNAPSHOT
+# then paste the id it prints below.
+[[kv_namespaces]]
+binding = "SNAPSHOT"
+id = "PASTE_KV_NAMESPACE_ID_HERE"
