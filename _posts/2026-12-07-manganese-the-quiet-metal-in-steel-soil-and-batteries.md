@@ -131,7 +131,7 @@ COSHH applies, particularly to welding fume, which contains manganese. HSE treat
 - **Cobalamin (vitamin B12).** The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
-- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set by the British Geological Survey's criticality assessment (2024).
+- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the government's Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
 - **Inhalable and respirable fractions.** Dust that can be breathed in, and the finer part of it that reaches the deep lung.

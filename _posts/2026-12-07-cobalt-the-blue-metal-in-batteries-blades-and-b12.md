@@ -130,7 +130,7 @@ COSHH applies. Cobalt is a respiratory and skin sensitiser and the metal is now 
 - **Cobalamin (vitamin B12).** The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
-- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set by the British Geological Survey's criticality assessment (2024).
+- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the government's Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
 - **Domain (magnetic).** A small region of a magnetic material where the electron magnets all point the same way.
 - **Due diligence.** Checks a company must make on its supply chain. The EU Batteries Regulation requires them for cobalt, lithium, nickel and graphite from 18 August 2027.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
