@@ -13,6 +13,8 @@ element: Cr
 
 [See Chromium in the interactive periodic table]({{ '/tools/periodic-table.html#cr' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Chromium has a full briefing in the *Under pressure: the CBAM metals and hydrogen* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/chromium-the-shine-on-stainless-and-the-hexavalent-problem/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/chromium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Chromium makes the stainless steel used in energy plant, food processing and chemical works.

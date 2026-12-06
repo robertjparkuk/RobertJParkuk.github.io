@@ -13,6 +13,8 @@ element: Fe
 
 [See Iron in the interactive periodic table]({{ '/tools/periodic-table.html#fe' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Iron has a full briefing in the *Under pressure: the CBAM metals and hydrogen* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/iron-and-steel-the-metal-under-the-carbon-border/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/iron-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Blast-furnace steel is one of the largest industrial CO₂ sources; scrap and hydrogen-based routes cut it. Iron and steel are CBAM goods. Iron in the ocean limits plankton growth in some seas.
