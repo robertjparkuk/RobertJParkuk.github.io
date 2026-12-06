@@ -14,7 +14,7 @@ A = {
  'Closed shell': (r'closed (inner )?shell|full (outer )?shell', 'An electron shell with every place filled. Atoms with closed outer shells, the noble gases, barely react.'),
  'COSHH': (r'\bCOSHH\b', 'The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.'),
  'Covalent radius': (r'covalent radius|covalent radii', 'Half the distance between two identical atoms bonded together; a standard measure of atomic size.'),
- 'Critical minerals': (r'critical mineral', 'Minerals that matter to the economy and have supply risks. The UK list is set by the British Geological Survey\'s criticality assessment (2024).'),
+ 'Critical minerals': (r'critical mineral', 'Minerals that matter to the economy and have supply risks. The UK list is set in the government\'s Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey\'s 2024 criticality assessment.'),
  'Domain (magnetic)': (r'\bdomains?\b', 'A small region of a magnetic material where the electron magnets all point the same way.'),
  'Due diligence': (r'due diligence', 'Checks a company must make on its supply chain. The EU Batteries Regulation requires them for cobalt, lithium, nickel and graphite from 18 August 2027.'),
  'Eddy current': (r'eddy current', 'A loop of electric current induced inside a piece of metal by a changing magnetic field. It heats the metal.'),
