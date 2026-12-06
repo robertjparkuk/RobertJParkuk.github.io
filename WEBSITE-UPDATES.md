@@ -39,7 +39,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
   - **The sails come back:** wind-assisted cargo ships, 2022 to 2026, with the industry forecast for 2027 (IWSA).
 - **Tools page:** card added under "Maps and trackers" in `_data/tools.yml`; thumbnail `assets/tools/world-then-and-now.jpg`.
 - **Licences:** checked 6 December 2026; register in the WORK project (`Work-files/world-then-and-now-licence-register-2026-12-06.md`). All sources used allow reuse with credit; credits are at the foot of the tool.
-- **Not source-checked (general knowledge, for Robert to accept or cut):** the Aral Sea, Lake Urmia and Rondônia story text; the sailing-ship history line; Kwajalein's 2008 date for its first ground-launched orbital flight (GCAT's own first entry there is an air launch in 2000).
+- **Accuracy review (6 December 2026, Robert: "Hold and review the whole project for accuracy"):** every statement on the page was checked against its source. Story text for the three satellite scenes now follows NASA Earth Observatory; unsupported lines were cut (Aral fishing ports, Urmia wells and wind-blown salt, Rondônia protected areas). Kwajalein's 2008 date confirmed in GCAT (Falcon 1, Omelek, 28 September 2008). The sea-ice period averages are credited to Climate.us, not NOAA. Sailing-ship line now names Pamir and Passat (1957). Softened: the CO₂ and launch-site explanations. Held, not merged.
 
 ### v0.82.0 — 4 December 2026 (pull request, for Robert to merge): element compendium, batch 1, Batteries and storage
 
