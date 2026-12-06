@@ -371,6 +371,10 @@ from featured_magnets import F as _B2, CHECKED_B2
 for _s, _v in _B2.items():
     _v.setdefault('checked', CHECKED_B2); F[_s] = _v
 
+from featured_cbam import F as _B3, CHECKED_B3
+for _s, _v in _B3.items():
+    _v.setdefault('checked', CHECKED_B3); F[_s] = _v
+
 def series_members(sym):
     s = F[sym]['series']
     return [k for k in F if F[k]['series'] == s]
