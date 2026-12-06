@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.84.1 — 6 December 2026 (pull request, for Robert to merge): X version of the SPS short link
+
+*Robert, 6 December 2026 (WORK), on a short link for the Twelve Predictions teaser posts: "Yes prepare it".*
+
+- New short link `/go/sps-x/` to the SPS deal post, tagged for X (`utm_source=x`), with Open Graph and X card tags so the preview image shows.
+- `/go/sps/` (LinkedIn) keeps its address and tracking tag and gains the same preview tags.
+- For the teaser posts of Tue 8 and Thu 10 December 2026 (Master List cards x-12p-teaser-tue-20261208 and x-12p-teaser-thu-20261210). No page content changed.
+
 ### v0.82.0 — 4 December 2026 (pull request, for Robert to merge): element compendium, batch 1, Batteries and storage
 
 *Robert, 4 December 2026 (WORK): "Do it in the batches. One pull request."; the paper's title per Robert at 21:50: "it should be together in Electric Dreams".*
