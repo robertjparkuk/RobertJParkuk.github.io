@@ -43,7 +43,7 @@ Zinc prices follow construction and car-making.
 
 ## In Northern Ireland
 
-Ireland's Tara mine, near Navan, is one of Europe's largest zinc mines.
+The nearest large zinc mine is across the border: Ireland's Tara mine, near Navan in County Meath, is one of Europe's largest.
 
 ## Quirks
 

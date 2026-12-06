@@ -25,6 +25,19 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.84.0 — 6 December 2026 (pull request, for Robert to merge): panel fixes of 23 and 30 November, and who you contract with
+
+*Robert, 6 December 2026 (WORK): "On the website - build it!"*
+
+- **One dated CBAM line.** Every "no country is exempt" or "EU included" line now says the UK intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027, that HMRC published draft legislation on 23 November 2026, and that it is not law yet (GOV.UK, read 5 December 2026). Pages: CBAM Desk, the 2027 CBAM and 2028 ETS horizon posts, the carbon-deal and twelve-dates posts, the bolts post, the metals and construction briefings and dashboards, the Regulatory Horizon (page, JSON and CSV), the ESG Regime Tracker and the Incoterms Chooser.
+- **Republic to NI is a customs question.** Statements that goods entering Northern Ireland from the Republic are UK CBAM imports are now marked as my reading and sent to a customs adviser: Working with me ("safe to state" list), the sample review, the 2027 horizon post, the Regulatory Horizon, the ESG tracker, the Incoterms Chooser, the metals dashboard and the home slide.
+- **Gates.** Quotation, tender, framework and consortium wording on the home page, Contact, Public sector, Services and Working with me is held behind `pi_cover`. The home card link reads "Free first call on the CBAM Desk" until both gates clear, and Services no longer says "fixed-price" while they are shut. The home card says "Public affairs" rather than "Lobbying". `LAUNCH-GATES.md` updated.
+- **Who you contract with** (decision of 24 November 2026): new section on Working with me and a line on Services. You contract with Robert, who engages the specialists as subcontractors; two exceptions, multi-party and subcontractor.
+- **Corrections.** Mobuoy: the sentencing of 6 June 2025 is now shown, citing [2025] NICC 13 (judiciaryni.uk). Zinc: the Tara mine is in County Meath, not Northern Ireland.
+- **Checked and left as they are.** SF6 lifetime of 1,000 years (the page cites IPCC AR6 Table 7.SM.7, whose GWP values it uses; not re-read today). EUDR and small timber firms on 30 December 2026 (European Commission, 13 July 2026: micro and small operators already under the EU Timber Regulation apply from 30 December 2026). FuelEU Maritime line (no error found).
+- **Footer VAT line:** already fixed in v0.80.0.
+- **Not in this release:** the sausage dashboard's "mid-2027", the ESG tracker's other rows, the two guides, the antimony and gallium pages, the fracking Bill status, the cross-page figures, the neutrality set and website terms.
+
 ### v0.82.0 — 4 December 2026 (pull request, for Robert to merge): element compendium, batch 1, Batteries and storage
 
 *Robert, 4 December 2026 (WORK): "Do it in the batches. One pull request."; the paper's title per Robert at 21:50: "it should be together in Electric Dreams".*

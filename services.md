@@ -19,7 +19,7 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 | [PFAS](#pfas-forever-chemicals) | Led by me, with technical support on operations |
 | [Public affairs and communications](#public-affairs-and-communications) | Me alone |
 
-"Led by me" means I am your client manager and project lead from start to finish. See [who I work with]({{ '/working-with/' | relative_url }}).
+"Led by me" means I am your client manager and project lead from start to finish. You contract with me, and I engage the specialists as my subcontractors; the proposal names each one before work starts. See [who I work with]({{ '/working-with/' | relative_url }}).
 
 ## CBAM and CSRD
 
@@ -32,7 +32,7 @@ Northern Ireland manufacturers often trade into both the UK and EU markets, whic
 - what emissions and supply-chain data you'll need, and where to get it
 - how to prepare without building a reporting burden you don't need
 
-{% if site.aml_supervised and site.pi_cover %}For fixed-price help, from a £550 written Answer to a monthly desk, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% else %}For fixed-price CBAM help, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}), where you can book a free first call.{% endif %}
+{% if site.aml_supervised and site.pi_cover %}For fixed-price help, from a £550 written Answer to a monthly desk, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% else %}For CBAM help, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}), where you can book a free first call.{% endif %}
 
 **Free tools:** [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) · [Is my part a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) · [UK CBAM Countdown]({{ '/tools/uk-cbam-countdown.html' | relative_url }}) · [Which EU rules apply to me?]({{ '/tools/which-eu-rules-apply.html' | relative_url }})
 
@@ -124,7 +124,7 @@ Where the law requires it, I will be on the Register of Consultant Lobbyists bef
 
 ## Councils, public bodies and trade bodies
 
-I also work with district councils, public bodies and trade associations: carbon baselines for council operations, climate planning, waste and public realm, pollution and nuisance, contaminated land readiness, member briefings and consultation responses. I'm open to quotations, supplier frameworks and tenders. [See public sector services]({{ '/public-sector/' | relative_url }}).
+I also work with district councils, public bodies and trade associations: carbon baselines for council operations, climate planning, waste and public realm, pollution and nuisance, contaminated land readiness, member briefings and consultation responses. {% if site.pi_cover %}I'm open to quotations, supplier frameworks and tenders. {% endif %}[See public sector services]({{ '/public-sector/' | relative_url }}).
 
 ## How I work
 

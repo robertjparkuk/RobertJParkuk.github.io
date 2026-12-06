@@ -6,7 +6,7 @@ Every change made because something is not yet in place is listed here, with the
 
 | Switch | Turn to `true` when | What it turns back on |
 |---|---|---|
-| `pi_cover` | Professional indemnity cover is bound and the certificate is in hand | Working-with page says cover is held. Together with `aml_supervised`, the CBAM advice products |
+| `pi_cover` | Professional indemnity cover is bound and the certificate is in hand | Working-with page says cover is held. The quotation, tender, framework and consortium wording on the home page, Contact, Public sector, Services and Working with me (held since v0.84.0). Together with `aml_supervised`, the CBAM advice products |
 | `aml_supervised` | HMRC anti-money-laundering supervision is in place, or a professional adviser confirms in writing that it is not needed | Together with `pi_cover`, the CBAM advice products: the Readiness Review, short written answers, Importer Readiness, first return and the CBAM Desk subscription, with their buttons and prices across the site |
 | `vat_registered` | HMRC confirms VAT registration (**cleared 30 Nov 2026**: HMRC letter of 21 Nov, VAT registration 533 9743 66, effective 1 Oct 2026; switched on in v0.80.0) | Footer, Terms and CBAM Desk terms show the VAT number and read "All prices exclude VAT, which is charged at the prevailing rate"; schema carries vatID |
 
@@ -20,7 +20,7 @@ To reverse, set the switch back to `false` and run the script again.
 
 ## What each switch controls
 
-**Pages that read the switches directly (Liquid):** `index.html` (home slides), `services.md`, `cbam-desk.md` (booking note, VAT line), `cbam-desk/is-it-a-cbam-good.md`, `working-with.md` (PI line), `_posts/2026-11-11-twelve-dates-to-easter.md`, `_posts/2026-11-10-catholic-church-science-business-environment.md`.
+**Pages that read the switches directly (Liquid):** `index.html` (home slides, the CBAM card link and the public-sector band), `contact.md`, `public-sector.md`, `services.md`, `cbam-desk.md` (booking note, VAT line), `cbam-desk/is-it-a-cbam-good.md`, `working-with.md` (PI line), `_posts/2026-11-11-twelve-dates-to-easter.md`, `_posts/2026-11-10-catholic-church-science-business-environment.md`.
 
 **Pages flipped by the script** (registry: `_scripts/launch_gates_registry.json`, gate "advice"): `tools/uk-cbam-countdown.html`, `tools/dashboards/cbam-exposure-tracker.html`, `tools/dashboards/ni-regulatory-horizon.html` and its build script `_scripts/dashboards/horizon_build.py`, `blog/focus-on-metals-manufacturing-november-2026/index.html`.
 
