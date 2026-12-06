@@ -146,7 +146,7 @@ COSHH applies to samarium and cobalt dusts in magnet manufacture and grinding. C
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **Critical and strategic raw materials (EU).** Materials listed in Annexes I (strategic) and II (critical) of the EU Critical Raw Materials Act, Regulation (EU) 2024/1252, in force from 23 May 2024.
-- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
+- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the government's Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
 - **Curie temperature.** The temperature above which a ferromagnet loses its permanent magnetism because heat scrambles the alignment of its atoms.
 - **Dual-use export controls.** Licensing of goods that have both civil and military uses. China added several rare earths to its dual-use list on 4 April 2025.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.

@@ -9,6 +9,8 @@ card: /assets/creatives/phosphorus-briefing/card-1200x627.jpg
 
 *Element 15 grows our grass and our crops. Spread too much, and it grows algae instead.*
 
+**Updated 6 December 2026:** corrected the description of the UK critical minerals list, which is set by the government's Critical Minerals Strategy, not by the 2024 British Geological Survey assessment alone.
+
 <figure class="learn-figure"><img src="{{ '/assets/learn/periodic-table-p.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type. Phosphorus is picked out in red with its atomic number, symbol, atomic weight and a one-line description. The other seven elements in this series (phosphorus, nitrogen, sulfur, fluorine, antimony, magnesium, carbon and radon) are outlined in red." loading="lazy"><figcaption>Phosphorus in the full periodic table. <a href="{{ '/tools/periodic-table.html' | relative_url }}">Open the interactive table</a> to explore every element.</figcaption></figure>
 
 Every living cell needs phosphorus. It is in DNA, in bones and in the molecule that carries energy around the body. Plants cannot grow without it. That is why farmers spread it, as fertiliser and as slurry.
@@ -20,7 +22,7 @@ The trouble is what happens to the phosphorus that crops do not use. It stays in
 - **Number 15**, group 15, period 3. A reactive non-metal.
 - **Never found free in nature.** It is mined as phosphate rock (apatite) and nearly always meets us as phosphate.
 - **White phosphorus** catches fire on its own in air and is very toxic. **Red phosphorus** is stable and sits on the side of a matchbox.
-- **A critical mineral.** Phosphorus is on the [UK's 2024 critical minerals list](https://www.bgs.ac.uk/news/uk-2024-criticality-assessment/). Most phosphate rock comes from a handful of countries, led by Morocco.
+- **A critical mineral.** Phosphorus is on the [UK critical minerals list](https://www.gov.uk/government/publications/uk-critical-minerals-strategy/critical-minerals-technical-annex) (Critical Minerals Strategy, November 2025, updated January 2026), informed by the [British Geological Survey's 2024 assessment](https://www.bgs.ac.uk/news/uk-2024-criticality-assessment/). Most phosphate rock comes from a handful of countries, led by Morocco.
 
 ## Climate
 
@@ -127,4 +129,4 @@ All sources checked 21 November 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Phosphorus* (PDF)]({{ '/assets/briefings/elements/phosphorus-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Phosphorus* (PDF)]({{ '/assets/briefings/elements/phosphorus-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026 (updated 6 December 2026), not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

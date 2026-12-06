@@ -157,7 +157,7 @@ COSHH applies to zirconium compounds; EH40 sets a limit as zirconium. Zircon flo
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
 - **Cradle to gate.** A life-cycle boundary that counts everything from extraction to the factory gate, but not use or disposal.
-- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
+- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the government's Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electrolyser.** A device that splits water into hydrogen and oxygen using electricity. A solid oxide electrolyser is a solid oxide fuel cell run in reverse.
 - **Electrolyte.** The material between the electrodes that lets ions through but not electrons.

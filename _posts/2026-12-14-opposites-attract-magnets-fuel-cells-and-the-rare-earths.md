@@ -137,7 +137,7 @@ Three lessons come out of the briefings:
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
 - **Cradle to gate.** A life-cycle boundary that counts everything from extraction to the factory gate, but not use or disposal.
 - **Critical and strategic raw materials (EU).** Materials listed in Annexes I (strategic) and II (critical) of the EU Critical Raw Materials Act, Regulation (EU) 2024/1252, in force from 23 May 2024.
-- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
+- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the government's Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
 - **Curie temperature.** The temperature above which a ferromagnet loses its permanent magnetism because heat scrambles the alignment of its atoms.
 - **Domain (magnetic).** A small region of a magnetic material where the electron magnets all point the same way.
 - **Dual-use export controls.** Licensing of goods that have both civil and military uses. China added several rare earths to its dual-use list on 4 April 2025.

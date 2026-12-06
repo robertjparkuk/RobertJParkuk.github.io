@@ -148,7 +148,7 @@ COSHH applies to cerium oxide polishing dust and slurries and to cerium salts. T
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
 - **Critical and strategic raw materials (EU).** Materials listed in Annexes I (strategic) and II (critical) of the EU Critical Raw Materials Act, Regulation (EU) 2024/1252, in force from 23 May 2024.
-- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
+- **Critical minerals.** Minerals that matter to the economy and have supply risks. The UK list is set in the government's Critical Minerals Strategy technical annex (GOV.UK, November 2025, updated January 2026), informed by the British Geological Survey's 2024 criticality assessment.
 - **Economic allocation.** Sharing a process's burden between co-products in proportion to their market value; see Allocation.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electrode.** A conductor where electrons enter or leave a cell: the anode or the cathode.
