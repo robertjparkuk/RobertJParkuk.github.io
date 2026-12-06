@@ -10,6 +10,7 @@ Writes:
   magnet-turbine.svg        rare earths per MW by drive type; a 15 MW direct-drive turbine
   supply-shares.svg         leading supplier's share for each supply chain
   carbon-footprints.svg     cradle-to-gate kg CO2e per kg (log scale)
+  turbine-life-cycle.svg    a wind turbine's life, extension and end-of-life route for each part
 """
 import math
 from graphics import head, T, foot, arrow_defs, atom_card, trends, RED, INK, MUTED, RULE, PALE, BLUE, e
@@ -200,9 +201,55 @@ def turbine():
     o.append(T(24, cy + 72, 'About 3.6 tonnes in all. The neodymium alone equals about 2,700 electric-car motors at roughly 1 kg each (RAEng NEPC).', 12, MUTED))
     return foot(o, W, H, 'Source: EU Joint Research Centre, Material requirements for wind turbines (JRC139701); RAEng NEPC, Windfall.')
 
+def life_cycle():
+    W, H = 800, 560
+    o = head(W, H, 'The life cycle of a wind turbine',
+             'Timeline: build, then 20 to 25 years of design life, then 5 to 10 years of life extension, with formal assessment from year 17 to 20 onshore. '
+             'About half of UK onshore turbines are modelled to be decommissioned after 32 years, offshore after about 30. Below, where each part goes at the end: '
+             'tower and nacelle steel to scrap and electric-arc steelmaking; copper and aluminium to metal recyclers; magnets to recyclers in Belfast and Birmingham; '
+             'foundation concrete often only partly removed; blades reused, ground into fillers or boards, burned in cement kilns, chemically recycled, or landfilled where allowed.')
+    o.append(T(24, 38, 'A wind turbine from build to second life', 20, INK, 700))
+    o.append(T(24, 58, 'Most of the mass is easy to recycle. The blades and the buried concrete are the hard parts.', 12.5, MUTED))
+    # timeline
+    x0, x1, y = 40, 760, 120
+    yr = lambda v: x0 + (x1 - x0) * v / 40
+    o.append(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{RULE}" stroke-width="2"/>')
+    o.append(f'<rect x="{yr(0):.1f}" y="{y-14}" width="{yr(25)-yr(0):.1f}" height="28" fill="{INK}"/>')
+    o.append(f'<rect x="{yr(25):.1f}" y="{y-14}" width="{yr(35)-yr(25):.1f}" height="28" fill="{RED}"/>')
+    o.append(f'<rect x="{yr(17):.1f}" y="{y+16}" width="{yr(20)-yr(17):.1f}" height="6" fill="{RED}"/>')
+    o.append(T((yr(0)+yr(25))/2, y + 5, 'Design life: 20 to 25 years', 13, '#fff', 700, 'middle'))
+    o.append(T((yr(25)+yr(35))/2, y + 5, 'Extension: +5 to 10', 12, '#fff', 700, 'middle'))
+    o.append(T(yr(18.5), y + 40, 'life assessment, year 17 to 20 (onshore)', 11, RED, 400, 'middle'))
+    for v in (0, 10, 20, 30, 40):
+        o.append(T(yr(v), y - 22, f'year {v}', 11, MUTED, 400, 'middle'))
+    o.append(f'<line x1="{yr(32):.1f}" y1="{y-30}" x2="{yr(32):.1f}" y2="{y+60}" stroke="{INK}" stroke-dasharray="4 3"/>')
+    o.append(T(yr(32) + 4, y + 74, 'half of UK onshore fleet out by year 32 (modelled)', 11, INK, 700, 'middle'))
+    # routes table
+    rows = [
+        ('Tower, nacelle frame, gearbox', 'steel and cast iron', 'Scrap merchant, then electric-arc steelmaking', 'Easy'),
+        ('Cables, generator windings', 'copper, aluminium', 'Metal recyclers', 'Easy'),
+        ('Generator magnets', 'NdFeB (direct drive)', 'Ionic Technologies, Belfast; HyProMag, Birmingham', 'Possible'),
+        ('Foundation (onshore)', 'reinforced concrete', 'Often only partly removed; the rest stays buried', 'Partly'),
+        ('Blades and nacelle cover', 'glass or carbon fibre in resin', 'Reuse; grinding (Plaswire, Lurgan); cement kilns; chemical recycling', 'Hard'),
+    ]
+    ty = 230
+    o.append(T(24, ty, 'Part', 12.5, MUTED, 700)); o.append(T(250, ty, 'Made of', 12.5, MUTED, 700))
+    o.append(T(420, ty, 'Where it goes', 12.5, MUTED, 700)); o.append(T(776, ty, 'Recovery', 12.5, MUTED, 700, 'end'))
+    for i, (a, b, c, d) in enumerate(rows):
+        yy = ty + 30 + i * 50
+        o.append(f'<line x1="24" y1="{yy-18}" x2="776" y2="{yy-18}" stroke="#eee"/>')
+        col = RED if d in ('Hard', 'Partly') else INK
+        o.append(T(24, yy, a, 13, INK, 700)); o.append(T(250, yy, b, 12.5, INK))
+        words = c.split('; ')
+        line1 = '; '.join(words[:2]); line2 = '; '.join(words[2:])
+        o.append(T(420, yy, line1, 12, INK))
+        if line2: o.append(T(420, yy + 16, line2, 12, INK))
+        o.append(T(776, yy, d, 13, col, 700, 'end'))
+    return foot(o, W, H, 'Sources: DESNZ RAF020/2526 (2026); ORE Catapult (2021); WindEurope (2025).')
+
 def build():
     files = {f'atom-{s.lower()}.svg': atom_card(s) for s in BATCH}
     files.update({'periodic-trends-b2.svg': trends(BATCH), 'rare-earths-row.svg': rare_row(), 'sofc.svg': sofc(),
                   'neutron-absorption.svg': neutron(), 'magnet-turbine.svg': turbine(), 'supply-shares.svg': supply(),
-                  'carbon-footprints.svg': carbon()})
+                  'carbon-footprints.svg': carbon(), 'turbine-life-cycle.svg': life_cycle()})
     return files
