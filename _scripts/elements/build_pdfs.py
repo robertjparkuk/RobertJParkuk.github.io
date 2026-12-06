@@ -35,6 +35,7 @@ body{font-family:'SS3',sans-serif;font-size:9.8pt;line-height:1.48;color:#2b2b2b
 .eyebrow{font-family:'PM',monospace;font-size:7.6pt;letter-spacing:.12em;text-transform:uppercase;color:#a61c1c;margin:4px 0 4px}
 h1{font-family:'SS4',serif;font-weight:600;font-size:21pt;line-height:1.15;color:#1a1a1a;margin:0 0 6px}
 .lead{font-family:'SS4',serif;font-size:11.2pt;line-height:1.45;margin:0 0 10px}
+blockquote{border-left:4px solid #a61c1c;background:#f7eeee;margin:10px 0;padding:6px 12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}blockquote p{margin:4px 0}
 .table{margin:4px 0 12px;break-inside:avoid}
 .table img{width:100%%;display:block;border:1px solid #e3dedb}
 .table p{font-size:7.8pt;color:#5a5a5a;margin:3px 0 0}

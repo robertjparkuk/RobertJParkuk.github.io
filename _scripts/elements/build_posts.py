@@ -31,7 +31,7 @@ PAPERS = [dict(tmpl='_electric-dreams', slug='together-in-electric-dreams', date
                post='/blog/2026/12/together-in-electric-dreams/',
                pdf='/assets/briefings/elements/together-in-electric-dreams.pdf', batch=1, related='paper'),
           dict(tmpl='_opposites-attract', slug='opposites-attract-magnets-fuel-cells-and-the-rare-earths', date=DATE_B2, time='06:30:00',
-               checked=CHECKED_B2, series=SERIES_B2, title='Opposites Attract',
+               checked='6 December 2026', series=SERIES_B2, title='Opposites Attract',
                post='/blog/2026/12/opposites-attract-magnets-fuel-cells-and-the-rare-earths/',
                pdf='/assets/briefings/elements/opposites-attract.pdf', batch=2, related='paper2')]
 
