@@ -10,7 +10,7 @@ description: "Molybdenum explained: how a few per cent stiffens steel and protec
 
 <figure class="learn-figure"><img src="{{ '/assets/learn/periodic-table-mo.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type. Molybdenum is picked out in red with its atomic number, symbol, atomic weight and a one-line description. The other 5 elements in this series (hydrogen, iron, aluminium, chromium and titanium) are outlined in red." loading="lazy"><figcaption>Molybdenum in the full periodic table. <a href="{{ '/tools/periodic-table.html' | relative_url }}">Open the interactive table</a> to explore every element.</figcaption></figure>
 
-Molybdenum is a silvery-grey metal with one of the highest melting points of any element, 2,623 °C. About three-quarters of it is used in steels and cast iron, as ferromolybdenum or technical molybdenum oxide. World mine production was about 260,000 tonnes in 2025: China about 97,000, Chile 42,000, the United States 40,000 and Peru 39,000 ([USGS Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-molybdenum.pdf)).
+Molybdenum is a silvery-grey metal with one of the highest melting points of any element, 2,623 °C. Most of it is used as an alloying agent in steel, cast iron and superalloys (USGS), as ferromolybdenum or technical molybdenum oxide. World mine production was about 260,000 tonnes in 2025: China about 97,000, Chile 42,000, the United States 40,000 and Peru 39,000 ([USGS Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-molybdenum.pdf)).
 
 ## The element in one minute
 

@@ -6,7 +6,7 @@ image: /assets/learn/periodic-table-ti.png
 description: "Titanium explained: why most of it ends up as white pigment, not metal; the Kroll process; why titanium metal is so costly in energy and carbon; China's share of sponge and pigment; the court ruling that annulled titanium dioxide's carcinogen label; and Belfast's aerospace industry."
 ---
 
-*Element 22 is as strong as many steels at a little under 60% of the weight, and it shrugs off seawater and the human body. Yet about nine-tenths of the titanium mined never becomes metal at all. It becomes the white in paint, plastic and paper.*
+*Element 22 is as strong as many steels at a little under 60% of the weight, and it shrugs off seawater and the human body. Yet most of the titanium mined never becomes metal at all. It becomes the white in paint, plastic and paper.*
 
 <figure class="learn-figure"><img src="{{ '/assets/learn/periodic-table-ti.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type. Titanium is picked out in red with its atomic number, symbol, atomic weight and a one-line description. The other 5 elements in this series (hydrogen, iron, aluminium, chromium and molybdenum) are outlined in red." loading="lazy"><figcaption>Titanium in the full periodic table. <a href="{{ '/tools/periodic-table.html' | relative_url }}">Open the interactive table</a> to explore every element.</figcaption></figure>
 

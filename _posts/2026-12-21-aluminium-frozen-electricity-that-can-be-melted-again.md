@@ -16,7 +16,7 @@ Aluminium is a light, silvery metal, a third the density of steel, that does not
 
 - **Number 13,** in the p-block. Configuration [Ne] 3s² 3p¹. Forms Al³⁺.
 - **Common but locked up:** about 8% of the Earth's crust, almost all of it bound to oxygen and silicon in clays and rocks.
-- **From bauxite:** roughly 4 to 6 tonnes of bauxite make 2 tonnes of alumina, which make 1 tonne of aluminium ([International Aluminium Institute](https://international-aluminium.org/)).
+- **From bauxite:** roughly 4 to 6 tonnes of bauxite make 2 tonnes of alumina, which make 1 tonne of aluminium ([International Aluminium Institute, carbon footprint FAQs](https://international-aluminium.org/landing/aluminium-carbon-footprint-faqs/)).
 - **A CBAM good** in the EU (from 1 January 2026) and the UK (imports from 1 January 2027).
 
 ## The chemistry and physics
@@ -50,14 +50,14 @@ Overall: 2 Al₂O₃ + 3 C → 4 Al + 3 CO₂.
 
 ### Worked example 2: the electricity decides
 
-The International Aluminium Institute reports primary aluminium at 14.8 t CO₂e per tonne in 2023, and 10.04 t averaged across all aluminium including recycled metal ([IAI, 13 December 2024](https://international-aluminium.org/global-aluminium-industry-greenhouse-gas-emissions-intensity-reduction-continues-with-total-emissions-below-2020-peak)). For primary metal the range runs from about 4.5 to 22 t CO₂e per tonne; buyers' definitions of "low-carbon aluminium" are about 4 t or less ([IAI, low-carbon aluminium factsheet](https://international-aluminium.org/landing/low-carbon-aluminium-factsheet/)).
+The International Aluminium Institute reports primary aluminium at 14.8 t CO₂e per tonne in 2023, and 10.04 t averaged across all aluminium including recycled metal ([IAI, 13 December 2024](https://international-aluminium.org/global-aluminium-industry-greenhouse-gas-emissions-intensity-reduction-continues-with-total-emissions-below-2020-peak)). Most cradle-to-gate footprints for primary metal fall between about 4.5 and 22 t CO₂e per tonne ([IAI, carbon footprint FAQs](https://international-aluminium.org/landing/aluminium-carbon-footprint-faqs/)), and low-carbon brands commonly claim up to 4 t ([IAI, low-carbon aluminium factsheet](https://international-aluminium.org/landing/low-carbon-aluminium-factsheet/)).
 
-- **Why the range is so wide:** smelting uses roughly 14 to 15 MWh of electricity per tonne (author's working figure from published smelter data; not yet verified against IAI statistics). On hydro power at near zero grams per kWh, the electricity adds almost nothing. On coal power at around 900 g per kWh, 14 MWh adds about 13 tonnes.
+- **Why the range is so wide:** smelting uses about 14 MWh of electricity per tonne (the IAI world average was 14,114 kWh per tonne in 2021, as charted by [Statista](https://statista.com/statistics/1116216/aluminum-smelting-energy-intensity); secondary, primary [IAI statistics](https://international-aluminium.org/statistics/primary-aluminium-smelting-energy-intensity/)). On hydro power at near zero grams per kWh, the electricity adds almost nothing. On coal power at around 900 g per kWh, 14 MWh adds about 13 tonnes.
 - **The point for buyers:** two tonnes of identical aluminium ingot can differ by nearly five times in carbon, depending on which grid the smelter sits on.
 
 ### Worked example 3: recycled aluminium
 
-Remelting scrap needs only a small fraction of the energy of smelting, commonly put at about 5%, because the oxygen does not have to be pulled off again.
+Remelting scrap needs only a small fraction of the energy of smelting, because the oxygen does not have to be pulled off again: the IAI puts the saving at about 95% of the energy ([IAI](https://international-aluminium.org/landing/as-well-as-aluminium-recycling-saving-95-of-the-energy-needed-for-primary-aluminium-production-the-recycling-process-saves-a-similar-percentage-in-greenhouse-gas-emissions/)).
 
 - **A drinks can:** about 13 g of aluminium. At the 2023 primary average of 14.8 kg CO₂e per kg, that is about 190 g CO₂e if made from new metal, and a small fraction of that if made from recycled metal.
 - **The catch:** alloys mix in recycling. Scrap from cans and window frames is easier to reuse than mixed scrap from cars, and keeping alloys apart keeps the value.
@@ -74,15 +74,15 @@ Remelting scrap needs only a small fraction of the energy of smelting, commonly 
 |---|---|---|
 | Primary aluminium, global average (2023) | 14.8 | IAI |
 | All aluminium including recycled (2023) | 10.04 | IAI |
-| Primary aluminium, range by power source | 4.5 to 22 | IAI |
+| Primary aluminium, range by power source | 4.5 to 22 | IAI carbon footprint FAQs |
 | "Low-carbon" primary aluminium (buyers' definitions) | ≤ 4 | IAI factsheet |
 | Anode carbon alone, chemistry floor | 1.22 | stoichiometry |
 
 ## Why it matters in Northern Ireland
 
 - **Windows, cladding and trailers.** Northern Ireland firms fabricate aluminium windows, curtain walling, trailers and bodywork. Extrusions and sheet imported from outside the UK may fall under UK CBAM from 2027.
-- **Antrim's bauxite.** Bauxite was worked from the beds between the basalt flows of the Antrim Plateau, including around Glenravel, and mining revived in the Second World War, when about 300,000 tonnes were raised before the last mine, at Templepatrick, closed in November 1945 ([HSTM Network Ireland](https://hstmnetworkireland.org/2024/09/29/larne-from-genesis-to-dismantling-of-an-early-alumina-industry-1894-present-day/); secondary, to be checked against BGS and GSNI records). The same beds carried iron ore.
-- **Larne made alumina.** The British Aluminium Company ran an alumina works at Larne, refining bauxite (partly from Antrim) into alumina for its smelters. It produced from 1895 to 1947 and closed in 1961 (HSTM Network Ireland, secondary).
+- **Antrim's bauxite.** Bauxite was worked from the beds between the basalt flows of the Antrim Plateau, including around Glenravel. Irish bauxite mining had stopped by 1934 but revived in the Second World War, when nearly 300,000 tonnes were raised; in November 1945 the Ministry of Supply decided to close the last mine, at Templepatrick ([HSTM Network Ireland](https://hstmnetworkireland.org/2024/09/29/larne-from-genesis-to-dismantling-of-an-early-alumina-industry-1894-present-day/); secondary). The same beds carried iron ore ([BGS Earthwise](https://earthwise.bgs.ac.uk/index.php/Bulk_minerals,_mineral_resources,_Northern_Ireland)).
+- **Larne made alumina.** The British Aluminium Company's works at Larne was one of the first refineries to use the Bayer process. It made its first alumina on Christmas Day 1895, from Antrim bauxite blended later with French ore, and shipped it to the company's smelter at Foyers in Scotland. Alumina production stopped in April 1947 and the works closed on 1 July 1961 (HSTM Network Ireland, secondary).
 - **Recycling stays local.** Aluminium scrap is valuable and collected widely; keeping it sorted by alloy keeps more of its value here.
 - **Customs:** whether aluminium from the Republic of Ireland into Northern Ireland counts as a UK CBAM import is a customs question; ask a customs adviser.
 
@@ -170,6 +170,7 @@ COSHH applies to aluminium dust from grinding and polishing and to welding fume.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
+- **Cradle to gate.** A life-cycle boundary that counts everything from extraction to the factory gate, but not use or disposal.
 - **Cryolite.** Sodium aluminium fluoride, Na₃AlF₆. Molten, it dissolves alumina in an aluminium smelter cell at about 960 °C.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
@@ -192,7 +193,7 @@ COSHH applies to aluminium dust from grinding and polishing and to welding fume.
 - U.S. Geological Survey, [Mineral Commodity Summaries 2026: aluminum](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf) (February 2026).
 - International Aluminium Institute, [Global aluminium industry greenhouse gas emissions intensity reduction continues](https://international-aluminium.org/global-aluminium-industry-greenhouse-gas-emissions-intensity-reduction-continues-with-total-emissions-below-2020-peak) (13 December 2024); IAI, [Low-carbon aluminium factsheet](https://international-aluminium.org/landing/low-carbon-aluminium-factsheet/).
 - HMRC, [Check if you'll need to register for CBAM](https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam); [Regulation (EU) 2023/956](https://eur-lex.europa.eu/eli/reg/2023/956/oj) as amended by [Regulation (EU) 2025/2083](https://eur-lex.europa.eu/eli/reg/2025/2083/oj).
-- British Geological Survey, [Mineral deposits of the Antrim Lava Group](https://earthwise.bgs.ac.uk/index.php/Mineral_deposits_of_the_Antrim_Lava_Group) (Earthwise).
+- British Geological Survey, [Bulk minerals, mineral resources, Northern Ireland](https://earthwise.bgs.ac.uk/index.php/Bulk_minerals,_mineral_resources,_Northern_Ireland) (Earthwise).
 - HSE, [EH40/2005](https://www.hse.gov.uk/pubns/books/eh40.htm); UNECE, [ADR 2025](https://unece.org/transport/standards/transport/dangerous-goods/adr-2025-agreement-concerning-international-carriage).
 
 Regulatory statements checked 6 December 2026.
