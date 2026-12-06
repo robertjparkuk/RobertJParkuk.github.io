@@ -108,7 +108,7 @@ def hydrogen_carbon():
             o.append(T(x0 + v * sc + 8, y + 21, f'≈{v} kg (20 g CO₂e/MJ)', 14, RED, 700))
     lx = x0 + 2.4 * sc
     o.append(f'<line x1="{lx:.1f}" y1="80" x2="{lx:.1f}" y2="300" stroke="{RED}" stroke-dasharray="4 3"/>')
-    o.append(T(24, 330, 'Electrolysis uses about 50–55 kWh of electricity per kg of hydrogen (theoretical minimum 39.4 kWh).', 13, INK))
+    o.append(T(24, 330, 'Electrolysis uses about 50–55 kWh of electricity per kg of hydrogen (the minimum is 32.7 kWh).', 13, INK))
     o.append(T(24, 352, 'On wind or solar it can fall below the UK threshold; on an average fossil-heavy grid it is no better than gas.', 13, INK))
     o.append(T(24, 384, 'Today almost all hydrogen is grey: less than 1% was low-emissions in 2024 (IEA).', 13, RED, 700))
     return foot(o, W, H, 'Sources: IEA, Global Hydrogen Review 2024 and 2025; DESNZ, UK Low Carbon Hydrogen Standard (20 g CO₂e/MJ LHV).')
@@ -175,14 +175,14 @@ def passive_films():
 def carbon_b3():
     rows = [('Crude steel, scrap EAF', 0.69, True, '0.69'), ('Crude steel, blast furnace', 2.34, True, '2.34'),
             ('Technical Mo oxide (per kg product)', 3.79, True, '3.79'), ('Ferromolybdenum (per kg product)', 7.41, True, '7.41'),
-            ('Aluminium, industry average', 10.04, True, '10.0'), ('Ferrochrome, industry average', 10, True, '≈10'),
+            ('Aluminium, all incl. recycled', 10.04, True, '10.0'), ('Primary aluminium, 2023 average', 14.8, True, '14.8'), ('Chromium via ferrochrome (per kg Cr)', 10, True, '≈10'),
             ('Hydrogen from natural gas', (10, 12), True, '10–12'), ('Primary aluminium', (4.5, 22), True, '4.5–22'),
             ('Hydrogen from coal', (22, 26), True, '22–26'), ('Titanium sponge (2007 study, unverified)', 35.7, True, '≈36')]
     return log_bars('Carbon per kilogram across the batch',
                     'Cradle-to-gate footprint, kg CO₂e per kg, logarithmic scale. Ranges show the spread between routes and grids.',
                     rows, 0.1, 100, 'kg CO₂e per kg (log scale)',
-                    'Sources: worldsteel 2025; IMOA 2024 LCI; IAI; ICDA 2021 via Outokumpu; IEA 2024; Norgate et al. 2007.',
-                    'Bar chart, logarithmic: crude steel scrap EAF 0.69, blast furnace 2.34; technical molybdenum oxide 3.79 and ferromolybdenum 7.41 per kg product; aluminium industry average 10.0; ferrochrome about 10; hydrogen from gas 10 to 12; primary aluminium 4.5 to 22; hydrogen from coal 22 to 26; titanium sponge about 36.',
+                    'Steel bars are CO₂ only. Sources: worldsteel 2025; IMOA 2024 LCI; IAI; ICDA 2021 via Outokumpu; IEA; Norgate et al. 2007.',
+                    'Bar chart, logarithmic: crude steel scrap EAF 0.69, blast furnace 2.34; technical molybdenum oxide 3.79 and ferromolybdenum 7.41 per kg product; aluminium, all including recycled, 10.0; primary aluminium 2023 average 14.8; chromium via ferrochrome about 10 per kg chromium; hydrogen from gas 10 to 12; primary aluminium 4.5 to 22; hydrogen from coal 22 to 26; titanium sponge about 36.',
                     [(0.1, '0.1'), (1, '1'), (10, '10'), (100, '100')])
 
 def cbam_uk_eu():
@@ -245,8 +245,8 @@ def ellingham():
              ('2 H₂ + O₂ → 2 H₂O', -492, -0.110, BLUE, True), ('2 C + O₂ → 2 CO', -221, 0.179, RED, True)]
     o = head(W, H, 'Which oxides carbon and hydrogen can break',
              'A simplified Ellingham diagram: free energy of forming each oxide, per mole of oxygen, against temperature from 0 to 2,000 degrees C. '
-             'Lower lines are more stable oxides. The carbon to carbon monoxide line slopes downwards and crosses below iron oxide above about 750 degrees C, which is why a blast furnace works. '
-             'Hydrogen sits close to iron, so it can reduce iron ore but not aluminium, titanium or chromium oxides, which need electrolysis, magnesium or other routes.')
+             'Lower lines are more stable oxides. The carbon to carbon monoxide line slopes downwards and crosses below iron oxide above about 720 degrees C, which is why a blast furnace works. '
+             'Hydrogen sits close to iron: it reduces iron ore in practice because flowing gas sweeps away the water, but it cannot reduce aluminium, titanium or chromium oxides.')
     o.append(T(24, 38, 'Why carbon can strip iron ore but not bauxite', 20, INK, 700))
     o.append(T(24, 58, 'Free energy of forming the oxide, kJ per mole O₂ (lower = harder to break). Rounded, illustrative.', 12.5, MUTED))
     x0, x1, y0, y1 = 90, 560, 80, 440

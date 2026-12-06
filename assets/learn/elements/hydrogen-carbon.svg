@@ -21,7 +21,7 @@
 <rect x="330" y="251" width="33.4" height="20" fill="#a61c1c"/>
 <text x="371.4" y="267.0" font-size="14" font-weight="700" fill="#a61c1c" text-anchor="start" >≈2.4 kg (20 g CO₂e/MJ)</text>
 <line x1="363.4" y1="80" x2="363.4" y2="300" stroke="#a61c1c" stroke-dasharray="4 3"/>
-<text x="24.0" y="330.0" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="start" >Electrolysis uses about 50–55 kWh of electricity per kg of hydrogen (theoretical minimum 39.4 kWh).</text>
+<text x="24.0" y="330.0" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="start" >Electrolysis uses about 50–55 kWh of electricity per kg of hydrogen (the minimum is 32.7 kWh).</text>
 <text x="24.0" y="352.0" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="start" >On wind or solar it can fall below the UK threshold; on an average fossil-heavy grid it is no better than gas.</text>
 <text x="24.0" y="384.0" font-size="13" font-weight="700" fill="#a61c1c" text-anchor="start" >Today almost all hydrogen is grey: less than 1% was low-emissions in 2024 (IEA).</text>
 <text x="24.0" y="426.0" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="start" >Sources: IEA, Global Hydrogen Review 2024 and 2025; DESNZ, UK Low Carbon Hydrogen Standard (20 g CO₂e/MJ LHV).</text>

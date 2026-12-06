@@ -4,12 +4,12 @@ Each entry: term -> (regex that finds it in the text, plain-English definition).
 """
 A = {
  'ADR': (r'\bADR\b', 'The European agreement on carrying dangerous goods by road; it uses the UN numbers and classes.'),
- 'Anode': (r'\banode', 'The electrode that gives up electrons while a battery discharges (the negative terminal). In lithium-ion cells it is usually graphite; in sodium-ion cells, hard carbon.'),
+ 'Anode': (r'\banode', 'The electrode where oxidation happens. In a discharging battery it is the negative terminal (graphite in most lithium-ion cells); in an electrolysis cell such as an aluminium smelter it is the positive one.'),
  'ATP': (r'\bAdaptation to Technical Progress|\bATP\b', 'Adaptation to Technical Progress: an amendment that updates the CLP classification list.'),
  'Battery passport': (r'battery passport', 'A digital record of a battery\'s make-up, origin and carbon footprint, required in the EU (and Northern Ireland) from 18 February 2027 for light-transport, electric-vehicle and industrial batteries over 2 kWh.'),
  'Capacity': (r'\bcapacity\b', 'How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.'),
  'Carcinogen (Carc. 1A, 1B, 2)': (r'Carc\.|carcinogen', 'CLP hazard classes for cancer: 1A known in humans, 1B presumed in humans, 2 suspected.'),
- 'Cathode': (r'\bcathode', 'The electrode that takes in electrons while a battery discharges (the positive terminal). Lithium- and sodium-ion cathodes are metal oxides, phosphates or related compounds.'),
+ 'Cathode': (r'\bcathode', 'The electrode where reduction happens. In a discharging battery it is the positive terminal; in an electrolysis cell such as an aluminium smelter it is the negative one, where the metal forms.'),
  'CLP': (r'\bCLP\b', 'The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.'),
  'Closed shell': (r'closed (inner )?shell|full (outer )?shell', 'An electron shell with every place filled. Atoms with closed outer shells, the noble gases, barely react.'),
  'COSHH': (r'\bCOSHH\b', 'The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.'),
@@ -63,7 +63,7 @@ A = {
  'Cobalamin (vitamin B12)': (r'B12', 'The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.'),
  'Hardmetal': (r'tungsten carbide|hardmetal', 'Tungsten carbide grains bound together with cobalt, used for cutting tools and drill bits.'),
  'Inhalable and respirable fractions': (r'inhalable|respirable', 'Dust that can be breathed in, and the finer part of it that reaches the deep lung.'),
- 'Laterite': (r'laterite', 'A deeply weathered tropical soil or rock; a major ore of nickel.'),
+ 'Laterite': (r'laterite', 'A deeply weathered, iron- and aluminium-rich soil or rock formed in hot, wet climates. In County Antrim, laterite beds between the basalt flows were mined for iron ore and bauxite; elsewhere laterites are a major ore of nickel.'),
  'Local exhaust ventilation (LEV)': (r'local exhaust ventilation|\bLEV\b|fume extraction', 'Extraction that captures fume or dust at source before it reaches the worker\'s breathing zone.'),
  'Manganism': (r'manganism', 'A Parkinson-like illness from long-term breathing of manganese fume or dust.'),
  'Passive film': (r'self-healing oxide|passive film|oxide film|oxide skin', 'A very thin oxide layer that forms on a metal surface and protects it from further corrosion.'),
@@ -124,7 +124,7 @@ A = {
  'Hall–Héroult process': (r'Hall–Héroult|Hall-Heroult', 'The electrolysis of alumina dissolved in molten cryolite with carbon anodes, used to make all primary aluminium since 1886.'),
  'Heat treatment': (r'heat treatment|quench', 'Heating and cooling a metal in a set way to change its crystal structure and so its hardness, strength or toughness.'),
  'Hydrogen embrittlement': (r'embrittlement', 'Loss of toughness when hydrogen atoms get into a metal, especially high-strength steel, which can then crack under load.'),
- 'Indirect emissions': (r'indirect emissions', 'Emissions from generating the electricity a process uses. In EU CBAM they are counted only for cement and fertilisers; UK CBAM has delayed them to 2029.'),
+ 'Indirect emissions': (r'indirect emissions', 'Emissions from generating the electricity a process uses. In EU CBAM they are counted only for cement and fertilisers; UK CBAM leaves them out until 2029 at the earliest.'),
  'Kroll process': (r'Kroll', 'The batch process that makes titanium metal: titanium tetrachloride reduced by molten magnesium in a sealed retort, giving titanium sponge.'),
  'Low Carbon Hydrogen Standard': (r'Low Carbon Hydrogen Standard', 'The UK government standard for counting hydrogen\'s production emissions; hydrogen qualifies as low carbon at no more than 20 g CO₂e per MJ (lower heating value).'),
  'Martensite': (r'martensite', 'A hard, strained crystal form of steel made by cooling it quickly from the austenite (face-centred cubic) range, trapping carbon.'),
@@ -134,3 +134,6 @@ A = {
  'Thiomolybdate': (r'thiomolybdate', 'Compounds of molybdenum and sulphur formed in the rumen that bind copper and cause copper deficiency in cattle and sheep.'),
  'UK ETS': (r'UK ETS|UK Emissions Trading', 'The UK Emissions Trading Scheme, the cap-and-trade carbon market for heavy industry, power and aviation; its price underpins the UK CBAM rate.'),
 }
+
+# Terms that match batch 3 text only loosely; left out of batch 3 almanacs.
+SKIP_B3 = {'Capacity', 'Ion', 'Primary and secondary cells', 'Wavelength', 'Cobalamin (vitamin B12)', 'Dual-use export controls'}

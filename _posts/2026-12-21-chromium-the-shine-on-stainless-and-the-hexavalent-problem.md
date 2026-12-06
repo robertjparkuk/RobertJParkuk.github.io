@@ -10,14 +10,14 @@ description: "Chromium explained: why 10.5% of it makes steel stainless, ferroch
 
 <figure class="learn-figure"><img src="{{ '/assets/learn/periodic-table-cr.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type. Chromium is picked out in red with its atomic number, symbol, atomic weight and a one-line description. The other 5 elements in this series (hydrogen, iron, aluminium, titanium and molybdenum) are outlined in red." loading="lazy"><figcaption>Chromium in the full periodic table. <a href="{{ '/tools/periodic-table.html' | relative_url }}">Open the interactive table</a> to explore every element.</figcaption></figure>
 
-Chromium is a hard, bright, bluish-silver metal. About 85 to 90% of it goes into steel, mostly stainless steel, as ferrochrome, an alloy of chromium and iron smelted directly from chromite ore. World chromite production was about 51 million tonnes in 2025, with South Africa producing about 45% (USGS Mineral Commodity Summaries 2026 data, via a secondary compilation; [USGS chromium chapter](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf)).
+Chromium is a hard, bright, bluish-silver metal. About 85 to 90% of it goes into steel, mostly stainless steel, as ferrochrome, an alloy of chromium and iron smelted directly from chromite ore. World chromite production was about 51 million tonnes in 2025, with South Africa producing about 45% ([USGS Mineral Commodity Summaries 2026: chromium](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf); the country split was taken from a secondary table of the USGS data and should be checked against the chapter).
 
 ## The element in one minute
 
 - **Number 24,** a transition metal. Configuration [Ar] 3d⁵ 4s¹: one of the few elements that half-fills its d-shell early because the arrangement is more stable.
 - **Named for colour** (Greek *chrōma*). Its compounds are green, yellow, orange and red; emerald and ruby owe their colours to traces of it.
 - **Two faces:** chromium(III), the common, stable form, and chromium(VI), a strong oxidiser and carcinogen.
-- **Not itself a CBAM good,** but stainless steel and other chromium-bearing steels are.
+- **Ferrochrome is a CBAM good.** Chromium metal is not covered, but ferrochrome falls within the iron and steel goods in both the EU and UK mechanisms, and so do stainless and other chromium-bearing steels.
 
 ## The chemistry and physics
 
@@ -44,12 +44,11 @@ Chromium is a hard, bright, bluish-silver metal. About 85 to 90% of it goes into
 Grade 304, the most common stainless, contains about 18% chromium and 8% nickel.
 
 - **Chromium per tonne:** 0.18 × 1,000 = **180 kg**.
-- **As ferrochrome:** high-carbon ferrochrome is roughly 50 to 55% chromium, so 180 kg of chromium needs about 330 to 360 kg of ferrochrome, if none came from scrap.
-- **Carbon:** at about 10 t CO₂e per tonne of ferrochrome (industry average reported by the International Chromium Development Association, 2021, via Outokumpu; secondary), that is about **3.3 to 3.6 t CO₂e** for the chromium alone, if all of it were new. In practice stainless makers melt a large share of scrap, which cuts this sharply. It is still the reason stainless steel's footprint depends so much on the scrap share and on the power behind the ferrochrome smelter.
+- **Carbon:** the International Chromium Development Association's 2021 study put the global average for ferrochrome at about 10 t CO₂e per tonne of chromium contained (as reported by Outokumpu, whose own figure is 3.34; secondary). For 180 kg of chromium that is about **1.8 t CO₂e** if all of it came from new ferrochrome. In practice stainless makers melt a large share of scrap, which cuts this sharply. It is still the reason stainless steel's footprint depends so much on the scrap share and on the power behind the ferrochrome smelter.
 
 ### Worked example 2: the restriction on chromium(VI)
 
-The European Chemicals Agency proposed in April 2025 to replace REACH authorisation for chromium trioxide and related chromium(VI) substances with a restriction. Its socio-economic committee consulted on a draft opinion from 17 June to 17 August 2026 and adopted final opinions at its November 2026 meeting (SEAC-73, 19 November 2026) ([EU Chemicals Platform, 30 July 2026](https://transition-pathways.europa.eu/chemicals/news-articles/public-consultation-opens-proposed-eu-restriction-hexavalent-chromium); [CIRS via ChemRadar, 25 November 2026](https://chemradar.com/en/news/detail/g5bjhxdx7ym8); secondary). The Commission and member states decide next.
+The European Chemicals Agency proposed in April 2025 to replace REACH authorisation for chromium trioxide and related chromium(VI) substances with a restriction. Its socio-economic committee (SEAC) consulted on a draft opinion over the summer of 2026 and, as reported, adopted its final opinion at its November 2026 meeting (SEAC-73) ([EU Chemicals Platform, 30 July 2026](https://transition-pathways.europa.eu/chemicals/news-articles/public-consultation-opens-proposed-eu-restriction-hexavalent-chromium); [CIRS via ChemRadar, 25 November 2026](https://chemradar.com/en/news/detail/g5bjhxdx7ym8); secondary). The Commission and member states decide next.
 
 - **Who is affected:** plating shops, aerospace and defence coatings, automotive trim, and anyone buying chrome-plated parts.
 - **Northern Ireland:** EU REACH applies in Northern Ireland under the Windsor Framework, so an EU restriction would apply there; GB follows UK REACH, which is separate. Check which regime governs each site and product.
@@ -64,12 +63,12 @@ The European Chemicals Agency proposed in April 2025 to replace REACH authorisat
 
 | Material | kg CO₂e per kg | Source and basis |
 |---|---|---|
-| Ferrochrome, industry average | about 10 | ICDA (2021), via Outokumpu (secondary) |
-| Chromium in 304 stainless, if all from new ferrochrome | about 18 to 20 per kg Cr | author's calculation from the line above |
+| Chromium in ferrochrome, global average (per kg Cr contained) | about 10 | ICDA (2021), via Outokumpu (secondary) |
+| Chromium in a tonne of 304 stainless, if all from new ferrochrome | about 1,800 kg per tonne of steel | author's calculation from the line above |
 
 ## Why it matters in Northern Ireland
 
-- **Food, dairy and drinks plants run on stainless.** Tanks, pipework and processing lines in Northern Ireland's agri-food industry are stainless steel, much of it fabricated locally from imported sheet and tube. Stainless steel is a CBAM good.
+- **Food, dairy and drinks plants run on stainless.** Tanks, pipework and processing lines in Northern Ireland's agri-food industry are stainless steel, much of it fabricated locally from imported sheet and tube. Stainless steel from outside the UK is a CBAM good from 2027, though much of it is EU-made, which the UK intends to exempt.
 - **Old plating and tanning sites.** Chromium, sometimes as chromium(VI), is a common contaminant at former plating works, tanneries, timber treatment yards (CCA) and some industrial fill. See [Contaminated land in Northern Ireland]({{ '/blog/2026/10/contaminated-land-in-northern-ireland/' | relative_url }}). Part III of the Waste and Contaminated Land (NI) Order 1997 has never been commenced, so cases are dealt with through planning and other powers.
 - **Two chemicals regimes.** A plating shop in Northern Ireland follows EU REACH; its customer in GB follows UK REACH.
 
@@ -77,8 +76,10 @@ The European Chemicals Agency proposed in April 2025 to replace REACH authorisat
 
 - **Workplace limits (EH40/2005):** chromium metal and chromium(III) compounds 0.5 mg/m³ (8-hour); chromium(VI) compounds 0.01 mg/m³. The transitional limit of 0.025 mg/m³ for process-generated chromium(VI), such as fume from welding stainless, ended on 17 January 2025. HSENI applies the same limits in Northern Ireland.
 - **Classification:** chromium metal has no harmonised CLP entry; chromium trioxide is harmonised as a carcinogen (Carc. 1A) and mutagen (Muta. 1B), among other hazards.
-- **EU REACH:** chromium(VI) restriction in the decision stage after SEAC's final opinion (19 November 2026).
-- **CBAM:** stainless and alloy steels fall under the iron and steel goods in both the EU and UK mechanisms.
+- **EU REACH:** chromium(VI) restriction with the Commission after SEAC's final opinion (November 2026, as reported; to be checked against ECHA's SEAC-73 conclusions before publication).
+- **CBAM:** ferrochrome, stainless and alloy steels fall under the iron and steel goods in both the EU and UK mechanisms; UK CBAM applies to imports from 1 January 2027.
+- **UK–EU linking:** the UK intends to exempt goods originating in the EU, the EEA and Switzerland from UK CBAM from 1 January 2027, with legislation expected after that date and applied retrospectively ([HMRC policy summary](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary), updated 23 November 2026; DESNZ linking explainer, 20 November 2026). The EU exemption for UK goods is expected from 1 January 2028. Neither is law until regulations are made.
+- **Customs:** whether goods moving from the Republic of Ireland into Northern Ireland count as UK CBAM imports is a customs question; ask a customs adviser.
 
 ## Future uses
 
@@ -119,7 +120,7 @@ COSHH applies, with extra duties for chromium(VI): it is a carcinogen, so exposu
 |  | Chromium(III) sulfate | leather tanning |
 |  | Chromium trioxide | hard chrome plating (Cr(VI)) |
 |  | Chromium(III) oxide | green pigment, refractories |
-| Climate | Ferrochrome smelting | about 10 t CO₂e/t, grid-dependent |
+| Climate | Ferrochrome smelting | about 10 t CO₂e per tonne of chromium, grid-dependent |
 |  | Stainless steel | CBAM covers stainless steel as iron and steel goods |
 |  | Long-lived steel | corrosion resistance means less replacement |
 
@@ -159,7 +160,6 @@ COSHH applies, with extra duties for chromium(VI): it is a carcinogen, so exposu
 - **Embedded emissions.** In CBAM, the greenhouse gases released in making a good (and, for some goods, its precursors), counted per tonne of product.
 - **Ferroalloy.** An alloy of iron with a high share of another element, such as chromium or molybdenum, used to add that element to steel.
 - **Passive film.** A very thin oxide layer that forms on a metal surface and protects it from further corrosion.
-- **Primary and secondary cells.** Primary cells are single-use; secondary cells are rechargeable.
 - **REACH.** The EU regulation on the registration, evaluation, authorisation and restriction of chemicals; EU REACH applies in Northern Ireland and UK REACH in Great Britain.
 - **s, p, d and f blocks.** Regions of the periodic table named after the sub-shell being filled: s (2 electrons), p (6), d (10) and f (14).
 - **Shell.** A layer of electrons around the nucleus, made up of sub-shells (s, p, d, f); the first shell has only an s sub-shell.
@@ -169,7 +169,6 @@ COSHH applies, with extra duties for chromium(VI): it is a carcinogen, so exposu
 - **Superalloy.** A heat- and corrosion-resistant alloy, often based on nickel or cobalt, used in jet engines and gas turbines.
 - **UN number.** The four-digit number given to a dangerous good for transport under the UN Model Regulations.
 - **Volt.** The unit of electrical "push" (potential difference).
-- **Wavelength.** The distance between one crest of a wave and the next. 1 nanometre (nm) = a billionth of a metre; 1 picometre (pm) = a trillionth.
 - **Windsor Framework.** The 2023 UK–EU arrangement under which some EU rules, including the Batteries Regulation and CLP, apply in Northern Ireland.
 
 ## Sources
@@ -184,4 +183,4 @@ Regulatory statements checked 6 December 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Chromium* (PDF)]({{ '/assets/briefings/elements/chromium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/chromium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Chromium* (PDF)]({{ '/assets/briefings/elements/chromium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/chromium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

@@ -6,7 +6,7 @@ image: /assets/learn/periodic-table-ti.png
 description: "Titanium explained: why most of it ends up as white pigment, not metal; the Kroll process; why titanium metal is so costly in energy and carbon; China's share of sponge and pigment; the court ruling that annulled titanium dioxide's carcinogen label; and Belfast's aerospace industry."
 ---
 
-*Element 22 is as strong as many steels at little more than half the weight, and it shrugs off seawater and the human body. Yet about nine-tenths of the titanium mined never becomes metal at all. It becomes the white in paint, plastic and paper.*
+*Element 22 is as strong as many steels at a little under 60% of the weight, and it shrugs off seawater and the human body. Yet about nine-tenths of the titanium mined never becomes metal at all. It becomes the white in paint, plastic and paper.*
 
 <figure class="learn-figure"><img src="{{ '/assets/learn/periodic-table-ti.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type. Titanium is picked out in red with its atomic number, symbol, atomic weight and a one-line description. The other 5 elements in this series (hydrogen, iron, aluminium, chromium and molybdenum) are outlined in red." loading="lazy"><figcaption>Titanium in the full periodic table. <a href="{{ '/tools/periodic-table.html' | relative_url }}">Open the interactive table</a> to explore every element.</figcaption></figure>
 
@@ -68,14 +68,14 @@ A widely cited life-cycle study put titanium made by the Kroll process at about 
 
 ## Why it matters in Northern Ireland
 
-- **Belfast's aerospace industry.** Belfast builds aircraft wings and fuselage parts, and its supply chain machines titanium. Boeing acquired Spirit AeroSystems, which owned the former Shorts site, and Airbus took over the A220 wing work there (secondary reports, December 2025; to be confirmed against the companies' own statements before publication).
+- **Belfast's aerospace industry.** Belfast builds aircraft wings and fuselage parts. On 8 December 2025 the A220 wing and mid-fuselage work there became Airbus Belfast ([Airbus](https://www.airbus.com/en/newsroom/press-releases/2025-12-airbus-completes-acquisition-of-spirit-aerosystems-sites)), and the rest of the site became Short Brothers, a Boeing company, making business-jet fuselage sections, nacelles and stabilisers ([Boeing UK](https://www.boeing.co.uk/news-releases/2025/boeing-expands-uk-footprint-following-completion-of-spirit-aeros)). Aircraft structures use titanium, though we have not found published figures for how much passes through Belfast.
 - **Paint and plastics.** Every paint and plastics maker in Northern Ireland buys titanium dioxide, nearly all imported.
 - **Land.** Titanium dioxide is inert in soil and of little concern in contaminated land work.
 
 ## The rules (as at 6 December 2026)
 
-- **Titanium dioxide classification:** the EU classified some powder forms of TiO₂ as a suspected carcinogen by inhalation (Carc. 2) in 2019. The EU General Court annulled that classification on 23 November 2022, and the Court of Justice upheld the annulment on 1 August 2025 (Case C-71/23 P). The Commission published a notice on its removal (C/2025/6670, Official Journal 10 December 2025). Suppliers' safety data sheets may lag; check the date of yours.
-- **Food:** titanium dioxide (E171) has been banned as a food additive in the EU since 2022; Great Britain has not followed. Northern Ireland follows the EU food additive rules under the Windsor Framework.
+- **Titanium dioxide classification:** the EU classified some powder forms of TiO₂ as a suspected carcinogen by inhalation (Carc. 2) by Delegated Regulation (EU) 2020/217. The EU General Court annulled that classification on 23 November 2022, and the Court of Justice upheld the annulment on 1 August 2025 (Case C-71/23 P). The Commission published a notice on its removal (C/2025/6670, Official Journal 10 December 2025). Suppliers' safety data sheets may lag; check the date of yours.
+- **Food:** titanium dioxide (E171) has been banned as a food additive in the EU since 7 August 2022 (Commission Regulation (EU) 2022/63); Great Britain has not followed. Northern Ireland applies the EU food additive rules under the Windsor Framework, so the ban applies there (Food Standards Agency guidance).
 - **Workplace limits (EH40/2005):** titanium dioxide 10 mg/m³ inhalable, 4 mg/m³ respirable (8-hour).
 - **CBAM:** titanium is not a CBAM good in either mechanism.
 
@@ -93,7 +93,7 @@ COSHH applies to TiO₂ dust in paint and plastics making and to fine titanium p
 | Form | Classification (CLP) |
 |---|---|
 | Titanium (metal) | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet. |
-| Titanium dioxide | No harmonised classification. The EU's 2020 listing of TiO₂ powder as a suspected carcinogen by inhalation (Carc. 2, H351) was annulled by the General Court in November 2022, upheld by the Court of Justice on 1 August 2025. |
+| Titanium dioxide | No harmonised classification. The EU's listing of TiO₂ powder (Delegated Regulation (EU) 2020/217) as a suspected carcinogen by inhalation (Carc. 2, H351) was annulled by the General Court in November 2022, upheld by the Court of Justice on 1 August 2025. |
 
 | Substance | Workplace exposure limit (EH40/2005) |
 |---|---|
@@ -121,7 +121,7 @@ COSHH applies to TiO₂ dust in paint and plastics making and to fine titanium p
 |  | Ti-6Al-4V | the workhorse aerospace and implant alloy |
 | Climate | Kroll titanium | an energy-intensive metal per kg |
 |  | Lightweighting | lighter aircraft burn less fuel |
-|  | Not in CBAM | titanium is not a CBAM good |
+|  | Not in CBAM | titanium and ferrotitanium are not CBAM goods |
 
 ## What this means
 
@@ -145,7 +145,6 @@ COSHH applies to TiO₂ dust in paint and plastics making and to fine titanium p
 ## Almanac
 
 - **ATP.** Adaptation to Technical Progress: an amendment that updates the CLP classification list.
-- **Capacity.** How much charge a cell can store and deliver, usually given in ampere-hours or watt-hours.
 - **Carcinogen (Carc. 1A, 1B, 2).** CLP hazard classes for cancer: 1A known in humans, 1B presumed in humans, 2 suspected.
 - **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
@@ -153,7 +152,6 @@ COSHH applies to TiO₂ dust in paint and plastics making and to fine titanium p
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
 - **Critical and strategic raw materials (EU).** Materials listed in Annexes I (strategic) and II (critical) of the EU Critical Raw Materials Act, Regulation (EU) 2024/1252, in force from 23 May 2024.
-- **Dual-use export controls.** Licensing of goods that have both civil and military uses. China added several rare earths to its dual-use list on 4 April 2025.
 - **EH40.** HSE's list of workplace exposure limits (EH40/2005, 4th edition, 2020), used in Northern Ireland via HSENI.
 - **Electronegativity.** How strongly an atom pulls electrons towards itself in a bond. On the Pauling scale caesium is lowest (0.79) and fluorine highest (3.98).
 - **Inhalable and respirable fractions.** Dust that can be breathed in, and the finer part of it that reaches the deep lung.
@@ -165,7 +163,6 @@ COSHH applies to TiO₂ dust in paint and plastics making and to fine titanium p
 - **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.
 - **UN number.** The four-digit number given to a dangerous good for transport under the UN Model Regulations.
 - **Volt.** The unit of electrical "push" (potential difference).
-- **Wavelength.** The distance between one crest of a wave and the next. 1 nanometre (nm) = a billionth of a metre; 1 picometre (pm) = a trillionth.
 - **Windsor Framework.** The 2023 UK–EU arrangement under which some EU rules, including the Batteries Regulation and CLP, apply in Northern Ireland.
 
 ## Sources
@@ -180,4 +177,4 @@ Regulatory statements checked 6 December 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Titanium* (PDF)]({{ '/assets/briefings/elements/titanium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/titanium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Titanium* (PDF)]({{ '/assets/briefings/elements/titanium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/titanium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

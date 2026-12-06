@@ -17,15 +17,15 @@ Molybdenum is a silvery-grey metal with one of the highest melting points of any
 - **Number 42,** a transition metal. Configuration [Kr] 4d⁵ 5s¹, like chromium in the row above.
 - **Mostly a by-product.** Outside China and the United States, most molybdenum comes from copper mines, recovered from copper ore as molybdenite (MoS₂). Supply follows copper, not molybdenum prices.
 - **Essential to life:** molybdenum sits at the heart of nitrogenase, the enzyme that lets bacteria in clover nodules fix nitrogen, and of several enzymes in animals.
-- **Not itself a CBAM good,** but the steels it goes into are.
+- **Not itself a CBAM good:** ferromolybdenum is excluded from UK CBAM, but the steels molybdenum goes into are covered.
 
 ## The chemistry and physics
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/atom-mo.svg' | relative_url }}" alt="Molybdenum drawn as electron shells 2, 8, 18, 13, 1, with electronegativity 2.16, covalent radius 154 pm and standard potential -0.2 V compared with other elements." loading="lazy"><figcaption>Molybdenum: the atom behind the briefing. How hard it holds its electrons, how big it is, and how readily it gives electrons up.</figcaption></figure>
 
-- **A big atom that stiffens the lattice.** Molybdenum atoms are larger than iron's and sit awkwardly in steel's crystal. That strain slows the movement of defects, so the steel stays strong at high temperature (creep resistance) and hardens more deeply when quenched.
+- **A big atom that strengthens the lattice.** Molybdenum atoms are larger than iron's and sit awkwardly in steel's crystal. That strain slows the movement of defects, so the steel stays strong at high temperature (creep resistance) and hardens more deeply when quenched.
 - **Against chloride.** In stainless steel, 2 to 3% molybdenum strengthens the chromium oxide film so that salt is much less likely to punch pits in it. That is the difference between grade 304 and grade 316, the "marine grade".
-- **Many oxidation states.** Molybdenum runs from +2 to +6. Molybdate, MoO₄²⁻, is the form plants take up from soil, and it is more available as soil gets less acid.
+- **Many oxidation states.** Molybdenum commonly runs from +2 to +6. Molybdate, MoO₄²⁻, is the form plants take up from soil, and it is more available as soil gets less acid.
 - **The copper thief.** In a cow's rumen, molybdate and sulphide combine to form thiomolybdates, which bind copper so tightly that the animal cannot use it. The result is copper deficiency even when grass contains enough copper.
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/learn/elements/passive-films.svg' | relative_url }}" alt="Three panels showing a thin oxide film on stainless steel (chromium oxide, with molybdenum helping against salt), aluminium and titanium, each a few nanometres thick and self-healing." loading="lazy"><figcaption>Molybdenum's job in stainless steel is to toughen the chromium oxide film against chloride.</figcaption></figure>
@@ -50,7 +50,7 @@ Grade 316 typically contains about 2 to 2.5% molybdenum.
 
 ### Worked example 2: copper and molybdenum in the field
 
-Teagasc advises that excess molybdenum in herbage induces copper deficiency in cattle and sheep, and that this can happen even where soil and herbage copper are relatively high ([Teagasc, molybdenum in grassland](https://teagasc.ie/environment/soil/soil-fertility/crop-nutrition/trace-elements/grassland/molybdenum/)). Liming raises soil pH, which makes molybdenum more available to grass and clover, so liming a high-molybdenum field can make copper problems worse.
+Teagasc advises that excess molybdenum in herbage induces copper deficiency in grazing animals, young cattle above all, and that this can happen even where soil and herbage copper are relatively high ([Teagasc, molybdenum in grassland](https://teagasc.ie/environment/soil/soil-fertility/crop-nutrition/trace-elements/grassland/molybdenum/)). Liming raises soil pH, which makes molybdenum more available to grass and clover, so liming a high-molybdenum field can make copper problems worse.
 
 - **The practical point:** on soils known to be high in molybdenum, test herbage and blood copper before liming heavily, and talk to a vet or adviser about copper supplements. Legumes such as clover take up more molybdenum than grasses.
 
@@ -71,7 +71,7 @@ Teagasc advises that excess molybdenum in herbage induces copper deficiency in c
 ## Why it matters in Northern Ireland
 
 - **Stainless 316 in food and drink plants.** Dairies, breweries, distilleries and meat plants use molybdenum-bearing stainless where cleaning chemicals and salt would pit grade 304.
-- **Grassland copper.** Parts of Ireland are known for high molybdenum soils, often over shales and some peats, and for copper deficiency in cattle and sheep. Teagasc maps several areas in the Republic. We have not found an equivalent published map for Northern Ireland; AFBI and the Department of Agriculture, Environment and Rural Affairs (DAERA) soil data would be the place to look.
+- **Grassland copper.** Parts of Ireland are known for high molybdenum soils, often over shales and some peats, and for copper deficiency in cattle and sheep. Teagasc maps several areas in the Republic. In Northern Ireland, the Tellus survey run by the Geological Survey of Northern Ireland mapped soil molybdenum across the region ([Department for the Economy, geochemistry](https://www.economy-ni.gov.uk/articles/geochemistry)); a farm soil test is the place to start for any one field.
 - **Steel imports and CBAM.** Alloy and stainless steels are iron and steel goods under UK CBAM from 1 January 2027.
 
 ## The rules (as at 6 December 2026)
@@ -79,7 +79,9 @@ Teagasc advises that excess molybdenum in herbage induces copper deficiency in c
 - **Classification:** molybdenum metal has no harmonised CLP entry; molybdenum trioxide is harmonised (index 042-001-00-9) as a suspected carcinogen (Carc. 2 H351), eye irritant and respiratory irritant.
 - **Workplace limits (EH40/2005):** molybdenum compounds (as Mo), soluble 5 mg/m³ (8-hour) and 10 mg/m³ (15-minute); insoluble 10 and 20 mg/m³.
 - **Fertiliser:** molybdenum may be added to fertilisers as a micronutrient; follow the declared content on the label.
-- **CBAM:** molybdenum is not a CBAM good; steels containing it are.
+- **CBAM:** molybdenum and ferromolybdenum are not CBAM goods in the UK; steels containing molybdenum are, for imports from 1 January 2027.
+- **UK–EU linking:** the UK intends to exempt goods originating in the EU, the EEA and Switzerland from UK CBAM from 1 January 2027, with legislation expected after that date and applied retrospectively ([HMRC policy summary](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary), updated 23 November 2026; DESNZ linking explainer, 20 November 2026). The EU exemption for UK goods is expected from 1 January 2028. Neither is law until regulations are made.
+- **Customs:** whether goods moving from the Republic of Ireland into Northern Ireland count as UK CBAM imports is a customs question; ask a customs adviser.
 
 ## Future uses
 
@@ -117,8 +119,8 @@ COSHH applies to molybdenum oxide and compound dusts in catalyst, pigment and al
 |  | Wulfenite (PbMoO₄) | orange crystals prized by collectors |
 | Manufacturing | Technical molybdenum oxide | the traded feed for steelmakers |
 |  | Ferromolybdenum | the alloy added to steel |
-|  | Cobalt–molybdenum catalysts | remove sulfur from fuels |
-|  | Molybdenum disulfide | dry lubricant |
+|  | Cobalt–molybdenum catalysts | remove sulphur from fuels |
+|  | Molybdenum disulphide | dry lubricant |
 | Climate | Stainless 316 | molybdenum lets steel last in salt water |
 |  | Nitrogenase | molybdenum enzyme behind clover's free nitrogen |
 |  | Medical isotopes | molybdenum-99 to technetium-99m |
@@ -152,7 +154,6 @@ COSHH applies to molybdenum oxide and compound dusts in catalyst, pigment and al
 - **CBAM.** Carbon border adjustment mechanism: a charge on the carbon embedded in certain imported goods so they face a carbon price like domestic producers. The EU definitive period began on 1 January 2026; UK CBAM applies to imports from 1 January 2027.
 - **Chromium(VI).** Chromium in its +6 oxidation state, as chromates and chromium trioxide: a strong oxidiser, soluble in water, and a human carcinogen.
 - **CLP.** The EU Classification, Labelling and Packaging Regulation (EC) No 1272/2008. It applies in Northern Ireland under the Windsor Framework; Great Britain has its own GB CLP.
-- **Cobalamin (vitamin B12).** The vitamin built around a cobalt atom; ruminants rely on rumen microbes to make it from dietary cobalt.
 - **COSHH.** The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and their GB equivalent: employers must assess and control exposure to hazardous substances.
 - **Covalent radius.** Half the distance between two identical atoms bonded together; a standard measure of atomic size.
 - **CO₂e.** Carbon dioxide equivalent: greenhouse gases expressed as the amount of CO₂ with the same warming effect over 100 years.
@@ -170,10 +171,10 @@ COSHH applies to molybdenum oxide and compound dusts in catalyst, pigment and al
 - **STEL, LTEL and WEL.** Workplace exposure limits: LTEL averaged over 8 hours, STEL over 15 minutes.
 - **STOT RE / SE.** Specific target organ toxicity after repeated (RE) or single (SE) exposure: a CLP hazard class.
 - **Superalloy.** A heat- and corrosion-resistant alloy, often based on nickel or cobalt, used in jet engines and gas turbines.
+- **Tellus.** The geochemical and geophysical survey of Northern Ireland run by the Geological Survey of Northern Ireland with BGS.
 - **Thiomolybdate.** Compounds of molybdenum and sulphur formed in the rumen that bind copper and cause copper deficiency in cattle and sheep.
 - **UN number.** The four-digit number given to a dangerous good for transport under the UN Model Regulations.
 - **Volt.** The unit of electrical "push" (potential difference).
-- **Wavelength.** The distance between one crest of a wave and the next. 1 nanometre (nm) = a billionth of a metre; 1 picometre (pm) = a trillionth.
 
 ## Sources
 
@@ -186,4 +187,4 @@ Regulatory statements checked 6 December 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Molybdenum* (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Molybdenum* (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

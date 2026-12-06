@@ -17,7 +17,7 @@ from featured_batteries import PHYS as _PHYS1, CHECKED_B1, SERIES_B1
 from featured_magnets import PHYS2, CHECKED_B2, SERIES_B2, DATE_B2
 from featured_cbam import PHYS3, CHECKED_B3, SERIES_B3, DATE_B3
 PHYS = {**_PHYS1, **PHYS2, **PHYS3}
-from almanac import A
+from almanac import A, SKIP_B3
 from base import ELEMENTS
 
 ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--') and not a.isdigit()), '.'))
@@ -176,9 +176,9 @@ def compounds(sym):
             o.append(f"| {label if i == 0 else ''} | {a} | {b} |")
     return '\n'.join(o)
 
-def almanac(text):
+def almanac(text, skip=()):
     body = text.split('## Sources')[0]
-    hits = [(k, d) for k, (rx, d) in A.items() if re.search(rx, body, 0 if re.match(r'\\b[A-Z]{2}', rx) else re.I)]
+    hits = [(k, d) for k, (rx, d) in A.items() if k not in skip and re.search(rx, body, 0 if re.match(r'\\b[A-Z]{2}', rx) else re.I)]
     if not hits: return ''
     return '## Almanac\n\n' + '\n'.join(f'- **{k}.** {d}' for k, d in sorted(hits, key=lambda h: h[0].lower())) + '\n\n'
 
@@ -195,15 +195,15 @@ def footer(name, pdf, series, checked, n_in_series):
     return (f"*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. "
             f"Download [*{name}* (PDF)]({{{{ '{pdf}' | relative_url }}}}), or the [print version (PDF)]({{{{ '{pdf.replace('.pdf', '-print.pdf')}' | relative_url }}}}). "
             f"{part} [interactive periodic table]({{{{ '/tools/periodic-table.html' | relative_url }}}}). "
-            f"This is general information as at {checked}, not legal, safety or agronomic advice. {AI}*")
+            f"This is general information as at {checked}, not legal, {'tax, customs, ' if series == SERIES_B3 else ''}safety or agronomic advice. {AI}*")
 
 def fill(t, date, time, checked):
     t = t.replace('{{DATE}}', f'{date} {time} +0000').replace('{{CHECKED}}', checked)
     t = re.sub(r'\{\{IMG:([^|]+)\|([^|]+)\|([^}]+)\}\}', lambda m: img(m.group(1), m.group(2), m.group(3)), t)
     return t
 
-def finish(t):
-    t = t.replace('## Sources', almanac(t) + '## Sources', 1)
+def finish(t, skip=()):
+    t = t.replace('## Sources', almanac(t, skip) + '## Sources', 1)
     return t
 
 def write(t, date, slug):
@@ -223,7 +223,7 @@ if __name__ == '__main__':
             t = t.replace('## The chemistry and physics\n', '## The chemistry and physics\n\n' + atom(sym) + '\n', 1)
         n_series = len(series_members(sym))
         t = t.replace('{{FOOTER}}', footer(NAMES[sym], f['pdf'], f['series'], f['checked'], n_series))
-        if f.get('batch', 0) >= 1: t = finish(set_further(t, sym))
+        if f.get('batch', 0) >= 1: t = finish(set_further(t, sym), SKIP_B3 if f.get('batch') == 3 else ())
         write(t, f['date'], slug)
     for p in PAPERS:
         if ONLY is not None and p['batch'] != ONLY: continue
@@ -231,4 +231,4 @@ if __name__ == '__main__':
         t = fill(t, p['date'], p['time'], p['checked'])
         n_series = len([k for k in F if F[k]['series'] == p['series']])
         t = t.replace('{{FOOTER}}', footer(p['title'], p['pdf'], p['series'], p['checked'], n_series))
-        write(finish(set_further(t, p['related'])), p['date'], p['slug'])
+        write(finish(set_further(t, p['related']), SKIP_B3 if p['batch'] == 3 else ()), p['date'], p['slug'])
