@@ -35,6 +35,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Kept apart from the Lord Moylan amendment work: the page shows only what Parliament and the Assembly publish.
 - `_data/tools.yml`: listed under "Maps and trackers"; thumbnail `assets/tools/bill-tracker.jpg` (taken with sample data, as the relay isn't live yet).
 - `privacy.md`: one paragraph on the relay.
+- Westminster tab: links to the Commons and Lords Order Papers, which carry reasoned amendments, programme motions and money resolutions (Robert, 7 December 2026: "Yes add order paper to the tracker").
 - Not run: `_scripts/tools_brand.py`. On current `main` it rewrites 24 other tool pages (mark, favicon, fonts), so it looks out of step with the live pages; the new page copies the live dashboards' markup instead. Worth a separate look.
 
 ### v0.84.0 — 6 December 2026 (pull request, for Robert to merge): panel fixes of 23 and 30 November, and who you contract with
