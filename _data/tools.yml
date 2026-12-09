@@ -81,6 +81,16 @@
       thumb: /assets/tools/quarry-restoration.jpg
       summary: "Five questions about a worked-out quarry in Northern Ireland, then six after-uses ranked best fit first, each with the consents and NI law that apply, the carbon and money angle, and what to ask first."
       meta: "Chooser · law checked 28 November 2026"
+    - title: "Slurry to Gas"
+      cta: "Open Slurry to Gas"
+      page: /tools/slurry-to-gas.html
+      thumb: /assets/tools/slurry-to-gas.jpg
+      summary: "Herd size or tonnes of dairy slurry in; biogas, energy and the nitrogen and phosphorus left in the digestate out. A first estimate from AFBI Hillsborough figures, with the working shown."
+      meta: "Calculator · your figures stay in your browser · checked 6 December 2026"
+      extra_label: "Read with"
+      extra:
+        - title: "NI Biomethane and Nutrients dashboard"
+          url: /tools/dashboards/ni-biomethane-nutrients.html
     - title: "Peat Checker"
       cta: "Open the Peat Checker"
       page: /tools/peat-checker.html

@@ -13,7 +13,7 @@
 - {date: 2026-11-09, title: "Transport & Fleet", kind: sector, link: /blog/focus-on-transport-fleet-november-2026/, blurb: "Chargers, transport emissions, company cars and GB–NI shipping."}
 - {date: 2026-12-03, title: "Engineering & Fabrication", kind: sector, link: /blog/focus-on-engineering-fabrication-december-2026/, blurb: "Fabricators don't make steel, but they may pay for its carbon."}
 - {date: 2026-12-04, title: "Quarrying, Cement & Minerals", kind: sector, link: /blog/focus-on-quarrying-cement-minerals-december-2026/, blurb: "Cement crosses the carbon border; the Aggregates Levy; quarry restoration."}
-- {date: 2026-12-10, title: "Agriculture: December", kind: agriculture, blurb: "Biomethane: what the strategy means for farms, ahead of the consultation close."}
+- {date: 2026-12-10, title: "Agriculture: December", kind: agriculture, link: /blog/focus-on-agriculture-december-2026/, blurb: "Biomethane: what the strategy means for farms, ahead of the consultation close."}
 - {date: 2026-12-15, title: "Plastics, Rubber & Packaging", kind: sector, blurb: "Packaging rules on both sides of the Irish Sea, and what customers ask for."}
 - {date: 2026-12-17, title: "Construction & Building: CBAM on construction products", kind: sector, blurb: "Steel, aluminium and cement in the supply chain from 1 January."}
 - {date: 2026-12-22, title: "Timber, Furniture & Forestry", kind: short, blurb: "The EU deforestation rules for timber and wood products."}
