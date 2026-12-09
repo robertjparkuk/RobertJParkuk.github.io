@@ -3,11 +3,11 @@ rules_checked: 23 November 2026
 layout: page
 title: CBAM Desk
 permalink: /cbam-desk/
-description: "Plain, fixed-price help for Northern Ireland and UK manufacturers, suppliers and importers caught between the UK and EU carbon border rules. Book a free first call."
-lead: Fixed-price help with the EU and UK carbon border rules, for firms too small for a big consultancy and too exposed to ignore it.
+description: "Plain, quick help for Northern Ireland and UK manufacturers, suppliers and importers caught between the UK and EU carbon border rules. Book a free first call."
+lead: Plain, quick help with the EU and UK carbon border rules, for firms too small for a big consultancy and too exposed to ignore it.
 ---
 
-The UK CBAM starts on 1 January 2027. The EU CBAM has applied to imports since 1 January 2026; EU importers pay for 2026 goods when certificates go on sale on 1 February 2027, at the price fixed for the quarter the goods arrived. If you bring steel, aluminium, cement, fertiliser or hydrogen into the UK, including into Northern Ireland from Ireland or the EU, or your EU customers are asking for the emissions behind what you sell them, you need answers that will stand up, and you need to know the cost before you start.
+The UK CBAM starts on 1 January 2027. The EU CBAM has applied to imports since 1 January 2026; EU importers pay for 2026 goods when certificates go on sale on 1 February 2027, at the price fixed for the quarter the goods arrived. If you bring steel, aluminium, cement, fertiliser or hydrogen into the UK (loads from Ireland or the EU into Northern Ireland may count: [a customs question](#two-ways-this-reaches-you)), or your EU customers are asking for the emissions behind what you sell them, you need answers that will stand up, and you need to know the cost before you start.
 
 Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) or the [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) lookup. If you're agreeing who carries customs and carbon costs with a buyer or seller, the [Incoterms Chooser]({{ '/tools/incoterms.html' | relative_url }}) sets out who does what under each rule.
 
@@ -44,7 +44,7 @@ Check your exact code on the [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-go
 
 **Proposed, not law:** the EU plans to add steel- and aluminium-heavy downstream goods, such as machinery parts, fabrications and vehicle components, from 1 January 2028 ([COM(2025) 989](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29)). The Council and Parliament are negotiating and the list is not final. There is no UK equivalent, and goods made in NI remain outside the EU CBAM either way.
 
-## Fixed-price services
+## What each service covers {#fixed-price-services}
 
 Invest NI publishes a free CBAM toolkit, and HMRC has a free registration checker: use them. What I add is a written, product-by-product answer for both the UK and EU regimes, written for your MD, customer or accountant, including the cases the free tools miss, such as goods from Ireland and the EU and movements from NI to Great Britain.
 

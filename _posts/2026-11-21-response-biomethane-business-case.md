@@ -19,7 +19,7 @@ The Department for the Economy is building a business case for a scheme to subsi
 - **Request for information:** [Biomethane Business Case - Request for Information](https://consultations.nidirect.gov.uk/dfe/biomethane-business-case-request-for-information/)
 - **Body:** Department for the Economy (DfE Gas Team)
 - **Sent:** 19 November 2026
-- **Closes:** 3 December 2026. It is still open; if you make or use gas for process heat, DfE wants your figures.
+- **Closed:** 3 December 2026.
 - **Outcome:** awaited
 
 **[Read the full response (PDF, 3 pages)]({{ page.pdf | relative_url }})**

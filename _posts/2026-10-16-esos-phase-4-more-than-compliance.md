@@ -13,7 +13,7 @@ ESOS applies across the UK, including Northern Ireland, where the regulator is t
 
 ## The dates that matter
 
-- **5 December 2026:** Phase 3 participants must submit an annual progress update on their action plan, signed off by a board-level director.
+- **5 December 2026 (passed):** Phase 3 participants had to submit an annual progress update on their action plan, signed off by a board-level director. If yours was not filed, talk to your regulator (NIEA in NI) now.
 - **31 December 2026:** the qualification date for Phase 4. If you meet the thresholds on that day, you're in.
 - **5 December 2027:** the Phase 4 compliance deadline. Notification goes through the government's online system, MESOS.
 

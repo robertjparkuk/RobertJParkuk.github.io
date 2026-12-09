@@ -38,7 +38,7 @@ So the honest answer to "does CBAM apply to me?" depends on where your goods are
 
 - **You make steel, aluminium, cement or fertiliser products in Northern Ireland and sell them into the EU.** Your EU customer has no CBAM declaration to make on them: the Commission says goods produced in NI are not subject to CBAM. Your customer may still want your figures for its own carbon reporting. If you do only minor processing in NI on metal made in Great Britain or elsewhere, whether your goods count as "produced in NI" is an origin question for a customs specialist.
 - **You supply the same goods into the EU from Great Britain.** Your EU customer is the importer, and its CBAM declaration needs your embedded emissions data. If you use steel or aluminium made in the EU, the Commission's Q&A (Q 4.18) says its embedded emissions count as zero, so verified data can cut your customer's CBAM cost to a fraction of the default value. Keep mill certificates that prove EU origin.
-- **You import covered goods into the UK, including into Northern Ireland from Ireland or the rest of the EU.** The UK scheme reaches you from 1 January 2027 once your covered imports pass £50,000.
+- **You import covered goods into the UK.** The UK scheme reaches you from 1 January 2027 once your covered imports pass £50,000. Whether goods brought into Northern Ireland from Ireland or the rest of the EU count is a customs question: on my reading of the Finance Act 2026 (section 144(5)(a)) they do, and the UK intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027 (HMRC draft legislation, 23 November 2026), but that is not law yet (updated 9 December 2026).
 
 ## CSRD has shrunk, but it hasn't gone away
 

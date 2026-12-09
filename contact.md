@@ -20,6 +20,6 @@ I reply within one working day. I work for businesses and public bodies; see [te
 
 Based in Larne, working with businesses across Northern Ireland, and remotely with exporters elsewhere.
 
-**Councils, public bodies and trade bodies:** {% if site.pi_cover %}I'm happy to provide quotations, capability statements and CVs, and to respond to tenders and framework opportunities.{% else %}I'm happy to provide capability statements and CVs, and to talk through work you are planning.{% endif %}
+**Councils, public bodies and trade bodies:** {% if site.pi_cover and site.aml_supervised %}I'm happy to provide quotations, capability statements and CVs, and to respond to tenders and framework opportunities.{% else %}I'm happy to provide capability statements and CVs, and to talk through work you are planning.{% endif %}
 
 It helps if you can tell me a little about your business — what you make or do, whether you sell into the EU, and what's prompted you to get in touch (a customer request, a tender, a regulation, or something else).

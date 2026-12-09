@@ -66,6 +66,6 @@ Which EU laws apply in Northern Ireland, every Stormont Brake case, how NI rules
 
 ## Procurement
 
-{% if site.pi_cover %}I'm happy to provide quotations, capability statements and CVs, to join supplier lists and frameworks, and to respond to tenders, either directly or as part of a consortium. If you're planning work and want to understand what's possible before going to market, I'm also glad to have an informal conversation.{% else %}I'm happy to provide capability statements and CVs. If you're planning work and want to understand what's possible before going to market, I'm glad to have an informal conversation.{% endif %}
+{% if site.pi_cover and site.aml_supervised %}I'm happy to provide quotations, capability statements and CVs, to join supplier lists and frameworks, and to respond to tenders, either directly or as part of a consortium. If you're planning work and want to understand what's possible before going to market, I'm also glad to have an informal conversation.{% else %}I'm happy to provide capability statements and CVs. If you're planning work and want to understand what's possible before going to market, I'm glad to have an informal conversation.{% endif %}
 
 [Get in touch]({{ '/contact/' | relative_url }}) to discuss a requirement or request a capability statement.

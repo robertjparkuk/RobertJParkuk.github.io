@@ -24,7 +24,7 @@ Firm A, a fictional Co. Antrim fabricator, imports in 2027: £38,000 of structur
 - GB extrusions: not an import. Out.
 - Fixings from China: in scope.
 - Turkish-origin sections via Dublin: in scope on my reading of the Act, and still in scope if the EU-origin exemption is made, because their origin is Turkey.
-- Total in scope: **£52,000.** That is over £50,000 on the 12-month test, so Firm A is a UK CBAM importer for 2027.
+- Total in scope: **£52,000.** That is over £50,000 on the 12-month test, so, on my reading and until the EU-origin exemption is law, Firm A is a UK CBAM importer for 2027. The Irish stockholder line is the customs question to check first.
 
 ## What it costs
 

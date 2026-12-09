@@ -20,7 +20,7 @@ hero_until: 2026-12-07T07:30:00Z
 
 ## The argument in brief
 
-Both carbon border charges will apply to UK trade from January 2027. The EU CBAM has applied to imports since 1 January 2026: EU importers owe the EU carbon price on UK steel, aluminium, cement and fertiliser, minus any carbon price effectively paid in the UK, net of free allowances. The UK CBAM starts on 1 January 2027. Goods made in Northern Ireland are outside the EU CBAM and inside the UK one.
+Both carbon border charges will apply to UK trade from January 2027. The EU CBAM has applied to imports since 1 January 2026: EU importers owe the EU carbon price on UK steel, aluminium, cement and fertiliser, minus any carbon price effectively paid in the UK, net of free allowances. The UK CBAM starts on 1 January 2027. Goods made in Northern Ireland are outside the EU CBAM; as UK-origin goods they are not charged UK CBAM either, which reaches NI firms through what they import.
 
 It works like a tariff on carbon content; in law it is a tax collected by HMRC. It is charged only on imports and varies with the country and plant of origin. For steel from the US, Brazil, China or India it adds about £19 a tonne on HMRC's 2027 illustration, with little or no relief, and rises as free allocation ends.
 
