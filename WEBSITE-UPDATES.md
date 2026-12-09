@@ -25,6 +25,18 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.86.0 — 9 December 2026: Focus on Agriculture (December, biomethane), NI Biomethane and Nutrients dashboard, Slurry to Gas calculator, Terra Firma supplement Digestate and the Soil
+
+*Robert, 8 December 2026 23:45 (WORK, Focus On chat): "Build the final screen and print PDFs and the web page. Then update the site. Happy to merge now."*
+
+- **Focus on Agriculture, December 2026** (`_posts/2026-12-10-focus-on-agriculture-december-2026.html`, permalink `/blog/focus-on-agriculture-december-2026/`): biomethane lead (consultation, chemistry, economics, nutrients and the NAP, case studies, peat), the rest of the farm this month, numbers, dates, almanac, 35 sources. Screen and print PDFs in `assets/focus-on-agriculture/2026-12/`. Dated 10 December 07:00, so it goes live at the 07:35 build that day. NAP status as at 9 December, with Robert's disclosure line.
+- **NI Biomethane and Nutrients dashboard** (`tools/dashboards/ni-biomethane-nutrients.html`, built by `_scripts/dashboards/biomethane_build.py`): countdown, support-rate slider, injection sites, phosphorus surplus 1991–2024, NAP status, GB and Ireland comparison, dates, sources. Charts drawn as SVG so the page reads without JavaScript.
+- **Slurry to Gas calculator** (`tools/slurry-to-gas.html`): dairy slurry only; AFBI Hillsborough figures; working shown; first-estimate wording; free first call link; no prices.
+- Both tools carry front matter (`layout: null`) so their links to the December issue appear only from 10 December 07:00 (`site.time`).
+- **Terra Firma supplement: Digestate and the Soil** (`_posts/2026-12-15-terra-firma-supplement-digestate-and-the-soil.html`, permalink `/terra-firma/digestate-and-the-soil/`), dated 15 December 07:30, the day the biomethane consultation closes. Screen and print PDFs in `assets/terra-firma/`.
+- `terra-firma.md`: an issue marked published now shows under Published only once its date has come; until then it stays under Coming up.
+- `_data/focus_on.yml` (December issue linked), `_data/terra_firma.yml` (supplement S1), `_data/tools.yml`, `_data/dashboards.yml` (cards and thumbnails).
+
 ### v0.84.1 — 6 December 2026 (pull request, for Robert to merge): X version of the SPS short link
 
 *Robert, 6 December 2026 (WORK), on a short link for the Twelve Predictions teaser posts: "Yes prepare it".*
@@ -69,6 +81,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Scripts generalised:** `featured.py` merges batch files; `build_posts.py`, `build_pdfs.py` and `build_table.py` work from `F` rather than a hard-coded eight. New: `graphics.py` and `almanac.py`.
 - **Panel review (4 December 2026, before merge):** four panels (chemistry, law and safety, house style, NI relevance) reviewed the paper and all six briefings, and their fixes are applied. Vanadium pentoxide is now shown as Carc. 1B under Delegated Regulation (EU) 2022/692, applying from 23 November 2023. GB regime is named. Passport scope and due diligence threshold are stated. The cobalt colour and cycle-life text and the nickel/stainless passive-film text are corrected, and manganese oxidation states fixed. NI drinking-water terms corrected, DfI Roads named as gritter, UN3552 added and UN3028 removed. Critical minerals now cite the GOV.UK technical annex. Each briefing has a wider almanac and links to related posts.
 - **Short links:** `/go/lithium/`, `/go/sodium/`, `/go/cobalt/`, `/go/nickel/`, `/go/manganese/`, `/go/vanadium/` and `/go/electric-dreams/`.
+### v0.81.1 — 4 December 2026: NI Consultations Monitor weekly refresh of 4 December (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 8 consultations added (C471–C478; 476 in all). One is high relevance (Ards & North Down A21 Comber to Newtownards greenway pre-application consultation, closes 22 Jan), three medium (Utility Regulator fuel security licence modifications, closes 29 Jan, and domestic consumers on non-domestic energy contracts, closes 1 Feb; HMRC Plastic Packaging Tax chemical recycling draft legislation, closes 21 Dec), four low. 11 rolled to closed – awaiting response (C018–C021, C394, C395, C399, C414, C422, C423, C435). 1 response recorded (C172 DfI 2026 Speed Limit Review response report). Closing dates corrected for C024 (DfE biomethane RFI, 3 Dec) and C460 (DoJ magistrates' sentencing jurisdiction, 18 Feb 2027).
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 4 December 2026 and a CHANGES line added; page and CSV rebuilt (105 open, 30 closing in the next 14 days, 13 open with high relevance).
+- Most council consultation pages and the GOV.UK open-consultations list could not be opened by this week's run, so coverage of new council and UK Government consultations is partial.
 
 ### v0.81.0 — 3 December 2026 (merged 20:00 as scheduled): Terra Firma 02, The Living Skin
 

@@ -34,6 +34,14 @@ issues:
     title: What Lies Beneath
     summary: Contaminated and brownfield land, and the clean-up law Northern Ireland never switched on.
     status: planned
+  - no: "S1"
+    date: 2026-12-15
+    title: Digestate and the Soil
+    kind: Supplement
+    summary: For the day the biomethane consultation closes. What a digester does to nitrogen and phosphorus, what the soil it lands on already holds, ammonia, peat, the law on spreading digestate, and six questions for DfE and DAERA.
+    status: published
+    url: /terra-firma/digestate-and-the-soil/
+    pdf: /assets/terra-firma/2026-12-terra-firma-supplement-digestate-and-the-soil.pdf
   - no: "04"
     date: 2026-12-14
     title: Burns, Sheughs and Rivers
