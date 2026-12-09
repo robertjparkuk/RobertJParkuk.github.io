@@ -30,7 +30,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 *Robert, 9 December 2026 00:08 (WORK): "I'm happy for this to be scheduled both on LinkedIn, the website with a blog piece, and an announcement on X. I probably keep the two, plastics and glass, separate in terms of publishing."*
 
 - **Glass after plastic** (`_posts/2026-12-17-glass-after-plastic.md`, permalink `/blog/2026/12/glass-after-plastic/`), dated 17 December 06:30 so it appears at the first rebuild that morning. Six infographics in `assets/briefings/glass/`; social card `assets/social/glass-after-plastic.jpg`.
-- **Briefing PDFs** in `assets/briefings/`: `glass-after-plastic-2026-12.pdf` (screen, 19 pages, links) and `glass-after-plastic-2026-12-print.pdf` (print, light). Evidence as at 6 December 2026. Unsplash photographs credited (Jan Canty, Danny Greenberg, Sue Winston).
+- **Briefing PDFs** in `assets/briefings/`: `glass-after-plastic-2026-12.pdf` (screen, 27 pages, links) and `glass-after-plastic-2026-12-print.pdf` (print, light). Evidence as at 6 December 2026; pages 14 to 20 (life cycle of glass, the future of glass, etching and CBAM) as at 9 December 2026, added at Robert's request of 9 December 00:24 and 00:26. Unsplash photographs credited (Jan Canty, Danny Greenberg, Sue Winston).
 - **Glass tools** (`tools/glass-tools.html`): furnace carbon calculator, see-through solar window calculator (measured Belfast sunlight, CIBSE Guide A) and sector explorer. Free first call only; no prices. Card in `_data/tools.yml`, thumbnail `assets/tools/glass-tools.jpg`.
 - **Short links** `/go/glass/` (LinkedIn) and `/go/glass-x/` (X), with preview cards.
 - Note: the PDFs and the tools page are reachable from the merge; the post and its links appear on 17 December.

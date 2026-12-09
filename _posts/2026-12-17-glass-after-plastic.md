@@ -3,12 +3,12 @@ title: "Glass after plastic: where glass comes back, and where it does not"
 date: 2026-12-17 06:30:00 +0000
 image: /assets/social/glass-after-plastic.jpg
 tags: ["Glass", "Packaging", "Carbon", "Energy", "Solar", "Buildings", "Agri-food", "Northern Ireland"]
-description: "Plastic is now taxed and furnaces can run on electricity, so does glass come back? A briefing for Northern Ireland on buildings, packaging and agri-food, with a close look at see-through solar windows and what was tried and failed."
+description: "Plastic is now taxed and furnaces can run on electricity, so does glass come back? A briefing for Northern Ireland on buildings, packaging and agri-food, with see-through solar windows, the life cycle and future of glass, and etching."
 ---
 
 Twenty-five years ago the case against glass was simple. Plastic melts at a few hundred degrees and weighs almost nothing; glass needs a furnace at about 1,500 °C that never switches off. That argument still holds on weight. It is weaker on energy and on tax than it was. This briefing tests where glass has a real case, and where it does not.
 
-**Download the briefing:** [Glass after plastic (PDF, 19 pages)]({{ '/assets/briefings/glass-after-plastic-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/glass-after-plastic-2026-12-print.pdf' | relative_url }}), which is light on ink and copies in black and white. **Try the tools:** [furnace carbon calculator, see-through solar window calculator and sector explorer]({{ '/tools/glass-tools.html' | relative_url }}).
+**Download the briefing:** [Glass after plastic (PDF, 27 pages)]({{ '/assets/briefings/glass-after-plastic-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/glass-after-plastic-2026-12-print.pdf' | relative_url }}), which is light on ink and copies in black and white. **Try the tools:** [furnace carbon calculator, see-through solar window calculator and sector explorer]({{ '/tools/glass-tools.html' | relative_url }}).
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/briefings/glass/score.png' | relative_url }}" alt="Four uses of glass scored out of five: ordinary glazing four, agri-food three, drinks packaging in general two, see-through solar windows one." loading="lazy"><figcaption>My judgement on the evidence in the briefing, five dots being strongest. Not a forecast.</figcaption></figure>
 
@@ -51,6 +51,14 @@ Using measured sunlight at Aldergrove ([CIBSE Guide A](https://www.cibse.org/med
 - **Long-life food.** Glass lets no oxygen through and takes heat processing.
 - **Local refill.** A bottle that makes many trips in a short loop beats most single-trip packs, and a short loop suits an island.
 
+## Where glass is heading
+
+Glass is a state, not a recipe: any solid frozen in disorder. Silicon is the cheap way there, not the only one. Glasses are now made from boron and phosphorus (bone and wound repair), sulfur and selenium (thermal-camera lenses), iron alloys (transformer cores), zinc joined by organic molecules, and silica only two atoms thick ([Huang et al. 2012](https://doi.org/10.1021/nl204423x)). Optical fibre is becoming hollow: a 2025 fibre that guides light through air beat solid glass on signal loss for the first time ([Petrovich et al. 2025](https://doi.org/10.1038/s41566-025-01747-5)). Ordinary borosilicate glass can hold laser-written data for an estimated 10,000 years ([Microsoft Research](https://www.microsoft.com/en-us/research/blog/project-silicas-advances-in-glass-storage-technology/)).
+
+## Etching, and whether CBAM reaches it
+
+Glass is etched with something harder (diamond, alumina or silicon carbide grit, lasers) or with fluorine: hydrofluoric acid, bifluoride pastes, or plasma gases such as SF₆, whose global warming potential is 23,500 times that of CO₂. Laser-then-alkali methods can replace the HF bath for precise work. As at 9 December 2026, neither glass nor etching chemicals are in UK or EU CBAM: the UK took glass out on 30 October 2024 and keeps the scope under review beyond 2027 ([GOV.UK](https://gov.uk/government/consultations/consultation-on-the-introduction-of-a-uk-carbon-border-adjustment-mechanism)). Ammonia, used to make bifluoride, is in both.
+
 ## Five tests for any "glass is coming back" claim
 
 1. Low-carbon power at an industrial price, all day.
@@ -59,9 +67,9 @@ Using measured sunlight at Aldergrove ([CIBSE Guide A](https://www.cibse.org/med
 4. A short loop.
 5. A job only glass can do.
 
-The full briefing has the sources, an almanac of terms, a page on how it was checked and a page on its limits. Figures given by companies about their own products are marked as their own.
+The full briefing also has a full life cycle of glass, the sources, an almanac of terms, a page on how it was checked and a page on its limits. Figures given by companies about their own products are marked as their own.
 
-*General information, not legal or tax advice. Evidence as at 6 December 2026.*
+*General information, not legal or tax advice. Evidence as at 6 December 2026; future of glass, etching and CBAM as at 9 December 2026.*
 
 *Photographs in the briefing: Jan Canty, Danny Greenberg and Sue Winston on Unsplash.*
 
