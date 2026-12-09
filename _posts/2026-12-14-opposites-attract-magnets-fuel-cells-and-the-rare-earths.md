@@ -4,6 +4,10 @@ date: 2026-12-14 06:30:00 +0000
 tags: ["Elements", "Learn", "Rare earths", "Magnets", "Fuel cells", "Critical minerals", "Export controls", "Carbon footprint", "Wind turbines", "Recycling", "Northern Ireland"]
 image: /assets/learn/elements/periodic-trends-b2.png
 description: "A plain-English paper on the rare earths and their neighbours: what a rare earth is, where magnetism comes from, how a solid oxide fuel cell carries oxygen through a ceramic, why a pinch of niobium or scandium changes a metal, neutrons and nuclear cladding, who supplies these elements, export controls, carbon footprints, the life cycle of a wind turbine and the law on its blades, and what it means for Northern Ireland."
+hero_eyebrow: "Elements · Rare earths · Critical minerals"
+hero_title: "Opposites attract: <em>magnets, fuel cells and the rare earths</em>."
+hero_lead: "What a rare earth is, where magnetism comes from, who supplies these elements and under what export controls, and the life cycle of a wind turbine and the law on its blades. What it means for Northern Ireland."
+hero_until: 2026-12-28T07:30:00Z
 ---
 
 *North seeks south; an oxide ion seeks a gap in the crystal; a miner digs for neodymium and gets a heap of cerium. This paper is about elements that work because opposites attract, and about the supply chains that do not balance.*
