@@ -20,6 +20,15 @@ lead: You deal with one person from first call to final report. Where a job need
 | Contaminated land | Led by me. Site investigation, laboratory testing and remediation are carried out by specialist firms. |
 | Water, waste and packaging | Delivered in collaboration with partners, depending on the project |
 
+## Who you contract with
+
+You contract with me. I engage the specialists as my subcontractors and manage them for you, so you have one proposal and one engagement letter. Each specialist is named in the proposal before any work starts.
+
+There are two exceptions, and the proposal says which applies before you sign:
+
+- **Multi-party.** Where a partner agreement or your own contract requires it, the specialist contracts with you directly, alongside me.
+- **Subcontractor.** On a larger job led by another firm, I work as that firm's subcontractor.
+
 ## The specialists I bring in
 
 - **ESOS Lead Assessors** on an approved professional register (the Energy Institute or IEMA). I work with several, depending on their workload.
@@ -38,12 +47,13 @@ On CBAM, some points are settled and some are not. I keep them apart.
 **Safe to state, with sources:**
 
 - Goods produced or released for free circulation in Northern Ireland are outside the EU CBAM. The European Commission's CBAM Q&A (updated 15 October 2026, Q7.14) says: "Goods produced and/or released for free circulation in Northern Ireland are not subject to CBAM." ([Commission Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions+and+Answers.pdf))
-- The UK CBAM applies across the UK, including Northern Ireland, from 1 January 2027. It covers EU-origin goods entering Northern Ireland: the Finance Act 2026 treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as imported, and nothing in force excludes them ([Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/part/5)). On 23 November 2026 HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) that would exempt eligible goods of EU, EEA or Swiss origin from 1 January 2027; it is not law yet (checked 24 November 2026).
+- The UK CBAM applies across the UK, including Northern Ireland, from 1 January 2027. On my reading it covers EU-origin goods entering Northern Ireland, though whether a particular load from the Republic of Ireland is a UK CBAM import is a customs question (see the list below): the Finance Act 2026 treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as imported, and nothing in force excludes them ([Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/part/5)). On 23 November 2026 HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) that would exempt eligible goods of EU, EEA or Swiss origin from 1 January 2027; it is not law yet (checked 5 December 2026).
 - Goods of UK origin are not charged, and goods returned within three years can be relieved (Finance Act 2026, s.147).
 - Carbon price relief needs a form completed by a verifier for the installation that made the goods ([SI 2026/809](https://www.legislation.gov.uk/uksi/2026/809/made)).
 
 **Needs a customs or tax specialist before you act:**
 
+- Whether a load from the Republic of Ireland into Northern Ireland is a UK CBAM import at all.
 - Who the importer is where there is no customs declaration (Finance Act 2026, s.146(4): "the person on whose behalf the good is imported"), and what delivery terms such as DDP change.
 - Goods moving from Northern Ireland to Great Britain that are not qualifying Northern Ireland goods.
 - Whether lightly processed EU or GB inputs count as made in Northern Ireland (origin).
@@ -63,4 +73,4 @@ HMRC also takes [questions about CBAM](https://www.gov.uk/guidance/send-hmrc-que
 
 ## Working with others
 
-I'm happy to join a consortium for larger council or public sector tenders, or to subcontract to a bigger firm on the carbon, CBAM or public affairs elements. If you're a consultancy, a trade body or a research group looking for a Northern Ireland partner on carbon or environmental policy, [get in touch]({{ '/contact/' | relative_url }}).
+{% if site.pi_cover %}I'm happy to join a consortium for larger council or public sector tenders, or to subcontract to a bigger firm on the carbon, CBAM or public affairs elements.{% else %}I'm happy to talk to bigger firms about the carbon, CBAM or public affairs elements of a larger job.{% endif %} If you're a consultancy, a trade body or a research group looking for a Northern Ireland partner on carbon or environmental policy, [get in touch]({{ '/contact/' | relative_url }}).

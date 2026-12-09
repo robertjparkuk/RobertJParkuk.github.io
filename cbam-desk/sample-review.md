@@ -22,7 +22,7 @@ Example Agri-Engineering Ltd is a fictional County Antrim firm with 45 staff. It
 ## 1. Who is the importer?
 
 - **Steel coil:** the firm is named on the customs declaration, so it is the UK CBAM importer.
-- **Fertiliser:** no customs declaration is made when it crosses from Ireland. Finance Act 2026 section 144(5)(a) still treats it as an import into the UK, and the importer is the person on whose behalf it comes in, which here is the firm. HMRC has not yet published guidance on this case, so this point goes to a customs adviser to confirm.
+- **Fertiliser:** no customs declaration is made when it crosses from Ireland. On my reading, Finance Act 2026 section 144(5)(a) treats it as an import into the UK, and the importer would be the person on whose behalf it comes in, which here is the firm. HMRC has not yet published guidance on this case, so it is a customs question and goes to a customs adviser to confirm.
 
 ## 2. What applies, and from when
 

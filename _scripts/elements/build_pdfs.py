@@ -5,6 +5,7 @@ Text is the blog post itself (front matter and site-only markup removed).
 Rendered with Chromium (Playwright) using the site's own fonts.
 
   python3 _scripts/elements/build_pdfs.py <repo_root>
+  python3 _scripts/elements/build_pdfs.py <repo_root> --batch 2   # one batch and its paper
 """
 import sys, os, re, html, glob, asyncio, markdown
 from playwright.async_api import async_playwright
@@ -14,7 +15,8 @@ from build_posts import PAPERS
 from base import ELEMENTS
 
 ALL = '--all' in sys.argv
-ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--')), '.'))
+ONLY = int(sys.argv[sys.argv.index('--batch') + 1]) if '--batch' in sys.argv else None
+ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--') and not a.isdigit()), '.'))
 FONT = 'file://' + os.path.join(ROOT, 'assets/fonts')
 LOGO = 'file://' + os.path.join(ROOT, 'assets/brand/logo.svg')
 NAMES = {e[1]: (e[0], e[2]) for e in ELEMENTS}
@@ -33,6 +35,7 @@ body{font-family:'SS3',sans-serif;font-size:9.8pt;line-height:1.48;color:#2b2b2b
 .eyebrow{font-family:'PM',monospace;font-size:7.6pt;letter-spacing:.12em;text-transform:uppercase;color:#a61c1c;margin:4px 0 4px}
 h1{font-family:'SS4',serif;font-weight:600;font-size:21pt;line-height:1.15;color:#1a1a1a;margin:0 0 6px}
 .lead{font-family:'SS4',serif;font-size:11.2pt;line-height:1.45;margin:0 0 10px}
+blockquote{border-left:4px solid #a61c1c;background:#f7eeee;margin:10px 0;padding:6px 12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}blockquote p{margin:4px 0}
 .table{margin:4px 0 12px;break-inside:avoid}
 .table img{width:100%%;display:block;border:1px solid #e3dedb}
 .table p{font-size:7.8pt;color:#5a5a5a;margin:3px 0 0}
@@ -108,10 +111,12 @@ def jobs():
             out.append((F[sym]['post'], F[sym]['pdf'], f'Elements of the land · briefing {i} of 8<br>{name} (element {z})',
                         'Learning briefing · Climate · Soil · Land · Agri-food · Atmosphere', sym, CHECKED, ['screen']))
     for p in PAPERS:
+        if ONLY is not None and p['batch'] != ONLY: continue
         out.append((p['post'], p['pdf'], f"{p['series']} · opening paper<br>Element compendium",
                     'Element compendium · Paper · Chemistry · Physics · Energy', None, p['checked'], ['screen', 'print']))
     series = {}
     for sym, f in F.items():
+        if ONLY is not None and f.get('batch', 0) != ONLY: continue
         if f.get('batch', 0) >= 1: series.setdefault(f['series'], []).append(sym)
     for sname, syms in series.items():
         for i, sym in enumerate(syms, 1):

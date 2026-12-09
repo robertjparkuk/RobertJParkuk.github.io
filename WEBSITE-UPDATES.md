@@ -32,6 +32,31 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New short link `/go/sps-x/` to the SPS deal post, tagged for X (`utm_source=x`), with Open Graph and X card tags so the preview image shows.
 - `/go/sps/` (LinkedIn) keeps its address and tracking tag and gains the same preview tags.
 - For the teaser posts of Tue 8 and Thu 10 December 2026 (Master List cards x-12p-teaser-tue-20261208 and x-12p-teaser-thu-20261210). No page content changed.
+### v0.84.0 — 6 December 2026 (pull request, for Robert to merge): panel fixes of 23 and 30 November, and who you contract with
+
+*Robert, 6 December 2026 (WORK): "On the website - build it!"*
+
+- **One dated CBAM line.** Every "no country is exempt" or "EU included" line now says the UK intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027, that HMRC published draft legislation on 23 November 2026, and that it is not law yet (GOV.UK, read 5 December 2026). Pages: CBAM Desk, the 2027 CBAM and 2028 ETS horizon posts, the carbon-deal and twelve-dates posts, the bolts post, the metals and construction briefings and dashboards, the Regulatory Horizon (page, JSON and CSV), the ESG Regime Tracker and the Incoterms Chooser.
+- **Republic to NI is a customs question.** Statements that goods entering Northern Ireland from the Republic are UK CBAM imports are now marked as my reading and sent to a customs adviser: Working with me ("safe to state" list), the sample review, the 2027 horizon post, the Regulatory Horizon, the ESG tracker, the Incoterms Chooser, the metals dashboard and the home slide.
+- **Gates.** Quotation, tender, framework and consortium wording on the home page, Contact, Public sector, Services and Working with me is held behind `pi_cover`. The home card link reads "Free first call on the CBAM Desk" until both gates clear, and Services no longer says "fixed-price" while they are shut. The home card says "Public affairs" rather than "Lobbying". `LAUNCH-GATES.md` updated.
+- **Who you contract with** (decision of 24 November 2026): new section on Working with me and a line on Services. You contract with Robert, who engages the specialists as subcontractors; two exceptions, multi-party and subcontractor.
+- **Corrections.** Mobuoy: the sentencing of 6 June 2025 is now shown, citing [2025] NICC 13 (judiciaryni.uk). Zinc: the Tara mine is in County Meath, not Northern Ireland.
+- **Checked and left as they are.** SF6 lifetime of 1,000 years (the page cites IPCC AR6 Table 7.SM.7, whose GWP values it uses; not re-read today). EUDR and small timber firms on 30 December 2026 (European Commission, 13 July 2026: micro and small operators already under the EU Timber Regulation apply from 30 December 2026). FuelEU Maritime line (no error found).
+- **Footer VAT line:** already fixed in v0.80.0.
+- **Not in this release:** the sausage dashboard's "mid-2027", the ESG tracker's other rows, the two guides, the antimony and gallium pages, the fracking Bill status, the cross-page figures, the neutrality set and website terms.
+
+### v0.83.0 — 5 December 2026 (pull request, for Robert to merge): element compendium, batch 2, Magnets, fuel cells and the rare earths
+
+*Robert, 5 December 2026 (WORK): "Yes start batch 2 here. Full worked examples of use and future use/demand. Carbon footprints and sources. Same style as Batch 1".*
+
+- **New paper:** *Opposites Attract: magnets, fuel cells and the rare earths* (`/blog/2026/12/opposites-attract-magnets-fuel-cells-and-the-rare-earths/`). It covers what a rare earth is, the lanthanide contraction and the balance problem; magnetism from electron spin to coercivity and Curie temperature; solid oxide fuel cells; microalloying with niobium and scandium; neutron absorption; supply concentration and China's export controls; carbon footprints and the allocation trap; and Northern Ireland. Screen and print PDFs.
+- **Seven new element briefings, dated 14 December:** scandium, lanthanum, cerium, niobium, zirconium, neodymium and samarium. New sections compared with batch 1: worked examples with the sums shown, demand now and next, and a carbon footprint table with sources and allocation basis. Each also has the chemistry and physics, an atom card, safety (CLP, EH40, UN numbers), compounds, future uses and an almanac. Screen and print PDFs.
+- **Infographics** in `assets/learn/elements/`: periodic trends with batch 2 outlined (SVG and PNG), the rare earth row with 2025 oxide prices, a solid oxide fuel cell, neutron absorption, rare earths in a wind turbine, supply concentration, carbon per kilogram, and seven atom cards.
+- **Deep pages:** new pages for lanthanum, cerium and samarium; scandium, zirconium, niobium and neodymium deep pages now link their briefings. 62 of 118 deep pages are up.
+- **Interactive periodic table:** batch 2 grouped as its own series, with briefing, PDF and print-PDF links; the lede names the new paper.
+- **Scripts:** new `featured_magnets.py` (batch 2 data, `CHECKED_B2`, `SERIES_B2`, `PHYS2`), `graphics_magnets.py` and `deep_d.py`; `featured.py` merges batch 2; `build_posts.py`, `build_pdfs.py` and `graphics.py` take `--batch 2` so earlier batches are not rebuilt; the almanac gains 32 terms.
+- **Short links:** `/go/scandium/`, `/go/lanthanum/`, `/go/cerium/`, `/go/niobium/`, `/go/zirconium/`, `/go/neodymium/`, `/go/samarium/` and `/go/opposites-attract/`.
+- **Checked 5 December 2026:** USGS Mineral Commodity Summaries 2026; IEA rare earths (2026); JRC wind turbine material intensities; EH40/2005 (4th edition) on hse.gov.uk; CLP Annex VI (only zirconium powder has harmonised entries in this batch); ADR 2025 entries for cerium and zirconium; MOFCOM/GAC Announcement No. 18 of 2025 status as reported by USGS; Regulation (EU) 2024/1252; GOV.UK critical minerals technical annex.
 
 ### v0.82.0 — 4 December 2026 (pull request, for Robert to merge): element compendium, batch 1, Batteries and storage
 

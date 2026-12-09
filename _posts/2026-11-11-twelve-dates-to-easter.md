@@ -29,7 +29,7 @@ Between now and Easter, Northern Ireland firms face a UK carbon border levy, a U
 
 ## January
 
-**1 January: UK CBAM starts.** The UK carbon border levy covers imported aluminium, cement, fertiliser, hydrogen, iron and steel of any non-UK origin, EU included: HMRC says no country is exempt yet. Liability starts once covered imports pass £50,000 in any 12 months. *Do:* from 1 January, record every covered import (commodity code, origin, mass, value and the supplier's emissions data) and track the £50,000 test monthly. Origin means where the goods were made, not where your stockholder is, so steel from a Dublin merchant can still count.
+**1 January: UK CBAM starts.** The UK carbon border levy covers imported aluminium, cement, fertiliser, hydrogen, iron and steel of non-UK origin. The UK intends to exempt goods of EU, EEA and Swiss origin from that date (HMRC draft legislation, 23 November 2026), but that is not law yet, so plan on EU goods counting. Liability starts once covered imports pass £50,000 in any 12 months. *Do:* from 1 January, record every covered import (commodity code, origin, mass, value and the supplier's emissions data) and track the £50,000 test monthly. Origin means where the goods were made, not where your stockholder is, so steel from a Dublin merchant can still count.
 
 **1 January: EU F-gas bans on new cooling and heat pump kit in NI.** Many small air-conditioning units, heat pumps and chillers using high-GWP refrigerants can no longer be placed on the NI market, and EU HFC supply halves. Great Britain keeps its own rules. *Do:* specify low-GWP refrigerants for kit bought for NI sites, and budget for dearer servicing gas.
 

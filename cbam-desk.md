@@ -20,7 +20,7 @@ Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-
 
 ## Two ways this reaches you
 
-**1. You import CBAM goods into the UK.** From 1 January 2027 you are liable once the CBAM goods you import pass £50,000 in value: on any day, if you expect £50,000 or more in the next 30 days, or on the first of the month, if you brought in £50,000 or more in the last 12 months. Register by 31 January 2028; the first return and payment for 2027 are due by 31 May 2028. No country is exempt from the UK CBAM today, and that includes the EU.
+**1. You import CBAM goods into the UK.** From 1 January 2027 you are liable once the CBAM goods you import pass £50,000 in value: on any day, if you expect £50,000 or more in the next 30 days, or on the first of the month, if you brought in £50,000 or more in the last 12 months. Register by 31 January 2028; the first return and payment for 2027 are due by 31 May 2028. The UK intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027. HMRC published draft legislation on 23 November 2026, but it is not law yet: until it is enacted, plan on the charge applying and keep your evidence of origin.
 
 **2. You sell CBAM goods from Great Britain to EU customers.** Your EU customer is the importer. Its CBAM declaration needs your verified emissions, or it must use default values plus a mark-up. Certificates go on sale on 1 February 2027; the first declaration, for 2026 imports, is due by 30 September 2027.
 
