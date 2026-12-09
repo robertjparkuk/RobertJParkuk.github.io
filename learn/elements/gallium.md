@@ -35,7 +35,7 @@ Gallium nitride chargers are smaller and run cooler than silicon ones.
 
 ## Politics and trade
 
-China dominates refining and has controlled exports since 2023; a ban on exports to the US was suspended from 9 November 2025 to 27 November 2026.
+China dominates refining and has controlled exports since 2023; a ban on exports to the US is suspended to 27 January 2027 (extended 24 November 2026).
 
 ## Commerce
 

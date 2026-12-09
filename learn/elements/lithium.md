@@ -13,6 +13,8 @@ element: Li
 
 [See Lithium in the interactive periodic table]({{ '/tools/periodic-table.html#li' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Lithium has a full briefing in the *Batteries and storage* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/lithium-the-lightest-metal-and-the-heart-of-the-battery/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/lithium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Lithium-ion batteries are the core of electric vehicles and grid storage. Lithium from hard rock is refined with a lot of energy; from brine it uses scarce water in deserts.

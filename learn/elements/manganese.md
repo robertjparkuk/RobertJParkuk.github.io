@@ -13,6 +13,8 @@ element: Mn
 
 [See Manganese in the interactive periodic table]({{ '/tools/periodic-table.html#mn' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Manganese has a full briefing in the *Batteries and storage* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/manganese-the-quiet-metal-in-steel-soil-and-batteries/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/manganese-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Manganese makes steel tougher and is used in battery cathodes. Its oxides on the ocean floor hold metals of interest to deep-sea miners.

@@ -13,7 +13,7 @@ element: Sb
 
 [See Antimony in the interactive periodic table]({{ '/tools/periodic-table.html#sb' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
-**Full briefing:** Antimony is one of the eight *Elements of the land* briefings, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Download the PDF]({{ '/assets/briefings/elements/antimony-briefing.pdf' | relative_url }}).
+**Full briefing:** Antimony has a full briefing in the *Elements of the land* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/11/antimony-the-critical-mineral-nobody-has-heard-of/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/antimony-briefing.pdf' | relative_url }}).
 
 ## Climate and carbon
 
@@ -37,7 +37,7 @@ Antimony hardens lead so battery grids and bullets keep their shape.
 
 ## Politics and trade
 
-On the UK critical minerals list. China has controlled exports since September 2024; its US ban was suspended to 27 November 2026.
+On the UK critical minerals list. China has controlled exports since September 2024; its US ban is suspended to 27 January 2027 (extended 24 November 2026).
 
 ## Commerce
 

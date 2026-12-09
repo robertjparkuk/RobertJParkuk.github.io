@@ -13,7 +13,7 @@ element: F
 
 [See Fluorine in the interactive periodic table]({{ '/tools/periodic-table.html#f' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
-**Full briefing:** Fluorine is one of the eight *Elements of the land* briefings, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Download the PDF]({{ '/assets/briefings/elements/fluorine-briefing.pdf' | relative_url }}).
+**Full briefing:** Fluorine has a full briefing in the *Elements of the land* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/11/fluorine-in-your-fridge-your-frying-pan-and-your-teeth/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/fluorine-briefing.pdf' | relative_url }}).
 
 ## Climate and carbon
 

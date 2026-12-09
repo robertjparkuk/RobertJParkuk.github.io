@@ -13,7 +13,7 @@ element: P
 
 [See Phosphorus in the interactive periodic table]({{ '/tools/periodic-table.html#p' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
-**Full briefing:** Phosphorus is one of the eight *Elements of the land* briefings, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Download the PDF]({{ '/assets/briefings/elements/phosphorus-briefing.pdf' | relative_url }}).
+**Full briefing:** Phosphorus has a full briefing in the *Elements of the land* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/11/phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/phosphorus-briefing.pdf' | relative_url }}).
 
 ## Climate and carbon
 

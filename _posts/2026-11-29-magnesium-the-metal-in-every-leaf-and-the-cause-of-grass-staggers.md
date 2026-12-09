@@ -9,6 +9,8 @@ card: /assets/creatives/magnesium-briefing/card-1200x627.jpg
 
 *Element 12 sits at the centre of every chlorophyll molecule. A cow short of it on lush spring grass can be dead by morning.*
 
+**Updated 6 December 2026:** corrected the description of the UK critical minerals list, which is set by the government's Critical Minerals Strategy, not by the 2024 British Geological Survey assessment alone.
+
 <figure class="learn-figure"><img src="{{ '/assets/learn/periodic-table-mg.svg' | relative_url }}" alt="The full periodic table of 118 elements, coloured by type. Magnesium is picked out in red with its atomic number, symbol, atomic weight and a one-line description. The other seven elements in this series (phosphorus, nitrogen, sulfur, fluorine, antimony, magnesium, carbon and radon) are outlined in red." loading="lazy"><figcaption>Magnesium in the full periodic table. <a href="{{ '/tools/periodic-table.html' | relative_url }}">Open the interactive table</a> to explore every element.</figcaption></figure>
 
 Look at a field of grass and you are looking at magnesium. Each molecule of chlorophyll, the green pigment that captures sunlight, is built around a single magnesium atom. Without magnesium there is no photosynthesis, and no farming.
@@ -19,7 +21,7 @@ Magnesium is also a light, strong metal, a fire hazard as powder or swarf, a soi
 
 - **Number 12**, group 2, period 3. An alkaline earth metal.
 - **Abundant:** the eighth most common element in the Earth's crust, and dissolved in seawater at about 1.3 grams per litre.
-- **Critical:** magnesium and magnesite are on the [UK's 2024 critical minerals list](https://www.bgs.ac.uk/news/uk-2024-criticality-assessment/). Most magnesium metal is made in China.
+- **Critical:** magnesium and magnesite are on the [UK critical minerals list](https://www.gov.uk/government/publications/uk-critical-minerals-strategy/critical-minerals-technical-annex) (Critical Minerals Strategy, November 2025, updated January 2026), informed by the [British Geological Survey's 2024 assessment](https://www.bgs.ac.uk/news/uk-2024-criticality-assessment/). Most magnesium metal is made in China.
 
 ## Climate
 
@@ -122,4 +124,4 @@ All sources checked 21 November 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Magnesium* (PDF)]({{ '/assets/briefings/elements/magnesium-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026, not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download the briefing, [*Magnesium* (PDF)]({{ '/assets/briefings/elements/magnesium-briefing.pdf' | relative_url }}), with the full periodic table, the safety panel and the sources. This is one of eight learning briefings on the elements that shape climate, soil, land, agri-food and the atmosphere; the others are linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 21 November 2026 (updated 6 December 2026), not legal, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

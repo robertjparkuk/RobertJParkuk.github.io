@@ -21,7 +21,7 @@ F['P'] = dict(
  pdf='/assets/briefings/elements/phosphorus-briefing.pdf',
  env="Phosphorus is the nutrient that limits plant and algal growth in most fresh water. Too much of it, washed or leached from farmland, slurry and sewage, feeds the algal blooms that have covered Lough Neagh. DAERA describes excess phosphorus as the main cause of poor water quality in Northern Ireland.",
  eng="Mined phosphate rock is turned into fertiliser with sulfuric acid, making phosphoric acid and phosphogypsum waste. Phosphorus is also recovered from wastewater as struvite, and lithium iron phosphate (LFP) is now a leading battery chemistry.",
- geo="Phosphorus is not found free in nature. It is mined as phosphate rock (apatite), much of it from Morocco and Western Sahara. Phosphate rock carries cadmium, uranium and fluoride as impurities. Phosphorus is on the UK 2024 critical minerals list.",
+ geo="Phosphorus is not found free in nature. It is mined as phosphate rock (apatite), much of it from Morocco and Western Sahara. Phosphate rock carries cadmium, uranium and fluoride as impurities. Phosphorus is on the UK critical minerals list.",
  chem="Group 15, period 3. White phosphorus is a waxy solid that catches fire on its own in air and is very toxic; red phosphorus is stable and is used on match strikers. In soils and water it is almost always present as phosphate (PO₄³⁻), which binds tightly to iron, aluminium and calcium.",
  land="Northern Ireland's farm system brings in more phosphorus, in feed and fertiliser, than it sends out in food. The surplus builds up in soil. The Soil Nutrient Health Scheme has found many fields above the agronomic target index. Fields above the target need no more phosphorus for years, and run-off from them reaches streams.",
  safety=dict(
@@ -235,7 +235,7 @@ F['Mg'] = dict(
  post='/blog/2026/11/magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers/',
  pdf='/assets/briefings/elements/magnesium-briefing.pdf',
  env="Every chlorophyll molecule holds a magnesium atom, so no magnesium means no photosynthesis. Magnesium-rich rocks such as basalt and olivine absorb CO₂ slowly as they weather, which is the basis of 'enhanced rock weathering' as a carbon removal method, still at the research and trial stage.",
- eng="Magnesium metal is a third lighter than aluminium and is alloyed for car parts, laptops and aircraft. Most is made in China by the Pidgeon process, which is energy and carbon intensive. Magnesium oxide is used in refractories, animal feed, cements and water treatment. Magnesium and magnesite are on the UK 2024 critical minerals list.",
+ eng="Magnesium metal is a third lighter than aluminium and is alloyed for car parts, laptops and aircraft. Most is made in China by the Pidgeon process, which is energy and carbon intensive. Magnesium oxide is used in refractories, animal feed, cements and water treatment. Magnesium and magnesite are on the UK critical minerals list.",
  geo="Magnesium is the eighth most abundant element in the crust. It is found in dolomite, magnesite, olivine, serpentine and the basalts of the Antrim Plateau, and in seawater as magnesium chloride and sulfate.",
  chem="Group 2, period 3; an alkaline earth metal. Burns with a dazzling white flame and keeps burning in carbon dioxide and steam, so water makes a magnesium fire worse. Forms Mg²⁺ ions in water.",
  land="Cattle and sheep cannot store magnesium. Fast-growing spring grass, high potassium and heavy nitrogen lower the magnesium cows take in, causing grass tetany (staggers), which can kill within hours. Magnesian (dolomitic) lime supplies magnesium as well as raising pH.",
@@ -352,3 +352,25 @@ F['Rn'] = dict(
            ("Energy retrofits", "sealing homes without ventilation can raise indoor radon")],
  ),
 )
+
+# ---- Compendium batches (December 2026 onwards) -------------------------
+# The first eight keep their November dates and wording; later batches carry
+# their own series name, check date and publication date.
+SERIES_LAND = "Elements of the land"
+LAND_DATES = dict(P='2026-11-24', N='2026-11-25', S='2026-11-26', F='2026-11-27',
+                  Sb='2026-11-28', Mg='2026-11-29', C='2026-11-30', Rn='2026-12-01')
+for _s, _d in LAND_DATES.items():
+    F[_s].setdefault('series', SERIES_LAND); F[_s].setdefault('date', _d)
+    F[_s].setdefault('checked', CHECKED); F[_s].setdefault('batch', 0)
+
+from featured_batteries import F as _B1, CHECKED_B1
+for _s, _v in _B1.items():
+    _v.setdefault('checked', CHECKED_B1); F[_s] = _v
+
+from featured_magnets import F as _B2, CHECKED_B2
+for _s, _v in _B2.items():
+    _v.setdefault('checked', CHECKED_B2); F[_s] = _v
+
+def series_members(sym):
+    s = F[sym]['series']
+    return [k for k in F if F[k]['series'] == s]

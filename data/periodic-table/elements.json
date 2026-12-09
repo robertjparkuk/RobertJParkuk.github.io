@@ -72,11 +72,11 @@
    "group": 1,
    "short": "Battery metal of the energy transition. Brine and rock mining strain water and land; spent batteries are a fire risk at waste sites.",
    "contexts": {
-    "environmental": "Brine and hard-rock mining use water and energy; battery recycling recovers lithium.",
-    "engineering": "Lithium-ion batteries for vehicles and grid storage; also glass, ceramics and greases.",
-    "geological": "Found in pegmatites (spodumene) and salt-lake brines; on the UK critical minerals list.",
-    "chemical": "Reactive alkali metal; reacts with water to give hydrogen. Lithium salts are used in medicine.",
-    "land": "Mine sites and evaporation ponds take large areas; battery fires are a waste-site risk."
+    "environmental": "Lithium itself is of low concern in the environment at the levels found in soil and water. The impacts sit upstream and downstream of the battery: water use where lithium is pumped from salt-lake brines, energy and reagents where hard-rock spodumene is roasted and leached, and fires when lithium batteries are crushed in waste lorries and recycling plants.",
+    "engineering": "Lithium-ion cells move lithium ions between a graphite anode and a metal-oxide or phosphate cathode. Lithium is also used in glass and ceramics, lubricating greases and aluminium-lithium alloys for aircraft. Recycling recovers lithium from spent cells, and the EU Batteries Regulation sets recovery targets for it.",
+    "geological": "Lithium is mined from pegmatite rock (spodumene) and pumped from salt-lake brines. Britain's first projects are in Cornwall, from both granite and hot geothermal brines. Lithium is on the UK critical minerals list.",
+    "chemical": "Group 1, period 2: an alkali metal with three electrons, two in a closed inner shell and one alone in the outer 2s orbital. That lone electron is easily given up, which makes lithium strongly electropositive (Pauling electronegativity 0.98) and gives it the most negative standard electrode potential of any element, about −3.04 V. The Li⁺ ion is tiny, so it slips in and out of layered crystals: the basis of the lithium-ion battery.",
+    "land": "Lithium is a trace element in soils and plants, not a farm nutrient. On land, the live issue is waste: lithium batteries hidden in household and commercial waste start fires in bin lorries, transfer stations and recycling sites."
    },
    "briefing_text": {
     "nature": "Present in pegmatite rocks, clays and salt-lake brines; traces in seawater and some mineral springs.",
@@ -86,7 +86,120 @@
     "health": "Lithium salts are a medicine for bipolar disorder, with a narrow safe dose range.",
     "hazards": "The metal reacts with water to release hydrogen (H260) and burns fiercely. Lithium batteries are dangerous goods (UN3480, UN3481, UN3090, UN3091).",
     "discovery": "Discovered in 1817 by Johan Arfwedson; named from Greek 'lithos', stone. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to lithium compounds. Lithium metal is a laboratory and industrial material; the risk most workplaces meet is a damaged or overheating lithium battery, which needs a fire-risk assessment rather than a COSHH one.",
+    "classes": [
+     [
+      "Lithium (metal)",
+      "Water-react. 1 H260 (in contact with water releases flammable gases which may ignite spontaneously); Skin Corr. 1B H314; EUH014 (reacts violently with water). Harmonised (CLP Annex VI, index 003-001-00-4)."
+     ],
+     [
+      "Lithium hydroxide, lithium carbonate, lithium chloride",
+      "No harmonised entry in force at 4 December 2026. The draft 24th ATP to CLP (notified to the WTO on 27 November 2025) would classify all three Repr. 1A H360FD (may damage fertility or the unborn child) and Lact. H362; no Official Journal publication was found on 4 December 2026, and a transition period of around 18 months would follow adoption. The GB mandatory classification list has no entry for them either (HSE list, edition 8, checked 4 December 2026). Suppliers classify lithium hydroxide as corrosive. Check ECHA and the supplier's safety data sheet."
+     ]
+    ],
+    "wels": [
+     [
+      "Lithium hydride",
+      "0.02 mg/m³ STEL (15-minute); no 8-hour limit"
+     ],
+     [
+      "Lithium hydroxide",
+      "1 mg/m³ STEL (15-minute); no 8-hour limit"
+     ],
+     [
+      "Lithium metal",
+      "No WEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1415",
+      "Lithium",
+      "4.3"
+     ],
+     [
+      "UN3480",
+      "Lithium ion batteries (including lithium ion polymer batteries)",
+      "9"
+     ],
+     [
+      "UN3481",
+      "Lithium ion batteries contained in or packed with equipment",
+      "9"
+     ],
+     [
+      "UN3090",
+      "Lithium metal batteries",
+      "9"
+     ],
+     [
+      "UN3091",
+      "Lithium metal batteries contained in or packed with equipment",
+      "9"
+     ]
+    ],
+    "risks": "Lithium metal reacts with water to give hydrogen, which can ignite; it also burns in nitrogen. Damaged lithium-ion cells can go into thermal runaway, releasing flammable and toxic gases including hydrogen fluoride from the electrolyte, and can reignite hours later. Store and charge batteries away from escape routes and combustibles."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Spodumene (LiAlSi₂O₆)",
+      "the main hard-rock lithium ore"
+     ],
+     [
+      "Lithium chloride in brines",
+      "salt lakes in Chile, Argentina and Bolivia; geothermal brines in Cornwall"
+     ],
+     [
+      "Lepidolite",
+      "a lithium mica in granite"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Lithium carbonate (Li₂CO₃)",
+      "battery-grade feedstock; also a medicine for bipolar disorder"
+     ],
+     [
+      "Lithium hydroxide (LiOH)",
+      "feedstock for nickel-rich cathodes; greases"
+     ],
+     [
+      "Lithium cobalt oxide (LiCoO₂)",
+      "the cathode in many phone and laptop cells"
+     ],
+     [
+      "Lithium iron phosphate (LiFePO₄)",
+      "the safer, cobalt-free cathode for grid storage"
+     ],
+     [
+      "Lithium hexafluorophosphate (LiPF₆)",
+      "the salt in most lithium-ion electrolytes"
+     ]
+    ],
+    "climate": [
+     [
+      "Battery storage",
+      "shifts wind and solar power to when it is needed"
+     ],
+     [
+      "Embodied carbon",
+      "refining and cathode making carry most of a cell's footprint"
+     ],
+     [
+      "Recycled lithium",
+      "cuts mining, water use and imports"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/lithium-the-lightest-metal-and-the-heart-of-the-battery/",
+   "pdf": "/assets/briefings/elements/lithium-briefing.pdf",
+   "series": "Batteries and storage",
+   "pdf_print": "/assets/briefings/elements/lithium-briefing-print.pdf",
+   "post_live_from": "2026-12-07T12:30:00Z"
   },
   {
    "z": 4,
@@ -319,6 +432,8 @@
    },
    "briefing_url": "/blog/2026/11/carbon-the-element-we-count/",
    "pdf": "/assets/briefings/elements/carbon-briefing.pdf",
+   "series": "Elements of the land",
+   "pdf_print": null,
    "post_live_from": "2026-11-30T12:30:00Z"
   },
   {
@@ -477,6 +592,8 @@
    },
    "briefing_url": "/blog/2026/11/nitrogen-from-the-air-through-the-cow-into-the-lough-and-the-sky/",
    "pdf": "/assets/briefings/elements/nitrogen-briefing.pdf",
+   "series": "Elements of the land",
+   "pdf_print": null,
    "post_live_from": "2026-11-25T12:30:00Z"
   },
   {
@@ -647,6 +764,8 @@
    },
    "briefing_url": "/blog/2026/11/fluorine-in-your-fridge-your-frying-pan-and-your-teeth/",
    "pdf": "/assets/briefings/elements/fluorine-briefing.pdf",
+   "series": "Elements of the land",
+   "pdf_print": null,
    "post_live_from": "2026-11-27T12:30:00Z"
   },
   {
@@ -691,11 +810,11 @@
    "group": 1,
    "short": "Salt. Road salt raises chloride in streams and damages verges; too much in the diet raises blood pressure. Sodium-ion batteries are emerging.",
    "contexts": {
-    "environmental": "Road salt raises chloride in streams; sodium in soils damages structure.",
-    "engineering": "Sodium-ion batteries are emerging; sodium hydroxide and carbonate are bulk chemicals.",
-    "geological": "Rock salt deposits, including those mined at Kilroot near Carrickfergus.",
-    "chemical": "Metal reacts violently with water. Sodium salts are mostly soluble.",
-    "land": "Salt on roads and spray near coasts affects verges and hedges."
+    "environmental": "Sodium is everywhere in the environment as sodium chloride. Too much of it harms soils and freshwater: road salt and sea spray raise chloride and sodium in streams, and sodium-rich water breaks down soil structure. Drinking water in Northern Ireland has a legal limit for sodium.",
+    "engineering": "Sodium-ion batteries work like lithium-ion cells but use sodium, which is cheap and plentiful, and can use aluminium on both electrodes. Molten-sodium batteries (sodium-sulfur and sodium-nickel chloride) are used for grid storage. Sodium metal also cools some fast nuclear reactors, and sodium compounds make glass, soap and paper.",
+    "geological": "Sodium is the sixth most abundant element in the Earth's crust, in feldspars and rock salt, and the main cation in seawater. Rock salt is mined at Kilroot near Carrickfergus, Northern Ireland's salt mine, and much of it is used to grit roads.",
+    "chemical": "Group 1, period 3: an alkali metal with one electron in the outer 3s orbital beyond a closed neon-like shell. Like lithium it gives that electron up readily (Pauling electronegativity 0.93), but the Na⁺ ion is bigger (about 102 pm against 76 pm for Li⁺), so it does not fit graphite well. Sodium-ion cells use hard carbon instead. Sodium's standard electrode potential is about −2.71 V, some 0.3 V less than lithium's, which is one reason sodium cells store less energy per kilogram.",
+    "land": "Sodium is a nutrient for animals but not for most crops. Grass with enough sodium is more palatable, and livestock are given salt licks. Excess sodium, from salt water or some industrial effluents, disperses clay soils and slows drainage."
    },
    "briefing_text": {
     "nature": "Seawater salt, rock salt and many minerals; the sixth most abundant element in the crust.",
@@ -705,7 +824,125 @@
     "health": "An essential nutrient; too much dietary salt raises blood pressure.",
     "hazards": "The metal reacts violently with water (H260). UN1428 (sodium).",
     "discovery": "Isolated by Humphry Davy in 1807 by electrolysis of caustic soda; symbol Na from Latin 'natrium'. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to sodium compounds such as sodium hydroxide (caustic soda) and sodium hypochlorite (bleach), which are common in dairies, food plants and water treatment. Sodium metal is a specialist material.",
+    "classes": [
+     [
+      "Sodium (metal)",
+      "Water-react. 1 H260; Skin Corr. 1B H314; EUH014. Harmonised (CLP Annex VI, index 011-001-00-0)."
+     ],
+     [
+      "Sodium hydroxide",
+      "Skin Corr. 1A H314, with lower categories for weaker solutions. Harmonised (CLP Annex VI, index 011-002-00-6); suppliers usually add Met. Corr. 1 H290."
+     ]
+    ],
+    "wels": [
+     [
+      "Sodium hydroxide",
+      "2 mg/m³ STEL (15-minute); no 8-hour limit"
+     ],
+     [
+      "Sodium azide (as NaN₃)",
+      "0.1 mg/m³ LTEL; 0.3 mg/m³ STEL; Sk (can be absorbed through skin)"
+     ],
+     [
+      "Sodium metal",
+      "No WEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1428",
+      "Sodium",
+      "4.3"
+     ],
+     [
+      "UN3292",
+      "Batteries, containing sodium, or cells, containing sodium",
+      "4.3"
+     ],
+     [
+      "UN3551",
+      "Sodium ion batteries with organic electrolyte (new in ADR 2025)",
+      "9"
+     ],
+     [
+      "UN3552",
+      "Sodium ion batteries contained in equipment, or packed with equipment, with organic electrolyte (new in ADR 2025)",
+      "9"
+     ],
+     [
+      "UN1823",
+      "Sodium hydroxide, solid",
+      "8"
+     ],
+     [
+      "UN1824",
+      "Sodium hydroxide solution",
+      "8"
+     ]
+    ],
+    "risks": "Sodium metal reacts violently with water, giving hydrogen and caustic soda, and is stored under oil. Caustic soda burns skin and eyes; in dairies and food plants it is a common cause of eye injuries during cleaning."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Sodium chloride (NaCl)",
+      "rock salt and sea salt; the main salt in seawater"
+     ],
+     [
+      "Feldspars (albite)",
+      "common rock-forming minerals"
+     ],
+     [
+      "Sodium in plants and animals",
+      "nerve signals and fluid balance"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Sodium hydroxide (NaOH)",
+      "caustic soda: cleaning, paper, alumina refining"
+     ],
+     [
+      "Sodium carbonate (Na₂CO₃)",
+      "soda ash for glass making"
+     ],
+     [
+      "Sodium hypochlorite (NaOCl)",
+      "bleach and water disinfection"
+     ],
+     [
+      "Sodium layered oxides and Prussian white",
+      "sodium-ion battery cathodes"
+     ],
+     [
+      "Hard carbon",
+      "the sodium-ion battery anode, made from biomass or resins"
+     ]
+    ],
+    "climate": [
+     [
+      "Sodium-ion storage",
+      "storage without lithium or cobalt"
+     ],
+     [
+      "Soda ash",
+      "its manufacture releases CO₂"
+     ],
+     [
+      "Sea salt aerosol",
+      "reflects sunlight and seeds clouds"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/sodium-the-salt-that-could-power-the-grid/",
+   "pdf": "/assets/briefings/elements/sodium-briefing.pdf",
+   "series": "Batteries and storage",
+   "pdf_print": "/assets/briefings/elements/sodium-briefing-print.pdf",
+   "post_live_from": "2026-12-07T12:30:00Z"
   },
   {
    "z": 12,
@@ -721,7 +958,7 @@
    "short": "At the heart of chlorophyll. Low magnesium in spring grass causes grass tetany in cattle and sheep; magnesium-rich basalt can draw down CO₂.",
    "contexts": {
     "environmental": "Every chlorophyll molecule holds a magnesium atom, so no magnesium means no photosynthesis. Magnesium-rich rocks such as basalt and olivine absorb CO₂ slowly as they weather, which is the basis of 'enhanced rock weathering' as a carbon removal method, still at the research and trial stage.",
-    "engineering": "Magnesium metal is a third lighter than aluminium and is alloyed for car parts, laptops and aircraft. Most is made in China by the Pidgeon process, which is energy and carbon intensive. Magnesium oxide is used in refractories, animal feed, cements and water treatment. Magnesium and magnesite are on the UK 2024 critical minerals list.",
+    "engineering": "Magnesium metal is a third lighter than aluminium and is alloyed for car parts, laptops and aircraft. Most is made in China by the Pidgeon process, which is energy and carbon intensive. Magnesium oxide is used in refractories, animal feed, cements and water treatment. Magnesium and magnesite are on the UK critical minerals list.",
     "geological": "Magnesium is the eighth most abundant element in the crust. It is found in dolomite, magnesite, olivine, serpentine and the basalts of the Antrim Plateau, and in seawater as magnesium chloride and sulfate.",
     "chemical": "Group 2, period 3; an alkaline earth metal. Burns with a dazzling white flame and keeps burning in carbon dioxide and steam, so water makes a magnesium fire worse. Forms Mg²⁺ ions in water.",
     "land": "Cattle and sheep cannot store magnesium. Fast-growing spring grass, high potassium and heavy nitrogen lower the magnesium cows take in, causing grass tetany (staggers), which can kill within hours. Magnesian (dolomitic) lime supplies magnesium as well as raising pH."
@@ -835,6 +1072,8 @@
    },
    "briefing_url": "/blog/2026/11/magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers/",
    "pdf": "/assets/briefings/elements/magnesium-briefing.pdf",
+   "series": "Elements of the land",
+   "pdf_print": null,
    "post_live_from": "2026-11-29T12:30:00Z"
   },
   {
@@ -910,7 +1149,7 @@
    "contexts": {
     "environmental": "Phosphorus is the nutrient that limits plant and algal growth in most fresh water. Too much of it, washed or leached from farmland, slurry and sewage, feeds the algal blooms that have covered Lough Neagh. DAERA describes excess phosphorus as the main cause of poor water quality in Northern Ireland.",
     "engineering": "Mined phosphate rock is turned into fertiliser with sulfuric acid, making phosphoric acid and phosphogypsum waste. Phosphorus is also recovered from wastewater as struvite, and lithium iron phosphate (LFP) is now a leading battery chemistry.",
-    "geological": "Phosphorus is not found free in nature. It is mined as phosphate rock (apatite), much of it from Morocco and Western Sahara. Phosphate rock carries cadmium, uranium and fluoride as impurities. Phosphorus is on the UK 2024 critical minerals list.",
+    "geological": "Phosphorus is not found free in nature. It is mined as phosphate rock (apatite), much of it from Morocco and Western Sahara. Phosphate rock carries cadmium, uranium and fluoride as impurities. Phosphorus is on the UK critical minerals list.",
     "chemical": "Group 15, period 3. White phosphorus is a waxy solid that catches fire on its own in air and is very toxic; red phosphorus is stable and is used on match strikers. In soils and water it is almost always present as phosphate (PO₄³⁻), which binds tightly to iron, aluminium and calcium.",
     "land": "Northern Ireland's farm system brings in more phosphorus, in feed and fertiliser, than it sends out in food. The surplus builds up in soil. The Soil Nutrient Health Scheme has found many fields above the agronomic target index. Fields above the target need no more phosphorus for years, and run-off from them reaches streams."
    },
@@ -1037,6 +1276,8 @@
    },
    "briefing_url": "/blog/2026/11/phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough/",
    "pdf": "/assets/briefings/elements/phosphorus-briefing.pdf",
+   "series": "Elements of the land",
+   "pdf_print": null,
    "post_live_from": "2026-11-24T12:30:00Z"
   },
   {
@@ -1186,6 +1427,8 @@
    },
    "briefing_url": "/blog/2026/11/sulfur-acid-rains-ingredient-now-a-fertiliser-we-buy/",
    "pdf": "/assets/briefings/elements/sulfur-briefing.pdf",
+   "series": "Elements of the land",
+   "pdf_print": null,
    "post_live_from": "2026-11-26T12:30:00Z"
   },
   {
@@ -1317,11 +1560,11 @@
    "group": 3,
    "short": "Rare metal in light aluminium alloys and fuel cells. No soil, climate or health role of note.",
    "contexts": {
-    "environmental": "Little environmental data.",
-    "engineering": "Aluminium-scandium alloys for aerospace; solid oxide fuel cells.",
-    "geological": "Dispersed in many ores; recovered as a by-product.",
-    "chemical": "Behaves like the rare earths.",
-    "land": "No significant land issue."
+    "environmental": "Scandium is spread thinly through many rocks and almost never concentrated, so it is recovered as a by-product from nickel, titanium, uranium and rare earth processing, and from residues such as bauxite residue (red mud). Per kilogram it is one of the most carbon-intensive materials made, because so much acid and energy go into so little metal; per product, the amounts are tiny.",
+    "engineering": "Scandium oxide stabilises zirconia in solid oxide fuel cells, letting oxide ions move faster at lower temperatures. A few tenths of a per cent of scandium makes aluminium alloys stronger, finer-grained and easier to weld, for aerospace, 3D printing and sports goods. Scandium aluminium nitride (AlScN) is a piezoelectric film in radio-frequency filters for phones and 5G.",
+    "geological": "There is no conventional scandium mine yet. Supply is a by-product, led by China, with Russian, Philippine and other sources. The first purpose-built mine, Syerston in New South Wales, reached a final investment decision on 2 November 2026. Scandium is on the EU critical raw materials list but not on the UK critical minerals list.",
+    "chemical": "Group 3, period 4: the first transition metal, configuration [Ar] 3d¹ 4s². It gives up all three outer electrons to form Sc³⁺, a small, highly charged ion (74.5 pm) that behaves much like the rare earths, which is why it is counted among them. Sc³⁺ is about the same size as Zr⁴⁺, so it slips into the zirconia lattice; because it carries one charge less, every two scandium ions leave an oxygen gap that an oxide ion can hop into.",
+    "land": "Scandium has no known role in plants or animals. Its link to land is through residues: bauxite residue, titanium-pigment wastes and mine tailings are being studied as scandium sources, which could turn a disposal problem into a resource."
    },
    "briefing_text": {
     "nature": "Widely dispersed at low levels; rarely concentrated.",
@@ -1331,7 +1574,80 @@
     "health": "Low toxicity data; treated with care as a fine dust.",
     "hazards": "Metal powder is flammable.",
     "discovery": "Discovered by Lars Nilson in 1879, filling a gap Mendeleev had predicted; named after Scandinavia. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to scandium compounds as to any metal dust or salt, though there is no UK exposure limit. The realistic exposures are oxide powder in ceramic and fuel-cell plants and fume or dust from alloy and sputtering-target work.",
+    "classes": [
+     [
+      "Scandium (metal) and scandium oxide",
+      "No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet."
+     ]
+    ],
+    "wels": [
+     [
+      "Scandium and its compounds",
+      "No WEL in EH40/2005; apply general dust control (inhalable 10 mg/m³, respirable 4 mg/m³)"
+     ]
+    ],
+    "un": [
+     [
+      "UN3089",
+      "Metal powder, flammable, n.o.s. (fine scandium powder, only where it meets the criteria)",
+      "4.1"
+     ]
+    ],
+    "risks": "Fine scandium metal powder can burn. Scandium salts are irritants; little is known about long-term exposure, so keep dust down and follow the supplier's data sheet."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Thortveitite (Sc₂Si₂O₇)",
+      "the rare scandium mineral, found in Norwegian pegmatites"
+     ],
+     [
+      "Scandium in laterites and tailings",
+      "nickel-cobalt laterites, red mud, titanium wastes"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Scandium oxide (Sc₂O₃)",
+      "the traded form; dopant in zirconia"
+     ],
+     [
+      "Scandia-stabilised zirconia (ScSZ)",
+      "the oxide-ion electrolyte in some solid oxide fuel cells"
+     ],
+     [
+      "Al–Sc master alloy (2% Sc)",
+      "the way scandium is added to aluminium"
+     ],
+     [
+      "Scandium aluminium nitride (AlScN)",
+      "piezoelectric film in phone RF filters"
+     ]
+    ],
+    "climate": [
+     [
+      "Fuel cells and electrolysers",
+      "power from gas or hydrogen without combustion"
+     ],
+     [
+      "Lighter aircraft",
+      "less fuel burnt over a life"
+     ],
+     [
+      "Carbon per kilogram",
+      "among the highest of any material; grams per product"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter/",
+   "pdf": "/assets/briefings/elements/scandium-briefing.pdf",
+   "series": "Magnets, fuel cells and the rare earths",
+   "pdf_print": "/assets/briefings/elements/scandium-briefing-print.pdf",
+   "post_live_from": "2026-12-14T12:30:00Z"
   },
   {
    "z": 22,
@@ -1375,11 +1691,11 @@
    "group": 5,
    "short": "Strengthens steel and stores renewable power in flow batteries. Released by burning heavy oil; its pentoxide is a suspected carcinogen.",
    "contexts": {
-    "environmental": "Released from burning heavy fuel oil.",
-    "engineering": "High-strength steel; vanadium redox flow batteries for grid storage.",
-    "geological": "In magnetite ores and some oil residues; on the 2022 UK critical minerals list.",
-    "chemical": "Several oxidation states; vanadium pentoxide is toxic.",
-    "land": "Little land issue."
+    "environmental": "Vanadium is released mainly by burning heavy fuel oil and some coals, and by processing steel slags. Vanadium pentoxide dust harms the lungs. In the environment, vanadium is a trace element; the main questions are dust at plants handling it and the leaching of vanadium from slags.",
+    "engineering": "Most vanadium strengthens steel: a small addition makes high-strength rebar and pipeline steel. Its newer use is the vanadium redox flow battery, which stores energy in tanks of vanadium solution and can run for decades with little loss of capacity, suiting long-duration grid storage. Vanadium also goes into titanium alloys for aircraft and catalysts for sulfuric acid.",
+    "geological": "Most vanadium comes from vanadium-bearing magnetite (titanomagnetite) and from steel slags, mainly in China, Russia, South Africa and Brazil. Vanadium is on the UK critical minerals list.",
+    "chemical": "Group 5, period 4: a transition metal with configuration [Ar] 3d³ 4s². Vanadium is unusual in having four stable oxidation states in water, each with its own colour: violet V²⁺, green V³⁺, blue VO²⁺ (+4) and yellow VO₂⁺ (+5). A flow battery uses two of these pairs, one in each tank, so both sides hold the same element and cannot contaminate each other.",
+    "land": "Vanadium is not a recognised plant nutrient. Some soils over basic rocks hold more, and steel slag used as an aggregate or soil conditioner can leach vanadium, so its use on land should be checked against its leaching tests."
    },
    "briefing_text": {
     "nature": "In magnetite ores, some shales, crude oil and coal.",
@@ -1389,7 +1705,98 @@
     "health": "Vanadium pentoxide is toxic and a suspected carcinogen.",
     "hazards": "Vanadium pentoxide: Muta. 2, Carc. 1B, Repr. 2 (harmonised). UN2862.",
     "discovery": "Found in 1801 by Andrés Manuel del Río, rediscovered in 1830 by Nils Sefström; named after Vanadís (Freyja). Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies, especially to vanadium pentoxide dust in catalyst handling, boiler cleaning (oil-fired plant ash) and flow-battery electrolyte production.",
+    "classes": [
+     [
+      "Vanadium (metal)",
+      "No harmonised CLP entry. Check the supplier's safety data sheet."
+     ],
+     [
+      "Vanadium pentoxide",
+      "Carc. 1B H350 (may cause cancer); Muta. 2 H341; Repr. 2 H361fd; Lact. H362; Acute Tox. 2 H330 (fatal if inhaled); Acute Tox. 3 H301; STOT SE 3 H335; STOT RE 1 H372; Aquatic Chronic 2 H411. Signal word Danger. Harmonised (CLP Annex VI, index 023-001-00-8), as replaced by Delegated Regulation (EU) 2022/692, applying from 23 November 2023. The GB mandatory classification list carries the same entry (Secretary of State decision 23 September 2023, in legal effect 20 October 2023, compliance from 20 April 2025)."
+     ]
+    ],
+    "wels": [
+     [
+      "Vanadium pentoxide",
+      "0.05 mg/m³ LTEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN2862",
+      "Vanadium pentoxide, non-fused form",
+      "6.1"
+     ],
+     [
+      "UN2931",
+      "Vanadyl sulphate",
+      "6.1"
+     ],
+     [
+      "UN2443",
+      "Vanadium oxytrichloride",
+      "8"
+     ]
+    ],
+    "risks": "Vanadium pentoxide dust irritates the eyes and lungs and causes a green-black tongue and bronchitis in exposed workers ('boilermaker's bronchitis'). Flow-battery electrolyte is a sulfuric acid solution and must be handled as a corrosive."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Vanadinite (Pb₅(VO₄)₃Cl)",
+      "a striking red lead-vanadium mineral"
+     ],
+     [
+      "Titanomagnetite",
+      "iron ore carrying vanadium"
+     ],
+     [
+      "Vanadium in crude oil",
+      "ends up in fuel-oil ash"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Ferrovanadium",
+      "alloy added to high-strength steel"
+     ],
+     [
+      "Vanadium pentoxide (V₂O₅)",
+      "sulfuric acid catalyst; battery feedstock"
+     ],
+     [
+      "Vanadyl sulfate (VOSO₄)",
+      "flow-battery electrolyte"
+     ],
+     [
+      "Ti-6Al-4V",
+      "the workhorse titanium alloy for aircraft and implants"
+     ]
+    ],
+    "climate": [
+     [
+      "Long-duration storage",
+      "flow batteries for wind and solar"
+     ],
+     [
+      "Lighter, stronger steel",
+      "less steel for the same job"
+     ],
+     [
+      "Slag recovery",
+      "turns a waste into a resource"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/vanadium-four-colours-one-element-and-the-flow-battery/",
+   "pdf": "/assets/briefings/elements/vanadium-briefing.pdf",
+   "series": "Batteries and storage",
+   "pdf_print": "/assets/briefings/elements/vanadium-briefing-print.pdf",
+   "post_live_from": "2026-12-07T12:30:00Z"
   },
   {
    "z": 24,
@@ -1433,11 +1840,11 @@
    "group": 7,
    "short": "Steel and battery metal and a plant micronutrient. Dissolves in waterlogged and peaty ground, staining water supplies.",
    "contexts": {
-    "environmental": "Manganese dissolves in waterlogged soils and peaty water, staining supplies.",
-    "engineering": "Steel deoxidiser; battery cathodes.",
-    "geological": "Manganese oxides and nodules on the ocean floor.",
-    "chemical": "Many oxidation states; permanganate is a strong oxidiser.",
-    "land": "Deficiency in limed, high-organic soils; toxicity in acid wet soils."
+    "environmental": "Manganese is a natural part of soils and waters. In Northern Ireland's upland and peaty catchments, dissolved manganese and iron are common in raw water and must be removed at treatment works, or they stain laundry and fittings black. Manganese in welding fume and dust affects the nervous system.",
+    "engineering": "About 90% of manganese goes into steel, where it removes sulfur and oxygen and adds strength. It is the cathode in ordinary alkaline batteries (manganese dioxide) and in lithium-ion chemistries such as lithium manganese oxide, NMC and lithium manganese iron phosphate (LMFP). Manganese-rich cathodes are a cheaper route away from cobalt.",
+    "geological": "Manganese ore comes mainly from South Africa, Gabon and Australia. Manganese nodules on the deep-sea floor hold vast amounts, but mining them is contested. Manganese is on the UK critical minerals list.",
+    "chemical": "Group 7, period 4: a transition metal with configuration [Ar] 3d⁵ 4s². A half-filled d shell gives manganese the widest range of oxidation states of the first-row metals, from +2 to +7: pale pink Mn²⁺, black MnO₂ (+4) and deep purple permanganate (+7). That flexibility is why manganese is useful in batteries and as an oxidant in water treatment.",
+    "land": "Manganese is an essential plant nutrient. Deficiency shows on limed, light and high-organic-matter soils as interveinal yellowing, especially in cereals, potatoes and sugar beet; waterlogged acid soils can release too much. In livestock, manganese is a trace mineral in feed."
    },
    "briefing_text": {
     "nature": "Manganese oxides in rocks and soils; nodules on the ocean floor.",
@@ -1447,7 +1854,97 @@
     "health": "Essential trace nutrient; chronic exposure to fume (welding, mining) affects the nervous system.",
     "hazards": "Manganese and inorganic compounds WEL 0.2 mg/m³ inhalable, 0.05 mg/m³ respirable (EH40).",
     "discovery": "Isolated by Johan Gottlieb Gahn in 1774; name from magnesia nigra. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies, particularly to welding fume, which contains manganese. HSE treats mild steel welding fume as a carcinogen, and manganese in it can cause a Parkinson-like illness after long exposure.",
+    "classes": [
+     [
+      "Manganese (metal)",
+      "No harmonised CLP entry. Check the supplier's safety data sheet."
+     ],
+     [
+      "Manganese dioxide",
+      "Acute Tox. 4 H302 (harmful if swallowed); Acute Tox. 4 H332 (harmful if inhaled). Harmonised (CLP Annex VI, index 025-001-00-3)."
+     ]
+    ],
+    "wels": [
+     [
+      "Manganese and its inorganic compounds (as Mn)",
+      "0.2 mg/m³ LTEL (inhalable fraction); 0.05 mg/m³ LTEL (respirable fraction)"
+     ]
+    ],
+    "un": [
+     [
+      "UN1490",
+      "Potassium permanganate",
+      "5.1"
+     ],
+     [
+      "UN3480",
+      "Lithium ion batteries (LMO, NMC and LMFP cells)",
+      "9"
+     ]
+    ],
+    "risks": "Long-term inhalation of manganese fume or dust can cause manganism, with tremor and mood changes. Ordinary alkaline (zinc-manganese dioxide) cells are not normally dangerous goods in transport. Potassium permanganate is a strong oxidiser that can start fires with organic material and stains skin brown."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Pyrolusite (MnO₂)",
+      "the main manganese ore"
+     ],
+     [
+      "Manganese oxides in soil",
+      "dark coatings and nodules in wet soils"
+     ],
+     [
+      "Deep-sea manganese nodules",
+      "also rich in nickel, cobalt and copper"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Ferromanganese and silicomanganese",
+      "alloys added to steel"
+     ],
+     [
+      "Electrolytic manganese dioxide (EMD)",
+      "alkaline battery cathodes"
+     ],
+     [
+      "Manganese sulfate (MnSO₄)",
+      "battery feedstock and fertiliser"
+     ],
+     [
+      "Lithium manganese oxide (LiMn₂O₄)",
+      "power-tool and some car cells"
+     ],
+     [
+      "Potassium permanganate (KMnO₄)",
+      "water treatment and disinfection"
+     ]
+    ],
+    "climate": [
+     [
+      "Cobalt-free cathodes",
+      "lower cost and supply risk"
+     ],
+     [
+      "Steel",
+      "manganese is in almost every tonne"
+     ],
+     [
+      "Alloy smelting",
+      "electricity-intensive"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/manganese-the-quiet-metal-in-steel-soil-and-batteries/",
+   "pdf": "/assets/briefings/elements/manganese-briefing.pdf",
+   "series": "Batteries and storage",
+   "pdf_print": "/assets/briefings/elements/manganese-briefing-print.pdf",
+   "post_live_from": "2026-12-07T12:30:00Z"
   },
   {
    "z": 26,
@@ -1491,11 +1988,11 @@
    "group": 9,
    "short": "Battery and turbine metal with hard supply chains. Trace nutrient for sheep (cobalt 'pine'); some compounds are carcinogens.",
    "contexts": {
-    "environmental": "Mining in some regions raises human-rights and pollution concerns.",
-    "engineering": "Lithium-ion cathodes, jet-engine superalloys, magnets.",
-    "geological": "Mostly a by-product of copper and nickel mining; on the UK critical minerals list.",
-    "chemical": "Vitamin B12 contains cobalt; some cobalt compounds are carcinogens.",
-    "land": "Cobalt-deficient pasture causes 'pine' in sheep; supplemented in minerals."
+    "environmental": "Cobalt is an essential trace element for ruminants, yet its dust and soluble salts are toxic to people and to aquatic life. Most of the world's mined cobalt comes from copper-cobalt deposits in the Democratic Republic of the Congo, where artisanal mining, child labour and pollution are well documented. The EU Batteries Regulation requires due diligence on cobalt supply chains.",
+    "engineering": "Cobalt stabilises layered cathodes in lithium-ion batteries (lithium cobalt oxide and nickel-manganese-cobalt, NMC). It also makes superalloys for jet-engine blades, hardmetal cutting tools (tungsten carbide bound with cobalt), magnets and catalysts. Battery makers are cutting cobalt content to reduce cost and supply risk.",
+    "geological": "Cobalt is mostly a by-product of copper and nickel mining. It is on the UK critical minerals list.",
+    "chemical": "Group 9, period 4: a transition metal whose outer electrons are in the 3d and 4s orbitals (configuration [Ar] 3d⁷ 4s²). Partly filled d orbitals give cobalt several oxidation states (+2, +3, +4 in batteries), strong colours and magnetism. Cobalt(II) compounds give the deep 'cobalt blue' of glass and pottery. In a battery cathode, cobalt changes between +3 and +4 as lithium leaves and returns, holding the layered crystal together.",
+    "land": "Grazing sheep and cattle need cobalt to make vitamin B12 in the rumen. On cobalt-deficient land, lambs fail to thrive ('pine'), so farmers supplement cobalt or give B12. Too much cobalt is also harmful, so supplementation follows soil, blood or liver tests."
    },
    "briefing_text": {
     "nature": "With copper and nickel ores; traces in soils.",
@@ -1505,7 +2002,102 @@
     "health": "Part of vitamin B12; some cobalt compounds are carcinogens.",
     "hazards": "Cobalt metal: Carc. 1B, Repr. 1B, sensitiser (harmonised).",
     "discovery": "Isolated by Georg Brandt in about 1735; from German 'Kobold', a goblin of the mines. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies. Cobalt is a respiratory and skin sensitiser and the metal is now classed as a presumed human carcinogen, so exposure to cobalt dust in grinding, hardmetal work and battery recycling must be prevented or kept as low as reasonably practicable.",
+    "classes": [
+     [
+      "Cobalt (metal)",
+      "Carc. 1B H350; Muta. 2 H341; Repr. 1B H360F; Resp. Sens. 1 H334; Skin Sens. 1 H317; Aquatic Chronic 4 H413. Harmonised (CLP Annex VI, index 027-001-00-9, as updated by the 14th ATP)."
+     ],
+     [
+      "Cobalt sulfate, cobalt dichloride",
+      "Carc. 1B H350i (by inhalation); Muta. 2 H341; Repr. 1B H360F; Acute Tox. 4 H302; Resp. Sens. 1 H334; Skin Sens. 1 H317; very toxic to aquatic life. Harmonised (CLP Annex VI)."
+     ]
+    ],
+    "wels": [
+     [
+      "Cobalt and cobalt compounds (as Co)",
+      "0.1 mg/m³ LTEL. Carc (cobalt dichloride and sulphate), Sen"
+     ]
+    ],
+    "un": [
+     [
+      "UN3077",
+      "Environmentally hazardous substance, solid, n.o.s. (for example cobalt salts)",
+      "9"
+     ],
+     [
+      "UN3089",
+      "Metal powder, flammable, n.o.s. (fine cobalt powder, where it meets the criteria)",
+      "4.1"
+     ],
+     [
+      "UN3480",
+      "Lithium ion batteries (NMC and LCO cells)",
+      "9"
+     ]
+    ],
+    "risks": "Cobalt dust causes asthma and 'hard metal lung disease'; soluble cobalt salts are carcinogenic by inhalation. Fine cobalt powder can burn. Swallowed in large amounts, cobalt damages the heart and thyroid."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Cobaltite and carrollite",
+      "cobalt-bearing sulfide ores"
+     ],
+     [
+      "Cobalt in copper-cobalt ores",
+      "the Central African Copperbelt"
+     ],
+     [
+      "Vitamin B12 (cobalamin)",
+      "the only vitamin with a metal atom at its centre"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Lithium cobalt oxide (LiCoO₂)",
+      "cathode for phones and laptops"
+     ],
+     [
+      "Nickel-manganese-cobalt oxide (NMC)",
+      "cathode for many electric cars"
+     ],
+     [
+      "Cobalt sulfate",
+      "battery chemical feedstock"
+     ],
+     [
+      "Cobalt-chromium alloys",
+      "hip and knee implants"
+     ],
+     [
+      "Cobalt blue (CoAl₂O₄)",
+      "pigment for glass and ceramics"
+     ]
+    ],
+    "climate": [
+     [
+      "Electric cars",
+      "cobalt in NMC cells"
+     ],
+     [
+      "Mining footprint",
+      "high-energy processing, much of it in China"
+     ],
+     [
+      "Recycling",
+      "recovers cobalt from spent cells"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/cobalt-the-blue-metal-in-batteries-blades-and-b12/",
+   "pdf": "/assets/briefings/elements/cobalt-briefing.pdf",
+   "series": "Batteries and storage",
+   "pdf_print": "/assets/briefings/elements/cobalt-briefing-print.pdf",
+   "post_live_from": "2026-12-07T12:30:00Z"
   },
   {
    "z": 28,
@@ -1520,11 +2112,11 @@
    "group": 10,
    "short": "Stainless steel and battery metal. A common skin allergen; smelting releases sulfur dioxide.",
    "contexts": {
-    "environmental": "Nickel refining emits sulfur dioxide; nickel is a common contact allergen.",
-    "engineering": "Stainless steel, plating, battery cathodes.",
-    "geological": "Laterite and sulfide ores.",
-    "chemical": "Some nickel compounds are carcinogens.",
-    "land": "Ultramafic soils are naturally rich in nickel."
+    "environmental": "Nickel occurs naturally in soils and water, especially over basalt and other mafic rocks. Soluble nickel compounds are toxic to aquatic life, and nickel mining and processing, particularly from laterite ores in Indonesia, carry heavy carbon and deforestation footprints. Drinking water in Northern Ireland has a legal limit for nickel.",
+    "engineering": "Most nickel goes into stainless steel. A growing share goes into nickel-rich battery cathodes (NMC and NCA), which store more energy per kilogram, giving electric cars longer range. Nickel is also used in plating, superalloys, coins and catalysts, and in older nickel-cadmium and nickel-metal hydride batteries.",
+    "geological": "Nickel is mined from sulfide ores (Canada, Russia, Australia) and laterites (Indonesia, the Philippines, New Caledonia). It is on the UK critical minerals list (rated critical in the 2024 BGS assessment). The Antrim basalts carry more nickel than average crust, a background level to bear in mind when testing soils.",
+    "chemical": "Group 10, period 4: a transition metal with configuration [Ar] 3d⁸ 4s². Its d electrons let it switch between +2, +3 and +4 in a battery cathode, and give green colours to nickel(II) salts. Nickel resists corrosion because a thin oxide film protects its surface, which is why it is the backbone of stainless steel. Nickel is also magnetic, one of only three elements that are at room temperature.",
+    "land": "Plants need tiny amounts of nickel for the enzyme urease. On serpentine and some basalt soils, natural nickel can be high. Sewage sludge and some industrial wastes add nickel, so its spreading on land is controlled."
    },
    "briefing_text": {
     "nature": "Laterite and sulfide ores; ultramafic soils.",
@@ -1534,7 +2126,114 @@
     "health": "A common skin allergen; some nickel compounds are carcinogens.",
     "hazards": "Nickel metal: Carc. 2, skin sensitiser (harmonised).",
     "discovery": "Isolated by Axel Cronstedt in 1751; from German 'Kupfernickel', devil's copper. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies. Nickel is the most common cause of contact allergy in Europe, so skin contact matters as much as breathing dust or fume; nickel compounds in welding fume and plating are carcinogens.",
+    "classes": [
+     [
+      "Nickel (metal)",
+      "Carc. 2 H351; STOT RE 1 H372; Skin Sens. 1 H317. Harmonised (CLP Annex VI); nickel powder also Aquatic Chronic 3 H412."
+     ],
+     [
+      "Nickel sulfate",
+      "Carc. 1A H350i (by inhalation); Muta. 2 H341; Repr. 1B H360D; STOT RE 1 H372; Resp. Sens. 1 H334; Skin Sens. 1 H317; harmful if swallowed or inhaled; very toxic to aquatic life. Harmonised (CLP Annex VI)."
+     ],
+     [
+      "Nickel oxides",
+      "Carc. 1A H350i (by inhalation); STOT RE 1 H372; Skin Sens. 1 H317. Harmonised (CLP Annex VI)."
+     ]
+    ],
+    "wels": [
+     [
+      "Nickel, water-soluble compounds (as Ni)",
+      "0.1 mg/m³ LTEL. Sk, Carc (nickel oxides and sulphides), Sen (nickel sulphate)"
+     ],
+     [
+      "Nickel and water-insoluble nickel compounds (as Ni)",
+      "0.5 mg/m³ LTEL. Sk, Carc (nickel oxides and sulphides), Sen (nickel sulphate)"
+     ],
+     [
+      "Tetracarbonylnickel (as Ni)",
+      "0.24 mg/m³ STEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1259",
+      "Nickel tetracarbonyl",
+      "6.1 (3)"
+     ],
+     [
+      "UN3077",
+      "Environmentally hazardous substance, solid, n.o.s. (for example nickel sulphate)",
+      "9"
+     ],
+     [
+      "UN2881",
+      "Metal catalyst, dry (for example Raney nickel)",
+      "4.2"
+     ]
+    ],
+    "risks": "Nickel allergy from jewellery, buckles and tools is lifelong once acquired. Nickel tetracarbonyl, a gas met only in specialist refining, is one of the most toxic industrial chemicals. Fine nickel catalysts can ignite in air."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Pentlandite ((Fe,Ni)₉S₈)",
+      "the main nickel sulfide ore"
+     ],
+     [
+      "Garnierite and limonite",
+      "laterite ores in the tropics"
+     ],
+     [
+      "Nickel in meteorites",
+      "iron-nickel alloy from space"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Stainless steel (typically 8–10% Ni)",
+      "food plants, dairies, kitchens"
+     ],
+     [
+      "Nickel sulfate (NiSO₄)",
+      "battery chemical and electroplating"
+     ],
+     [
+      "NMC and NCA cathodes",
+      "nickel-rich lithium-ion cells"
+     ],
+     [
+      "Nickel-metal hydride (NiMH)",
+      "hybrid-car and rechargeable AA batteries"
+     ],
+     [
+      "Nickel catalysts",
+      "hydrogenating fats; electrolysers"
+     ]
+    ],
+    "climate": [
+     [
+      "Long-range batteries",
+      "more energy per kilogram"
+     ],
+     [
+      "Laterite processing",
+      "coal-powered smelting in Indonesia carries a high footprint"
+     ],
+     [
+      "Stainless steel",
+      "long-lived, recyclable infrastructure"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/nickel-stainless-steel-long-range-batteries-and-an-itchy-rash/",
+   "pdf": "/assets/briefings/elements/nickel-briefing.pdf",
+   "series": "Batteries and storage",
+   "pdf_print": "/assets/briefings/elements/nickel-briefing-print.pdf",
+   "post_live_from": "2026-12-07T12:30:00Z"
   },
   {
    "z": 29,
@@ -1868,11 +2567,11 @@
    "group": 4,
    "short": "Holds nuclear fuel and makes ceramics. Mineral sand mining; zircon carries natural radioactivity.",
    "contexts": {
-    "environmental": "Low toxicity.",
-    "engineering": "Nuclear fuel cladding, ceramics, dental crowns.",
-    "geological": "Zircon sand; zircon crystals date the oldest rocks.",
-    "chemical": "Metal powder is flammable.",
-    "land": "Mineral sand mining."
+    "environmental": "Zirconium comes from zircon sand dug from coastal heavy mineral deposits alongside titanium minerals. Zircon itself has a low footprint; metal making does not. Zircon carries traces of uranium and thorium, so its dust and some residues are naturally radioactive and handled under radiation rules.",
+    "engineering": "Most zircon goes into ceramic tiles and sanitaryware as an opacifier, into foundry sand and into refractories. Zirconium metal clads nuclear fuel because neutrons pass through it. Zirconia is the ceramic of dental crowns, oxygen sensors in car exhausts and the electrolyte of solid oxide fuel cells.",
+    "geological": "Australia, South Africa and Mozambique mine most zircon; China is the main buyer and processor (USGS). Zirconium is not on the UK critical minerals list; hafnium, separated from it, is.",
+    "chemical": "Group 4, period 5, below titanium: configuration [Kr] 4d² 5s². Zirconium and hafnium are near-twins in size and chemistry, so they are always found together and are hard to separate. Yet zirconium barely absorbs slow neutrons (0.185 barn) while hafnium absorbs about 560 times more (104 barns). Zirconia (ZrO₂) is stabilised in its cubic form by adding yttria or scandia, which leaves oxygen gaps that let oxide ions move.",
+    "land": "Zirconium has no biological role and is very insoluble. Zircon is a durable mineral grain in Northern Ireland's soils and sands and a favourite of geologists, because its crystals record the age of the rocks they came from."
    },
    "briefing_text": {
     "nature": "Zircon in sands and igneous rocks; zircon crystals are the oldest dated minerals on Earth.",
@@ -1882,7 +2581,108 @@
     "health": "Low toxicity.",
     "hazards": "Powder is pyrophoric (UN2008, UN1358).",
     "discovery": "Identified by Klaproth in 1789; isolated by Berzelius in 1824. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to zirconium compounds; EH40 sets a limit as zirconium. Zircon flour and sand can contain crystalline silica and natural radionuclides, so foundries and tile plants assess both.",
+    "classes": [
+     [
+      "Zirconium powder (pyrophoric)",
+      "Pyr. Sol. 1 H250 (catches fire spontaneously if exposed to air); Water-react. 1 H260. Harmonised (CLP Annex VI, index 040-001-00-3)."
+     ],
+     [
+      "Zirconium powder, dry (non-pyrophoric)",
+      "Self-heat. 1 H251 (self-heating; may catch fire). Harmonised (CLP Annex VI, index 040-002-00-9)."
+     ],
+     [
+      "Zirconium (massive), zircon, zirconia",
+      "No harmonised entry. Check the supplier's safety data sheet."
+     ]
+    ],
+    "wels": [
+     [
+      "Zirconium compounds (as Zr)",
+      "5 mg/m³ LTEL; 10 mg/m³ STEL"
+     ]
+    ],
+    "un": [
+     [
+      "UN1358",
+      "Zirconium powder, wetted with not less than 25% water",
+      "4.1"
+     ],
+     [
+      "UN2008",
+      "Zirconium powder, dry",
+      "4.2"
+     ],
+     [
+      "UN2009",
+      "Zirconium, dry, finished sheets, strip or coiled wire (thinner than 18 µm)",
+      "4.2"
+     ],
+     [
+      "UN2858",
+      "Zirconium, dry, coiled wire, finished metal sheets, strip (18 to 254 µm thick)",
+      "4.1"
+     ],
+     [
+      "UN1932",
+      "Zirconium scrap",
+      "4.2"
+     ]
+    ],
+    "risks": "Zirconium powder and fine swarf are a serious fire and explosion hazard and burn fiercely; do not use water on burning zirconium. Massive zirconium and zirconia are inert, which is why they are used in the body."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Zircon (ZrSiO₄)",
+      "the main ore and a geological clock"
+     ],
+     [
+      "Baddeleyite (ZrO₂)",
+      "a natural zirconia"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Zircaloy",
+      "nuclear fuel cladding"
+     ],
+     [
+      "Yttria- or scandia-stabilised zirconia",
+      "fuel cell electrolyte, oxygen sensors, dental crowns"
+     ],
+     [
+      "Zirconium silicate opacifier",
+      "white glazes on tiles and toilets"
+     ],
+     [
+      "Zirconium oxychloride and chemicals",
+      "paint driers, antiperspirants, catalysts"
+     ]
+    ],
+    "climate": [
+     [
+      "Nuclear power",
+      "cladding that lets neutrons through"
+     ],
+     [
+      "Fuel cells and electrolysers",
+      "the oxide-ion electrolyte"
+     ],
+     [
+      "Exhaust sensors",
+      "keep engines and catalysts running cleanly"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth/",
+   "pdf": "/assets/briefings/elements/zirconium-briefing.pdf",
+   "series": "Magnets, fuel cells and the rare earths",
+   "pdf_print": "/assets/briefings/elements/zirconium-briefing-print.pdf",
+   "post_live_from": "2026-12-14T12:30:00Z"
   },
   {
    "z": 41,
@@ -1897,11 +2697,11 @@
    "group": 5,
    "short": "Makes lighter, stronger steel for vehicles and pipelines. Top of the UK's 2024 criticality list.",
    "contexts": {
-    "environmental": "Little environmental concern.",
-    "engineering": "High-strength low-alloy steel, superconducting magnets (MRI).",
-    "geological": "Mostly from Brazilian pyrochlore deposits; top of the UK 2024 criticality list.",
-    "chemical": "Forms a protective oxide.",
-    "land": "No significant land issue."
+    "environmental": "Almost all niobium comes from a few large pyrochlore mines in Brazil, with Canada a distant second. Production is concentrated but its footprint per kilogram is modest. The environmental gain is downstream: a few hundred grams of niobium per tonne makes steel stronger, so less steel does the same job.",
+    "engineering": "Most niobium is added to steel as ferroniobium to make high-strength low-alloy steel for car bodies, pipelines, bridges and buildings. Nickel superalloys for jet engines use it too. Niobium–titanium wire carries current without resistance in the superconducting magnets of MRI scanners and particle accelerators. Niobium oxides are anode materials for fast-charging lithium-ion cells.",
+    "geological": "Brazil mined about 93% of the world's niobium in 2025, mostly at Araxá in Minas Gerais, with Canada (Niobec, Quebec) about 5% (USGS). Niobium was ranked the most critical mineral in the UK's 2024 Criticality Assessment and is on the EU critical list.",
+    "chemical": "Group 5, period 5, below vanadium: configuration [Kr] 4d⁴ 5s¹. Niobium has a very high affinity for carbon and nitrogen. In steel it forms tiny niobium carbonitride particles that pin grain boundaries, so the steel ends up with a finer grain, which makes it both stronger and tougher. In the +5 state its oxides have open crystal structures that lithium ions can enter and leave quickly.",
+    "land": "Niobium has no biological role and is not a soil nutrient. In Northern Ireland it appears in Tellus data as a trace element. Its land link is indirect: lighter steel in machinery, buildings and pipes."
    },
    "briefing_text": {
     "nature": "Pyrochlore and columbite; Brazil dominates supply.",
@@ -1911,7 +2711,80 @@
     "health": "Low toxicity.",
     "hazards": "Powder is flammable.",
     "discovery": "Discovered by Charles Hatchett in 1801 as 'columbium'; named niobium after Niobe. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to niobium dust and fume in alloy making, powder metallurgy and machining. There is no UK exposure limit.",
+    "classes": [
+     [
+      "Niobium (metal), niobium pentoxide, ferroniobium",
+      "No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet."
+     ]
+    ],
+    "wels": [
+     [
+      "Niobium and its compounds",
+      "No WEL in EH40/2005; apply general dust control"
+     ]
+    ],
+    "un": [
+     [
+      "UN3089",
+      "Metal powder, flammable, n.o.s. (fine niobium powder, only where it meets the criteria)",
+      "4.1"
+     ]
+    ],
+    "risks": "Bulk niobium is inert and used in medical implants. Fine powder can burn. Pyrochlore ores can carry thorium and uranium, so mine and concentrate handling may need radiation controls."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Pyrochlore ((Na,Ca)₂Nb₂O₆(OH,F))",
+      "the main niobium ore"
+     ],
+     [
+      "Columbite ((Fe,Mn)Nb₂O₆)",
+      "with tantalite in coltan"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Ferroniobium (about 66% Nb)",
+      "added to steel"
+     ],
+     [
+      "Niobium pentoxide (Nb₂O₅)",
+      "optical glass, capacitors, battery anodes"
+     ],
+     [
+      "Niobium–titanium (NbTi)",
+      "MRI magnet wire"
+     ],
+     [
+      "Mixed niobium oxides (e.g. TiNb₂O₇, XNO)",
+      "fast-charging anodes"
+     ]
+    ],
+    "climate": [
+     [
+      "Lighter steel",
+      "less steel, less CO₂ for the same strength"
+     ],
+     [
+      "Fast-charging batteries",
+      "buses, trains, industrial vehicles"
+     ],
+     [
+      "Fusion magnets",
+      "superconducting coils"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/niobium-a-pinch-in-the-steel-the-mri-magnet-and-the-fast-charging-battery/",
+   "pdf": "/assets/briefings/elements/niobium-briefing.pdf",
+   "series": "Magnets, fuel cells and the rare earths",
+   "pdf_print": "/assets/briefings/elements/niobium-briefing-print.pdf",
+   "post_live_from": "2026-12-14T12:30:00Z"
   },
   {
    "z": 42,
@@ -2295,6 +3168,8 @@
    },
    "briefing_url": "/blog/2026/11/antimony-the-critical-mineral-nobody-has-heard-of/",
    "pdf": "/assets/briefings/elements/antimony-briefing.pdf",
+   "series": "Elements of the land",
+   "pdf_print": null,
    "post_live_from": "2026-11-28T12:30:00Z"
   },
   {
@@ -2455,11 +3330,11 @@
    "group": null,
    "short": "Hybrid-car batteries and refinery catalysts. Lanthanum clay is used to lock up phosphorus in lakes.",
    "contexts": {
-    "environmental": "Lanthanum clays are used to lock up phosphate in lakes.",
-    "engineering": "Oil-refining catalysts, camera lenses, nickel-metal-hydride batteries.",
-    "geological": "Bastnäsite and monazite with other rare earths.",
-    "chemical": "Typical lanthanide, +3 ions.",
-    "land": "Lanthanum-modified clay has been trialled to treat phosphorus in lakes."
+    "environmental": "Lanthanum is a light rare earth mined alongside cerium and neodymium. The environmental burden sits in the mine and the separation plant: acids, solvents and, in monazite and some bastnäsite ores, thorium and uranium residues. In lakes, lanthanum-modified clay is used to lock phosphorus into the sediment and starve algal blooms.",
+    "engineering": "Lanthanum stabilises the zeolite catalysts that crack heavy oil into petrol and diesel. It forms the hydrogen-storing alloy in nickel–metal hydride batteries in hybrid cars, makes high-refractive-index optical glass for camera lenses, and in lanthanum strontium manganite forms the air electrode of many solid oxide fuel cells. Lanthanum carbonate is a medicine that binds phosphate in patients with kidney failure.",
+    "geological": "Lanthanum comes from bastnäsite and monazite, the light rare earth ores. Lanthanum and cerium are the bulk of what those ores hold, so both are cheap and plentiful while the magnet metals are scarce: the rare earth 'balance problem'. Rare earths as a group are on the UK critical minerals list; light rare earths are on the EU critical list.",
+    "chemical": "The first lanthanide: element 57, configuration [Xe] 5d¹ 6s². Its 4f shell is empty, so La³⁺ is colourless and non-magnetic. It is the largest of the rare earth ions (103 pm), strongly electropositive (Pauling 1.10) and binds hard, oxygen-rich anions such as phosphate very tightly: lanthanum phosphate is one of the least soluble phosphates known.",
+    "land": "Lanthanum has no role in plants or animals. In fresh water, lanthanum-modified bentonite binds phosphate as the mineral rhabdophane and has been used in hundreds of lakes to stop sediment phosphorus fuelling algae. It treats the symptom in the lake, not the source in the catchment."
    },
    "briefing_text": {
     "nature": "Bastnäsite and monazite with other rare earths.",
@@ -2469,7 +3344,93 @@
     "health": "Low toxicity; lanthanum carbonate is a kidney medicine.",
     "hazards": "Metal powder is flammable and reacts with water.",
     "discovery": "Discovered by Carl Mosander in 1839; from Greek 'lanthanein', to lie hidden. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to lanthanum compounds as dusts and salts; there is no UK exposure limit. Lanthanum chloride and nitrate are irritant and the nitrate is an oxidiser.",
+    "classes": [
+     [
+      "Lanthanum (metal), lanthanum oxide and carbonate",
+      "No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet."
+     ]
+    ],
+    "wels": [
+     [
+      "Lanthanum and its compounds",
+      "No WEL in EH40/2005; apply general dust control"
+     ]
+    ],
+    "un": [
+     [
+      "UN3208",
+      "Metallic substance, water-reactive, n.o.s. (lanthanum metal powder, only where it meets the criteria)",
+      "4.3"
+     ],
+     [
+      "UN1477",
+      "Nitrates, inorganic, n.o.s. (lanthanum nitrate)",
+      "5.1"
+     ]
+    ],
+    "risks": "Lanthanum metal tarnishes quickly and its fine powder can ignite and reacts with water to give hydrogen. Swallowed lanthanum salts are poorly absorbed; inhaled rare earth dusts can cause lung changes after long exposure."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Bastnäsite ((Ce,La)CO₃F)",
+      "the main light rare earth ore"
+     ],
+     [
+      "Monazite ((Ce,La,Nd,Th)PO₄)",
+      "a phosphate ore in heavy mineral sands"
+     ],
+     [
+      "Rhabdophane (LaPO₄·nH₂O)",
+      "the stable phosphate that forms when lanthanum clay locks up phosphorus"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Lanthanum oxide (La₂O₃)",
+      "optical glass and catalysts"
+     ],
+     [
+      "AB₅ hydride alloy (LaNi₅ type)",
+      "the hydrogen store in NiMH batteries, made from lanthanum-rich mischmetal and nickel"
+     ],
+     [
+      "Lanthanum strontium manganite (LSM)",
+      "fuel cell air electrode"
+     ],
+     [
+      "Lanthanum carbonate",
+      "a phosphate binder (medicine)"
+     ],
+     [
+      "Lanthanum-modified bentonite",
+      "lake restoration"
+     ]
+    ],
+    "climate": [
+     [
+      "Hybrid cars",
+      "NiMH batteries"
+     ],
+     [
+      "Refining catalysts",
+      "more fuel per barrel, less waste"
+     ],
+     [
+      "Fuel cells",
+      "the air side of the cell"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/lanthanum-the-catalyst-the-hybrid-battery-and-the-clay-that-locks-up-phosphorus/",
+   "pdf": "/assets/briefings/elements/lanthanum-briefing.pdf",
+   "series": "Magnets, fuel cells and the rare earths",
+   "pdf_print": "/assets/briefings/elements/lanthanum-briefing-print.pdf",
+   "post_live_from": "2026-12-14T12:30:00Z"
   },
   {
    "z": 58,
@@ -2484,11 +3445,11 @@
    "group": null,
    "short": "Most common rare earth; catalysts and glass polishing. Nanoparticles from fuel additives are studied as pollutants.",
    "contexts": {
-    "environmental": "Cerium oxide nanoparticles from diesel additives are studied as pollutants.",
-    "engineering": "Glass polishing, catalytic converters, self-cleaning ovens.",
-    "geological": "Bastnäsite and monazite.",
-    "chemical": "Has a stable +4 state as well as +3.",
-    "land": "No significant land issue."
+    "environmental": "Cerium is the most abundant rare earth and the cheapest. Its environmental benefit is in use: ceria in catalytic converters cuts carbon monoxide, hydrocarbons and nitrogen oxides from petrol cars. Its burden is in the mine and separation plant, shared with every other rare earth in the ore.",
+    "engineering": "Cerium oxide stores and releases oxygen inside three-way catalytic converters and diesel particulate filters. It is the standard polishing powder for glass, lenses, phone screens and silicon wafers. Ferrocerium is the 'flint' in lighters and fire-steels. Cerium oxide decolourises glass and blocks ultraviolet light, and doped ceria is an electrolyte and anode material in solid oxide fuel cells.",
+    "geological": "Cerium is the dominant rare earth in bastnäsite and monazite. Because it is mined to get at neodymium and praseodymium, supply runs ahead of demand and the price is low. Rare earths as a group are on the UK critical minerals list; cerium is one of the EU's strategic rare earths for magnets.",
+    "chemical": "Element 58, configuration [Xe] 4f¹ 5d¹ 6s². Cerium is the only lanthanide with a stable +4 state in water as well as +3. Ceria (CeO₂) can give up some of its oxygen, turning part of its Ce⁴⁺ to Ce³⁺, and take it back again without the crystal falling apart. That reversible oxygen store is what makes it work in a catalytic converter and as a polish.",
+    "land": "Cerium has no biological role. It is a common trace element in soils, often higher over granites, and Tellus maps it across Northern Ireland. Nanoparticle ceria from diesel additives and polishing slurries is being studied as an emerging contaminant."
    },
    "briefing_text": {
     "nature": "The most abundant rare earth.",
@@ -2498,7 +3459,90 @@
     "health": "Low toxicity.",
     "hazards": "Metal sparks when scraped; powder is pyrophoric.",
     "discovery": "Discovered in 1803 by Berzelius and Hisinger, and by Klaproth; named after the asteroid Ceres. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to cerium oxide polishing dust and slurries and to cerium salts. There is no UK exposure limit; control dust at source in glass and lens polishing.",
+    "classes": [
+     [
+      "Cerium (metal), cerium dioxide",
+      "No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet."
+     ]
+    ],
+    "wels": [
+     [
+      "Cerium and its compounds",
+      "No WEL in EH40/2005; apply general dust control"
+     ]
+    ],
+    "un": [
+     [
+      "UN1333",
+      "Cerium, slabs, ingots or rods",
+      "4.1"
+     ],
+     [
+      "UN3078",
+      "Cerium, turnings or gritty powder",
+      "4.3"
+     ],
+     [
+      "UN1323",
+      "Ferrocerium (stabilised ferrocerium with at least 10% iron is not subject to ADR)",
+      "4.1"
+     ]
+    ],
+    "risks": "Cerium metal is pyrophoric when finely divided: shavings and powder can catch fire in air, which is why ferrocerium sparks. Long exposure to polishing dust has been linked to lung changes."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Bastnäsite and monazite",
+      "cerium is usually the largest share of the rare earths"
+     ],
+     [
+      "Cerianite (CeO₂)",
+      "a rare natural cerium oxide"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Cerium dioxide (ceria, CeO₂)",
+      "catalyst support, polish, UV blocker"
+     ],
+     [
+      "Ferrocerium (mischmetal with iron)",
+      "lighter flints and fire-steels"
+     ],
+     [
+      "Mischmetal (mainly cerium and lanthanum)",
+      "alloying addition to steel and magnesium"
+     ],
+     [
+      "Gadolinium- or samarium-doped ceria",
+      "fuel cell electrolyte"
+     ]
+    ],
+    "climate": [
+     [
+      "Catalytic converters",
+      "cleaner exhaust from petrol engines"
+     ],
+     [
+      "Fuel cells",
+      "ceria layers that resist carbon"
+     ],
+     [
+      "Surplus supply",
+      "mined to reach the magnet metals"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/cerium-the-cheap-rare-earth-that-cleans-exhausts-and-polishes-glass/",
+   "pdf": "/assets/briefings/elements/cerium-briefing.pdf",
+   "series": "Magnets, fuel cells and the rare earths",
+   "pdf_print": "/assets/briefings/elements/cerium-briefing-print.pdf",
+   "post_live_from": "2026-12-14T12:30:00Z"
   },
   {
    "z": 59,
@@ -2542,11 +3586,11 @@
    "group": null,
    "short": "The strongest magnets, in most wind turbines and EV motors. Supply and processing are concentrated in China.",
    "contexts": {
-    "environmental": "Mining and processing are concentrated and polluting; recycling is small.",
-    "engineering": "NdFeB magnets for EV motors, wind turbines, headphones.",
-    "geological": "Bastnäsite, monazite and ionic clays; rare earths are on the UK critical minerals list.",
-    "chemical": "Typical lanthanide.",
-    "land": "No significant land issue in the UK."
+    "environmental": "Neodymium is the heart of the strongest permanent magnets. Its burden is mining and separation: rare earth ores are split into single elements by hundreds of solvent-extraction stages, using acids and energy and leaving radioactive residues in some ores. Recycling magnets from scrap cuts that burden sharply.",
+    "engineering": "Neodymium–iron–boron (NdFeB) magnets drive electric-car motors, direct-drive wind turbines, hard drives, speakers, e-bikes, pumps and robots. Praseodymium is usually blended in, and dysprosium or terbium are added where a magnet must work hot. Neodymium also colours glass violet and is the active ion in Nd:YAG lasers.",
+    "geological": "China mined about 69% of the world's rare earths in 2025 (USGS), and around 60% of magnet rare earths in 2024, but refined 91% and made 94% of sintered magnets (IEA). Rare earths as a group are on the UK critical minerals list; neodymium is an EU strategic raw material.",
+    "chemical": "Element 60, configuration [Xe] 4f⁴ 6s². Neodymium's 4f electrons sit deep inside the atom and keep their spins lined up, giving each atom a large magnetic moment. In Nd₂Fe₁₄B, iron supplies most of the magnetism and neodymium locks its direction to the crystal (magnetic anisotropy), so the magnet resists being demagnetised. Its weakness is heat: Nd₂Fe₁₄B loses its magnetism at its Curie temperature of about 310 °C and weakens well before that.",
+    "land": "Neodymium has no biological role. On land the link is the wind farm: geared turbines use little rare earth magnet, while large direct-drive turbines, mostly offshore, use a lot (JRC). Belfast hosts one of Europe's first plants that recovers separated rare earths from scrap magnets."
    },
    "briefing_text": {
     "nature": "With other rare earths; ionic clays in southern China.",
@@ -2556,7 +3600,89 @@
     "health": "Low toxicity; strong magnets can injure if swallowed.",
     "hazards": "Powder is flammable.",
     "discovery": "Separated by Carl Auer von Welsbach in 1885; 'new twin'. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to rare earth dusts in magnet grinding and recycling. There is no UK exposure limit for neodymium. Strong magnets are also a mechanical hazard.",
+    "classes": [
+     [
+      "Neodymium (metal), neodymium oxide",
+      "No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet."
+     ],
+     [
+      "NdFeB magnet alloy",
+      "No harmonised entry. Check the supplier's safety data sheet."
+     ]
+    ],
+    "wels": [
+     [
+      "Neodymium and its compounds",
+      "No WEL in EH40/2005; apply general dust control"
+     ]
+    ],
+    "un": [
+     [
+      "UN3089 / UN3189 / UN1383",
+      "Metal powder, flammable, n.o.s. (4.1); metal powder, self-heating, n.o.s. or pyrophoric metal, n.o.s. (4.2): NdFeB swarf or powder, according to test results",
+      "4.1 or 4.2"
+     ],
+     [
+      "UN2807",
+      "Magnetized material (air transport only under IATA rules; not regulated by road under ADR)",
+      "9"
+     ]
+    ],
+    "risks": "Large NdFeB magnets snap together with enough force to break fingers and can be swallowed by children with serious results. Grinding swarf can be pyrophoric or self-heating and must be kept wet or under inert gas."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Monazite and bastnäsite",
+      "neodymium is typically a modest share of the rare earths"
+     ],
+     [
+      "Ion-adsorption clays",
+      "southern China and Myanmar"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "Nd₂Fe₁₄B",
+      "the magnet phase"
+     ],
+     [
+      "Neodymium–praseodymium (NdPr) oxide",
+      "the traded feedstock for magnets"
+     ],
+     [
+      "Nd:YAG",
+      "lasers for cutting, medicine and ranging"
+     ],
+     [
+      "Neodymium glass",
+      "violet glass; welding goggles"
+     ]
+    ],
+    "climate": [
+     [
+      "Wind turbines",
+      "direct-drive generators"
+     ],
+     [
+      "Electric vehicles",
+      "traction motors"
+     ],
+     [
+      "Recycling",
+      "can cut a magnet's footprint by more than 80%"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/neodymium-the-magnet-in-the-wind-turbine-and-the-electric-motor/",
+   "pdf": "/assets/briefings/elements/neodymium-briefing.pdf",
+   "series": "Magnets, fuel cells and the rare earths",
+   "pdf_print": "/assets/briefings/elements/neodymium-briefing-print.pdf",
+   "post_live_from": "2026-12-14T12:30:00Z"
   },
   {
    "z": 61,
@@ -2600,11 +3726,11 @@
    "group": null,
    "short": "Heat-resistant magnets and a cancer-treatment isotope. Comes with rare earth mining impacts.",
    "contexts": {
-    "environmental": "Little environmental data.",
-    "engineering": "Samarium-cobalt magnets, cancer treatment isotope.",
-    "geological": "With other rare earths.",
-    "chemical": "Typical lanthanide.",
-    "land": "No significant land issue."
+    "environmental": "Samarium is a light-to-middle rare earth, mined with the others. Its main magnet partner, cobalt, carries much of the footprint of a samarium–cobalt magnet. Samarium itself is cheap but now export-controlled from China.",
+    "engineering": "Samarium–cobalt magnets keep their strength at temperatures that would weaken neodymium magnets, and resist corrosion, so they are used in aerospace actuators, missiles, high-speed motors, sensors and some medical devices. Samarium-153 is a radiopharmaceutical used to relieve bone pain from cancer. Samarium-149 builds up in nuclear fuel as a strong neutron absorber.",
+    "geological": "Samarium is a small share of most rare earth ores. China leads mining and separation, and since 4 April 2025 has required export licences for samarium, its oxides and alloys and samarium–cobalt magnet materials (MOFCOM/GAC Announcement No. 18 of 2025). Rare earths are on the UK critical minerals list; samarium is an EU strategic raw material.",
+    "chemical": "Element 62, configuration [Xe] 4f⁶ 6s². In SmCo₅ and Sm₂Co₁₇, samarium supplies a very strong crystal anisotropy while cobalt supplies the magnetism and a Curie temperature far above neodymium magnets', so the magnetic direction stays fixed even when hot. Samarium also absorbs slow neutrons strongly: natural samarium about 5,900 barns, and samarium-149 about 42,000.",
+    "land": "Samarium has no biological role. Its isotopes are a geological clock: samarium-147 decays to neodymium-143 with a half-life of about 106 billion years, and the samarium–neodymium method dates rocks and traces where sediments came from."
    },
    "briefing_text": {
     "nature": "With other rare earths.",
@@ -2614,7 +3740,93 @@
     "health": "Low toxicity.",
     "hazards": "Powder is flammable.",
     "discovery": "Discovered by Lecoq de Boisbaudran in 1879 in samarskite, named after a Russian mining official. Stable."
-   }
+   },
+   "featured": true,
+   "safety": {
+    "coshh": "COSHH applies to samarium and cobalt dusts in magnet manufacture and grinding. Cobalt is the bigger hazard: it is a presumed carcinogen and a sensitiser with an EH40 limit.",
+    "classes": [
+     [
+      "Samarium (metal), samarium oxide",
+      "No harmonised entry in CLP Annex VI (checked 5 December 2026). Suppliers self-classify: check the supplier's safety data sheet."
+     ],
+     [
+      "Samarium–cobalt alloy",
+      "Classify for its cobalt content: cobalt metal is Carc. 1B H350, Muta. 2 H341, Repr. 1B H360F, Resp. Sens. 1 H334, Skin Sens. 1 H317 (EU CLP Annex VI, 14th ATP, applying in Northern Ireland; in Great Britain check the GB mandatory classification list)."
+     ]
+    ],
+    "wels": [
+     [
+      "Cobalt and cobalt compounds (as Co)",
+      "0.1 mg/m³ LTEL. Carc (cobalt dichloride and sulfate), Sen"
+     ],
+     [
+      "Samarium",
+      "No WEL in EH40/2005"
+     ]
+    ],
+    "un": [
+     [
+      "UN3089 / UN3189",
+      "Metal powder, flammable, n.o.s. (4.1) or metal powder, self-heating, n.o.s. (4.2): SmCo swarf, according to test results",
+      "4.1 or 4.2"
+     ],
+     [
+      "UN2807",
+      "Magnetized material (air transport only under IATA rules)",
+      "9"
+     ]
+    ],
+    "risks": "Samarium–cobalt swarf can ignite. Magnets are brittle and can shatter, throwing sharp fragments. Cobalt dust is the main health risk."
+   },
+   "compounds": {
+    "nature": [
+     [
+      "Monazite and bastnäsite",
+      "samarium is a small share of the rare earths"
+     ],
+     [
+      "Samarskite",
+      "the mineral samarium is named after"
+     ]
+    ],
+    "manufacturing": [
+     [
+      "SmCo₅ and Sm₂Co₁₇",
+      "high-temperature permanent magnets"
+     ],
+     [
+      "Samarium oxide (Sm₂O₃)",
+      "magnet feedstock, glass, catalysts"
+     ],
+     [
+      "Samarium-153 lexidronam",
+      "radiopharmaceutical for bone pain"
+     ],
+     [
+      "Samarium-doped ceria",
+      "fuel cell electrolyte"
+     ]
+    ],
+    "climate": [
+     [
+      "More-electric aircraft",
+      "magnets that work hot"
+     ],
+     [
+      "Nuclear fuel",
+      "samarium-149 is a neutron poison reactors must allow for"
+     ],
+     [
+      "Export controls",
+      "supply risk since April 2025"
+     ]
+    ]
+   },
+   "briefing_url": "/blog/2026/12/samarium-the-magnet-that-keeps-its-strength-when-hot/",
+   "pdf": "/assets/briefings/elements/samarium-briefing.pdf",
+   "series": "Magnets, fuel cells and the rare earths",
+   "pdf_print": "/assets/briefings/elements/samarium-briefing-print.pdf",
+   "post_live_from": "2026-12-14T12:30:00Z"
   },
   {
    "z": 63,
@@ -3389,7 +4601,9 @@
    },
    "briefing_url": "/blog/2026/11/radon-the-gas-from-the-ground-a-tighter-house-can-trap/",
    "pdf": "/assets/briefings/elements/radon-briefing.pdf",
-   "post_live_from": "2026-12-01T12:30:00Z"
+   "series": "Elements of the land",
+   "pdf_print": null,
+   "post_live_from": "2026-11-23T12:30:00Z"
   },
   {
    "z": 87,

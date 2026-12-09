@@ -20,10 +20,11 @@ from deep_a import D as DA
 from deep_b import D as DB
 from deep_c import D as DC
 from deep_supp import S as SUPP
+from deep_d import D as DD
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
 BRIEF = {**BA, **BB, **BC, **BD}
-DEEP = {**DA, **DB, **DC}
+DEEP = {**DA, **DB, **DC, **DD}
 for _k, _v in SUPP.items():
     DEEP[_k] = {**DEEP[_k], **_v}
 CHECKED = '21 November 2026'
@@ -44,8 +45,8 @@ def page(z, sym, name, wt, cat):
     comp = '\n'.join(f'| {esc(a)} | {esc(c)} |' for a, c in d['compounds'])
     feat = ''
     if sym in F:
-        feat = (f"\n**Full briefing:** {name} is one of the eight *Elements of the land* briefings, with COSHH, exposure limits, UN numbers "
-                f"and the rules in Northern Ireland. [Download the PDF]({{{{ '{F[sym]['pdf']}' | relative_url }}}}).\n")
+        feat = (f"\n**Full briefing:** {name} has a full briefing in the *{F[sym]['series']}* series, with COSHH, exposure limits, UN numbers "
+                f"and the rules in Northern Ireland. [Read the briefing]({{{{ '{F[sym]['post']}' | relative_url }}}}) or [download the PDF]({{{{ '{F[sym]['pdf']}' | relative_url }}}}).\n")
     ni = f"\n## In Northern Ireland\n\n{d['ni']}\n" if d.get('ni') else ''
     extra = ''.join(f"\n## {h}\n\n{d[k]}\n" for k, h in (('engineering', 'Engineering'), ('politics', 'Politics and trade'), ('commerce', 'Commerce')) if d.get(k))
     quirk = f"\n## Quirks\n\n{d['quirks']}\n" if d.get('quirks') else ''
