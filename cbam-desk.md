@@ -7,7 +7,7 @@ description: "Plain, fixed-price help for Northern Ireland and UK manufacturers,
 lead: Fixed-price help with the EU and UK carbon border rules, for firms too small for a big consultancy and too exposed to ignore it.
 ---
 
-The UK CBAM starts on 1 January 2027. The EU CBAM has applied to imports since 1 January 2026; EU importers pay for 2026 goods when certificates go on sale on 1 February 2027, at the price fixed for the quarter the goods arrived. If you bring steel, aluminium, cement, fertiliser or hydrogen into the UK, including into Northern Ireland from Ireland or the EU, or your EU customers are asking for the emissions behind what you sell them, you need answers that will stand up, and you need to know the cost before you start.
+The UK CBAM starts on 1 January 2027. The EU CBAM has applied to imports since 1 January 2026; EU importers pay for 2026 goods when certificates go on sale on 1 February 2027, at the price fixed for the quarter the goods arrived. If you bring steel, aluminium, cement, fertiliser or hydrogen into the UK (loads from Ireland or the EU into Northern Ireland may count: [a customs question](#two-ways-this-reaches-you)), or your EU customers are asking for the emissions behind what you sell them, you need answers that will stand up, and you need to know the cost before you start.
 
 Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) or the [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) lookup. If you're agreeing who carries customs and carbon costs with a buyer or seller, the [Incoterms Chooser]({{ '/tools/incoterms.html' | relative_url }}) sets out who does what under each rule.
 

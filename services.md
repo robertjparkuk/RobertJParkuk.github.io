@@ -28,7 +28,7 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 Northern Ireland manufacturers often trade into both the UK and EU markets, which means navigating two sets of carbon rules at once: the UK CBAM applies across the UK, including Northern Ireland, from 1 January 2027, while goods made in Northern Ireland are outside the EU CBAM. I help you work out:
 
 - whether the UK and EU Carbon Border Adjustment Mechanisms (CBAM) and the Corporate Sustainability Reporting Directive (CSRD) affect you, directly or through your customers
-- whether you are the importer at all: goods arriving in Northern Ireland from Ireland or the rest of the EU may count as UK CBAM imports (my reading of Finance Act 2026, section 144, not yet confirmed by HMRC; a customs adviser should confirm it for your goods), and bolts, brackets, tanks, drums, cans, kegs and foil are CBAM goods, not just raw steel and aluminium
+- whether you are the importer at all: goods arriving in Northern Ireland from Ireland or the rest of the EU may count as UK CBAM imports (my reading of Finance Act 2026, section 144, not yet confirmed by HMRC; a customs adviser should confirm it for your goods; the UK intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027, not yet law at 9 December 2026), and bolts, brackets, tanks, drums, cans, kegs and foil are CBAM goods, not just raw steel and aluminium
 - what emissions and supply-chain data you'll need, and where to get it
 - how to prepare without building a reporting burden you don't need
 
