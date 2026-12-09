@@ -73,4 +73,4 @@ HMRC also takes [questions about CBAM](https://www.gov.uk/guidance/send-hmrc-que
 
 ## Working with others
 
-{% if site.pi_cover %}I'm happy to join a consortium for larger council or public sector tenders, or to subcontract to a bigger firm on the carbon, CBAM or public affairs elements.{% else %}I'm happy to talk to bigger firms about the carbon, CBAM or public affairs elements of a larger job.{% endif %} If you're a consultancy, a trade body or a research group looking for a Northern Ireland partner on carbon or environmental policy, [get in touch]({{ '/contact/' | relative_url }}).
+{% if site.pi_cover and site.aml_supervised %}I'm happy to join a consortium for larger council or public sector tenders, or to subcontract to a bigger firm on the carbon, CBAM or public affairs elements.{% else %}I'm happy to talk to bigger firms about the carbon, CBAM or public affairs elements of a larger job.{% endif %} If you're a consultancy, a trade body or a research group looking for a Northern Ireland partner on carbon or environmental policy, [get in touch]({{ '/contact/' | relative_url }}).

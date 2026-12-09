@@ -16,7 +16,7 @@ This page collects my own work on closing them.
 
 **Nobody.** This work is not funded by any client, and no client has asked for or shaped any of it. It is of interest to me as a practitioner, and I publish it so that anyone who agrees with a proposal, or wants to argue with it, can do so in the open.
 
-If a future client's interests touch a proposal here, I will say so on that proposal and in my engagement letter. Paid public affairs work, including lobbying, is a separate service with its own terms: see [Services]({{ '/services/#public-affairs-and-communications' | relative_url }}).
+If a future client's interests touch a proposal here, I will say so on that proposal and in my engagement letter. {% if site.pi_cover and site.aml_supervised %}Paid public affairs work, including lobbying, is a separate service with its own terms{% else %}Any paid public affairs work, including lobbying, will be a separate service with its own terms, offered once my professional indemnity cover and anti-money-laundering supervision are in place{% endif %}: see [Services]({{ '/services/#public-affairs-and-communications' | relative_url }}).
 
 ## What I am working on
 

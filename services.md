@@ -118,16 +118,16 @@ As a member of the Chartered Institute of Public Relations, I support organisati
 - communicating environmental commitments credibly — without greenwash
 - lobbying, where the job needs it
 
-Where the law requires it, I will be on the Register of Consultant Lobbyists before any paid contact with UK Ministers or permanent secretaries on a client's behalf (the register applies to VAT-registered consultants). Policy and public affairs work, including lobbying, is priced per job and quoted case by case.{% if site.aml_supervised and site.pi_cover %} As a guide, it is £1,100 a day (£550 a half day), plus disbursements and out-of-pocket expenses, including travel and subscriptions.{% else %} Disbursements and out-of-pocket expenses, including travel and subscriptions, are charged at cost.{% endif %}
+Where the law requires it, I will be on the Register of Consultant Lobbyists before any paid contact with UK Ministers or permanent secretaries on a client's behalf (the register applies to VAT-registered consultants). {% if site.aml_supervised and site.pi_cover %}Policy and public affairs work, including lobbying, is priced per job and quoted case by case. As a guide, it is £1,100 a day (£550 a half day), plus disbursements and out-of-pocket expenses, including travel and subscriptions.{% else %}Paid policy and public affairs work, including lobbying, starts once my professional indemnity cover and anti-money-laundering supervision are in place. Until then, the first call is free.{% endif %}
 
 **Free tools:** [NI Consultations Monitor]({{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}) · [EU Law and the Windsor Framework]({{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }}) · [Policy series]({{ '/policy-series/' | relative_url }}) · [Policy and law reform]({{ '/policy-and-law-reform/' | relative_url }}) (my own, unfunded work) · [Consultation responses]({{ '/public-sector/consultation-responses/' | relative_url }})
 
 ## Councils, public bodies and trade bodies
 
-I also work with district councils, public bodies and trade associations: carbon baselines for council operations, climate planning, waste and public realm, pollution and nuisance, contaminated land readiness, member briefings and consultation responses. {% if site.pi_cover %}I'm open to quotations, supplier frameworks and tenders. {% endif %}[See public sector services]({{ '/public-sector/' | relative_url }}).
+I also work with district councils, public bodies and trade associations: carbon baselines for council operations, climate planning, waste and public realm, pollution and nuisance, contaminated land readiness, member briefings and consultation responses. {% if site.pi_cover and site.aml_supervised %}I'm open to quotations, supplier frameworks and tenders. {% endif %}[See public sector services]({{ '/public-sector/' | relative_url }}).
 
 ## How I work
 
-Every engagement starts with a conversation about what you actually need. I'd rather help you do the right amount of work well than sell you a bigger project. Water, waste, packaging, pollution and PFAS work is priced per job and quoted case by case.
+Every engagement starts with a conversation about what you actually need. I'd rather help you do the right amount of work well than sell you a bigger project. {% if site.pi_cover and site.aml_supervised %}Water, waste, packaging, pollution and PFAS work is priced per job and quoted case by case.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place; until then, the first call is free.{% endif %}
 
 [Get in touch]({{ '/contact/' | relative_url }}) to talk it through.

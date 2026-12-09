@@ -28,4 +28,4 @@ These are my personal responses, made as an individual. They are not written for
 
 ## Help with your own response
 
-If your business, council or trade body wants to respond to a consultation, I can help gather the evidence, draft the response and follow it up with officials. The [NI Consultations Monitor]({{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}) shows what is open and closing soon. [Get in touch]({{ '/contact/' | relative_url }}).
+If your business, council or trade body wants to respond to a consultation, {% if site.pi_cover and site.aml_supervised %}I can help gather the evidence, draft the response and follow it up with officials.{% else %}I can help gather the evidence, draft the response and follow it up with officials once my professional indemnity cover and anti-money-laundering supervision are in place. Until then, I'm glad to talk it through on a free first call.{% endif %} The [NI Consultations Monitor]({{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}) shows what is open and closing soon. [Get in touch]({{ '/contact/' | relative_url }}).

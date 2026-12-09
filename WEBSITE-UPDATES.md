@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.88.0 — 9 December 2026 (pull request, for Robert to merge): reviewer-panel fixes
+
+*Robert, 9 December 2026 (WORK): "yes buiuld them" (the fixes from the 30 November and 7 December reviewer panels).*
+
+- **CBAM wording.** Every page that described the EU-origin carve-out now says the UK *intends to* exempt goods of EU, EEA and Swiss origin from 1 January 2027 (HMRC draft legislation, 23 November 2026) and that it is not law yet. Whether a load from the Republic into NI is a UK CBAM import is put as a customs question, not stated as fact. Pages: home slide 2, CBAM Desk, Services, CBAM Exposure Tracker, UK CBAM countdown, NI Food and Drink dashboard, the embodied vs embedded carbon Learn page and seven posts.
+- **Regulatory Horizon, product liability (H005).** Status moved from confirmed to expected and the wording now says no NI implementing regulations were found on legislation.gov.uk (checked 28 November 2026). JSON, CSV and page edited by hand (tile now 49 in force or confirmed; December 2026 bar 3 firm, 5 soft).
+- **Launch gates.** Tender, framework and quotation wording now needs both `pi_cover` and `aml_supervised`. The "priced per job" lines on Services, the paid public affairs line on Policy and law reform, the response-drafting offer on Consultation responses and the quotation line on Terms are gated the same way, with a free-first-call line until both clear. LAUNCH-GATES.md updated.
+- **Dates.** NI Assembly and council elections corrected to Thursday 6 May 2027 (ESG regime tracker, joined-up wheel). Biomethane business case response marked closed (3 December). ESOS post marks the 5 December 2026 progress update as passed. Sausage trade dashboard: SPS agreement concluded, aimed at 1 March 2028, not law yet.
+
 ### v0.87.1 — 9 December 2026 (pull request, for Robert to merge): headline slides for 10 to 31 December
 
 *Robert, 9 December 2026 (WORK): "we need to bring the website up to date and its pull requests and any work concluding."*

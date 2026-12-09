@@ -87,8 +87,8 @@
  {
   "id": "H005",
   "date": "2026-12-09",
-  "title": "New EU product liability rules apply to products placed on the NI market",
-  "detail": "The Product Liability Directive (EU) 2024/2853 applies to products placed on the NI market or put into service on or after 9 December 2026. It brings software, digital files and online sellers within strict liability for defective products.",
+  "title": "New EU product liability rules due to reach the NI market",
+  "detail": "The Product Liability Directive (EU) 2024/2853 applies in the EU to products placed on the market or put into service on or after 9 December 2026, and it is listed for Northern Ireland under the Windsor Framework. It brings software, digital files and online sellers within strict liability for defective products. No NI regulations implementing it were found on legislation.gov.uk (checked 28 November 2026), so how it takes effect in NI is not yet settled.",
   "topic": "Products",
   "sectors": [
    "Manufacturers",
@@ -96,7 +96,7 @@
    "Online sellers"
   ],
   "jurisdiction": "NI",
-  "status": "confirmed",
+  "status": "expected",
   "kind": "Rule change",
   "action": "Check your product liability insurance and supply contracts cover products sold into NI from this date, including any software or connected features.",
   "source_title": "Explanatory memorandum on Directive (EU) 2024/2853 (Department for Business and Trade, via the NI Assembly)",

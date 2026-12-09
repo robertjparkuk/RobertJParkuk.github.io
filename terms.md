@@ -18,7 +18,7 @@ I work for businesses, councils, public bodies and trade associations, not for p
 
 ## How a job is agreed
 
-- Every job starts with a written quotation, which holds for 90 days.
+- {% unless site.pi_cover and site.aml_supervised %}Paid work starts only once my professional indemnity cover and anti-money-laundering supervision are in place. {% endunless %}Every job starts with a written quotation, which holds for 90 days.
 - Work begins only when you have accepted a one-page letter of engagement. It sets out the scope, the price, the delivery date, what you supply, payment terms and the limit of my liability.
 - If the letter of engagement and this page differ, the letter of engagement applies.
 - Where a registered or accredited specialist must sign off work (for example an ESOS Lead Assessor, a UKAS-accredited verifier or a site-investigation laboratory), that is stated in the letter, and you may be asked to appoint them directly.
