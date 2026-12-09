@@ -3,7 +3,7 @@ Run from the repo root: python3 _scripts/dashboards/biomethane_build.py
 Figures and sources are fixed below; update AS_AT and the lists when anything changes."""
 import html, json, re, pathlib
 e = html.escape
-AS_AT = '6 December 2026'
+AS_AT = '9 December 2026'
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # Phosphorus surplus: reuse the series already published on the Agriculture dashboard (DAERA, 28 Sep 2026).
@@ -61,7 +61,11 @@ SOURCES = [
  ('The Nutrient Action Programme Regulations (Northern Ireland) 2019, regulation 12 (digestate)', 'https://www.legislation.gov.uk/nisr/2019/81/regulation/12'),
 ]
 
-PAGE = r'''<!doctype html>
+PAGE = r'''---
+layout: null
+---
+{%- assign agri_t = site.time | date: '%Y%m%d%H%M' | plus: 0 -%}{%- if agri_t >= 202612100700 -%}{%- assign agri_live = true -%}{%- endif -%}
+<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -197,12 +201,12 @@ output{font-family:var(--serif);font-size:26px;font-weight:600}
 <h2 id="h-nap">Where the Nutrients Action Programme stands</h2>
 <p class="sub">The NAP sets the rules for spreading slurry, digestate and fertiliser. Regulations for 2027–2030 have been proposed by DAERA. They are not law.</p>
 <ol class="steps">
- <li class="now"><span class="pill live">Awaited</span><div><b>Executive approval.</b> The DAERA Minister asked the First Minister and deputy First Minister to approve the regulations under the Urgent Procedure by Monday 7 December 2026. No decision had been reported as at __ASAT__.</div></li>
+ <li class="now"><span class="pill live">Awaited</span><div><b>Executive approval.</b> On 3 December the DAERA Minister asked the First Minister and deputy First Minister to approve the regulations under the Urgent Procedure by Monday 7 December 2026. On 6 December a DUP spokesperson said the proposals "require further clarification and work". No decision had been announced by DAERA or the Executive Office as at __ASAT__.</div></li>
  <li><span class="pill">Not started</span><div><b>Committee scrutiny.</b> If approved, the Assembly's Agriculture, Environment and Rural Affairs Committee has six weeks.</div></li>
  <li><span class="pill">Not started</span><div><b>Laid before the Assembly.</b></div></li>
  <li><span class="pill">In force</span><div><b>Today's rules.</b> The Nutrient Action Programme Regulations (NI) 2019 still apply. Under regulation 12, digestate cannot be spread without a nutrient analysis, and (with an exception for digestate made and used on the same holding) not above the crop's phosphorus need.</div></li>
 </ol>
-<p class="cap">Sources: press reports of the Minister's statement, 3 December 2026 (secondary); legislation.gov.uk. Disclosure: Robert J. Park has contacted the First Minister and deputy First Minister to oppose the use of the Urgent Procedure for these regulations. This panel reports the position without comment.</p>
+<p class="cap">Sources: press reports of the Minister's statement, 3 December 2026, and the Irish News, 6 December 2026 (secondary); DAERA and Executive Office news pages, checked 8 December 2026; legislation.gov.uk. Disclosure: Robert J. Park has contacted the First Minister and deputy First Minister to oppose the use of the Urgent Procedure for these regulations. This panel reports the position without comment.</p>
 </section>
 
 <section aria-labelledby="h-cmp">
@@ -221,7 +225,7 @@ output{font-family:var(--serif);font-size:26px;font-weight:600}
 <h2 id="h-dates">Dates</h2>
 <div class="scroll"><table>
 <tr><th>When</th><th>What</th><th>Status</th></tr>
-<tr><td>Mon 7 Dec 2026</td><td>Date by which the Minister asked for NAP approval</td><td>Requested</td></tr>
+<tr><td>Mon 7 Dec 2026</td><td>Date by which the Minister asked for NAP approval</td><td>Passed; no decision announced</td></tr>
 <tr><td>5pm, Tue 15 Dec 2026</td><td>Biomethane Strategy and Policy Framework consultation closes</td><td>Fixed</td></tr>
 <tr><td>2028</td><td>UK and EU emissions trading schemes intended to link; recognition of grid biomethane depends on an accounting system</td><td>Intended, not law</td></tr>
 <tr><td>Oct 2028</td><td>DAERA slurry (SULS Phase 2) projects due to finish</td><td>Contracted</td></tr>
@@ -233,7 +237,7 @@ output{font-family:var(--serif);font-size:26px;font-weight:600}
 <h2 id="h-next">Use it</h2>
 <div class="cta">
  <div><b>Got slurry?</b> Estimate the gas, the energy and the nutrients in it with the free Slurry to Gas calculator, then read the briefing.</div>
- <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/tools/slurry-to-gas.html">Open Slurry to Gas</a><a class="btn ghost" href="/blog/focus-on-agriculture-december-2026/">Focus on Agriculture, December</a><a class="btn ghost" href="/contact/">Book a free first call</a></div>
+ <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/tools/slurry-to-gas.html">Open Slurry to Gas</a>{% if agri_live %}<a class="btn ghost" href="/blog/focus-on-agriculture-december-2026/">Focus on Agriculture, December</a>{% endif %}<a class="btn ghost" href="/contact/">Book a free first call</a></div>
 </div>
 </section>
 
@@ -242,7 +246,7 @@ output{font-family:var(--serif);font-size:26px;font-weight:600}
 <ol class="src">__SOURCES__</ol>
 </section>
 </main>
-<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Figures as at __ASAT__; see <a href="/blog/focus-on-agriculture-december-2026/">Focus on Agriculture, December 2026</a> for the commentary. AI was used to lay out this page; figures were checked against the sources listed. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Figures as at __ASAT__; see {% if agri_live %}<a href="/blog/focus-on-agriculture-december-2026/">Focus on Agriculture, December 2026</a>{% else %}Focus on Agriculture, December 2026 (published 10 December){% endif %} for the commentary. AI was used to lay out this page; figures were checked against the sources listed. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
 </div>
 <script>
 (function(){
@@ -265,5 +269,6 @@ output{font-family:var(--serif);font-size:26px;font-weight:600}
 out = (PAGE.replace('__ASAT__', AS_AT).replace('__STACK__', STACK).replace('__SUPPORT__', SUPPORT).replace('__PLINE__', line(NUT))
        .replace('__SOURCES__', ''.join(f'<li><a href="{e(u)}">{e(t)}</a></li>' for t, u in SOURCES)))
 assert '__' not in re.sub(r'<script>.*?</script>', '', out, flags=re.S)
+assert '{{' not in out
 (ROOT / 'tools/dashboards/ni-biomethane-nutrients.html').write_text(out)
 print('written', len(out))

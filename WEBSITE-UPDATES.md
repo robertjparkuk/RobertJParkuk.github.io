@@ -25,6 +25,18 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.86.0 — 9 December 2026: Focus on Agriculture (December, biomethane), NI Biomethane and Nutrients dashboard, Slurry to Gas calculator, Terra Firma supplement Digestate and the Soil
+
+*Robert, 8 December 2026 23:45 (WORK, Focus On chat): "Build the final screen and print PDFs and the web page. Then update the site. Happy to merge now."*
+
+- **Focus on Agriculture, December 2026** (`_posts/2026-12-10-focus-on-agriculture-december-2026.html`, permalink `/blog/focus-on-agriculture-december-2026/`): biomethane lead (consultation, chemistry, economics, nutrients and the NAP, case studies, peat), the rest of the farm this month, numbers, dates, almanac, 35 sources. Screen and print PDFs in `assets/focus-on-agriculture/2026-12/`. Dated 10 December 07:00, so it goes live at the 07:35 build that day. NAP status as at 9 December, with Robert's disclosure line.
+- **NI Biomethane and Nutrients dashboard** (`tools/dashboards/ni-biomethane-nutrients.html`, built by `_scripts/dashboards/biomethane_build.py`): countdown, support-rate slider, injection sites, phosphorus surplus 1991–2024, NAP status, GB and Ireland comparison, dates, sources. Charts drawn as SVG so the page reads without JavaScript.
+- **Slurry to Gas calculator** (`tools/slurry-to-gas.html`): dairy slurry only; AFBI Hillsborough figures; working shown; first-estimate wording; free first call link; no prices.
+- Both tools carry front matter (`layout: null`) so their links to the December issue appear only from 10 December 07:00 (`site.time`).
+- **Terra Firma supplement: Digestate and the Soil** (`_posts/2026-12-15-terra-firma-supplement-digestate-and-the-soil.html`, permalink `/terra-firma/digestate-and-the-soil/`), dated 15 December 07:30, the day the biomethane consultation closes. Screen and print PDFs in `assets/terra-firma/`.
+- `terra-firma.md`: an issue marked published now shows under Published only once its date has come; until then it stays under Coming up.
+- `_data/focus_on.yml` (December issue linked), `_data/terra_firma.yml` (supplement S1), `_data/tools.yml`, `_data/dashboards.yml` (cards and thumbnails).
+
 ### v0.84.0 — 6 December 2026 (pull request, for Robert to merge): panel fixes of 23 and 30 November, and who you contract with
 
 *Robert, 6 December 2026 (WORK): "On the website - build it!"*

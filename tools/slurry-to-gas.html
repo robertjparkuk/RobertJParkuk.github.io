@@ -1,3 +1,7 @@
+---
+layout: null
+---
+{%- assign agri_t = site.time | date: '%Y%m%d%H%M' | plus: 0 -%}{%- if agri_t >= 202612100700 -%}{%- assign agri_live = true -%}{%- endif -%}
 <!doctype html>
 <html lang="en-GB">
 <head>
@@ -118,7 +122,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="grid">
  <div><h3 style="margin:0 0 4px;font-size:18px">Scale</h3><p style="margin:0">Would-be producers told the gas network operators their median project was 27 GWh a year. On AFBI's figures that is the housed slurry of about 26,000 dairy cows if slurry were the only feedstock. That is why grid projects add silage or food waste, and why the Executive's consultation prefers shared hubs.</p></div>
  <div><h3 style="margin:0 0 4px;font-size:18px">Nutrients</h3><p style="margin:0">Digestion takes carbon out as methane and carbon dioxide. The nitrogen and phosphorus stay. More of the nitrogen ends up as ammonium, which crops take up quickly and which is lost to the air more easily, so low-emission spreading matters. Phosphorus leaves the farm only if solids are separated and exported.</p></div>
- <div><h3 style="margin:0 0 4px;font-size:18px">Rules</h3><p style="margin:0">Under the Nutrient Action Programme Regulations (NI) 2019, digestate needs a nutrient analysis before it is spread. New regulations for 2027–2030 are proposed and not yet law (as at 6 December 2026). Keep digestate off peat: use the <a href="/tools/peat-checker.html">Peat Checker</a>.</p></div>
+ <div><h3 style="margin:0 0 4px;font-size:18px">Rules</h3><p style="margin:0">Under the Nutrient Action Programme Regulations (NI) 2019, digestate needs a nutrient analysis before it is spread. New regulations for 2027–2030 are proposed and not yet law (as at 9 December 2026). Keep digestate off peat: use the <a href="/tools/peat-checker.html">Peat Checker</a>.</p></div>
 </div>
 </section>
 
@@ -140,9 +144,9 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <h2 id="h-next">5. Next</h2>
 <div class="cta">
  <div><b>The biomethane consultation closes at 5pm on 15 December 2026.</b> Even a short reply on hubs, feedstocks and connection costs tells officials what farms need.</div>
- <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/blog/focus-on-agriculture-december-2026/">Read the briefing</a><a class="btn ghost" href="/tools/dashboards/ni-biomethane-nutrients.html">Dashboard</a><a class="btn ghost" href="/contact/">Book a free first call</a></div>
+ <div style="display:flex;gap:10px;flex-wrap:wrap">{% if agri_live %}<a class="btn" href="/blog/focus-on-agriculture-december-2026/">Read the briefing</a>{% endif %}<a class="btn ghost" href="/tools/dashboards/ni-biomethane-nutrients.html">Dashboard</a><a class="btn ghost" href="/contact/">Book a free first call</a></div>
 </div>
-<p class="small">General information and a first estimate only; not engineering, legal, tax or investment advice. Take professional advice before committing money. AI was used to lay out this page and check the arithmetic; figures were checked against the sources listed. Checked 6 December 2026. Robert J. Park · Environment · Carbon · Public Affairs · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
+<p class="small">General information and a first estimate only; not engineering, legal, tax or investment advice. Take professional advice before committing money. AI was used to lay out this page and check the arithmetic; figures were checked against the sources listed. Checked 9 December 2026. Robert J. Park · Environment · Carbon · Public Affairs · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
 </section>
 </div>
 <script>
