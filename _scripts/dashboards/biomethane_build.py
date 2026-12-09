@@ -63,6 +63,7 @@ SOURCES = [
 
 PAGE = r'''---
 layout: null
+permalink: /tools/dashboards/ni-biomethane-nutrients.html
 ---
 {%- assign agri_t = site.time | date: '%Y%m%d%H%M' | plus: 0 -%}{%- if agri_t >= 202612100700 -%}{%- assign agri_live = true -%}{%- endif -%}
 <!doctype html>

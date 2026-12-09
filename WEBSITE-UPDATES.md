@@ -25,6 +25,10 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.86.1 — 9 December 2026: fixed addresses for the two new tools
+
+- `tools/slurry-to-gas.html` and `tools/dashboards/ni-biomethane-nutrients.html` now set `permalink` in their front matter. Without it the site's pretty permalinks published them at `/tools/slurry-to-gas/` and `/tools/dashboards/ni-biomethane-nutrients/`, so every `.html` link returned 404 (found on the live check after v0.86.0).
+
 ### v0.86.0 — 9 December 2026: Focus on Agriculture (December, biomethane), NI Biomethane and Nutrients dashboard, Slurry to Gas calculator, Terra Firma supplement Digestate and the Soil
 
 *Robert, 8 December 2026 23:45 (WORK, Focus On chat): "Build the final screen and print PDFs and the web page. Then update the site. Happy to merge now."*
