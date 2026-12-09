@@ -119,6 +119,12 @@
       thumb: /assets/tools/joined-up-wheel.jpg
       summary: "Eight environmental issues most firms handle separately, from carbon and energy costs to PFAS, water and public affairs, and the business goals they all feed. Pick an issue to see its triggers, rules and routes in; pick a goal to see what it depends on."
       meta: "Interactive map"
+    - title: "Glass tools"
+      cta: "Open the glass tools"
+      page: /tools/glass-tools.html
+      thumb: /assets/tools/glass-tools.jpg
+      summary: "Three tools in one page: what moves a glass furnace's carbon, what a see-through solar window would really generate at Belfast against roof panels, and where glass has a case, sector by sector. Goes with the Glass after plastic briefing."
+      meta: "Calculators and explorer · as at 6 December 2026"
 
 - group: "CBAM"
   intro: "The EU and UK carbon border charges for Northern Ireland importers and exporters of steel, aluminium, cement, fertiliser and hydrogen, and goods made from them."

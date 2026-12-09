@@ -25,6 +25,18 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.87.0 — 9 December 2026 (merged on Robert's yes): Glass after plastic briefing, glass tools, post scheduled for 17 December
+
+*Robert, 9 December 2026 00:43 (WORK): "I'm happy with Glass now. So we can go ahead and do the pull request, do the LinkedIn, do the website, and do the X posts." Posts go out on Thursday 17 December at 08:00.*
+
+*Robert, 9 December 2026 00:08 (WORK): "I'm happy for this to be scheduled both on LinkedIn, the website with a blog piece, and an announcement on X. I probably keep the two, plastics and glass, separate in terms of publishing."*
+
+- **Glass after plastic** (`_posts/2026-12-17-glass-after-plastic.md`, permalink `/blog/2026/12/glass-after-plastic/`), dated 17 December 06:30 so it appears at the first rebuild that morning. Six infographics in `assets/briefings/glass/`; social card `assets/social/glass-after-plastic.jpg`.
+- **Briefing PDFs** in `assets/briefings/`: `glass-after-plastic-2026-12.pdf` (screen, 27 pages, links) and `glass-after-plastic-2026-12-print.pdf` (print, light). Evidence as at 6 December 2026; pages 14 to 20 (life cycle of glass, the future of glass, etching and CBAM) as at 9 December 2026, added at Robert's request of 9 December 00:24 and 00:26. Unsplash photographs credited (Jan Canty, Danny Greenberg, Sue Winston).
+- **Glass tools** (`tools/glass-tools.html`): furnace carbon calculator, see-through solar window calculator (measured Belfast sunlight, CIBSE Guide A) and sector explorer. Free first call only; no prices. Card in `_data/tools.yml`, thumbnail `assets/tools/glass-tools.jpg`.
+- **Short links** `/go/glass/` (LinkedIn) and `/go/glass-x/` (X), with preview cards.
+- Note: the PDFs and the tools page are reachable from the merge; the post and its links appear on 17 December.
+
 ### v0.86.1 — 9 December 2026: fixed addresses for the two new tools
 
 - `tools/slurry-to-gas.html` and `tools/dashboards/ni-biomethane-nutrients.html` now set `permalink` in their front matter. Without it the site's pretty permalinks published them at `/tools/slurry-to-gas/` and `/tools/dashboards/ni-biomethane-nutrients/`, so every `.html` link returned 404 (found on the live check after v0.86.0).
