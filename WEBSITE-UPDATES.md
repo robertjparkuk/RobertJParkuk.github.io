@@ -37,6 +37,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - `terra-firma.md`: an issue marked published now shows under Published only once its date has come; until then it stays under Coming up.
 - `_data/focus_on.yml` (December issue linked), `_data/terra_firma.yml` (supplement S1), `_data/tools.yml`, `_data/dashboards.yml` (cards and thumbnails).
 
+### v0.84.1 — 6 December 2026 (pull request, for Robert to merge): X version of the SPS short link
+
+*Robert, 6 December 2026 (WORK), on a short link for the Twelve Predictions teaser posts: "Yes prepare it".*
+
+- New short link `/go/sps-x/` to the SPS deal post, tagged for X (`utm_source=x`), with Open Graph and X card tags so the preview image shows.
+- `/go/sps/` (LinkedIn) keeps its address and tracking tag and gains the same preview tags.
+- For the teaser posts of Tue 8 and Thu 10 December 2026 (Master List cards x-12p-teaser-tue-20261208 and x-12p-teaser-thu-20261210). No page content changed.
 ### v0.84.0 — 6 December 2026 (pull request, for Robert to merge): panel fixes of 23 and 30 November, and who you contract with
 
 *Robert, 6 December 2026 (WORK): "On the website - build it!"*
