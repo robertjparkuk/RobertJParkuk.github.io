@@ -4,6 +4,10 @@ date: 2026-12-17 06:30:00 +0000
 image: /assets/social/glass-after-plastic.jpg
 tags: ["Glass", "Packaging", "Carbon", "Energy", "Solar", "Buildings", "Agri-food", "Northern Ireland"]
 description: "Plastic is now taxed and furnaces can run on electricity, so does glass come back? A briefing for Northern Ireland on buildings, packaging and agri-food, with see-through solar windows, the life cycle and future of glass, and etching."
+hero_eyebrow: "Glass · Packaging · Buildings"
+hero_title: "Glass after plastic: <em>where glass comes back, and where it does not</em>."
+hero_lead: "Plastic is now taxed and furnaces can run on electricity, so does glass come back? Buildings, packaging and agri-food in Northern Ireland, with see-through solar windows and the life cycle of glass."
+hero_until: 2026-12-31T07:30:00Z
 ---
 
 Twenty-five years ago the case against glass was simple. Plastic melts at a few hundred degrees and weighs almost nothing; glass needs a furnace at about 1,500 °C that never switches off. That argument still holds on weight. It is weaker on energy and on tax than it was. This briefing tests where glass has a real case, and where it does not.

@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.87.1 — 9 December 2026 (pull request, for Robert to merge): headline slides for 10 to 31 December
+
+*Robert, 9 December 2026 (WORK): "we need to bring the website up to date and its pull requests and any work concluding."*
+
+- The Irish Sea slide expires on 11 December 07:30 and no later post carried a hero title, so the home page would have dropped to four slides. Hero fields added to three dated posts already on `main`; each slide appears only once its post is live:
+  - **Focus on Agriculture, December** (from 10 Dec 07:00, until the biomethane consultation closes, 15 Dec 17:00).
+  - **Opposites Attract** (from 14 Dec 06:30, until 28 Dec 07:30).
+  - **Glass after plastic** (from 17 Dec 06:30, until 31 Dec 07:30).
+- With the two-newest rule this keeps five slides every day from 10 to 31 December. None is tagged CBAM, so no price button; launch gates unchanged.
+
 ### v0.87.0 — 9 December 2026 (merged on Robert's yes): Glass after plastic briefing, glass tools, post scheduled for 17 December
 
 *Robert, 9 December 2026 00:43 (WORK): "I'm happy with Glass now. So we can go ahead and do the pull request, do the LinkedIn, do the website, and do the X posts." Posts go out on Thursday 17 December at 08:00.*
