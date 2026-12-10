@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.92.0 — 10 December 2026 (pull request, for Robert to merge): native trees briefing, post scheduled for 22 December
+
+*Robert, 10 December 2026 (WORK): "So let's get this paper ready to publish."*
+
+- New post `_posts/2026-12-22-roots-and-branches-the-islands-native-trees.md`, dated Tuesday 22 December 2026 06:30, so the morning build publishes it before the LinkedIn post (10:30) and X post (10:35). Policy and public relations series; all-island.
+- PDF briefing (31 pages) in screen and print versions: `assets/briefings/roots-and-branches-native-trees-2026-12.pdf` and `-print.pdf`. Five infographics in `assets/briefings/trees/`; social card `assets/social/native-trees.jpg` (Robert's own photo of an east Antrim hedge, already on the site in the briefing).
+- Short links `/go/trees/` (LinkedIn) and `/go/trees-x/` (X), with UTM tags; live on merge so preview cards work before the post goes live.
+- Hero fields: slide from 22 Dec 06:30 until 5 Jan 2027 07:30. Under the two-newest rule, steel (21 Dec) and trees (22 Dec) hold the two post slides from 22 Dec; Glass after plastic drops off that day. Not tagged CBAM, so no price button; no prices; launch gates unchanged.
+- Statuses checked 10 December 2026. One open point flagged in the PDF: whether the EU Nature Restoration Regulation applies in NI.
+
 ### v0.91.0 — 10 December 2026 (merged on Robert's yes: "post both and schedulke", WORK, 10 December 2026 22:01): Northern Ireland's ports discussion paper, post scheduled for 16 December
 
 *Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
