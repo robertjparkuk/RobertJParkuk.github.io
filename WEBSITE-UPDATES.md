@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.90.0 — 10 December 2026 (merged on Robert's yes: "post both and schedulke", WORK, 10 December 2026 22:01): Northern Ireland's ports discussion paper, post scheduled for 16 December
+### v0.91.0 — 10 December 2026 (merged on Robert's yes: "post both and schedulke", WORK, 10 December 2026 22:01): Northern Ireland's ports discussion paper, post scheduled for 16 December
 
 *Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
 
@@ -33,7 +33,23 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - PDF briefing (25 pages) in screen and print versions: `assets/briefings/ni-ports-2026-12.pdf` and `-print.pdf`. Figures in `assets/ports/2026-12/`; social card `assets/social/ni-ports.jpg`.
 - Short links `/go/ports/` (LinkedIn) and `/go/ports-x/` (X), with UTM tags.
 - Hero fields: slide from 16 Dec 06:30 until 30 Dec 07:30. Under the two-newest rule it takes the Opposites Attract slide's place from 16 Dec; Glass after plastic (17 Dec) and steel (21 Dec, PR 183) follow as planned. Not tagged CBAM, so no price button; launch gates unchanged.
-- Numbered v0.90.0 because PR 183 and the fertility paper both use v0.89.0. Backup before merge: website-backups/robertjpark-site-backup-2026-12-10-pre184.bundle.
+- Numbered v0.91.0: the fertility paper is v0.89.0 and steel (PR 183) is v0.90.0 and v0.90.1. Backup before merge: website-backups/robertjpark-site-backup-2026-12-10-pre184.bundle.
+
+### v0.90.0 — 10 December 2026 (merged on Robert's yes, 10 December 22:01): Iron and steel briefing, post scheduled for 21 December
+
+*Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
+
+- **Post** `_posts/2026-12-21-iron-and-steel-from-ore-to-offcut.md`, dated Monday 21 December 2026 06:30 (live at the first site build after that), with hero fields to 4 January 2027. Five infographics in `assets/briefings/steel/`, social card `assets/social/iron-and-steel.jpg` (photo: Gérard Griffay, Unsplash, already used on the site).
+- **PDFs** `assets/briefings/iron-and-steel-from-ore-to-offcut-2026-12.pdf` (22 pages, screen) and `-print.pdf`. Statuses checked 10 December 2026; panel review (five lenses, 30 findings) applied.
+- **Short links** `/go/steel/` (LinkedIn) and `/go/steel-x/` (X): live on merge so the social preview cards work before the post goes live; they redirect to the post with UTM tags.
+- No prices; free first call only (launch gates not cleared).
+
+### v0.90.1 — 10 December 2026 (merged on Robert's yes): commodity code fix, hot-rolled coil
+
+*Robert, 10 December 2026 (WORK): "yes fix it".*
+
+- **Bolts, brackets and tanks (1 December post).** CN 7208 10 00 is hot-rolled coil *with patterns in relief* (chequer coil), not plain coil. The "What it costs" example now uses plain hot-rolled coil, not pickled, 4.75 to 10 mm (CN 7208 37 00): HMRC default 3.314 tCO2e/t, about £32 a tonne at the illustrative £9.69 (was 2.722 and £26). Range for other hot-rolled coil codes added (2.649 to 3.778). Dated correction note added at the foot. Source: HMRC iron and steel default values (published 16 October 2026, updated 19 November 2026).
+- **CBAM Exposure Tracker.** The worked example keeps its figures, but now names the product correctly as patterned (chequer) hot-rolled coil and gives the range for plain coil codes.
 
 ### v0.89.0 — 10 December 2026 (pull request, for Robert to merge): policy series paper on fertility and population
 

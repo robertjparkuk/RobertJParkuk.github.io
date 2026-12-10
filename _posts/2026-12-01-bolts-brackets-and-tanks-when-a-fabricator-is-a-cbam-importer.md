@@ -28,7 +28,7 @@ Firm A, a fictional Co. Antrim fabricator, imports in 2027: £38,000 of structur
 
 ## What it costs
 
-The charge itself is modest in 2027. HMRC's default value for hot-rolled coil under CN 7208 10 00 is 2.722 tCO2e a tonne, including the 10% mark-up. At HMRC's illustrative iron and steel rate of £9.69 (published 16 October 2026), that is about **£26 a tonne**, with little or no carbon price relief.
+The charge itself is modest in 2027. HMRC's default value for plain hot-rolled coil, not pickled, 4.75 to 10 mm thick (CN 7208 37 00), is 3.314 tCO2e a tonne, including the 10% mark-up. At HMRC's illustrative iron and steel rate of £9.69 (published 16 October 2026), that is about **£32 a tonne**, with little or no carbon price relief. Other hot-rolled coil codes in CN 7208 range from 2.649 to 3.778.
 
 Fabricated goods carry higher defaults than coil, because more processing sits behind them. On HMRC's tables (16 October 2026, in tCO2e a tonne):
 
@@ -50,6 +50,8 @@ So a tonne of imported bolts or brackets could carry roughly £25 to £68 of CBA
 - List every steel and aluminium purchase for the last 12 months by supplier, CN code, origin and value.
 - Run your codes through the free [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) lookup.
 - If you are near £50,000, ask suppliers outside the UK for their installation's emissions now. Default values apply for 2027 and 2028 if they cannot supply them.
+
+*Corrected 10 December 2026: an earlier version used CN 7208 10 00 for plain hot-rolled coil. That code is hot-rolled coil with patterns in relief (chequer coil); the example now uses CN 7208 37 00 (HMRC iron and steel default values, updated 19 November 2026).*
 
 *Rules checked 23 November 2026 against GOV.UK and HMRC. General information, not legal or tax advice. Who the importer is, and what the origin is, are customs questions: where they are unclear, take advice from a customs specialist.*
 
