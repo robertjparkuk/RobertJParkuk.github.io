@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.89.0 — 10 December 2026 (pull request, for Robert to merge): policy series paper on fertility and population
+
+*Robert, 10 December 2026 (WORK): "4. yes" (prepare the fertility paper as a policy series pull request).*
+
+- **New paper:** `guides/fewer-births-longer-lives.html`, a self-contained page: fertility, mortality and disease from 1750, UN WPP 2024 projections to 2100 (downloaded 10 December 2026) and an illustrative extension to 2150; pensions and migration (OBR July 2026, COR June 2026, German pension report November 2025); the shift of population to Africa; East Asia; the young economies, AI and climate; gold, money and space; ESG reading; Northern Ireland and Ireland; a 34-row tracker. Uses the self-hosted brand fonts and logo. Not run through `tools_brand.py`, which would swap Fraunces in the masthead.
+- **New policy series post** dated 11 December 2026 12:00, new theme "Population and the economy", linking to the paper. No hero fields, so the home-page slides are unchanged.
+- **Site index:** paper listed under Guides in `_data/static_pages.yml`.
+- The Policy series page intro still counts seventeen pieces in six themes; not changed here.
+
 ### v0.88.0 — 9 December 2026 (pull request, for Robert to merge): reviewer-panel fixes
 
 *Robert, 9 December 2026 (WORK): "yes buiuld them" (the fixes from the 30 November and 7 December reviewer panels).*
