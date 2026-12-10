@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.89.0 — 10 December 2026 (pull request, for Robert to merge): Iron and steel briefing, post scheduled for 21 December
+
+*Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
+
+- **Post** `_posts/2026-12-21-iron-and-steel-from-ore-to-offcut.md`, dated Monday 21 December 2026 06:30 (live at the first site build after that), with hero fields to 4 January 2027. Five infographics in `assets/briefings/steel/`, social card `assets/social/iron-and-steel.jpg` (photo: Gérard Griffay, Unsplash, already used on the site).
+- **PDFs** `assets/briefings/iron-and-steel-from-ore-to-offcut-2026-12.pdf` (22 pages, screen) and `-print.pdf`. Statuses checked 10 December 2026; panel review (five lenses, 30 findings) applied.
+- **Short links** `/go/steel/` (LinkedIn) and `/go/steel-x/` (X): live on merge so the social preview cards work before the post goes live; they redirect to the post with UTM tags.
+- No prices; free first call only (launch gates not cleared).
+
 ### v0.88.1 — 10 December 2026 (pull request, for Robert to merge): commodity code fix, hot-rolled coil
 
 *Robert, 10 December 2026 (WORK): "yes fix it".*
