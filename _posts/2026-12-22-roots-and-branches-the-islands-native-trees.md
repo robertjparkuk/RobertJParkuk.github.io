@@ -13,7 +13,7 @@ hero_until: 2027-01-05T07:30:00Z
 
 Ireland was about 80% woodland 6,000 years ago and about 1% in 1900. Both jurisdictions have climbed back, mostly with conifer plantation: woodland now covers 8.6% of Northern Ireland, the lowest in these islands, and 11.6% of the Republic. Native woodland is a sliver, ash is dying, and the hedges hold most of the native trees and shrubs that are left. This briefing covers the whole island: every native tree and shrub, where the island's trees are grown and what they become, the invaders, and what a rewilding policy would ask of DAERA and of Dublin.
 
-**Download the briefing:** [Roots and branches: the island's native trees (PDF, 31 pages)]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12-print.pdf' | relative_url }}), which is light on ink.
+**Download the briefing:** [Roots and branches: the island's native trees (PDF, 33 pages)]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12-print.pdf' | relative_url }}), which is light on ink.
 
 ## From 80% to 1%, and part of the way back
 
