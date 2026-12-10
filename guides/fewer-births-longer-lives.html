@@ -107,7 +107,7 @@ footer a{color:#e0484a}
 .opener .ans b{color:#fff}
 h3.fh{font:700 19px/1.3 var(--sans);color:var(--ink);margin:2rem 0 .25rem}
 .fig.pict{min-height:0}
-.fig.pict>svg{position:static;height:auto}
+.fig.pict>svg{position:static;height:auto;display:block}
 #f7{min-height:260px}
 #f8{min-height:250px}
 @media(max-width:560px){#f8{min-height:380px}}
@@ -141,7 +141,7 @@ dl.gloss{display:grid;grid-template-columns:11rem 1fr;gap:.35rem 1rem;max-width:
 dl.gloss dt{font:700 15px/1.4 var(--sans);color:var(--red)}
 dl.gloss dd{margin:0;font-size:15px;line-height:1.45}
 @media(max-width:600px){dl.gloss{grid-template-columns:1fr}dl.gloss dd{margin-bottom:.5rem}}
-</style>
+.pullband{padding:1.6rem 0 .4rem}blockquote.pull{margin:0;border-left:6px solid #a61c1c;padding:.3rem 0 .3rem 1.1rem}blockquote.pull p{font-size:1.9rem;line-height:1.15;font-weight:700;color:#111;margin:0}blockquote.pull p.by{margin-top:.45rem;font-size:.85rem;color:#a61c1c;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.pullnote{max-width:44rem;margin:.9rem 0 0;color:#333}@media print{.pullband{break-inside:avoid}}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -321,6 +321,8 @@ dl.gloss dd{margin:0;font-size:15px;line-height:1.45}
 <p class="bigq">Should the state push us to have babies instead of bringing in workers?</p>
 <p class="ans"><b>Short answer:</b> make family life possible, yes; tell women to have children, no; and do not cut migration until the babies have grown up.</p>
 </div></section>
+<section class="band pullband"><div class="wrap"><blockquote class="pull"><p>&ldquo;The UK needs to breed now, and breed often.&rdquo;</p><p class="by">Robert J. Park</p></blockquote><p class="pullnote">Blunt, but the arithmetic backs the timing. A child born in 2027 starts work around 2048 and pays tax into the 2090s. Every year of delay is a smaller cohort of workers in the 2050s, when the pension bill peaks. This part is about how to make that possible without pressing anyone into it.</p></div></section>
+
 
 <section class="band" id="family"><div class="wrap">
 <p class="eyebrow">Family policy</p>
@@ -924,7 +926,7 @@ function draw5(){const W=c5.clientWidth,H=c5.clientHeight,narrow=W<520,m={l:40,r
 new ResizeObserver(draw5).observe(c5);
 const c6=document.getElementById('f6');
 function draw6(){const W=c6.clientWidth,narrow=W<560;const rows=[[2.07,'At 2.1 (replacement)','#1a1a1a'],[1.4,'At 1.4 (UK and EU today)','#a61c1c'],[1.0,'At 1.0 (South Korea is lower)','#a61c1c']];
- const gens=5,lab=narrow?0:190,cw=(W-lab)/gens,r=Math.max(1.6,Math.min(3.2,cw/34)),sp=r*2.5,cols=Math.floor((cw-14)/sp);
+ const gens=5,lab=narrow?0:190,cw=(W-lab)/gens,cols=10,sp=Math.min(8,(cw-12)/cols),r=sp/2.5;
  const rowH=Math.ceil(100/cols)*sp+(narrow?44:30);let s='',y=24,H=0;
  for(const [t,n,c] of rows){s+=`<text x="0" y="${y+12}" font-size="13" font-weight="700" fill="${c}">${esc(n)}</text>`;const y0=y+(narrow?22:0);
   for(let gI=0;gI<gens;gI++){const k=Math.round(100*Math.pow(t/2.07,gI)),x0=lab+gI*cw;
@@ -932,7 +934,7 @@ function draw6(){const W=c6.clientWidth,narrow=W<560;const rows=[[2.07,'At 2.1 (
    s+=`<text x="${x0}" y="${y0+(narrow?0:20)+Math.ceil(100/cols)*sp+14}" font-size="12" fill="#5a5a5a" font-family="IBM Plex Mono">${k}</text>`;}
   y+=rowH+(narrow?10:6)}
  H=y;let hd='';for(let gI=0;gI<gens;gI++)hd+=`<text x="${lab+gI*cw}" y="12" font-size="11" fill="#5a5a5a">${gI?'Generation '+gI:'Start'}</text>`;
- c6.style.height=(H+14)+'px';c6.innerHTML=`<svg viewBox="0 0 ${W} ${H+14}">${s}${hd}</svg>`;}
+ c6.innerHTML=`<svg viewBox="0 0 ${W} ${H+14}">${s}${hd}</svg>`;}
 new ResizeObserver(draw6).observe(c6);
 const c7=document.getElementById('f7');
 function draw7(){const W=c7.clientWidth,H=c7.clientHeight,narrow=W<520;const D=[['UK','Now',3.2],['UK','2070s',2.1],['France','2009',3.6],['France','2025',2.5],['France','2070',1.6]];
