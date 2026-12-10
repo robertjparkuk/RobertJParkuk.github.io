@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.90.0 — 10 December 2026 (pull request, for Robert to merge): Northern Ireland's ports discussion paper, post scheduled for 16 December
+### v0.90.0 — 10 December 2026 (merged on Robert's yes: "post both and schedulke", WORK, 10 December 2026 22:01): Northern Ireland's ports discussion paper, post scheduled for 16 December
 
 *Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
 
@@ -33,7 +33,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - PDF briefing (25 pages) in screen and print versions: `assets/briefings/ni-ports-2026-12.pdf` and `-print.pdf`. Figures in `assets/ports/2026-12/`; social card `assets/social/ni-ports.jpg`.
 - Short links `/go/ports/` (LinkedIn) and `/go/ports-x/` (X), with UTM tags.
 - Hero fields: slide from 16 Dec 06:30 until 30 Dec 07:30. Under the two-newest rule it takes the Opposites Attract slide's place from 16 Dec; Glass after plastic (17 Dec) and steel (21 Dec, PR 183) follow as planned. Not tagged CBAM, so no price button; launch gates unchanged.
-- Numbered v0.90.0 because PR 183 uses v0.89.0.
+- Numbered v0.90.0 because PR 183 and the fertility paper both use v0.89.0. Backup before merge: website-backups/robertjpark-site-backup-2026-12-10-pre184.bundle.
+
+### v0.89.0 — 10 December 2026 (pull request, for Robert to merge): policy series paper on fertility and population
+
+*Robert, 10 December 2026 (WORK): "4. yes" (prepare the fertility paper as a policy series pull request).*
+
+- **New paper:** `guides/fewer-births-longer-lives.html`, a self-contained page: fertility, mortality and disease from 1750, UN WPP 2024 projections to 2100 (downloaded 10 December 2026) and an illustrative extension to 2150; pensions and migration (OBR July 2026, COR June 2026, German pension report November 2025); the shift of population to Africa; East Asia; the young economies, AI and climate; gold, money and space; ESG reading; Northern Ireland and Ireland; a 34-row tracker. Uses the self-hosted brand fonts and logo. Not run through `tools_brand.py`, which would swap Fraunces in the masthead.
+- **New policy series post** dated 11 December 2026 12:00, new theme "Population and the economy", linking to the paper. No hero fields, so the home-page slides are unchanged.
+- **Site index:** paper listed under Guides in `_data/static_pages.yml`.
+- The Policy series page intro still counts seventeen pieces in six themes; not changed here.
 
 ### v0.88.0 — 9 December 2026 (pull request, for Robert to merge): reviewer-panel fixes
 
