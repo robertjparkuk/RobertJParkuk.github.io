@@ -14,7 +14,7 @@ Northern Ireland's ports handled 28.4 million tonnes in 2024 ([NISRA](https://ww
 
 This discussion paper is written for port boards, councils and officials. It covers Belfast, Larne, Warrenpoint, Foyle, Coleraine and Kilkeel, and it looks at people and place as well as freight.
 
-**Download the paper:** [Northern Ireland's ports (PDF, 24 pages)]({{ '/assets/briefings/ni-ports-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/ni-ports-2026-12-print.pdf' | relative_url }}), which is light on ink and copies in black and white.
+**Download the paper:** [Northern Ireland's ports (PDF, 25 pages)]({{ '/assets/briefings/ni-ports-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/ni-ports-2026-12-print.pdf' | relative_url }}), which is light on ink and copies in black and white.
 
 ## Seven things port boards and officials should know
 
