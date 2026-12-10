@@ -126,6 +126,13 @@ ol.tl li{position:relative;padding:0 0 1.1rem 1.5rem}
 ol.tl li::before{content:"";position:absolute;left:-8px;top:.35rem;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--red)}
 ol.tl li>span{display:block;font:600 13.5px/1.2 var(--mono);color:var(--red);margin-bottom:.2rem}
 ol.tl li p{margin:0;font-size:16px;line-height:1.5}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:8px;margin:1rem 0 .5rem}
+.way{background:#111;color:#e8e4e2;padding:1.1rem;position:relative}
+.way.red{background:var(--red);color:#fff}
+.way span{font:700 40px/1 var(--mono);color:#e05a5a;display:block;margin-bottom:.5rem}
+.way.red span{color:#fff;opacity:.6}
+.way b{display:block;font:700 19px/1.2 var(--sans);color:#fff;margin-bottom:.4rem}
+.way p{margin:0;font-size:15px;line-height:1.45}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -134,12 +141,12 @@ ol.tl li p{margin:0;font-size:16px;line-height:1.5}
 <a href="/"><img class="logo" src="/assets/brand/logo.svg" alt="Robert J. Park: Environment · Carbon · Public Affairs, Northern Ireland"></a>
 <p class="eyebrow" style="margin-top:2rem">Policy series · Demography, economy and ESG</p>
 <h1>Fewer births, longer lives: who pays, who builds, and what counts as wealth</h1>
-<p class="lead">From 1750 coal, the division of labour and clean water let the West grow, get rich and live longer. Its own birth rates are now below the level that replaces each generation, and much of East Asia is falling faster still. This paper asks twelve hard questions: about extinction, pensions, babies and migration, the rise of Africa, the emptying of East Asia, money, machines, and what it all means at home.</p>
+<p class="lead">From 1750 coal, the division of labour and clean water let the West grow, get rich and live longer. Its own birth rates are now below the level that replaces each generation, and much of East Asia is falling faster still. This paper asks thirteen hard questions: about extinction, pensions, babies and migration, the rise of Africa, the emptying of East Asia, money, machines, and what it all means at home.</p>
 <p class="meta">Part of the <a href="/policy-series/">Policy series</a> · Robert J. Park · 10 December 2026 · UN figures checked against a direct download of World Population Prospects 2024 on 10 December 2026</p>
 </div></header>
 
 <nav class="toc" aria-label="Sections"><div class="wrap scroll">
-<a href="#summary">Summary</a><a href="#p1">1 Dying out?</a><a href="#p2">2 Eight billion</a><a href="#p3">3 Your pension</a><a href="#p4">4 Babies or migrants</a><a href="#p5">5 The West overtaken</a><a href="#p6">6 East Asia</a><a href="#p7">7 Young countries</a><a href="#p8">8 Money and machines</a><a href="#p9">9 ESG</a><a href="#p10">10 Devolution and Ireland</a><a href="#p11">11 Which future?</a><a href="#p12">12 After gold</a><a href="#tracker">Tracker</a><a href="#method">Method</a><a href="#sources">Sources</a>
+<a href="#summary">Summary</a><a href="#p1">1 Dying out?</a><a href="#p2">2 Eight billion</a><a href="#p3">3 Your pension</a><a href="#p4">4 Babies or migrants</a><a href="#p5">5 The West overtaken</a><a href="#p6">6 East Asia</a><a href="#p7">7 Young countries</a><a href="#p8">8 Money and machines</a><a href="#p9">9 ESG</a><a href="#p10">10 Devolution and Ireland</a><a href="#p11">11 Which future?</a><a href="#p12">12 After gold</a><a href="#p13">13 If the West falls</a><a href="#tracker">Tracker</a><a href="#method">Method</a><a href="#sources">Sources</a>
 </div></nav>
 
 <section class="band" id="summary"><div class="wrap">
@@ -572,6 +579,72 @@ ol.tl li p{margin:0;font-size:16px;line-height:1.5}
 <p class="quote">Gold was never the wealth. It was a way of proving a promise. The wealth is people, their skills and the energy they command, and money is only as good as the promise that they will still be there to honour it.</p>
 </div></section>
 
+<section class="opener" id="p13"><div class="wrap">
+<p class="pn">Part 13</p>
+<p class="bigq">What if the West itself goes under?</p>
+<p class="ans"><b>Short answer:</b> the young countries would be hurt first and worst, because they still sell to, borrow from and receive money from the West. Britain's own defence is the oldest one: more people in work.</p>
+</div></section>
+
+<section class="band" id="doomsday"><div class="wrap">
+<p class="eyebrow">The doomsday scenario, to 2050</p>
+<h2>A collapse in the rich world would not free the poor world. It would drag it down</h2>
+<div class="kpis">
+<div class="card"><div class="big">£3.06tn</div><p>UK public sector net debt at the end of October 2026, 95.8% of GDP. Debt interest in the first seven months of the financial year: £71.9 billion.</p><p class="src"><a href="https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026">ONS, 20 November 2026</a></p></div>
+<div class="card"><div class="big">135%</div><p>China's "augmented" government debt in 2026, including local government financing vehicles, rising to 154% of GDP by 2030, while its workforce shrinks.</p><p class="src"><a href="https://www.imf.org/en/News/Articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation">IMF Article IV, 18 February 2026</a></p></div>
+<div class="card"><div class="big">$564bn</div><p>US Treasury bonds held in mainland China in September 2026, among the lowest in nearly two decades.</p><p class="src"><a href="https://fred.stlouisfed.org/series/FORTREASPOS41408">US Treasury TIC data via FRED</a> (secondary)</p></div>
+<div class="card"><div class="big">9.07m</div><p>People aged 16 to 64 in the UK not working or looking for work, July to September 2026: 20.8% of the age group.</p><p class="src"><a href="https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity">ONS, 17 November 2026</a></p></div>
+</div>
+<div class="prose" style="margin-top:1.5rem">
+<p>Imagine the worst: the ageing rich countries stall in the 2030s. Workforces shrink, debt interest crowds out everything else, a bond market loses faith in one of them as it briefly did in Britain in September 2022, and the slump spreads. What happens to Nigeria, Pakistan, Ethiopia, the Caribbean?</p>
+<ul>
+<li><b>Exports fall.</b> Europe, the US and China buy most of what poorer countries sell, from oil and cocoa to garments and call-centre services. A Western slump cuts their prices and volumes at once, as 2009 showed.</li>
+<li><b>Remittances fall.</b> Money sent home by migrants is larger than aid and foreign investment combined for low and middle-income countries: about $685 billion in 2024 (World Bank estimate; secondary). It comes mostly from the US, Europe and the Gulf. Fewer jobs there means less sent home.</li>
+<li><b>Aid is already shrinking.</b> The US dismantled most of USAID in 2025, and the UK is cutting aid to 0.3% of national income by 2027. A Western crisis would cut deeper.</li>
+<li><b>Borrowing gets dearer.</b> Poorer countries mostly borrow in dollars. When rich-world investors panic, they pull money out and the dollar rises, so debts get bigger just as revenue falls. More than 40% of the poorest countries already spend more on debt interest than on health (cited by the Prime Minister, 31 October 2026).</li>
+<li><b>Know-how stalls.</b> Vaccines, medicines, machinery and much of the internet's infrastructure still come from rich countries, and China.</li>
+</ul>
+<p>The young countries are not helpless. Trade among developing countries is growing, China is now Africa's largest trading partner and its largest bilateral lender, and the African Continental Free Trade Area aims to build markets at home. But for the next 15 to 20 years, a collapse in the West would mean fewer jobs and more hunger in the very places where most of the world's children are being born. Their fortunes and ours are tied, which is the strongest argument for keeping both working.</p>
+
+<h3>Reparations: what wealth, and would it help?</h3>
+<p>The Caribbean Community (CARICOM) has a ten-point reparations plan, covering a formal apology, debt relief, health, education and development, not just cash. On 31 October 2026 the Prime Minister, Andy Burnham, said he was open to a formal apology for Britain's role in the slave trade but ruled out financial reparations, offering instead an international push on debt relief for poorer countries (<a href="https://www.aljazeera.com/news/2026/10/31/burnham-opens-door-to-formal-apology-for-britains-slave-trade">Al Jazeera, 31 October 2026</a>; secondary). Caribbean leaders welcomed the talks and said reparations stay on the table.</p>
+<p>What would be transferred? Some of Britain's wealth from 1750 to 1950 was built on slavery and empire: when slavery was abolished in 1833, the state paid £20 million in compensation to slave owners, not to the enslaved, borrowing so much that the loan was finally paid off only in 2015 (HM Treasury). Most of today's wealth, though, is not a pile of gold that can be shipped. It is skills, institutions, firms, supply chains and the trust behind the pound (Part 12). A cash transfer moves a claim on that wealth, not the wealth itself. Estimates of what is owed vary hugely; one commissioned in 2023 put the UK's share in the tens of trillions of dollars, a figure larger than the UK's whole economy many times over, and widely disputed.</p>
+<p>Would the money be spent rather than invested? The evidence is more encouraging than the fear. Large cash transfers to poor households in Kenya raised local spending, incomes and business activity by about two and a half times the amount given (Egger and others, Econometrica, 2022). The Marshall Plan rebuilt western Europe after 1948 at about 1% of US national income a year. What fails is money handed to governments without accountability, where it can be stolen or wasted, as Part 7 discussed. In ESG terms, the useful questions are the ones an investor asks: who controls the money, what it builds, and how anyone will know. Debt relief tied to health and schooling, and cheaper finance for clean power, pass that test better than a lump sum.</p>
+</div>
+</div></section>
+
+<section class="band alt" id="uk-ledger"><div class="wrap">
+<p class="eyebrow">Britain's ledger</p>
+<h2>£3 trillion of debt, a good credit rating, and nine million people out of work</h2>
+<div class="prose">
+<p>The UK owes over £3 trillion, yet keeps an AA-range credit rating (Fitch AA-, reaffirmed August 2026). Lenders believe it will pay because it borrows in its own currency, has never defaulted in modern times, has deep markets and courts, and can raise taxes. That belief is the asset. It depends, in the end, on enough people earning enough to pay the taxes.</p>
+<p>China is the reverse case: a shrinking population, debt rising fast, but large holdings of other countries' debt and a big trade surplus. Its holdings of US bonds have fallen by more than half from their peak above $1.3 trillion in 2013, partly as it shifts money into gold and other assets. Ageing creditors and ageing debtors alike are betting on someone, somewhere, still working.</p>
+<h3>What happens when borrowers stop paying?</h3>
+<p>Put £100 in a bank and it is lent to five or six people for businesses and homes. If some fall behind, the bank's own capital takes the first loss, then its shareholders and bondholders. That is why regulators make banks hold capital. If defaults are big enough to sink a bank, the Financial Services Compensation Scheme protects deposits up to a limit (£120,000 per person per bank from December 2025), paid for by a levy on the industry. If defaults are everywhere, the state and the Bank of England step in, as in 2008, and the cost lands on taxpayers and on savers through low interest rates and inflation. Money in the bank is only as safe as the borrowers' ability to keep working.</p>
+</div>
+
+<h3 class="fh">Four ways to pay the bill</h3>
+<div class="ways">
+<div class="way"><span>1</span><b>More people working, earning more</b><p>Higher employment and productivity raise tax revenue. The only path that pays for pensions, care and debt at once.</p></div>
+<div class="way"><span>2</span><b>Living off savings</b><p>A generation draws on state and private pensions while fewer people earn. It works for a few years, until the savings run down or are inflated away.</p></div>
+<div class="way red"><span>3</span><b>The benefit trap</b><p>So many people are out of work that the state can afford to keep them on benefits but not to fund the training, childcare or start-up help that would get them back. Spending rises and revenue falls.</p></div>
+<div class="way red"><span>4</span><b>The care drain</b><p>Working-age people leave work to care for parents and partners, because there are more frail older people and too little paid care. Their earnings and taxes are lost.</p></div>
+</div>
+
+<div class="prose" style="margin-top:1.5rem">
+<p>Britain is drifting from the first towards the third and fourth. About 5.8 million people in the UK said in the 2021 census that they provide unpaid care, and Carers UK estimates that around 2.6 million have given up work to do it (<a href="https://carersuk.org/policy-and-research/key-facts-and-figures">Carers UK</a>; charity estimate). The value of that unpaid care is put at about £184 billion a year. Each carer who leaves work is a person who might have built a business, paid tax and trained others. As Part 3 shows, the number of older people needing care rises steeply from here.</p>
+<p>The answer is not to push carers and disabled people off benefits, but to make work fit around their lives. Many people on health and caring benefits tell surveys they would like to work with the right support. What stops them is practical:</p>
+<ul>
+<li><b>Rigid jobs.</b> Hours and places that cannot bend around a care rota or a fluctuating condition. Part-time, remote and job-share roles in the public sector would set an example.</li>
+<li><b>Cliff edges in benefits.</b> Earnings limits that withdraw support all at once make a few extra hours not worth it. Tapers, not cliffs.</li>
+<li><b>Barriers to self-employment.</b> People out of work for years can struggle to get professional indemnity insurance, credit or contracts, and so cannot go it alone even when they have the skills. A state-backed route to insurance and a first contract would cost less than years of benefits.</li>
+<li><b>Recruitment that filters out gaps.</b> Long absences on a CV, often caused by caring, count against people whose experience is exactly what employers need.</li>
+<li><b>Too little paid care.</b> Every gap in social care is filled by a relative who leaves work. Social care is a jobs policy as much as a health policy; in Northern Ireland, Scotland and Wales it is devolved.</li>
+</ul>
+<p>AI will remove some jobs and change many more. It could also make flexible, remote and part-time work easier, which suits carers and people with health conditions. Whether it does depends on employers, public services and the benefits system choosing to bend.</p>
+<p><b>The balance sheet in one line:</b> a country with falling births, rising care needs and £3 trillion of debt cannot afford to leave millions of willing people out of work. Getting them in is cheaper than any of the alternatives, and it is the one policy on which pensions, care, debt and growth all agree.</p>
+</div>
+</div></section>
+
 <section class="band alt" id="tracker"><div class="wrap">
 <p class="eyebrow">Tracking table</p>
 <h2>Thirty-four places, one row each</h2>
@@ -613,7 +686,7 @@ ol.tl li p{margin:0;font-size:16px;line-height:1.5}
 <p>African Development Bank, press release for World Youth Skills Day, 15 July 2025, <a href="https://allafrica.com/stories/202507150639.html">via AllAfrica</a>. Government of Pakistan with ADB, EU, UNDP and World Bank, <a href="https://www.worldbank.org/en/news/press-release/2022/10/28/pakistan-flood-damages-and-economic-losses-over-usd-30-billion-and-reconstruction-needs-over-usd-16-billion-new-assessme">Pakistan Floods 2022 Post-Disaster Needs Assessment</a>, October 2022. Primary.</p>
 <p><a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2024">World Gold Council, Gold Demand Trends: Full Year 2024</a>, February 2025; <a href="https://www.gold.org/goldhub/data/above-ground-stocks">above-ground stocks</a>. Industry primary data.</p>
 <p>Jones, C. I., The End of Economic Growth? Unintended Consequences of a Declining Population, American Economic Review 112(11), 2022. Goodhart, C. and Pradhan, M., The Great Demographic Reversal, Palgrave, 2020. Auclert, A. and others, Demographics, Wealth and Global Imbalances in the Twenty-First Century, 2021. Rodrik, D., Premature Deindustrialization, Journal of Economic Growth, 2016. Acemoglu, D. and Robinson, J., Why Nations Fail, 2012 (<a href="https://www.nobelprize.org/prizes/economic-sciences/2024/summary/">Nobel prize 2024</a> with Johnson). Smith, A., The Wealth of Nations, 1776, book I, chapter 1.</p>
-<p>Wrigley and Schofield, The Population History of England 1541–1871 (1981); Human Mortality Database; Human Fertility Database; Haines (EH.Net); Gapminder (secondary). Money and coinage: Royal Mint and Royal Mint Museum (Tudor debasement; 1816 Coinage Act); Newton Project, Oxford (Newton's 1717 Mint report); Bank of England, <a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">Money creation in the modern economy</a> (2014) and <a href="https://www.bankofengland.co.uk/the-digital-pound/digital-pound-news">digital pound news</a> (March 2026); Graeber, D., Debt: The First 5,000 Years (2011); Humphrey, C., Barter and economic disintegration, Man (1985). Musk quotes as reported by <a href="https://fortune.com/2022/09/02/elon-musk-underpopulation-collapse-low-birth-rates-bigger-risk-civilization-global-warming/">Fortune, 2 September 2022</a>, <a href="https://fortune.com/2021/12/07/elon-musk-civilation-crumble-population-birth-rate/">Fortune, 7 December 2021</a> and the <a href="https://www.scmp.com/news/asia/east-asia/article/3177022/elon-musk-says-japan-will-eventually-cease-exist-provoking">South China Morning Post, May 2022</a> (secondary).</p>
+<p>Wrigley and Schofield, The Population History of England 1541–1871 (1981); Human Mortality Database; Human Fertility Database; Haines (EH.Net); Gapminder (secondary). Money and coinage: Royal Mint and Royal Mint Museum (Tudor debasement; 1816 Coinage Act); Newton Project, Oxford (Newton's 1717 Mint report); Bank of England, <a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">Money creation in the modern economy</a> (2014) and <a href="https://www.bankofengland.co.uk/the-digital-pound/digital-pound-news">digital pound news</a> (March 2026); Graeber, D., Debt: The First 5,000 Years (2011); Humphrey, C., Barter and economic disintegration, Man (1985). ONS public sector finances (October 2026) and economic inactivity (17 November 2026); IMF China Article IV (February 2026); US Treasury TIC via FRED (secondary); Carers UK key facts (charity estimates); Egger, D. and others, General Equilibrium Effects of Cash Transfers: Experimental Evidence from Kenya, Econometrica, 2022. Musk quotes as reported by <a href="https://fortune.com/2022/09/02/elon-musk-underpopulation-collapse-low-birth-rates-bigger-risk-civilization-global-warming/">Fortune, 2 September 2022</a>, <a href="https://fortune.com/2021/12/07/elon-musk-civilation-crumble-population-birth-rate/">Fortune, 7 December 2021</a> and the <a href="https://www.scmp.com/news/asia/east-asia/article/3177022/elon-musk-says-japan-will-eventually-cease-exist-provoking">South China Morning Post, May 2022</a> (secondary).</p>
 </div>
 </div></section>
 
