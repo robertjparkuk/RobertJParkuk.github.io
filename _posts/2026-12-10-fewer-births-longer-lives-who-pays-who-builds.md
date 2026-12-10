@@ -1,13 +1,13 @@
 ---
-title: "Fewer births, longer lives: who pays, who builds, and what is worth anything"
-date: 2026-12-11 12:00:00 +0000
+title: "Fewer births, longer lives: who pays, who builds, and what counts as wealth"
+date: 2026-12-10 21:45:00 +0000
 tags: ["Demography", "Pensions", "Economy", "Northern Ireland", "Policy series"]
 categories: [policy-series]
 series_theme: "Population and the economy"
 description: "Fertility and life expectancy from 1750 to 2150, and what falling birth rates mean for pensions, migration, innovation, the young economies of Africa and South Asia, and money itself. With charts and a 34-country tracker."
 ---
 
-*Part of the [Policy series]({{ '/policy-series/' | relative_url }}). The full paper, with interactive charts and a 34-country tracker, is here: **[Fewer births, longer lives (full paper)]({{ '/guides/fewer-births-longer-lives.html' | relative_url }})**.*
+*Part of the [Policy series]({{ '/policy-series/' | relative_url }}). The full paper, with interactive charts and a 34-country tracker, is here: **[Fewer births, longer lives (full paper)]({{ '/guides/fewer-births-longer-lives.html' | relative_url }})**. Download the [PDF]({{ '/assets/policy-series/pdf/fewer-births-longer-lives.pdf' | relative_url }}) or the [printer-friendly PDF]({{ '/assets/policy-series/pdf/fewer-births-longer-lives-print.pdf' | relative_url }}).*
 
 ## The argument in brief
 
@@ -19,6 +19,10 @@ Humanity is not collapsing, but where it lives is changing, and the West's sums 
 - **East Asia will shrink hard.** South Korea's rate was 0.80 in 2025; China's population is projected to fall from 1.42 billion to 633 million by 2100. The risk is a slower frontier of ideas, not lost knowledge.
 - **Young countries gain only with good institutions.** Nigeria's median age is 18. The African Development Bank says 10 to 12 million young Africans enter the labour market each year against about three million formal jobs.
 - **Gold and money are claims on other people's work.** A 50,000-tonne gold asteroid would add more than a fifth to all the gold ever mined and cut its price, not the world's wealth. In an ageing world the scarce resource is working people.
+
+## The UK needs to breed now, and breed often
+
+That is the author's headline in Part 4. A child born in 2027 starts work around 2048 and pays tax into the 2090s; every year of delay is a smaller cohort of workers when the pension bill peaks. The paper argues for paying for the family choices people make, not pressing anyone into one. *The author's position, declared: Robert J. Park is a Catholic and opposes medical abortion.*
 
 ## Northern Ireland
 
