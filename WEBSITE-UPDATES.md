@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.89.0 — 10 December 2026 (pull request, for Robert to merge): Iron and steel briefing, post scheduled for 21 December
+### v0.90.0 — 10 December 2026 (merged on Robert's yes, 10 December 22:01): Iron and steel briefing, post scheduled for 21 December
 
 *Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
 
@@ -34,12 +34,21 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Short links** `/go/steel/` (LinkedIn) and `/go/steel-x/` (X): live on merge so the social preview cards work before the post goes live; they redirect to the post with UTM tags.
 - No prices; free first call only (launch gates not cleared).
 
-### v0.88.1 — 10 December 2026 (pull request, for Robert to merge): commodity code fix, hot-rolled coil
+### v0.90.1 — 10 December 2026 (merged on Robert's yes): commodity code fix, hot-rolled coil
 
 *Robert, 10 December 2026 (WORK): "yes fix it".*
 
 - **Bolts, brackets and tanks (1 December post).** CN 7208 10 00 is hot-rolled coil *with patterns in relief* (chequer coil), not plain coil. The "What it costs" example now uses plain hot-rolled coil, not pickled, 4.75 to 10 mm (CN 7208 37 00): HMRC default 3.314 tCO2e/t, about £32 a tonne at the illustrative £9.69 (was 2.722 and £26). Range for other hot-rolled coil codes added (2.649 to 3.778). Dated correction note added at the foot. Source: HMRC iron and steel default values (published 16 October 2026, updated 19 November 2026).
 - **CBAM Exposure Tracker.** The worked example keeps its figures, but now names the product correctly as patterned (chequer) hot-rolled coil and gives the range for plain coil codes.
+
+### v0.89.0 — 10 December 2026 (pull request, for Robert to merge): policy series paper on fertility and population
+
+*Robert, 10 December 2026 (WORK): "4. yes" (prepare the fertility paper as a policy series pull request).*
+
+- **New paper:** `guides/fewer-births-longer-lives.html`, a self-contained page: fertility, mortality and disease from 1750, UN WPP 2024 projections to 2100 (downloaded 10 December 2026) and an illustrative extension to 2150; pensions and migration (OBR July 2026, COR June 2026, German pension report November 2025); the shift of population to Africa; East Asia; the young economies, AI and climate; gold, money and space; ESG reading; Northern Ireland and Ireland; a 34-row tracker. Uses the self-hosted brand fonts and logo. Not run through `tools_brand.py`, which would swap Fraunces in the masthead.
+- **New policy series post** dated 11 December 2026 12:00, new theme "Population and the economy", linking to the paper. No hero fields, so the home-page slides are unchanged.
+- **Site index:** paper listed under Guides in `_data/static_pages.yml`.
+- The Policy series page intro still counts seventeen pieces in six themes; not changed here.
 
 ### v0.88.0 — 9 December 2026 (pull request, for Robert to merge): reviewer-panel fixes
 
