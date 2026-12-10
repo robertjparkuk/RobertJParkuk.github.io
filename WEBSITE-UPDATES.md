@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.91.0 — 10 December 2026 (merged on Robert's yes: "post both and schedulke", WORK, 10 December 2026 22:01): Northern Ireland's ports discussion paper, post scheduled for 16 December
+
+*Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
+
+- New post `_posts/2026-12-16-northern-irelands-ports-trade-carbon-people-and-place.md`, dated 16 Dec 06:30 so the morning build publishes it before the LinkedIn post (10:30) and X post (10:35).
+- PDF briefing (25 pages) in screen and print versions: `assets/briefings/ni-ports-2026-12.pdf` and `-print.pdf`. Figures in `assets/ports/2026-12/`; social card `assets/social/ni-ports.jpg`.
+- Short links `/go/ports/` (LinkedIn) and `/go/ports-x/` (X), with UTM tags.
+- Hero fields: slide from 16 Dec 06:30 until 30 Dec 07:30. Under the two-newest rule it takes the Opposites Attract slide's place from 16 Dec; Glass after plastic (17 Dec) and steel (21 Dec, PR 183) follow as planned. Not tagged CBAM, so no price button; launch gates unchanged.
+- Numbered v0.91.0: the fertility paper is v0.89.0 and steel (PR 183) is v0.90.0 and v0.90.1. Backup before merge: website-backups/robertjpark-site-backup-2026-12-10-pre184.bundle.
+
 ### v0.90.0 — 10 December 2026 (merged on Robert's yes, 10 December 22:01): Iron and steel briefing, post scheduled for 21 December
 
 *Robert, 10 December 2026 (WORK): "schedule both after being made ready to post with blogs and posts on Linkedin and X".*
