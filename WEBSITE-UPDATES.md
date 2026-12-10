@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.88.1 — 10 December 2026 (pull request, for Robert to merge): commodity code fix, hot-rolled coil
+
+*Robert, 10 December 2026 (WORK): "yes fix it".*
+
+- **Bolts, brackets and tanks (1 December post).** CN 7208 10 00 is hot-rolled coil *with patterns in relief* (chequer coil), not plain coil. The "What it costs" example now uses plain hot-rolled coil, not pickled, 4.75 to 10 mm (CN 7208 37 00): HMRC default 3.314 tCO2e/t, about £32 a tonne at the illustrative £9.69 (was 2.722 and £26). Range for other hot-rolled coil codes added (2.649 to 3.778). Dated correction note added at the foot. Source: HMRC iron and steel default values (published 16 October 2026, updated 19 November 2026).
+- **CBAM Exposure Tracker.** The worked example keeps its figures, but now names the product correctly as patterned (chequer) hot-rolled coil and gives the range for plain coil codes.
+
 ### v0.88.0 — 9 December 2026 (pull request, for Robert to merge): reviewer-panel fixes
 
 *Robert, 9 December 2026 (WORK): "yes buiuld them" (the fixes from the 30 November and 7 December reviewer panels).*
