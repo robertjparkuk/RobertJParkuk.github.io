@@ -113,6 +113,14 @@ h3.fh{font:700 19px/1.3 var(--sans);color:var(--ink);margin:2rem 0 .25rem}
 @media(max-width:560px){#f8{min-height:380px}}
 .pick{font:700 15px var(--sans);color:var(--ink);margin:1.5rem 0 0}
 @media(max-width:600px){#f1 path[stroke="#b9b3b0"]{opacity:.35}}
+.quad{display:grid;grid-template-columns:9rem 1fr 1fr;gap:6px;margin:1rem 0 .5rem;max-width:60rem}
+.quad .qh{font:700 14px/1.3 var(--sans);color:var(--ink);padding:.25rem .5rem;align-self:end}
+.quad .qr{font:700 14px/1.3 var(--sans);color:var(--ink);padding:.5rem;align-self:center}
+.quad .qc{background:#111;color:#e8e4e2;padding:1rem;font-size:15px;line-height:1.45;min-height:9rem}
+.quad .qc.red{background:var(--red);color:#fff}
+.quad .qc b{display:block;font:700 22px/1.1 var(--sans);color:#fff;margin-bottom:.5rem}
+.quad .qc span{display:block}
+@media(max-width:600px){.quad{grid-template-columns:1fr 1fr}.quad .qh:first-child{display:none}.quad .qh{font-size:12.5px}.quad .qr{grid-column:1/-1;padding:.75rem 0 0}.quad .qc{padding:.75rem;font-size:13.5px}.quad .qc b{font-size:18px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -121,12 +129,12 @@ h3.fh{font:700 19px/1.3 var(--sans);color:var(--ink);margin:2rem 0 .25rem}
 <a href="/"><img class="logo" src="/assets/brand/logo.svg" alt="Robert J. Park: Environment · Carbon · Public Affairs, Northern Ireland"></a>
 <p class="eyebrow" style="margin-top:2rem">Policy series · Demography, economy and ESG</p>
 <h1>Fewer births, longer lives: who pays, who builds, and what counts as wealth</h1>
-<p class="lead">From 1750 coal, the division of labour and clean water let the West grow, get rich and live longer. Its own birth rates are now below the level that replaces each generation, and much of East Asia is falling faster still. This paper asks ten hard questions: about extinction, pensions, babies and migration, the rise of Africa, the emptying of East Asia, money, machines, and what it all means at home.</p>
+<p class="lead">From 1750 coal, the division of labour and clean water let the West grow, get rich and live longer. Its own birth rates are now below the level that replaces each generation, and much of East Asia is falling faster still. This paper asks eleven hard questions: about extinction, pensions, babies and migration, the rise of Africa, the emptying of East Asia, money, machines, and what it all means at home.</p>
 <p class="meta">Part of the <a href="/policy-series/">Policy series</a> · Robert J. Park · 10 December 2026 · UN figures checked against a direct download of World Population Prospects 2024 on 10 December 2026</p>
 </div></header>
 
 <nav class="toc" aria-label="Sections"><div class="wrap scroll">
-<a href="#summary">Summary</a><a href="#p1">1 Dying out?</a><a href="#p2">2 Eight billion</a><a href="#p3">3 Your pension</a><a href="#p4">4 Babies or migrants</a><a href="#p5">5 The West overtaken</a><a href="#p6">6 East Asia</a><a href="#p7">7 Young countries</a><a href="#p8">8 Money and machines</a><a href="#p9">9 ESG</a><a href="#p10">10 Devolution and Ireland</a><a href="#tracker">Tracker</a><a href="#method">Method</a><a href="#sources">Sources</a>
+<a href="#summary">Summary</a><a href="#p1">1 Dying out?</a><a href="#p2">2 Eight billion</a><a href="#p3">3 Your pension</a><a href="#p4">4 Babies or migrants</a><a href="#p5">5 The West overtaken</a><a href="#p6">6 East Asia</a><a href="#p7">7 Young countries</a><a href="#p8">8 Money and machines</a><a href="#p9">9 ESG</a><a href="#p10">10 Devolution and Ireland</a><a href="#p11">11 Which future?</a><a href="#tracker">Tracker</a><a href="#method">Method</a><a href="#sources">Sources</a>
 </div></nav>
 
 <section class="band" id="summary"><div class="wrap">
@@ -460,6 +468,50 @@ h3.fh{font:700 19px/1.3 var(--sans);color:var(--ink);margin:2rem 0 .25rem}
 <div class="card"><div class="big">1.47</div><p>Ireland, 2024. It was 3.85 in 1970, still the highest in western Europe then.</p><p class="src">Eurostat (2024); UN WPP 2024 (1970)</p></div>
 </div>
 <div class="prose" style="margin-top:1.5rem"><p>Northern Ireland and the Republic have converged on the European pattern within a generation. Immigration is decided at Westminster, and state pensions follow UK rates under the parity principle. Health, social care, childcare, housing and skills are for the Executive and Assembly, as they are for the governments in Edinburgh and Cardiff. A workforce that moves freely across the island and between Northern Ireland and Great Britain, under the Common Travel Area, is an advantage for both jurisdictions. This paper does not, and should not, break fertility down by community background.</p></div>
+</div></section>
+
+<section class="opener" id="p11"><div class="wrap">
+<p class="pn">Part 11</p>
+<p class="bigq">Which future do we choose?</p>
+<p class="ans"><b>Short answer:</b> machines and medicine will decide how long we live. Whether we have children, and what we count as growth, is still ours to decide.</p>
+</div></section>
+
+<section class="band" id="choose"><div class="wrap">
+<p class="eyebrow">A personal view, from dictation</p>
+<h2>I turn 50 this month. My grandparents' generation would have called that the home straight</h2>
+<div class="prose">
+<p>Past generations reached their late 50s or early 60s and died. My own prospects will probably owe more to what medicine, science and artificial intelligence can do in the next 20 years than to how I have lived so far. We are moving towards a closer joining of people and machines, devices that maintain the body and, perhaps, interfaces that extend the mind. If that keeps people healthy and working for longer, it changes every sum in this paper. It also forces a harder question: what is all this growth for?</p>
+<p>Is growth prosperity and freedom? Money? Or something we might call genuine wealth: health, time, trust, and the people around us? If machines can produce almost anything, do gold and currency stop mattering? Part 8 argued that money is a claim on other people's work. In a world of machines it becomes a claim on whoever owns the machines, and that is a political question, not a technical one.</p>
+<p>So here are the questions I want answered before I am 60.</p>
+</div>
+
+<h3 class="fh">Four futures</h3>
+<div class="quad" role="table" aria-label="Four futures: whether people and machines combine, and whether people keep having children">
+<div class="qh" role="columnheader"></div><div class="qh" role="columnheader">People keep having children</div><div class="qh" role="columnheader">People stop having children</div>
+<div class="qr" role="rowheader">People and machines combine</div>
+<div class="qc"><b>Expand</b><span>Growth continues. The planet has to be managed in every detail, and we go outwards to the Moon, Mars and beyond. Risk: we treat Earth as a factory with a sell-by date.</span></div>
+<div class="qc red"><b>Managed decline</b><span>Machines do the work; fewer people live longer, richer lives. Risk: the machines' owners decide how many people are "needed".</span></div>
+<div class="qr" role="rowheader">Machines stall or lose</div>
+<div class="qc"><b>Muddle through</b><span>Today's world, extended: growth in Africa and South Asia, migration, strain on the planet. Risk: the young countries' growth outruns their institutions and our resources.</span></div>
+<div class="qc red"><b>Collapse</b><span>No machine dividend and no babies. Taxes are not collected, debts are not paid, public services fail, and there is no point in business because there are no customers.</span></div>
+</div>
+<p class="small" style="max-width:52rem">A thinking frame, not a forecast. Most likely is a mix that differs by country.</p>
+
+<div class="prose" style="margin-top:1.5rem">
+<h3>What if the young countries' growth is unsustainable?</h3>
+<p>The fear is that Nigeria, Pakistan and others grow faster than the planet can bear. The numbers point the other way: their fertility is already falling, and the UN expects Nigeria's to drop from 4.4 to about 2.7 by 2050. The pressure on the planet comes mostly from consumption, not headcount. Humanity is using nature about 73% faster than ecosystems can regenerate, equivalent to living off 1.73 Earths (<a href="https://overshoot.footprintnetwork.org/newsroom/eod-2026-en/">Global Footprint Network, Earth Overshoot Day 2026</a>). If everyone lived like the average American it would take roughly five; the average Nigerian or Pakistani uses well under one (Global Footprint Network country data; not checked for 2026). The "five planets" warning of the 1990s is about how the rich live, not how many the poor have.</p>
+<h3>Should "certain types of people" be chosen to survive?</h3>
+<p>No. Choosing who should have children by intelligence, strength or fertility is eugenics. It was tried across Europe and North America in the 20th century, through forced sterilisation and worse, and it ended in crimes against humanity. It also fails on its own terms: no committee can know which traits a future will need, and a society's strength comes from its variety. The legitimate question is different: how to make it possible for anyone who wants children to have them, and how to give every child the health and schooling to do well. That is the answer this paper gives in Part 4.</p>
+<h3>What if a joined-up human and machine intelligence decides we need fewer people?</h3>
+<p>Then that decision has to stay with people, through democratic institutions that can say no. Every future in the frame above depends on who controls the machines. A world that lets the owners of AI set the number of humans it "needs" has stopped being a democracy, however prosperous it is.</p>
+<h3>Earth, or out into space?</h3>
+<p>Both, but in that order. Part 8 showed that no space programme can move more than a tiny fraction of a year's births. Space can add energy, materials and knowledge, and it may one day carry a second home for humanity. For the next few centuries the planet has to be made to work, by decarbonising, restoring land and water, and getting more out of less. Whether Earth has "200 or 300 years of sustainable growth" depends on what grows: more steel and concrete per head cannot last, but more health, knowledge and services per head might.</p>
+<h3>What is a home, if we no longer need to meet?</h3>
+<p>If work becomes remote and automated, home becomes the workplace, the school and the surgery, a node in a network of information. That shifts the tax base. Income tax and National Insurance assume people go out to work for wages. If machines and their owners earn the income, tax has to follow capital, data and land, or the public purse that pays for pensions and public services empties. It also tests what people want from each other: birth rates, as this paper shows, are lowest where life is most solitary and least secure.</p>
+<h3>Or do we shut it all down and go back to 1750?</h3>
+<p>Part 2 shows what 1750 was like: one baby in six dead before its first birthday, smallpox, famine, and a world that could feed under a billion people. Going back means most of today's eight billion would not survive. The honest choice is not between progress and retreat. It is about what we keep from the last 275 years, clean water, vaccines, knowledge and the freedom to choose family size, and what we change: how we use energy, what we count as wealth, and who owns the machines.</p>
+</div>
+<p class="quote">Growth worth having is more people living longer, freer and healthier lives, on a planet that can carry them, with machines that serve them. Gold, currency and GDP are only ways of keeping score.</p>
 </div></section>
 
 <section class="band alt" id="tracker"><div class="wrap">
