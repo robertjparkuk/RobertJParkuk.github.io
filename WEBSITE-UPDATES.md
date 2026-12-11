@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.92.1 — 11 December 2026 (pull request, for Robert to merge): fix the Focus on Agriculture (December) blog listing
+
+*Robert, 11 December 2026 (WORK): "There's an error on the blog page for focus on agriculture fix it."*
+
+- **Blog listing showed CSS code.** `_posts/2026-12-10-focus-on-agriculture-december-2026.html` is a full HTML page (`layout: null`). Jekyll's automatic excerpt stopped inside its `<style>` block, so `/blog/` showed "@font-face{font-family:'Fraunces'…" as the summary. Added an `excerpt:` line (same text as `description:`). Same fix on `_posts/2026-12-15-terra-firma-supplement-digestate-and-the-soil.html`, which would have done the same on 15 December. Rule for any future `layout: null` post: give it an `excerpt:`.
+- **Hub-and-spoke diagram.** The label "→ fertiliser products out of the catchment" ran over the dashed line and touched the Food-waste plant box; now on two lines clear of both. Web page only; the PDFs are unchanged.
+
 ### v0.92.0 — 10 December 2026 (pull request, for Robert to merge): native trees briefing, post scheduled for 22 December
 
 *Robert, 10 December 2026 (WORK): "So let's get this paper ready to publish."*
