@@ -25,6 +25,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.92.2 — 11 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 11 December (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 12 consultations rolled to closed – awaiting response by closing date (C014–C017, C343, C389, C400, C405, C416, C424, C430, C452); 476 in all. No consultations added, no responses recorded and no dates corrected: this week's scheduled run could not open any web page (every fetch was refused), so nothing new could be verified.
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 11 December 2026 and a CHANGES line added; page and CSV rebuilt (93 open, 29 closing in the next 14 days, 12 open with high relevance).
+
 ### v0.92.1 — 11 December 2026 (pull request, for Robert to merge): fix the Focus on Agriculture (December) blog listing
 
 *Robert, 11 December 2026 (WORK): "There's an error on the blog page for focus on agriculture fix it."*
