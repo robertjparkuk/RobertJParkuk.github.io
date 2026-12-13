@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.93.0 — 12 December 2026 (pull request, for Robert to merge): Learn explainer on the chemistry of a candle, timed for the Ri's show on 19 December
+
+*Robert, 12 December 2026 (WORK): "Must curate a theme to coincide with the RI in our series of briefing or learn."*
+
+- **New Learn explainer:** `_learn/chemistry-of-a-candle.md`, at /learn/chemistry-of-a-candle/ (theme Carbon basics, order 21). Faraday's flame, soot, paraffin versus soy and beeswax, about 3 kg of CO₂ per kg of wax, fossil versus biogenic carbon, product rules in NI, three examples, common mistakes and sources (checked 12 Dec 2026).
+- **Royal Institution:** a dated box links to and credits the Ri's *Chemistry of a candle* (Sat 19 Dec 2026) and *O Chemis-tree* (Mon 21 Dec). No Ri images; no implied partnership.
+- **Three diagrams** in `assets/learn/`: `candle-flame.svg`, `candle-two-carbons.svg`, `candle-co2-per-candle.svg`, drawn by `_scripts/learn/batch_e_candle.py`.
+- Learn pages have no publish date, so the explainer goes live when this is merged. Aim: merge by Fri 18 Dec, with the LinkedIn and X posts that day.
+
 ### v0.92.2 — 11 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 11 December (PATCH)
 
 - `data/dashboards/ni-consultations/consultations.json`: 12 consultations rolled to closed – awaiting response by closing date (C014–C017, C343, C389, C400, C405, C416, C424, C430, C452); 476 in all. No consultations added, no responses recorded and no dates corrected: this week's scheduled run could not open any web page (every fetch was refused), so nothing new could be verified.
