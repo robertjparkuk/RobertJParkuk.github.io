@@ -7,7 +7,7 @@ tags: [Consultation response, Energy, Biomethane, Gas, Agriculture, Digestate, P
 consulting_body: Department for the Economy and DAERA
 closed: 2026-12-15
 still_open: false
-submitted: 2026-12-15
+submitted: 2026-12-14
 outcome: awaited
 pdf: /assets/consultations/2026-12-dfe-daera-biomethane-strategy-response.pdf
 image: /assets/terra-firma/2026-12/digestate-mass-balance.png
@@ -17,6 +17,7 @@ The Department for the Economy and DAERA have consulted on a strategy for making
 
 - **Consultation:** [Biomethane Strategy and Policy Framework](https://consultations.nidirect.gov.uk/dfe/biomethane-strategy-and-policy-framework/)
 - **Bodies:** Department for the Economy and Department of Agriculture, Environment and Rural Affairs
+- **Sent:** 14 December 2026
 - **Closed:** 5pm, 15 December 2026
 - **Outcome:** awaited
 
