@@ -22,17 +22,17 @@ Example Agri-Engineering Ltd is a fictional County Antrim firm with 45 staff. It
 ## 1. Who is the importer?
 
 - **Steel coil:** the firm is named on the customs declaration, so it is the UK CBAM importer.
-- **Fertiliser:** no customs declaration is made when it crosses from Ireland. On my reading, Finance Act 2026 section 144(5)(a) treats it as an import into the UK, and the importer would be the person on whose behalf it comes in, which here is the firm. HMRC has not yet published guidance on this case, so it is a customs question and goes to a customs adviser to confirm.
+- **Fertiliser:** no customs declaration is made when it crosses from Ireland. Whether it is a UK CBAM import is a customs question (Finance Act 2026, section 144(5)(a)); if it is, the importer would be the person on whose behalf it comes in, which here is the firm. HMRC has not yet published guidance on this case, so it goes to a customs adviser to confirm.
 
 ## 2. What applies, and from when
 
 | | UK CBAM | EU CBAM |
 | --- | --- | --- |
 | Steel coil from Turkey | Applies from 1 Jan 2027 | Not relevant |
-| Fertiliser from the Netherlands, via Ireland | Applies from 1 Jan 2027 (see point 1) | Not relevant |
+| Fertiliser from the Netherlands, via Ireland | May apply from 1 Jan 2027: a customs question (see point 1) | Not relevant |
 | Gates sold to Irish merchants | Not relevant | Not subject to CBAM: made in NI (Commission Q&A, Q 7.14) |
 
-The two import lines together are well over £50,000 a year, so the firm must register by 31 January 2028. The first return and payment for 2027 are due by 31 May 2028. Records must be kept from 1 January 2027.
+The two import lines together are well over £50,000 a year, so if the fertiliser counts (point 1) the firm must register by 31 January 2028; the steel alone should be checked against the £50,000 test too. The first return and payment for 2027 are due by 31 May 2028. Records must be kept from 1 January 2027.
 
 ## 3. Roughly what it could cost in 2027
 
