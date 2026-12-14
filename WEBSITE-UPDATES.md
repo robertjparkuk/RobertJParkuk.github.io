@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.93.3 — 14 December 2026 (pull request, for Robert to merge): CBAM Desk carries HMRC's 3 December answers
+
+*Robert, 14 December 2026 (WORK): yes to the CBAM Desk update from HMRC's CBAM policy team reply of 3 December 2026 (Master List card x-hmrc-cbam-reply-20261203).*
+
+- **CBAM Desk, "Bring CBAM goods into NI from Ireland or the EU?"** Replaced "I asked HMRC ... and will publish the answer here" with HMRC's four answers, each dated: no section 144(10) regulations excluding Union goods entering NI; the importer under section 146(4) depends on the circumstances; the £50,000 value follows regulation 3 of the CBAM (Administrative Provisions) Regulations 2026, not automatically the customs value; NI to GB under section 144(6) is imported on entry to GB. Keeps the customs-question wording and "intends to exempt", not "exempt". `rules_checked` moved to 14 December 2026.
+
 ### v0.93.2 — 14 December 2026 (pull request, for Robert to merge): weekly review panel fixes
 
 *Robert, 14 December 2026 (WORK): "build the fixes", on the 14 December review panel (pane https://claude.ai/artifact/GwrcYnm2uKpBxuUDFzDm1F; Master List card x-website-panel-20261214). The niobium EU CBAM line was already fixed in v0.93.1.*

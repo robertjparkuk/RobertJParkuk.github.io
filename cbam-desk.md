@@ -1,5 +1,5 @@
 ---
-rules_checked: 23 November 2026
+rules_checked: 14 December 2026
 layout: page
 title: CBAM Desk
 permalink: /cbam-desk/
@@ -28,7 +28,14 @@ Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-
 
 **Make goods in Northern Ireland and sell them into the EU?** The European Commission says "Goods produced and/or released for free circulation in Northern Ireland are not subject to CBAM" ([CBAM Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions+and+Answers.pdf), Q 7.14, updated 15 October 2026). Your EU customer has no CBAM declaration to make on them. It may still ask for figures for its own carbon reporting, and the [NI CBAM status letter](#ni-cbam-status-letter) answers that.
 
-**Bring CBAM goods into NI from Ireland or the EU?** Whether these are UK CBAM imports is a customs question, not yet settled: take customs advice before January. The provision is Finance Act 2026, section 144(5)(a), which treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as an import, and no regulations exclude it. With no customs declaration, the importer is "the person on whose behalf the good is imported" (section 146(4)), which is usually you. That is one reading of the Act. HMRC's guidance does not yet cover this case, and some Invest NI material describes it differently, so the position is **unconfirmed**. I asked HMRC's CBAM policy team on 16 November 2026 and will publish the answer here. Until then, the prudent course is to count these purchases from your invoices towards the £50,000 and take customs advice before January.
+**Bring CBAM goods into NI from Ireland or the EU?** Whether a particular load is a UK CBAM import is a customs question: take customs advice before January. The provision is Finance Act 2026, section 144(5)(a), which treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as an import, unless HM Treasury makes regulations to exclude it. HMRC's CBAM policy team answered my questions on 3 December 2026:
+
+- **No exclusion yet.** HM Treasury "has not used the power in section 144(10) of the Finance Act 2026 to make regulations excluding Union CBAM goods entering Northern Ireland" (HMRC, 3 December 2026). The UK intends to exempt EU-origin goods from 1 January 2027, but no regulations have been made, so check the [GOV.UK CBAM collection](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary) before you rely on it.
+- **Who the importer is.** With no customs declaration, the importer is "the person on whose behalf the CBAM good is imported" (section 146(4)), assessed as it would be with a declaration. HMRC says who that is "will therefore depend on the circumstances of the import" and will not advise on particular arrangements. Your contracts and delivery terms matter.
+- **The £50,000 test.** UK CBAM has its own valuation rules, in regulation 3 of the Carbon Border Adjustment Mechanism (Administrative Provisions) Regulations 2026. A customs valuation can be used only if it also meets those rules; it "does not automatically become the CBAM value". Keep a record of how you set the value.
+- **Moving goods on to Great Britain.** Under section 144(6), a non-qualifying Northern Ireland good that moves to Great Britain is treated as imported for UK CBAM, and the date of import is the date it enters Great Britain.
+
+Until regulations are made, the prudent course is to count these purchases from your invoices towards the £50,000, keep your valuation records, and take customs advice before January. HMRC says its guidance will be updated before 1 January 2027.
 
 ## Is your product in scope?
 
