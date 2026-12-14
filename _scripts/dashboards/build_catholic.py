@@ -67,7 +67,7 @@ cards = [
  card('Health and charity centres', 'Number of institutions, end of 2024. 101,110 in all, including 33,028 "other".', bars(health, hi=['Hospitals']), ['fides'],
       csv_href(['type', 'count'], [[a, b] for a, b, c in health]), 'catholic-health-charity-2024'),
  card('People', 'End of 2024.', bars(people), ['fides'], csv_href(['group', 'count'], [[a, b] for a, b, c in people]), 'catholic-clergy-religious-2024'),
- card("Vatican City State's emissions", 'Thousand tonnes CO₂e, as reported to the UN. Targets are worked out on the restated 2011 base of 19,300 t (derived).', bars(ghg, hi=['2022', '2030 target (−20%)', '2035 target (−28%)'], maxv=20), ['btr', 'ndc23', 'ndc25'],
+ card("Vatican City State's emissions", 'Tonnes CO₂e, as reported to the UN. Targets are worked out on the restated 2011 base of 19,300 t (derived).', bars(ghg, hi=['2022', '2030 target (−20%)', '2035 target (−28%)'], maxv=20), ['btr', 'ndc23', 'ndc25'],
       csv_href(['year', 'kt_co2e'], [[a, b] for a, b, c in ghg]), 'vatican-ghg-2011-2022'),
  card('Where the Vatican\'s emissions come from, 2022', 'Share of 15,890 t CO₂e. Its electricity is imported and reported as renewable, so it adds nothing here.', bars(mix, hi=['Vehicles (petrol and diesel)'], maxv=100), ['btr'],
       csv_href(['source', 'share_pct'], [[a, b] for a, b, c in mix]), 'vatican-ghg-sources-2022'),
