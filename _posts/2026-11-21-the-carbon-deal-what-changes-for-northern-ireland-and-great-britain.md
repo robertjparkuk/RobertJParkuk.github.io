@@ -106,7 +106,7 @@ Finished machines are not CBAM goods. Fabricated steelwork, tanks, tubes and fas
 
 Cement, rebar, sections, tube and some steel fixings are on the list; check each line by commodity code, because plenty of what a merchant sells is not. On default values and illustrative rates, chargeable Portland cement carries about £12 a tonne (roughly 30p on a 25kg bag) and ribbed rebar about £29 a tonne.
 
-Goods count when they arrive, not when they were ordered. Bringing them from Ireland can reach the £50,000 registration test quickly. A firm that expects to reach it within 30 days is registrable from the first load, and until regulations are made Irish cement counts towards it. EU-origin lines should then drop out; Turkish rebar bought through an Irish wholesaler will not.
+Goods count when they arrive, not when they were ordered. Bringing them from Ireland can reach the £50,000 registration test quickly. A firm that expects to reach it within 30 days is registrable from the first load, and whether Irish cement counts towards it until regulations are made is a customs question: take customs advice. EU-origin lines should then drop out; Turkish rebar bought through an Irish wholesaler will not.
 
 <p class="tool-link">Tool: <a href="{{ '/tools/dashboards/ni-construction-building.html' | relative_url }}">NI Construction and Building dashboard</a></p>
 </div>

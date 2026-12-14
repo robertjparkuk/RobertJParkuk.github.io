@@ -20,6 +20,9 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 | [Public affairs and communications](#public-affairs-and-communications) | Me alone |
 
 "Led by me" means I am your client manager and project lead from start to finish. You contract with me, and I engage the specialists as my subcontractors; the proposal names each one before work starts. See [who I work with]({{ '/working-with/' | relative_url }}).
+{% unless site.pi_cover and site.aml_supervised %}
+> **Opening shortly.** Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place. Until then, [book a free first call]({{ '/contact/' | relative_url }}) to talk through what you need.
+{% endunless %}
 
 ## CBAM and CSRD
 

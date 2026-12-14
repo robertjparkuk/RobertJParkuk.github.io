@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.93.2 — 14 December 2026 (pull request, for Robert to merge): weekly review panel fixes
+
+*Robert, 14 December 2026 (WORK): "build the fixes", on the 14 December review panel (pane https://claude.ai/artifact/GwrcYnm2uKpBxuUDFzDm1F; Master List card x-website-panel-20261214). The niobium EU CBAM line was already fixed in v0.93.1.*
+
+- **Republic-to-NI loads as a customs question.** Dropped "on my reading … they do" and similar wording; each page now says whether a load from Ireland or the EU into NI is a UK CBAM import is a customs question HMRC has not yet answered (Finance Act 2026 s.144(5)(a)), and to take customs advice: home page, CBAM and CSRD post (update box and import line), 2027 CBAM horizon (In brief, UK CBAM line, cases 1, 2 and 6), carbon deal post, Bolts and brackets, sample review (text, table, registration line), embodied v embedded, Construction post, Countdown (also fixes a comma splice), Exposure Tracker (short version and table row), save-local-agriculture ("outside the EU" removed), CBAM Desk (caveat first).
+- **Carbon price relief.** Bolts and brackets now matches the 2027 horizon: relief for EU CBAM paid is not settled under SI 2026/809.
+- **Launch gates.** "Opening shortly" note at the top of Services and Public sector; the sample review's full-review link and the CBAM Desk's "quoted in writing, holds 90 days" line now depend on both switches; the Site report reader's land-work call to action offers the free first call (registry entry added); the footer shows "All prices exclude VAT" only once both switches are true (VAT number unchanged). LAUNCH-GATES.md updated.
+- **Figures and dates.** Public investment on the drains post and public realm dashboard: the OBR March 2020 figures are now labelled as net fixed capital formation, with the wider PSNI figures (about 8% in the 1960s, about 2.1% since 2010-11, about 2.5% in 2023-24; OBR, August 2024). Fracking Repeal Bill Final Stage completed 30 November 2026 (Assembly bill page, read 14 December). ESOS phase 4 post: net zero element postponed to Phase 5, matching the 2 November post. Catholic dashboard emissions note now says tonnes; the Catholic post no longer says most NI manufacturers out-emit the Vatican. Public sector: "four more to follow" removed.
+
 ### v0.93.0 — 12 December 2026 (pull request, for Robert to merge): Learn explainer on the chemistry of a candle, timed for the Ri's show on 19 December
 
 *Robert, 12 December 2026 (WORK): "Must curate a theme to coincide with the RI in our series of briefing or learn."*
