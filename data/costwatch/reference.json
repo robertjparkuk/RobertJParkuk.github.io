@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-15",
+  "uk_cbam_illustrative": {
+    "published": "2026-10-16",
+    "status": "Illustrative only. HMRC says rates for 1 January to 31 March 2027 will be published before the end of 2026, then at the start of each quarter. Neither is a forecast or a liability.",
+    "uk_ets_price_gbp": 58.15,
+    "reduction_factor_2027": 0.975,
+    "rates": [
+      {"sector": "Iron and steel", "gbp_per_t": 9.69},
+      {"sector": "Aluminium", "gbp_per_t": 9.79},
+      {"sector": "Cement", "gbp_per_t": 8.78},
+      {"sector": "Hydrogen", "gbp_per_t": 9.24},
+      {"sector": "Fertiliser", "gbp_per_t": 1.45}
+    ],
+    "source": "HMRC, Carbon Border Adjustment Mechanism (CBAM): illustrative CBAM rates and worked example",
+    "source_url": "https://www.gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam/carbon-border-adjustment-mechanism-cbam-illustrative-cbam-rates-and-worked-example"
+  },
+  "ni_cfd": {
+    "status": "Northern Ireland has no Contracts for Difference scheme yet. DfE published the final design of the Renewable Electricity Price Guarantee on 19 September 2025 and expects the first auction in early 2027.",
+    "source": "Department for the Economy, final scheme design for the Renewable Electricity Price Guarantee",
+    "source_url": "https://www.economy-ni.gov.uk/news/archibald-publishes-final-scheme-design-renewable-electricity-price-guarantee"
+  }
+}
