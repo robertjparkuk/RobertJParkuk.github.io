@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
+
+*Robert, 10 December 2026 (WORK): "hard review from panels"; "heather, bracken, ferns, gorse etc?"; "Adding a section, how are these used in industry?"*
+
+- Replaced both PDFs (now 33 pages). Three-reviewer panel fixes: only NI has the lowest woodland cover in these islands (England 10% is below the Republic's 11.6%); hedge-law table corrected (Republic GAEC 8 and EIA screening; NI cutting ban is a farm-scheme rule, not statute; England and Wales Hedgerows Regulations described accurately); Japanese knotweed on NI Schedule 9 since 1985; Republic rhododendron listing (S.I. 477/2011); carbon-budget sums (54%, 1,199 ha); Balcas figure is group-wide; "five deer species" reduced to three established; strawberry tree at Lough Gill; black poplar seed from female trees; internal workflow notes removed; ask wording ("asks 4 and 5 need legislation").
+- Settled: the EU Nature Restoration Regulation does not apply in NI (not in Windsor Framework Annex 2).
+- New pages: heather, bracken, gorse and ferns (with a "garden or wild" note on rhododendron); what these plants are used for in farming, manufacturing and energy.
+- Post text: "lowest in these islands" now applies to NI only; hurley import share and NRP date wording aligned with the PDF; page count 33.
+- The scheduled LinkedIn post (22 December) repeats "the lowest in these islands" for both; it needs replacing before it goes out.
+
 ### v0.93.2 — 14 December 2026 (pull request, for Robert to merge): weekly review panel fixes
 
 *Robert, 14 December 2026 (WORK): "build the fixes", on the 14 December review panel (pane https://claude.ai/artifact/GwrcYnm2uKpBxuUDFzDm1F; Master List card x-website-panel-20261214). The niobium EU CBAM line was already fixed in v0.93.1.*
@@ -55,7 +65,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Blog listing showed CSS code.** `_posts/2026-12-10-focus-on-agriculture-december-2026.html` is a full HTML page (`layout: null`). Jekyll's automatic excerpt stopped inside its `<style>` block, so `/blog/` showed "@font-face{font-family:'Fraunces'…" as the summary. Added an `excerpt:` line (same text as `description:`). Same fix on `_posts/2026-12-15-terra-firma-supplement-digestate-and-the-soil.html`, which would have done the same on 15 December. Rule for any future `layout: null` post: give it an `excerpt:`.
 - **Hub-and-spoke diagram.** The label "→ fertiliser products out of the catchment" ran over the dashed line and touched the Food-waste plant box; now on two lines clear of both. Web page only; the PDFs are unchanged.
 
-### v0.92.0 — 10 December 2026 (pull request, for Robert to merge): native trees briefing, post scheduled for 22 December
+### v0.92.0 — 10 December 2026 (merged 10 December 22:30 on Robert's yes): native trees briefing, post scheduled for 22 December
 
 *Robert, 10 December 2026 (WORK): "So let's get this paper ready to publish."*
 
