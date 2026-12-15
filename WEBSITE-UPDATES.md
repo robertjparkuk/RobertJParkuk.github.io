@@ -34,6 +34,17 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Short links `/go/business-case/` (LinkedIn) and `/go/business-case-x/` (X), with UTM tags.
 - Site index lists the series and labels its posts.
 - `deploy.yml`: Friday deploys at 07:02 and 08:02 UTC, so an 08:00 UK post goes live at 08:02 in both GMT and BST. Summer posts should carry `+0100` in their date.
+### v0.99.0 — 15 December 2026 (pull request, for Robert to merge before 07:00 on 17 December): Terra Firma 03 to 05 and Young Explorer packs expanded after Robert's review
+
+*Robert, 15 December 2026 (WORK): make them all lose the massive split circle on the front page; make sure the Young Explorer packs have a printable PDF; get a panel to review each issue and add life cycles, pollution, clean-up, radar, watercourse ownership, penalties, Larne Lough and its mills, abstraction, watercress, Christmas tree species, Ballyboley, woods and hedges, hedge law, adverse possession, invasive species, clippings, hedge laying, wildlife, berries, hedgehogs and gorse fires.*
+
+- All 12 PDFs rebuilt (screen and print): the large split circle is gone from the covers (small logo kept; the mark stays on the back page). Print copies use outline-only figures with no dark fills.
+- Terra Firma 03 What Lies Beneath (25 pp): life of a contaminated site, typical pollution and waste crime figures, how contaminants behave underground, the investigation toolkit, radar and geophysics, remediation methods, links to watercourses.
+- Terra Firma 04 Burns, Sheughs and Rivers (21 pp): who owns a watercourse, temporary watercourses, penalties and recent cases, abstraction, growing watercress, Larne Lough and its burns, the old mills of the Larne area.
+- Terra Firma 05 Woods, Hedges and the Christmas Tree (23 pp): Christmas tree species and Ballyboley, feeding old trees to animals, holly and ivy, woods and their uses, planting a hedge (fuchsia's origin), hedge law and adverse possession (general information, see a solicitor), cutting and clippings, hedge laying, wildlife and rewilding, the DAERA invasive species consultation (closes noon 14 January 2027), gorse and wildfire.
+- Young Explorer packs: 13, 13 and 14 activities (was 10 each), new safety notes and "Did you know?" items.
+- 30 new infographics (95 across the six documents), in `assets/terra-firma/2026-12/`.
+- Panel points that could not be checked against a source were cut or softened; open items are listed in each briefing's "Known limits".
 
 ### v0.98.1 — 15 December 2026 (pull request, for Robert to merge): postcards as the share images for Focus on 9 to 11
 
