@@ -27,11 +27,13 @@ Every field, road and roof in Northern Ireland drains to a sheugh, a burn or a r
 
 </div>
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_kpis.png' | relative_url }}" alt="Burns, sheughs and rivers by the numbers: over 6,900 km of designated watercourses maintained by DfI Rivers; 45,000 properties at flood risk, 5.2% of the total (in red); 29% of river water bodies at good or high ecological status in 2024; 825 substantiated water pollution incidents in 2025." loading="lazy"><figcaption><strong>A big network, a wet climate and too few healthy rivers.</strong> Source: DfI Rivers Business Plan 2024–25 (designated length and flood risk; the Drainage Council page says over 6,800 km); DAERA water classification 2024 (27 February 2025); DAERA, NI Environmental Statistics Report (28 May 2026).</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_kpis.png' | relative_url }}" alt="Burns, sheughs and rivers by the numbers: over 6,900 km of designated watercourses maintained by DfI Rivers; 45,000 properties at flood risk, 5.2% of the total (highlighted); 29% of river water bodies at good or high ecological status in 2024; 825 substantiated water pollution incidents in 2025." loading="lazy"><figcaption><strong>A big network, a wet climate and too few healthy rivers.</strong> Source: DfI Rivers Business Plan 2024–25 (designated length and flood risk; the Drainage Council page says over 6,800 km); DAERA water classification 2024 (27 February 2025); DAERA, NI Environmental Statistics Report (28 May 2026).</figcaption></figure>
 
 ## 1. Burns, sheughs and rivers: the words and the network
 
 A **sheugh** (or sheuch) is a ditch or trench, the Scots word still in everyday use across Ulster ([Dictionary of the Scots Language](https://dsl.ac.uk/entry/snd/sheuch)). A **burn** is a stream. Between them and the big rivers, the Bann, Foyle, Lagan, Erne and Blackwater, lies a dense web of field drains, roadside ditches, culverts and small streams that carry rain off the land.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_journey.png' | relative_url }}" alt="The journey of a raindrop: rain, gutter or drain, sheugh (a ditch, highlighted), burn (a stream), river, lough, sea." loading="lazy"><figcaption><strong>Every drop goes somewhere.</strong> Source: Robert J. Park.</figcaption></figure>
 
 Northern Ireland is wet, low-lying in the middle and drained towards Lough Neagh, which takes water from much of the north's land area and empties through the Lower Bann to the sea. Most of the soils are slow-draining gleys (see [Terra Firma 02, The Living Skin]({{ '/terra-firma/the-living-skin/' | relative_url }})), so field drainage and ditches are what make much of the farmland workable.
 
@@ -39,9 +41,11 @@ In law, a **watercourse** is broadly any channel through which water flows, natu
 
 ## 2. Who looks after which watercourse
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_who.png' | relative_url }}" alt="Who looks after what: 1 designated watercourse, DfI Rivers; 2 undesignated sheugh or burn, the landowners along its banks (in red); 3 works affecting the flow need written consent from DfI Rivers; 4 pollution, NIEA hotline 0800 80 70 60; 5 public sewers, NI Water; 6 road drains, DfI Roads. Flooding Incident Line 0300 2000 100." loading="lazy"><figcaption><strong>Most of the network is somebody&#x27;s back field.</strong> Source: DfI, Drainage Council and Rivers maintenance pages; Drainage (NI) Order 1973; nidirect.</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_who.png' | relative_url }}" alt="Who looks after what: 1 designated watercourse, DfI Rivers; 2 undesignated sheugh or burn, the landowners along its banks (highlighted); 3 works affecting the flow need written consent from DfI Rivers; 4 pollution, NIEA hotline 0800 80 70 60; 5 public sewers, NI Water; 6 road drains, DfI Roads. Flooding Incident Line 0300 2000 100." loading="lazy"><figcaption><strong>Most of the network is somebody's back field.</strong> Source: DfI, Drainage Council and Rivers maintenance pages; Drainage (NI) Order 1973; nidirect.</figcaption></figure>
 
 **Designated watercourses** are those the Drainage Council, an independent body set up in 1947, has decided should be maintained at public expense. It must be satisfied that the work needed is beyond what landowners could do and that public money would be good value. Over 6,800 km of watercourses and 26 km of sea defences have been designated since 1947, and the Council can also de-designate them ([DfI, Drainage Council](https://www.infrastructure-ni.gov.uk/node/733)). DfI Rivers maintains them, along with its river and sea defences and 11 river control structures, and runs over 135 river-level gauging stations ([DfI](https://www.infrastructure-ni.gov.uk/articles/dfi-rivers-overview)).
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_network.png' | relative_url }}" alt="Two cards: designated watercourses, 6,800 to 6,900 km plus 26 km of sea defences, maintained by DfI Rivers; undesignated sheughs, burns and streams (highlighted), the great majority of the network, maintained by riparian landowners, with no published total length." loading="lazy"><figcaption><strong>The state looks after the minority of the network.</strong> Source: DfI, Drainage Council (node/733); DfI Rivers Business Plan 2024–25.</figcaption></figure>
 
 **Undesignated watercourses**, the great majority by length, are the responsibility of the **riparian landowners**: those whose land borders them. DfI Rivers has powers to require a landowner to remove a blockage that is causing flooding ([DfI](https://www.infrastructure-ni.gov.uk/articles/rivers-maintenance-and-flood-management)). In practice a riparian owner should:
 
@@ -49,6 +53,8 @@ In law, a **watercourse** is broadly any channel through which water flows, natu
 - not obstruct, divert or pollute the flow, or put garden waste, soil or rubble on the bank;
 - accept water flowing onto their land from upstream, and let it flow on naturally;
 - get consent before any works that affect the flow (section 3).
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_riparian.png' | relative_url }}" alt="Two checklists for riparian owners. Should: keep the channel and grilles clear; accept and pass on the flow; keep slurry, silage effluent and rubble out; get DfI Rivers&#x27; consent before works. Never without consent: culvert or infill, bridge or build in the channel, divert or dam, dump on the bank." loading="lazy"><figcaption><strong>If it runs along your land, it is probably yours.</strong> Source: DfI, Rivers maintenance and flood management; Drainage (NI) Order 1973, Schedule 6; Water (NI) Order 1999. General information, not legal advice.</figcaption></figure>
 
 **Other players:** NI Water runs public sewers and the treatment works; DfI Roads looks after road drainage; NIEA, part of DAERA, regulates pollution and water quality; councils deal with planning, emergency response and some public-health nuisances. When a field floods, it can take a phone call to work out whose problem it is. The **Flooding Incident Line, 0300 2000 100**, takes reports for all of them, any time.
 
@@ -61,6 +67,8 @@ In law, a **watercourse** is broadly any channel through which water flows, natu
 | Water Framework and Floods regulations (NI) | River basin management plans and flood risk management plans on six-year cycles, made under NI regulations that implemented the EU Water Framework and Floods Directives | DAERA (water quality); DfI (flooding) |
 | Planning Act (NI) 2011 and regional planning policy | Flood risk tested at planning; a strong presumption against culverting or building in floodplains except where policy allows | Councils, with DfI Rivers consulted |
 | Common law | Riparian rights and duties: to receive the flow, pass it on, and not obstruct or pollute it | Neighbours, through the courts |
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_law.png' | relative_url }}" alt="Five laws and who enforces them: Drainage (NI) Order 1973, DfI Rivers; Water (NI) Order 1999, NIEA; Water Framework and Floods regulations, DAERA and DfI; Planning Act (NI) 2011, councils; common law riparian rights, the courts." loading="lazy"><figcaption><strong>Five layers of law, four enforcers.</strong> Source: Legislation as listed; DfI and DAERA guidance. General information, not legal advice.</figcaption></figure>
 
 **Culverts.** Putting a stream in a pipe saves land but creates a choke point: when a culvert blocks with branches or rubbish, water backs up and floods whatever is upstream. Policy now leans heavily against new culverting, and any culvert needs DfI Rivers' consent; DfI Rivers' own targets include repairing designated culverts each year (Rivers Business Plan 2024–25). If you own a culvert inlet, keep its grille clear, especially before and during storms.
 
@@ -77,23 +85,37 @@ Flooding comes from four directions, and often more than one at once:
 - **Surface water:** rain that cannot soak away runs off roads, roofs and compacted fields faster than drains can take it.
 - **Sewers and culverts:** pipes that are full, blocked or too small.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_floods.png' | relative_url }}" alt="Four sources of flooding: rivers (highlighted), the sea, surface water, and sewers and culverts." loading="lazy"><figcaption><strong>Flooding comes from four directions.</strong> Source: DfI Rivers; Flood Risk Management Plan 2021–2027.</figcaption></figure>
+
 **The floods of autumn 2023.** From 26 October to 1 November 2023, heavy rain at more than 200% of the monthly average flooded parts of Newry, Downpatrick, Portadown and Newcastle. The cross-departmental review made 22 recommendations ([DfI, 30 July 2024](https://www.infrastructure-ni.gov.uk/news/review-flooding-south-east-published)).
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_2023.png' | relative_url }}" alt="The floods of autumn 2023 in four cards: 26 October to 1 November 2023 (highlighted); rain at more than 200% of the monthly average; Newry, Downpatrick, Portadown and Newcastle hit; a review published on 30 July 2024 made 22 recommendations." loading="lazy"><figcaption><strong>The floods of autumn 2023.</strong> Source: DfI, Review of flooding in the south-east, 30 July 2024.</figcaption></figure>
 
 **Where the risk sits.** DfI puts about 45,000 properties, 5.2% of the total, at risk from rivers, the sea or surface water. In Belfast up to 1,500 properties are at risk from a 1-in-200-year event, which could rise to over 7,300 by 2120 as sea levels rise; about 1,100 properties in Newry and about 385 in Portadown are subject to flood risk (DfI Rivers Business Plan 2024–25). The second-cycle Flood Risk Management Plan, published on 20 December 2021, focuses on 12 areas of significant flood risk and runs to 2027 ([DfI](https://www.infrastructure-ni.gov.uk/news/mallon-publishes-second-cycle-flood-risk-management-plan-2021-27)); the third cycle is due to follow it.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_risk.png' | relative_url }}" alt="Bar chart of properties at flood risk: Belfast up to 1,500 from a 1-in-200-year event today, rising to over 7,300 by 2120 with sea-level rise (highlighted); Newry about 1,100; Portadown about 385. Across NI about 45,000 properties, 5.2%." loading="lazy"><figcaption><strong>Where the risk sits, and where it is heading.</strong> Source: DfI Rivers Business Plan 2024–25.</figcaption></figure>
+
 **What helps.** Hard defences protect towns, but much of the answer is upstream: keeping ditches and culverts clear, leaving room for rivers in floodplains, slowing water on the hills with rewetted peat and trees, and soil that is not compacted, so rain soaks in rather than runs off (see [Terra Firma 01]({{ '/terra-firma/peat-and-the-bog/' | relative_url }}) and [02]({{ '/terra-firma/the-living-skin/' | relative_url }})). DfI's capital budget for 2024–25 included £9.0m for Belfast tidal flood defences and £0.175m for the Homeowner Flood Protection Grant scheme, which helps eligible householders fit flood doors and barriers (Rivers Business Plan 2024–25).
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_upstream.png' | relative_url }}" alt="What helps, from hill to town: rewetted peat and trees on the hills (highlighted); uncompacted soil in fields; clear sheughs and culverts; room for rivers in floodplains; hard defences in towns." loading="lazy"><figcaption><strong>Slow the water where it falls.</strong> Source: Robert J. Park; see Terra Firma 01 and 02.</figcaption></figure>
 
 ## 5. What state are the rivers in?
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_status.png' | relative_url }}" alt="Bar chart of ecological status in 2024: 131 of 450 river water bodies good or high (29%, in red) and 319 moderate or worse; 5 of 21 lake water bodies good (24%) and 16 moderate or worse." loading="lazy"><figcaption><strong>Fewer than a third of rivers are in good health.</strong> Source: DAERA, Northern Ireland Water Classification Statistics Report 2024 (27 February 2025).</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_status.png' | relative_url }}" alt="Waffle charts of ecological status in 2024: 131 of 450 river water bodies at good or high (29%, highlighted squares), and 5 of 21 lake water bodies good (24%)." loading="lazy"><figcaption><strong>Fewer than a third of rivers are in good health.</strong> Source: DAERA, Northern Ireland Water Classification Statistics Report 2024 (27 February 2025).</figcaption></figure>
 
 **River health.** In 2024, 131 of Northern Ireland's 450 river water bodies (29%) were at good or high ecological status, and 5 of 21 lake water bodies (24%). Under the classification rules, no surface water body can reach better than moderate overall status, because of chemicals that are found everywhere and persist for decades ([DAERA, 27 February 2025](https://www.daera-ni.gov.uk/news/northern-ireland-water-classification-statistics-report-2024-released)).
 
 **Pollution.** In 2025, 1,780 water pollution incidents were reported to NIEA, and 825 (46%) were substantiated as affecting the quality of the receiving water ([DAERA, 28 May 2026](https://www.daera-ni.gov.uk/news/northern-ireland-environmental-statistics-report-released-280526)). Common causes are slurry and silage effluent, oil, sewage, and construction silt.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_pollution.png' | relative_url }}" alt="Water pollution incidents in 2025: 1,780 reported and 825 substantiated (46%, highlighted). Common causes: slurry and silage effluent, oil, sewage, construction silt." loading="lazy"><figcaption><strong>Pollution is reported every day.</strong> Source: DAERA, NI Environmental Statistics Report (28 May 2026).</figcaption></figure>
+
 **Nutrients and Lough Neagh.** The blue-green algae blooms on Lough Neagh, worst in 2023, are driven by excess phosphorus and nitrogen from agriculture, wastewater treatment works, domestic septic tanks and industry, together with record water temperatures and invasive zebra mussels that make the water clearer. The Executive approved the Lough Neagh Report and 37-point Action Plan in July 2024; DAERA reports 23 actions delivered and 14 in progress ([DAERA](https://www.daera-ni.gov.uk/articles/action-being-taken-address-issues-lough-neagh), page updated 16 November 2026). Phosphorus is where soil meets water: see [Terra Firma 02]({{ '/terra-firma/the-living-skin/' | relative_url }}) on the draft Nutrients Action Programme.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_neagh.png' | relative_url }}" alt="Lough Neagh: six drivers of blue-green algae blooms (agriculture highlighted, wastewater works, septic tanks, industry, record water temperatures, zebra mussels); the 37-point Action Plan approved in July 2024, with 23 actions reported delivered." loading="lazy"><figcaption><strong>Lough Neagh: many sources, one lough.</strong> Source: DAERA, Lough Neagh: action being taken; Lough Neagh Report and Action Plan (July 2024).</figcaption></figure>
+
 **Sewage and septic tanks.** NI Water treats about 360 million litres of wastewater a day and says funding since 2024 has fallen well below plan, constraining some new housing and business connections; it expects to seek about £3 billion for 2028 to 2033 ([Water Magazine, 16 October 2026](https://www.watermagazine.co.uk/2026/10/16/ni-water-warns-wastewater-capacity-is-restricting-development/), secondary, reporting NI Water). A risk assessment for the Office for Environmental Protection found most wastewater assets at low or medium risk, but rated around 40% of the septic tanks it modelled as high risk, with hotspots in the north-west around the Foyle, Faughan, Roe and Owenkillew ([OEP, March 2026](https://www.theoep.org.uk/sites/default/files/investigations-files/OEP_NI_Wastewater_Risk_Assessment_OEP%20Mar26_.pdf)).
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_septic.png' | relative_url }}" alt="Waffle chart: about 40 in every 100 septic tanks modelled were rated high risk. Beside it: NI Water treats about 360 million litres a day and expects to seek about £3 billion for 2028 to 2033 (highlighted)." loading="lazy"><figcaption><strong>Sewage: the hidden half of the problem.</strong> Source: Office for Environmental Protection, NI wastewater risk assessment (March 2026); Water Magazine, 16 October 2026 (secondary, reporting NI Water).</figcaption></figure>
 
 ## 6. Building near water
 
@@ -106,6 +128,8 @@ This is general information, not legal advice. For a specific site, take advice 
 
 ## 7. What it means for you
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_you.png' | relative_url }}" alt="What it means for you, in five cards: householders, landowners and farmers, developers, councils, and everyone (highlighted, with the pollution hotline 0800 80 70 60 and the Flooding Incident Line 0300 2000 100)." loading="lazy"><figcaption><strong>One action each.</strong> Source: Robert J. Park.</figcaption></figure>
+
 - **Householders:** know whether your home is in a flood risk area, sign up for flood warnings where available, keep gullies and garden drains clear, and check your insurance. If you have a septic tank, have it emptied and checked regularly.
 - **Landowners and farmers:** if a sheugh or burn runs along your land, its upkeep is probably yours. Keep it clear, keep slurry and silage effluent out of it, and talk to DfI Rivers before any works. Leaving an uncultivated strip along the bank protects both water quality and the bank.
 - **Developers:** check flood maps and sewer capacity before buying land. A Schedule 6 consent takes time; build it into the programme.
@@ -113,6 +137,8 @@ This is general information, not legal advice. For a specific site, take advice 
 - **Everyone:** report pollution to the NIEA hotline, 0800 80 70 60, and flooding to 0300 2000 100.
 
 Robert J. Park works on water, waste and environmental compliance with collaborators, including pollution risk on farms and industrial sites and how water quality rules interact with planning and nutrients. The first call is free: [robert@robertjpark.co.uk](mailto:robert@robertjpark.co.uk) or 07450 349480.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_plans.png' | relative_url }}" alt="Timeline of plans: December 2021 Flood Risk Management Plan 2021–27 covering 12 areas; October 2023 south-east floods; July 2024 flood review and Lough Neagh plan; June 2026 river plan main-issues consultation closed; 2027 third flood plan due; 2028 to 2033 River Basin Management Plan cycle 4 and NI Water price control (highlighted)." loading="lazy"><figcaption><strong>The next plans are being written now.</strong> Source: DfI (FRMP, 20 December 2021); DAERA (RBMP consultation, closed 18 June 2026). No publication date for the third flood plan found.</figcaption></figure>
 
 ## 8. Questions for DfI and DAERA
 

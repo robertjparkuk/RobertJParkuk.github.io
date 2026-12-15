@@ -13,7 +13,7 @@ image: /assets/creatives/2026-12-young-explorer-03-what-lies-beneath/card-1200x6
 
 ## The big idea
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/beneath_spr.png' | relative_url }}" alt="Source, pathway, receptor: three boxes linked by arrows. Source (in red): oil, tar, metals, asbestos, solvents. Pathway: dust, soil on hands, vapour, water. Receptor: people, groundwater, rivers, livestock, buildings. Break any one link and the risk goes." loading="lazy"><figcaption><strong>Break one link and the risk goes.</strong> Source: Land Contamination: Risk Management (LCRM), Environment Agency, used by NIEA (DAERA, node/370200).</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/beneath_spr.png' | relative_url }}" alt="Source, pathway, receptor: three boxes linked by arrows. Source (highlighted): oil, tar, metals, asbestos, solvents. Pathway: dust, soil on hands, vapour, water. Receptor: people, groundwater, rivers, livestock, buildings. Break any one link and the risk goes." loading="lazy"><figcaption><strong>Break one link and the risk goes.</strong> Source: Land Contamination: Risk Management (LCRM), Environment Agency, used by NIEA (DAERA, node/370200).</figcaption></figure>
 
 **The ground under your feet remembers everything people did on it.** Old gasworks, mills, garages and rubbish tips can leave things behind in the soil and water, sometimes for a hundred years or more. Scientists call this **contaminated land**. But something in the ground only does harm when three things line up:
 
@@ -28,6 +28,8 @@ These notes link the Terra Firma briefing to the place you live, and to geograph
 **Teachers, schools and group leaders:** email [hello@robertjpark.co.uk](mailto:hello@robertjpark.co.uk) with questions, ideas, or for a version for your own place. Children: please ask an adult to email for you.
 
 ## Stay safe first
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_beneath_safe.png' | relative_url }}" alt="Six safety rules: never dig on land you don&#x27;t know (highlighted); stay off building sites and old tips; gloves on and wash hands after; never touch oil, drums or strange liquids; never drink filtered water; tell an adult what you find." loading="lazy"><figcaption><strong>Stay safe first.</strong> Source: Robert J. Park. Follow your own risk assessment.</figcaption></figure>
 
 - Never dig, poke or play on old dumps, building sites, derelict factories, or ground with strange colours, an oily sheen or a chemical smell.
 - Don't touch drums, pipes, broken sheets of old roofing or anything you can't name. Tell an adult.
@@ -67,6 +69,8 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **What you learn:** clean-up doesn't always mean removing everything. It means breaking the chain.  
 **Adult job:** help with scissors; choose the story.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_beneath_chain.png' | relative_url }}" alt="A paper chain of three links, SOURCE (highlighted), PATHWAY and RECEPTOR, with scissors showing where to cut, and three ways to break it: stop the leak, put a barrier in the ground, protect the stream bank." loading="lazy"><figcaption><strong>Break the chain and the danger stops.</strong> Source: Robert J. Park, after the source–pathway–receptor model.</figcaption></figure>
+
 ### 2. Map detective (geography, history)
 
 **You need:** an old map of your town (PRONI's free Historical Maps viewer on nidirect, the library or a local history group can help) and a modern map.  
@@ -81,12 +85,16 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **What you learn:** water races through sand and crawls through clay. Fast ground is a fast **pathway** for pollution to reach a river or a well, which is why scientists map the layers under a site.  
 **Adult job:** poke the holes; choose clean soil; hands washed afterwards.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_beneath_fastslow.png' | relative_url }}" alt="Two cards comparing sand, a fast pathway (highlighted), and clay soil, a slow pathway, with a blank table for children to record how long water takes to drip through each cup." loading="lazy"><figcaption><strong>Fast and slow ground.</strong> Source: Robert J. Park. Activity 3.</figcaption></figure>
+
 ### 4. Filter the pollution (science)
 
 **You need:** a cut-off plastic bottle turned upside down (an adult cuts it), cotton wool, gravel, sand, a little aquarium charcoal from a pet shop, muddy water with a few drops of food colouring.  
 **Do:** layer cotton wool, charcoal, sand and gravel in the bottle. Pour the coloured muddy water through and collect it in a cup. Is it clearer? Try it again with the charcoal taken out.  
 **What you learn:** real clean-ups use barriers and filters like this to stop pollution reaching rivers. Charcoal grabs on to some chemicals; engineers use a cousin of it called activated carbon.  
 **Adult job:** cut the bottle. **Never drink the water, even if it looks clean.**
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_beneath_filter.png' | relative_url }}" alt="Diagram of an upside-down cut bottle filter with four layers from the top: gravel, sand, charcoal (highlighted) and cotton wool, with a checklist of steps beside it and the rule never to drink the water." loading="lazy"><figcaption><strong>Build a pollution filter.</strong> Source: Robert J. Park. Activity 4.</figcaption></figure>
 
 ### 5. Plants that clean (biology)
 
@@ -102,6 +110,8 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **What you learn:** not all hidden hazards come from people. About one in five homes in Northern Ireland is in an area where a radon test is advised. Radon is natural, and a simple test tells a family whether anything needs doing.  
 **Adult job:** help find the official map.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_beneath_radon.png' | relative_url }}" alt="Five house icons, one highlighted: about one in five NI homes is in an area where a radon test is advised." loading="lazy"><figcaption><strong>Invisible gas from the rocks.</strong> Source: Public Health England and British Geological Survey radon map for NI (2015); nidirect.</figcaption></figure>
+
 ### 7. Be the planner (citizenship, geography)
 
 **You need:** paper, pens, a group of 3 to 5.  
@@ -116,12 +126,16 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **What you learn:** about three in five homes in Northern Ireland heat with oil. A leaking tank is the pollution a family is most likely to meet, and cleaning it up can cost many thousands of pounds.  
 **Adult job:** lead the check; keep children away from the fill pipe and any spill. If you smell oil, ring your oil supplier or the NIEA pollution hotline, 0800 80 70 60.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_beneath_oil.png' | relative_url }}" alt="Diagram of a home heating oil tank on a firm base with a bund around it (highlighted dashed line), and a five-point look-only checklist for children with an adult." loading="lazy"><figcaption><strong>Oil tank check: look, never touch.</strong> Source: Robert J. Park. Activity 8.</figcaption></figure>
+
 ### 9. Street-name hunt (history, language)
 
 **You need:** a street map of your town or village, or a walk with an adult.  
 **Do:** list street, road and lane names that tell you about the past: Gasworks, Mill, Forge, Tannery, Brick, Quarry, Pottery, Dock, Rope, Station. Mark them on the map.  
 **What you learn:** place names are clues. A desk study often starts with exactly this kind of list.  
 **Adult job:** plan a safe route on pavements; stay off private land and building sites.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_beneath_names.png' | relative_url }}" alt="Ten street-name clue cards: Gasworks, Mill, Forge, Tannery, Brick, Quarry, Pottery, Dock, Rope, Station, each with what the old industry did." loading="lazy"><figcaption><strong>Street names are clues.</strong> Source: Robert J. Park. Activity 9.</figcaption></figure>
 
 ### 10. Ground memories (history, community)
 

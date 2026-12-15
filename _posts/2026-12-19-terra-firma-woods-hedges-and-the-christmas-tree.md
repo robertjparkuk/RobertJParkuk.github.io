@@ -27,11 +27,11 @@ For one week a year, a tree stands in most living rooms in Northern Ireland. Thi
 
 </div>
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_kpis.png' | relative_url }}" alt="Woods and hedges by the numbers: 8.6% woodland cover, the lowest in these islands (in red); 119,000 hectares of woodland, just over half conifer, in 2025; 384 hectares planted a year in 2020 to 2024 against about 900 needed; 113,648 km of hedgerow in 2007." loading="lazy"><figcaption><strong>The least wooded corner of these islands, held together by its hedges.</strong> Source: Forest Research, Forestry Statistics 2025; Woodland Trust NI summary, June 2025 (secondary); DAERA, Forests for Our Future (2020); hedgerow length from a ministerial answer as reported in the press (secondary).</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_kpis.png' | relative_url }}" alt="Woods and hedges by the numbers: 8.6% woodland cover, the lowest in these islands (highlighted); 119,000 hectares of woodland, just over half conifer, in 2025; 384 hectares planted a year in 2020 to 2024 against about 900 needed; 113,648 km of hedgerow in 2007." loading="lazy"><figcaption><strong>The least wooded corner of these islands, held together by its hedges.</strong> Source: Forest Research, Forestry Statistics 2025; Woodland Trust NI summary, June 2025 (secondary); DAERA, Forests for Our Future (2020); hedgerow length from a ministerial answer as reported in the press (secondary).</figcaption></figure>
 
 ## 1. The Christmas tree: real or artificial?
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_xmas.png' | relative_url }}" alt="Bar chart of the carbon footprint of a 2 m Christmas tree: real tree chipped or burned about 3.5 kg CO2 (in red); real tree to landfill about 16 kg; artificial tree about 40 kg. An artificial tree needs about 11 years of use to match a chipped real tree each year." loading="lazy"><figcaption><strong>What you do in January matters as much as what you buy.</strong> Source: Carbon Trust, as quoted by the British Christmas Tree Growers Association (trade body; secondary).</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_xmas.png' | relative_url }}" alt="Bar chart of the carbon footprint of a 2 m Christmas tree: real tree chipped or burned about 3.5 kg CO2 (highlighted); real tree to landfill about 16 kg; artificial tree about 40 kg." loading="lazy"><figcaption><strong>What you do in January matters as much as what you buy.</strong> Source: Carbon Trust, as quoted by the British Christmas Tree Growers Association (trade body; secondary).</figcaption></figure>
 
 The carbon question has a clear answer, once you know what happens to the tree afterwards. The Carbon Trust's figures, as published by the British Christmas Tree Growers Association, are:
 
@@ -45,6 +45,8 @@ The carbon question has a clear answer, once you know what happens to the tree a
 
 **The arithmetic.** At 40 kg, an artificial tree has to replace about eleven chipped real trees, or two or three landfilled ones, before it comes out ahead. Keep a plastic tree for ten years or more and it can be the lower-carbon choice; buy a new one every few years and it never will be. A real tree grown in Ireland and bought close to home keeps its transport footprint small.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_breakeven.png' | relative_url }}" alt="Icon chart: one artificial tree at about 40 kg CO2 equals about 11 chipped real trees at 3.5 kg each (highlighted icons), or about two and a half landfilled real trees at 16 kg each." loading="lazy"><figcaption><strong>The break-even arithmetic.</strong> Source: Robert J. Park, from Carbon Trust figures as quoted by the BCTGA (secondary).</figcaption></figure>
+
 **The other things that matter.**
 
 - **A tree in a pot** can go outside after Christmas and come back in next year, if it is kept watered and is not left indoors for more than a week or two.
@@ -52,15 +54,27 @@ The carbon question has a clear answer, once you know what happens to the tree a
 - **Plant health.** Conifers are among the plants that EU plant-health rules, which apply in NI under the Windsor Framework, treat most strictly. A household buying from a local seller need not worry; anyone bringing trees in bulk from Great Britain should check [DAERA's current rules](https://www.daera-ni.gov.uk/articles/import-and-export-plants) before ordering.
 - **Do not plant your Christmas tree in the countryside.** Spruce and fir are not native here, and a garden or a pot is the place for them.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_treefacts.png' | relative_url }}" alt="Four Christmas tree facts: a farm crop, mostly Nordmann fir and Norway spruce; ten to twelve years to reach selling height (highlighted); a potted tree can go back outside if indoors no more than a week or two; spruce and fir are not native, so do not plant them in the countryside." loading="lazy"><figcaption><strong>Grown, not wild.</strong> Source: Soil Association, as cited by the BCTGA (secondary); Robert J. Park.</figcaption></figure>
+
 **In January.** Take off every decoration, hook and bit of tinsel, then use your council's garden waste collection or a household recycling centre; most councils chip the trees into compost or mulch. Artificial trees cannot go in garden waste and are hard to recycle, so keep them in use for as long as possible.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_january.png' | relative_url }}" alt="Two flows. The good route: decorations off, council collection or recycling centre, chipped (highlighted), mulch or compost. The bad route: black bin, landfill, rots without air making methane, about 16 kg CO2, more than four times the footprint." loading="lazy"><figcaption><strong>In January: chip it, never bin it.</strong> Source: Robert J. Park, from Carbon Trust figures as quoted by the BCTGA (secondary). Check your council for dates.</figcaption></figure>
 
 ## 2. Woodland: the least wooded corner of these islands
 
 **How much.** Northern Ireland had 119,000 hectares of woodland at 31 March 2025, 8.6% of its land, of which 62,000 hectares was conifer ([Forest Research, Forestry Statistics 2025](https://www.forestresearch.gov.uk/tools-and-resources/statistics/forestry-statistics/)). That is the lowest in these islands. The Republic is at 11.6% (fourth National Forest Inventory, 2022), England 10%, Wales 15% and Scotland 19% (Woodland Trust, 14 October 2025, secondary). Ireland was about 80% woodland 6,000 years ago and about 1% in 1900; almost all of today's woodland was planted.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_cover.png' | relative_url }}" alt="Bar chart of woodland cover: Northern Ireland 8.6% (highlighted), England 10%, Republic of Ireland 11.6%, Wales 15%, Scotland 19%." loading="lazy"><figcaption><strong>The least wooded corner of these islands.</strong> Source: Forest Research, Forestry Statistics 2025; Republic: National Forest Inventory 2022; via Woodland Trust summary for GB nations (secondary).</figcaption></figure>
+
 **The targets.** DAERA's first Tree Planting Action Plan, published on 7 July 2026, supports 12% forest cover by 2050. The Environmental Improvement Plan target is at least 9%, about 124,000 hectares, by 2030 (Nature Recovery Strategy, 27 October 2026, p. 31). *Forests for Our Future* (March 2020) set the aim of 9,000 hectares of new woodland by 2030. The Republic's target is 18% by 2050.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_targets.png' | relative_url }}" alt="Line chart of woodland cover targets: Northern Ireland from 8.6% in 2025 to 9% by 2030 and 12% by 2050 (red line); the Republic from 11.6% in 2022 to 18% by 2050 (dashed grey line)." loading="lazy"><figcaption><strong>Targets: 9% by 2030, 12% by 2050.</strong> Source: DAERA, Tree Planting Action Plan (7 July 2026) and Nature Recovery Strategy (27 October 2026); Forest Research (2025); Republic: National Forest Inventory and forestry strategy.</figcaption></figure>
+
 **The pace.** NI planted about 384 hectares a year in 2020 to 2024, against about 900 a year needed (Woodland Trust NI summary, June 2025, secondary), and the Forest Service's own annual target is 600 hectares. The gap is widening each year it is not closed.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_pace.png' | relative_url }}" alt="Bar chart of new woodland a year: about 384 hectares planted a year in 2020 to 2024 (highlighted), against a Forest Service target of 600 and about 900 needed for 9,000 hectares by 2030." loading="lazy"><figcaption><strong>Planting is running at well under half the pace needed.</strong> Source: Woodland Trust NI summary, June 2025 (secondary); DAERA, Forests for Our Future (March 2020).</figcaption></figure>
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_mix.png' | relative_url }}" alt="Stacked bar of NI&#x27;s 119,000 hectares of woodland: 62,000 hectares conifer (52%) and about 57,000 broadleaf (48%, highlighted)." loading="lazy"><figcaption><strong>Just over half conifer.</strong> Source: Forest Research, Forestry Statistics 2025. Broadleaf area by subtraction.</figcaption></figure>
 
 **What woods do for land.** Trees hold soil on slopes, slow water off the hills (see [Terra Firma 04]({{ '/terra-firma/burns-sheughs-and-rivers/' | relative_url }})), store carbon as they grow and give shelter to stock and wildlife. Planting the wrong tree in the wrong place does harm: conifers on deep peat dry it out and release more carbon than the trees store (see [Terra Firma 01]({{ '/terra-firma/peat-and-the-bog/' | relative_url }})).
 
@@ -68,7 +82,7 @@ The full story of the island's native trees, species by species, with the case f
 
 ## 3. Hedges: where the native trees live now
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_hedges.png' | relative_url }}" alt="A calendar strip: March to August in red, no hedge cutting for farmers claiming support and nests protected by law; September to February in black, the cutting season." loading="lazy"><figcaption><strong>When hedges can be cut in Northern Ireland.</strong> Source: DAERA hedge cutting guidance (7 July 2025); Wildlife (NI) Order 1985. In the Republic the March to August ban is in law for everyone (Wildlife Act 1976, s.40).</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_hedges.png' | relative_url }}" alt="A calendar strip: March to August highlighted, no hedge cutting for farmers claiming support and nests protected by law; September to February, the cutting season." loading="lazy"><figcaption><strong>When hedges can be cut in Northern Ireland.</strong> Source: DAERA hedge cutting guidance (7 July 2025); Wildlife (NI) Order 1985. In the Republic the March to August ban is in law for everyone (Wildlife Act 1976, s.40).</figcaption></figure>
 
 **How much.** NI had about 113,648 km of hedgerow in 2007, from the last full countryside survey; a 2023–24 survey is due to report (figure from a ministerial answer as reported in the press; secondary). Hawthorn, blackthorn, hazel, holly, ash and elder make up most of it. For many birds, bats and insects, the hedge is the woodland.
 
@@ -82,13 +96,19 @@ The full story of the island's native trees, species by species, with the case f
 | Hedgerow trees | No felling trees over 1.5 m girth without permission, unless for safety (FSS 3); felling licences under the Forestry Act (NI) 2010 and Tree Preservation Orders under the Planning Act (NI) 2011 apply on top | Farmers; everyone for licences and TPOs |
 | Roadside | The landowner keeps the hedge back from the road; DfI can serve a notice under Article 50 of the Roads (NI) Order 1993 | Landowners next to public roads |
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_rules.png' | relative_url }}" alt="Comparison table of hedge rules in Northern Ireland and the Republic: cutting ban, hedge removal, hedgerow law, big hedgerow trees and nests." loading="lazy"><figcaption><strong>Hedge rules either side of the border.</strong> Source: DAERA hedge cutting guidance (7 July 2025) and Farm Sustainability Standards (2026); Wildlife (NI) Order 1985; Forestry Act (NI) 2010; Wildlife Act 1976 (Ireland); Republic GAEC 8. General information, not legal advice.</figcaption></figure>
+
 **Across the border.** The Republic bans cutting vegetation on uncultivated land, including hedges, from 1 March to 31 August in law, under section 40 of the Wildlife Act 1976, for everyone. Farmers claiming support may not remove hedges except in listed cases, and since 2023 must replace any removed at twice the length.
 
 **Now is the cutting season.** From September to February, flails are out on every country road. The single biggest gain for wildlife is not new hedge but taller, wider hedge: cut every two or three years rather than every year, leave saplings to grow into hedgerow trees, and replace dying ash with oak, rowan, crab apple and wild cherry. DAERA's Farming with Nature scheme pays to plant new hedges but nothing for managing old ones (see [*Who cuts the hedge?*]({{ '/blog/2026/11/who-cuts-the-hedge-northern-ireland/' | relative_url }})).
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_hedgeprofile.png' | relative_url }}" alt="Two hedge profiles: on the left a hedge flailed hard every year, flat-topped and thin at the base; on the right a hedge cut every two or three years, taller and wider, with flowers, berries and a hedgerow tree growing up out of it (highlighted)." loading="lazy"><figcaption><strong>Taller and wider beats longer.</strong> Source: Robert J. Park, after DAERA hedge guidance. Diagram, not to scale.</figcaption></figure>
+
 **Holly and ivy.** Both are native, and both matter in winter: holly berries and ivy flowers and berries feed birds and insects when little else does. Ivy does not strangle a healthy tree. Cut holly for the house from your own garden, not from a hedge or wood you do not own.
 
 ## 4. What is pressing on trees and hedges
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_pressures.png' | relative_url }}" alt="Six pressures on trees and hedges: ash dieback, about £80.9 million a year (highlighted); deer with no baseline count; grey squirrel bark stripping; ammonia, 93.2% of nitrogen-sensitive habitat over the critical level against 30.1% UK-wide; annual flailing; invasive rhododendron and cherry laurel." loading="lazy"><figcaption><strong>What is pressing on trees and hedges.</strong> Source: DAERA ash dieback page (22 October 2025) and invasive species consultation; Woodland Trust summary, June 2025 (secondary).</figcaption></figure>
 
 | Pressure | What the evidence says |
 |---|---|
@@ -99,7 +119,11 @@ The full story of the island's native trees, species by species, with the case f
 | Flailing | Cutting hedges hard every year, at the same height, thins them at the base and leaves no flowers or berries |
 | Invasive plants | Rhododendron and cherry laurel shade out native woodland; DAERA's consultation on invasive species pathway action plans closes on 14 January 2027 |
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_ammonia.png' | relative_url }}" alt="Bar chart: 93.2% of NI&#x27;s mapped nitrogen-sensitive habitat exceeded the ammonia critical level for lichens and mosses in 2020 (highlighted), against 30.1% for the UK." loading="lazy"><figcaption><strong>Ammonia: Northern Ireland's hidden pressure on woods.</strong> Source: Woodland Trust summary, June 2025 (secondary), from the UK critical loads data.</figcaption></figure>
+
 ## 5. What it means for you
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_you.png' | relative_url }}" alt="What it means for you, in four cards: households (highlighted), landowners and farmers, councils, businesses." loading="lazy"><figcaption><strong>One action each.</strong> Source: Robert J. Park.</figcaption></figure>
 
 - **Households:** a real tree, bought locally and chipped in January, is the low-carbon choice; if you already own an artificial tree, keep using it for as long as it lasts. Never put a real tree in the black bin.
 - **Landowners and farmers:** check roadside ash every year and record what you did; let some hedges grow taller and wider; ask before removing any boundary. Natural regeneration, where seed trees survive and deer and stock are kept off, is cheaper than planting.

@@ -13,7 +13,7 @@ image: /assets/creatives/2026-12-young-explorer-04-burns-sheughs-and-rivers/card
 
 ## The big idea
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_journey.png' | relative_url }}" alt="The journey of a raindrop: rain, gutter or drain, sheugh (a ditch), burn (a stream), river, lough, sea." loading="lazy"><figcaption><strong>Every drop goes somewhere.</strong> Source: Robert J. Park.</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_journey.png' | relative_url }}" alt="The journey of a raindrop: rain, gutter or drain, sheugh (a ditch, highlighted), burn (a stream), river, lough, sea." loading="lazy"><figcaption><strong>Every drop goes somewhere.</strong> Source: Robert J. Park.</figcaption></figure>
 
 **Every drop of rain that falls on your roof, your school or your field goes somewhere.** It runs into a gutter, a drain or a ditch (in Ulster we call it a **sheugh**), then into a stream (a **burn**), a river, a lough and the sea. The water carries whatever it picks up on the way: soil, leaves, oil, slurry, litter. And when more rain falls than the land can soak up, it floods.
 
@@ -23,7 +23,7 @@ These notes link the Terra Firma briefing to the place you live, and to geograph
 
 ## Stay safe by water
 
-<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_safe.png' | relative_url }}" alt="Six rules for safe water activities: 1 never near water in flood or after heavy rain (in red); 2 never go into culverts or drains; 3 paddle only where an adult has checked; 4 wellies on, cuts covered; 5 wash hands with soap afterwards; 6 never drink river water." loading="lazy"><figcaption><strong>Stay safe by water.</strong> Source: Robert J. Park, with outdoor-learning safety advice. Follow your own risk assessment.</figcaption></figure>
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/burns_safe.png' | relative_url }}" alt="Six rules for safe water activities: 1 never near water in flood or after heavy rain (highlighted); 2 never go into culverts or drains; 3 paddle only where an adult has checked; 4 wellies on, cuts covered; 5 wash hands with soap afterwards; 6 never drink river water." loading="lazy"><figcaption><strong>Stay safe by water.</strong> Source: Robert J. Park, with outdoor-learning safety advice. Follow your own risk assessment.</figcaption></figure>
 
 - **Never go near a river, burn or sheugh in flood, or after heavy rain.** Fast water is far stronger than it looks, and banks can give way.
 - Stay out of culverts and drains, always.
@@ -65,6 +65,8 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **What you learn:** even a small roof sheds thousands of litres in a wet week. All of it has to go somewhere.  
 **Adult job:** help with the roof measurements; check the sums.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_burns_roof.png' | relative_url }}" alt="Diagram of a roof 20 m by 10 m (200 square metres) in the rain, with the worked sum: 1 mm of rain on 1 square metre is 1 litre, so 25 mm on 200 square metres is 5,000 litres, roughly 60 bathtubs." loading="lazy"><figcaption><strong>Rain on the roof: the sum.</strong> Source: Robert J. Park. Activity 1. Bathtub size assumed at about 80 litres.</figcaption></figure>
+
 ### 2. Model river (geography, science)
 
 **You need:** a large tray, sand or soil, a jug of water, small stones, a few twigs.  
@@ -78,6 +80,8 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **Do:** pour a jug of water through the clear funnel and time it. Now put the mesh over the second funnel, cover it with leaves, and pour the same amount. How much longer does it take? Where does the extra water go?  
 **What you learn:** a culvert grille blocked with leaves and litter is one of the commonest causes of local flooding. Keeping grilles clear in autumn and winter really matters.  
 **Adult job:** none, but do it outside.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_burns_culvert.png' | relative_url }}" alt="Two diagrams of a culvert inlet with a grille: clear, with water flowing straight through; and blocked with leaves (highlighted), with water backing up and spilling over." loading="lazy"><figcaption><strong>The blocked culvert.</strong> Source: Robert J. Park. Activity 3.</figcaption></figure>
 
 ### 4. Pooh sticks speed test (physics, maths)
 
@@ -93,12 +97,16 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **What you learn:** some creatures only live in clean water. Finding them is a quick health check that scientists use too.  
 **Adult job:** the kicking and the netting; check the site first; spring or summer only.
 
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_burns_bugs.png' | relative_url }}" alt="Four clean-water creatures for a stream bug hunt: stonefly nymph with two tails, very clean water (highlighted); mayfly nymph with three tails, clean water (highlighted); caddis larva in a case; freshwater shrimp, which copes with some pollution." loading="lazy"><figcaption><strong>Bug hunt: is the stream healthy?</strong> Source: Robert J. Park, after common freshwater biotic index practice. Activity 5. Simplified for ages 7 to 14.</figcaption></figure>
+
 ### 6. What's in the water? (science)
 
 **You need:** four clear jars, tap water, and in each one a teaspoon of something different: soil, cooking oil, washing-up liquid, and a crushed leaf.  
 **Do:** shake each jar and watch for a day. What floats, what sinks, what spreads out, what makes it cloudy?  
 **What you learn:** pollution behaves differently. Oil spreads in a skin across the top; soil clouds the water and settles on the bed, smothering fish eggs; detergent froths.  
 **Adult job:** pour the jars away down a sink, not a drain outside: outside drains often go straight to a stream.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_burns_jars.png' | relative_url }}" alt="Four jars of water: cooking oil spreads in a skin on top (highlighted); soil clouds the water then settles on the bed; washing-up liquid froths; a crushed leaf floats then slowly sinks." loading="lazy"><figcaption><strong>What's in the water?</strong> Source: Robert J. Park. Activity 6. Pour the jars down a sink, never an outside drain.</figcaption></figure>
 
 ### 7. Follow the drain (geography, citizenship)
 
@@ -127,6 +135,8 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **Do:** find place names with water words in them: *burn*, *water*, *lough*, *bann*, *glen*, *ford*, *ath* (Irish for ford, as in Athlone), *abhainn* or *owen* (river, as in Owenkillew), *inver* (river mouth, as in Inver near Larne). Ask older people what they call a ditch: is it a sheugh?  
 **What you learn:** the words we use for water come from Irish, Scots and English, and tell us how people lived with it.  
 **Adult job:** help with Irish and Scots pronunciations.
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_burns_words.png' | relative_url }}" alt="Ten water words in place names: burn, sheugh, lough, glen, ath, abhainn or owen, inver, ford, water and bann, each with its meaning." loading="lazy"><figcaption><strong>Burn, sheugh, lough: water in our words.</strong> Source: Dictionary of the Scots Language; Robert J. Park. Activity 10.</figcaption></figure>
 
 ## Did you know?
 
