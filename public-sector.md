@@ -7,6 +7,9 @@ description: Carbon baselines, climate plans, contaminated land readiness and me
 ---
 
 Public sector and membership organisations face the same carbon and environmental questions as business, with added layers of accountability, procurement rules and public scrutiny. My background spans both worlds: technical environmental work, and more than twenty years of communications, public affairs and governance, much of it in and around the public sector.
+{% unless site.pi_cover and site.aml_supervised %}
+> **Opening shortly.** Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place. Until then, I'm glad to have a free first conversation about what you are planning.
+{% endunless %}
 
 ## For district councils
 
@@ -56,7 +59,7 @@ I respond to public consultations across Northern Ireland and publish a selectio
 {% if site.categories['policy-series'] %}
 ## Policy series
 
-Where environmental, carbon, energy and waste rules stand in Northern Ireland, who decides them, where every party stands, and what councils and firms should do. Thirteen pieces published on 2 November 2026, with four more to follow. [Read the policy series]({{ '/policy-series/' | relative_url }}).
+Where environmental, carbon, energy and waste rules stand in Northern Ireland, who decides them, where every party stands, and what councils and firms should do. The first thirteen pieces were published on 2 November 2026; see the series page for the full list. [Read the policy series]({{ '/policy-series/' | relative_url }}).
 
 {% endif %}
 ## EU law and the Windsor Framework

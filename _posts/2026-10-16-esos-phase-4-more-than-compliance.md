@@ -23,7 +23,7 @@ Phase 4 tightens things in a few ways that matter for manufacturers:
 
 - **Action plans now carry weight.** Your assessment has to report progress against previous commitments, and explain where you fell short.
 - **Fewer shortcuts.** Display Energy Certificates and Green Deal assessments no longer count as alternative routes to compliance.
-- **A net zero option.** Participants can choose to use PAS 51215 standards to frame a decarbonisation assessment alongside the energy audit.
+- **A net zero element, postponed.** The net zero element proposed for Phase 4 has been postponed to Phase 5. A decarbonisation assessment under PAS 51215-1 and -2:2025 is voluntary, and the ESOS reporting system cannot yet accept it (GOV.UK, September 2026; updated 14 December 2026).
 
 The board-level sign-off on progress updates is the real shift. ESOS is no longer something you can hand to an assessor and forget.
 

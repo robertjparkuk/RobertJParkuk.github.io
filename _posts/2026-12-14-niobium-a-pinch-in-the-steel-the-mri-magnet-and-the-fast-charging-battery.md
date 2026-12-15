@@ -70,7 +70,7 @@ The study found that the aluminium used to reduce the ore to ferroniobium is the
 
 ## Why it matters in Northern Ireland
 
-- **Steel fabrication.** Northern Ireland's fabricators buy structural and plate steel, much of it microalloyed with niobium. Steel products are within EU CBAM, which applies in Northern Ireland (definitive period from 1 January 2026), and within the UK CBAM starting on 1 January 2027 (as at 5 December 2026). The embedded emissions of the steel, not the niobium, are what CBAM counts.
+- **Steel fabrication.** Northern Ireland's fabricators buy structural and plate steel, much of it microalloyed with niobium. Steel products are within the UK CBAM, which starts on 1 January 2027 (as at 14 December 2026). EU CBAM does not apply to goods produced in Northern Ireland (European Commission CBAM Q&A, Q7.14, updated 15 October 2026), but an NI firm selling steel goods into the EU may be asked for emissions data by its EU customers. The embedded emissions of the steel, not the niobium, are what CBAM counts.
 - **Fleets.** Fast-charging niobium-anode batteries are aimed at buses and industrial vehicles that charge many times a day.
 
 ## The rules (as at 5 December 2026)

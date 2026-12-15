@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.92.1 — 10 December 2026 (pull request, for Robert to merge): native trees briefing, panel fixes and new pages
+### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 
 *Robert, 10 December 2026 (WORK): "hard review from panels"; "heather, bracken, ferns, gorse etc?"; "Adding a section, how are these used in industry?"*
 
@@ -34,6 +34,36 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New pages: heather, bracken, gorse and ferns (with a "garden or wild" note on rhododendron); what these plants are used for in farming, manufacturing and energy.
 - Post text: "lowest in these islands" now applies to NI only; hurley import share and NRP date wording aligned with the PDF; page count 33.
 - The scheduled LinkedIn post (22 December) repeats "the lowest in these islands" for both; it needs replacing before it goes out.
+
+### v0.93.2 — 14 December 2026 (pull request, for Robert to merge): weekly review panel fixes
+
+*Robert, 14 December 2026 (WORK): "build the fixes", on the 14 December review panel (pane https://claude.ai/artifact/GwrcYnm2uKpBxuUDFzDm1F; Master List card x-website-panel-20261214). The niobium EU CBAM line was already fixed in v0.93.1.*
+
+- **Republic-to-NI loads as a customs question.** Dropped "on my reading … they do" and similar wording; each page now says whether a load from Ireland or the EU into NI is a UK CBAM import is a customs question HMRC has not yet answered (Finance Act 2026 s.144(5)(a)), and to take customs advice: home page, CBAM and CSRD post (update box and import line), 2027 CBAM horizon (In brief, UK CBAM line, cases 1, 2 and 6), carbon deal post, Bolts and brackets, sample review (text, table, registration line), embodied v embedded, Construction post, Countdown (also fixes a comma splice), Exposure Tracker (short version and table row), save-local-agriculture ("outside the EU" removed), CBAM Desk (caveat first).
+- **Carbon price relief.** Bolts and brackets now matches the 2027 horizon: relief for EU CBAM paid is not settled under SI 2026/809.
+- **Launch gates.** "Opening shortly" note at the top of Services and Public sector; the sample review's full-review link and the CBAM Desk's "quoted in writing, holds 90 days" line now depend on both switches; the Site report reader's land-work call to action offers the free first call (registry entry added); the footer shows "All prices exclude VAT" only once both switches are true (VAT number unchanged). LAUNCH-GATES.md updated.
+- **Figures and dates.** Public investment on the drains post and public realm dashboard: the OBR March 2020 figures are now labelled as net fixed capital formation, with the wider PSNI figures (about 8% in the 1960s, about 2.1% since 2010-11, about 2.5% in 2023-24; OBR, August 2024). Fracking Repeal Bill Final Stage completed 30 November 2026 (Assembly bill page, read 14 December). ESOS phase 4 post: net zero element postponed to Phase 5, matching the 2 November post. Catholic dashboard emissions note now says tonnes; the Catholic post no longer says most NI manufacturers out-emit the Vatican. Public sector: "four more to follow" removed.
+
+### v0.93.0 — 12 December 2026 (pull request, for Robert to merge): Learn explainer on the chemistry of a candle, timed for the Ri's show on 19 December
+
+*Robert, 12 December 2026 (WORK): "Must curate a theme to coincide with the RI in our series of briefing or learn."*
+
+- **New Learn explainer:** `_learn/chemistry-of-a-candle.md`, at /learn/chemistry-of-a-candle/ (theme Carbon basics, order 21). Faraday's flame, soot, paraffin versus soy and beeswax, about 3 kg of CO₂ per kg of wax, fossil versus biogenic carbon, product rules in NI, three examples, common mistakes and sources (checked 12 Dec 2026).
+- **Royal Institution:** a dated box links to and credits the Ri's *Chemistry of a candle* (Sat 19 Dec 2026) and *O Chemis-tree* (Mon 21 Dec). No Ri images; no implied partnership.
+- **Three diagrams** in `assets/learn/`: `candle-flame.svg`, `candle-two-carbons.svg`, `candle-co2-per-candle.svg`, drawn by `_scripts/learn/batch_e_candle.py`.
+- Learn pages have no publish date, so the explainer goes live when this is merged. Aim: merge by Fri 18 Dec, with the LinkedIn and X posts that day.
+
+### v0.92.2 — 11 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 11 December (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 12 consultations rolled to closed – awaiting response by closing date (C014–C017, C343, C389, C400, C405, C416, C424, C430, C452); 476 in all. No consultations added, no responses recorded and no dates corrected: this week's scheduled run could not open any web page (every fetch was refused), so nothing new could be verified.
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 11 December 2026 and a CHANGES line added; page and CSV rebuilt (93 open, 29 closing in the next 14 days, 12 open with high relevance).
+
+### v0.92.1 — 11 December 2026 (pull request, for Robert to merge): fix the Focus on Agriculture (December) blog listing
+
+*Robert, 11 December 2026 (WORK): "There's an error on the blog page for focus on agriculture fix it."*
+
+- **Blog listing showed CSS code.** `_posts/2026-12-10-focus-on-agriculture-december-2026.html` is a full HTML page (`layout: null`). Jekyll's automatic excerpt stopped inside its `<style>` block, so `/blog/` showed "@font-face{font-family:'Fraunces'…" as the summary. Added an `excerpt:` line (same text as `description:`). Same fix on `_posts/2026-12-15-terra-firma-supplement-digestate-and-the-soil.html`, which would have done the same on 15 December. Rule for any future `layout: null` post: give it an `excerpt:`.
+- **Hub-and-spoke diagram.** The label "→ fertiliser products out of the catchment" ran over the dashed line and touched the Food-waste plant box; now on two lines clear of both. Web page only; the PDFs are unchanged.
 
 ### v0.92.0 — 10 December 2026 (merged 10 December 22:30 on Robert's yes): native trees briefing, post scheduled for 22 December
 

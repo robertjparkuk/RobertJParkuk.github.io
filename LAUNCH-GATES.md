@@ -20,9 +20,9 @@ To reverse, set the switch back to `false` and run the script again.
 
 ## What each switch controls
 
-**Pages that read the switches directly (Liquid):** `index.html` (home slides, the CBAM card link and the public-sector band), `contact.md`, `public-sector.md`, `services.md`, `cbam-desk.md` (booking note, VAT line), `cbam-desk/is-it-a-cbam-good.md`, `working-with.md` (PI line), `_posts/2026-11-11-twelve-dates-to-easter.md`, `_posts/2026-11-10-catholic-church-science-business-environment.md`.
+**Pages that read the switches directly (Liquid):** `index.html` (home slides, the CBAM card link and the public-sector band), `contact.md`, `public-sector.md`, `services.md`, `cbam-desk.md` (booking note, VAT line), `cbam-desk/is-it-a-cbam-good.md`, `working-with.md` (PI line), `_posts/2026-11-11-twelve-dates-to-easter.md`, `_posts/2026-11-10-catholic-church-science-business-environment.md`, `cbam-desk/sample-review.md` and `_layouts/default.html` (since v0.93.2: the footer shows "All prices exclude VAT" only when both `pi_cover` and `aml_supervised` are true; the "Opening shortly" notes at the top of Services and Public sector; the CBAM Desk "quoted in writing, holds 90 days" line).
 
-**Pages flipped by the script** (registry: `_scripts/launch_gates_registry.json`, gate "advice"): `tools/uk-cbam-countdown.html`, `tools/dashboards/cbam-exposure-tracker.html`, `tools/dashboards/ni-regulatory-horizon.html` and its build script `_scripts/dashboards/horizon_build.py`, `blog/focus-on-metals-manufacturing-november-2026/index.html`.
+**Pages flipped by the script** (registry: `_scripts/launch_gates_registry.json`, gate "advice"): `tools/uk-cbam-countdown.html`, `tools/dashboards/cbam-exposure-tracker.html`, `tools/dashboards/ni-regulatory-horizon.html` and its build script `_scripts/dashboards/horizon_build.py`, `blog/focus-on-metals-manufacturing-november-2026/index.html`, `tools/site-report-reader.html` (land-work call to action, since v0.93.2).
 
 **If prices change:** update the "open" text for each registry entry to the new price before flipping, or the script will warn.
 
