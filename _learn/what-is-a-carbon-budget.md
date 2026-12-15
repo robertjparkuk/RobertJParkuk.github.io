@@ -170,7 +170,7 @@ A family farm hears that the 2030 target means fewer cattle.
 5. **“Meeting the early budgets shows the UK is on track for net zero.”** The first three were set before the net zero target; the sixth and seventh are where the cuts get hard.
 6. **“A budget is a plan.”** A budget is a limit. The plan is a separate document, and in NI it is late.
 
-Previous: [CO₂e and global warming potential]({{ '/learn/co2e-and-global-warming-potential/' | relative_url }}) · Next: [What is carbon trading?]({{ '/learn/what-is-carbon-trading/' | relative_url }}) · Related: [Offsets: the good, the ugly and the harmful]({{ '/learn/offsets/' | relative_url }}) · [Was it the Sun?]({{ '/learn/was-it-the-sun/' | relative_url }})
+Previous: [CO₂e and global warming potential]({{ '/learn/co2e-and-global-warming-potential/' | relative_url }}) · Next: [What is carbon trading?]({{ '/learn/what-is-carbon-trading/' | relative_url }}) · Related: [Northern Ireland's fourth carbon budget: what was set, and what happens next]({{ '/blog/2026/12/northern-irelands-fourth-carbon-budget-what-was-set-and-what-happens-next/' | relative_url }}) · [Offsets: the good, the ugly and the harmful]({{ '/learn/offsets/' | relative_url }}) · [Was it the Sun?]({{ '/learn/was-it-the-sun/' | relative_url }})
 
 ## Sources
 
