@@ -2,8 +2,8 @@
 layout: page
 title: "Young Explorer — Burns, Sheughs and Rivers"
 permalink: /young-explorer/burns-sheughs-and-rivers/
-lead: "A free pack for parents, schools and community groups: ten hands-on activities on where rain goes, why places flood, and how to tell if a stream is healthy."
-description: "Young Explorer — Burns, Sheughs and Rivers: ten hands-on activities for ages 7 to 14 on rain, rivers, flooding, culverts, kick sampling, water speed and pollution, each in its own box to photocopy or show on a screen. Free for schools and community groups."
+lead: "A free pack for parents, schools and community groups: thirteen hands-on activities on where rain goes, why places flood, and how to tell if a stream is healthy."
+description: "Young Explorer — Burns, Sheughs and Rivers: thirteen hands-on activities for ages 7 to 14 on rain, rivers, flooding, culverts, kick sampling, water speed and pollution, each in its own box to photocopy or show on a screen. Free for schools and community groups."
 image: /assets/creatives/2026-12-young-explorer-04-burns-sheughs-and-rivers/card-1200x627.jpg
 ---
 
@@ -31,6 +31,8 @@ These notes link the Terra Firma briefing to the place you live, and to geograph
 - Cover cuts and wash your hands with soap and water afterwards. River water can carry germs from animals and sewage.
 - Never drink river water.
 - Follow your school's or group's own risk assessment. Winter is for activities indoors or at the playground; save stream visits for late spring and summer.
+- The mill wheel activity is done over a bowl or sink, not in a stream. Never take plants or water from a burn, and never pick plants on land you do not own.
+- Do not visit mill ruins: walls, wheels and lades are unsafe. Look at them from the road or in photos.
 
 ## Water on your doorstep
 
@@ -138,6 +140,31 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 
 <figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_burns_words.png' | relative_url }}" alt="Ten water words in place names: burn, sheugh, lough, glen, ath, abhainn or owen, inver, ford, water and bann, each with its meaning." loading="lazy"><figcaption><strong>Burn, sheugh, lough: water in our words.</strong> Source: Dictionary of the Scots Language; Robert J. Park. Activity 10.</figcaption></figure>
 
+
+### 11. Who owns the burn? (citizenship, maths)
+
+**You need:** a large sheet of paper, a ruler, coloured pens, a toy figure or counter for each "owner".  
+**Do:** draw a burn running down the middle of the paper with a field on each side. Draw a dotted line down the centre of the burn. Colour Farm A's field and its half of the burn bed in one colour, Farm B's in another. Now add a bridge, a fishing club's sign and a cow drinking. Who owns each bit? Who needs to ask permission before building the bridge? (Answer: the farmers usually own the bed up to the middle, the fishing can belong to someone else, and anyone building a bridge needs permission from DfI Rivers.)  
+**What you learn:** owning land next to a stream comes with jobs as well as rights: keep it flowing, keep it clean, and ask before changing it.  
+**Adult job:** read out the answers from the briefing; explain that real cases depend on the deeds.
+
+### 12. The mill wheel (history, physics)
+
+**You need:** a clean plastic bottle top or a cork, six plastic spoons or cut lolly sticks, a pencil or skewer for an axle, sticky tape, a jug of water, a washing-up bowl.  
+**Do:** push or tape the spoons around the cork like the paddles of a wheel, put the pencil through the middle, and hold it loosely over the bowl. Pour water onto the paddles from different heights. Which height makes it spin fastest? Then look at a photo of the old corn mill wheel at Glynn or Kilwaughter and find the stream that fed it on a map.  
+**What you learn:** before electricity, falling water from burns powered mills for grinding corn and spinning linen. Water dropping further gives more power. The old channels (mill lades) are still in the landscape.  
+
+<figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/ye_burns_wheel.png' | relative_url }}" alt="A model mill wheel: six spoon paddles round a cork on a pencil axle, with water falling on the paddles; steps to test pouring from low and high." loading="lazy"><figcaption><strong>Falling water turned the mills of the Larne valleys.</strong> Source: Robert J. Park; NI historic buildings record for Kilwaughter corn mill, via WRENN (secondary).</figcaption></figure>
+
+**Adult job:** help with the skewer; do it outside or over a sink.
+
+### 13. Cress, not watercress (biology)
+
+**You need:** a packet of garden cress seeds, cotton wool or kitchen roll, a saucer, tap water, a windowsill.  
+**Do:** wet the cotton wool, sprinkle the seeds, keep it damp and watch for a week. Measure the shoots each day and make a bar chart. Talk about why we grow cress at home instead of picking watercress from a stream.  
+**What you learn:** wild watercress can carry tiny parasites (liver fluke) from farm animals, so it is never eaten raw from a stream. Growing your own on clean water is safe and quick.  
+**Adult job:** make sure no one picks or eats plants from streams or other people's land.
+
 ## Did you know?
 
 **Lough Neagh** is the biggest freshwater lake in the United Kingdom and Ireland. In recent summers it has turned green with blue-green algae, fed by too much phosphorus and nitrogen washing in from the land, from sewage and from septic tanks.
@@ -145,6 +172,12 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 **Fewer than one in three** of Northern Ireland's rivers were in good health in 2024.
 
 **Sheugh** is an old Scots word for a ditch that is still used every day across Ulster.
+
+**Some burns only flow in winter.** Near Enniskillen there are "dry lakes" called turloughs that fill up in winter and disappear in summer. They are the only ones in Northern Ireland.
+
+**Larne Lough is a bird hotel.** In winter thousands of light-bellied Brent geese from the Arctic feed there, and in summer rare roseate terns nest on floating rafts near Swan Island.
+
+**A river near Larne vanishes.** In 1837 a writer described a stream at Kilwaughter that falls into a hole in the limestone and is "nowhere seen again" until it reaches Larne Lough.
 
 ## Words to know
 
