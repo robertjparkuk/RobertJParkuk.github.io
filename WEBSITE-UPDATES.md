@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.101.0 — 15 December 2026 (pull request, for Robert to merge): the technology deck
+### v0.101.0 — 15 December 2026 (merged 15 Dec on Robert's "merge 210"): the technology deck
 
 *Robert, 15 December 2026 (WORK): "We must do short articles about all of the future technology ... A bit like a deck of cards ... old tech that we're using now, the tech which is kind of like coming online now based on the old tech, future tech ... and then horizontal tech ... possibly a couple of jokers." Then: "Build as proposed, but also add in water and PFAS ... launch it on the 29th of December."*
 
@@ -36,11 +36,29 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Listed on /tools/ (thumbnail `assets/tools/technology-deck.jpg`) and on /learn/ under Future technologies. Short links `/go/deck` (LinkedIn) and `/go/deck-x` (X) with their own card tags; share image `assets/learn/technology-deck.png`.
 - Launch: Tue 29 December 2026, posts at 16:00 (Focus On Construction posts at 10:30 that day); then one job a week on Tuesdays to 6 April 2027.
 
-### v0.99.2 — 15 December 2026 (pull request, for Robert to merge): news piece on NI's fourth carbon budget; "The Act that outran its plan" updated
+### v0.100.0 — 15 December 2026 (pull request, for Robert to merge): "The business case for…" series and its 00 listing post
+
+*Robert, 15 December 2026 (WORK): "Let's launch the business case for series… every 2 weeks from now until the end of June."*
+
+- New post `_posts/2026-12-18-the-business-case-for-asking-a-better-question.md` (00), dated Fri 18 Dec 2026 08:00, category `business-case`, hero slide to 8 Jan 2027 08:00.
+- New series page `/business-case/` reading `_data/business_case.yml` (00 to 13, Fridays 8 Jan to 25 Jun 2027). A piece shows as "coming" until a post with the matching `series_no` is live. Move a piece by editing the YAML.
+- Short links `/go/business-case/` (LinkedIn) and `/go/business-case-x/` (X), with UTM tags.
+- Site index lists the series and labels its posts.
+- `deploy.yml`: Friday deploys at 07:02 and 08:02 UTC, so an 08:00 UK post goes live at 08:02 in both GMT and BST. Summer posts should carry `+0100` in their date.
+
+### v0.99.3 — 15 December 2026 (merged 15 Dec on Robert's "merge 209"): Saints or Sinners, issue 1: Brazil
+
+*Robert, 15 December 2026 (WORK): "Saints or Sinners, the Brazil plot. Let's go with that one, with an Argentina section ... So let's flick that one open."*
+
+- New post `_posts/2026-12-23-saints-or-sinners-brazil-and-the-soya-that-isnt.md`, dated 23 December 07:30, with hero fields to 6 January. Four chains (value, politics, regulation, environment), the NI end from HMRC 2025 trade data, an Argentina section (feed, and a nil result for fertiliser), a split verdict and what to do. Secondary sources and open customs questions are flagged in the text.
+- Briefing PDFs (10 pages, screen and print) in `assets/briefings/`; two diagrams in `assets/briefings/saints-or-sinners/`.
+- Short links `/go/brazil/` (LinkedIn) and `/go/brazil-x/` (X) with a social card `assets/social/saints-or-sinners-brazil.jpg`.
+
+### v0.99.2 — 15 December 2026 (merged 15 Dec 20:34 on Robert's yes): news piece on NI's fourth carbon budget; "The Act that outran its plan" updated
 
 *Robert, 15 December 2026 (WORK): "we'll do a news article, as it were, for the carbon budget for Northern Ireland as well, and how that compares to previous ones, and when this carbon budget starts and ends, and how it's going to be reported, targeted, and amended as we go forward."*
 
-- New post, dated 16 December 12:00: "Northern Ireland's fourth carbon budget: what was set, and what happens next". SR 2026/202 (77%, made 24 November 2026) against budgets one to three; start and end dates; the Act's reporting checks (ss.38, 39, 40, 43, 44, read on legislation.gov.uk); carrying between budgets (s.28) and amendment (s.54); consultation results (DAERA, 9 February 2026). No hero fields, so the headline slides are unchanged.
+- New post, dated 16 December 12:00 (brought forward to 15 December 20:40 in v0.99.3, so the X post can go out tonight; Robert chose this on 15 December): "Northern Ireland's fourth carbon budget: what was set, and what happens next". SR 2026/202 (77%, made 24 November 2026) against budgets one to three; start and end dates; the Act's reporting checks (ss.38, 39, 40, 43, 44, read on legislation.gov.uk); carrying between budgets (s.28) and amendment (s.54); consultation results (DAERA, 9 February 2026). No hero fields, so the headline slides are unchanged.
 - "The Act that outran its plan": dated update line; the fourth budget is now shown as set (late) in the summary, the then-and-now table, the who-decides table and recommendation 2; description and `last_modified_at` updated.
 - Learn, "What is a carbon budget?": links to the new post.
 - Flow diagram "From the carbon budget to you" (`assets/learn/ni-budget-to-you.svg`, drawn by `batch_f_budgets_trading.py`) beside the post's "What it means for you" section (Robert, 15 Dec 20:30: "a bit of a flow diagram that ... runs alongside what it means for you").

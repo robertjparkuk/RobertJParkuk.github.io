@@ -1,6 +1,6 @@
 ---
 title: "Northern Ireland's fourth carbon budget: what was set, and what happens next"
-date: 2026-12-16 12:00:00 +0000
+date: 2026-12-15 20:40:00 +0000
 tags: ["Climate Change Act", "Carbon budgets", "Northern Ireland", "Policy"]
 image: /assets/photos/wind-turbines-sunset.jpg
 description: "Northern Ireland's fourth carbon budget, 77% below the baseline for 2038 to 2042, became law on 25 November 2026. How it compares with the first three, when it starts and ends, and how it will be reported, tested and changed."
