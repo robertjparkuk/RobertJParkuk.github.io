@@ -33,7 +33,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **What changes on the site (16 December, at the overnight rebuild):** Robert, 15 December: *"We now need to fully update the website replacing the insurance holds with a statement insurance is in place."* Every hold that waited on insurance now says the insurance is in place, and the only remaining hold is anti-money-laundering supervision:
   - "Opening shortly" banners on Services and Public sector: "My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place."
   - CBAM Desk booking note, the sample Readiness Review, Policy and law reform, Consultation responses, the two inline Services lines and Terms now name AML supervision only.
-  - Terms has a new **Insurance** section: professional indemnity £2 million aggregate, public liability £10 million, certificate on request.
+  - Terms has a new **Insurance** section saying professional indemnity and public liability insurance is held, with details given to clients when a contract is being agreed. Limits are deliberately not published: the Hiscox wording (Your obligations, 2.c) says not to reveal the amount of cover except when negotiating a contract, when required by law, or with Hiscox's consent.
   - Site footer on every page: "Professional indemnity and public liability insurance held."
   - Working with me names public liability as well as professional indemnity.
   - Site report reader (static page): the held wording in `_scripts/launch_gates_registry.json` and the page itself carry the same insurance-in-place line.

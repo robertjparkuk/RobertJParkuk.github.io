@@ -25,7 +25,7 @@ I work for businesses, councils, public bodies and trade associations, not for p
 
 {% if site.pi_cover %}## Insurance
 
-I hold professional indemnity insurance (£2 million aggregate) and public liability insurance (£10 million). A copy of the certificate is available on request.
+I hold professional indemnity and public liability insurance. Details of the cover are given to clients when a contract is being agreed.
 
 {% endif %}## What my work is, and is not
 
