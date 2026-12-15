@@ -1,12 +1,12 @@
 ---
 title: "The Act that outran its plan"
 date: 2026-11-09 19:00:00 +0000
-last_modified_at: 2026-11-16
+last_modified_at: 2026-12-15
 tags: ["Climate Change Act", "Policy", "Northern Ireland", "Policy series"]
 categories: [policy-series]
 series_theme: "Climate law"
 image: /assets/photos/wind-turbines-sunset.jpg
-description: "The Climate Change Act (Northern Ireland) 2022 is law, but its action plan, fourth carbon budget, sectoral plans and Commissioner are all late. What that means for firms and councils."
+description: "The Climate Change Act (Northern Ireland) 2022 is law, but its action plan, sectoral plans and Commissioner are late, and its fourth carbon budget came 11 months after the deadline. What that means for firms and councils."
 hero_eyebrow: "Climate Change Act · Stormont"
 hero_title: "The Act that <em>outran its plan</em>."
 hero_lead: "The NI Climate Change Act is law but its plan, fourth budget, sectoral plans and Commissioner are late. The fight is over revising targets after 2027, while reporting and procurement duties already apply."
@@ -19,7 +19,9 @@ hero_until: 2026-11-23T12:00:00Z
 
 *Part of the [Policy series]({{ '/policy-series/' | relative_url }}): where the rules stand in Northern Ireland, who decides them, and what to do about it. Updated as the rules change.*
 
-*Published early, on 9 November 2026, and correct as at that date. I'll update it in January 2027, when the Climate Action Plan and the fourth carbon budget are due to come forward ahead of the May 2027 election.*
+*Published early, on 9 November 2026, and correct as at that date. I'll update it in January 2027, when the Climate Action Plan is due to come forward ahead of the May 2027 election.*
+
+*Update, 15 December 2026: the fourth carbon budget has now been set. DAERA made the Climate Change (Carbon Budget 2038-2042) Regulations (Northern Ireland) 2026 (SR 2026/202) on 24 November, after the Assembly approved the draft, at 77% below the baseline. See [Northern Ireland's fourth carbon budget: what was set, and what happens next]({{ '/blog/2026/12/northern-irelands-fourth-carbon-budget-what-was-set-and-what-happens-next/' | relative_url }}). The rest of this piece stands as written on 16 November.*
 
 **Where I stand.** The Act's targets are law and should be met, but through a plan that keeps farming and industry producing here, not by pushing emissions offshore and importing the same goods from places with weaker rules. A transition that leaves Northern Ireland poorer will not last. The Executive should publish the plan now, as the Act requires.
 
@@ -27,7 +29,7 @@ hero_until: 2026-11-23T12:00:00Z
 
 On 14 April 2026 the DUP asked the Assembly to tell DAERA Minister Andrew Muir to withdraw Northern Ireland's draft Climate Action Plan. MLAs defeated the motion by 56 votes to 26. Muir told the chamber he had no power to withdraw it. The UUP said it would have backed a motion to revise the targets instead. Six months on, the plan still has not been laid; on 3 September 2026 DAERA said it was with Executive colleagues for approval.
 
-The Climate Change Act (Northern Ireland) 2022 is law, but most of the machinery it requires is late. The first Climate Action Plan was due by June 2024. The fourth carbon budget was due by 31 December 2025 and has not been set. Emissions in 2024 were 29.4% below the base year, against a first-budget average cut of 33%. That budget runs to 2027, so the gap is a warning, not yet a breach.
+The Climate Change Act (Northern Ireland) 2022 is law, but most of the machinery it requires is late. The first Climate Action Plan was due by June 2024. The fourth carbon budget was due by 31 December 2025 and was not set until 24 November 2026. Emissions in 2024 were 29.4% below the base year, against a first-budget average cut of 33%. That budget runs to 2027, so the gap is a warning, not yet a breach.
 
 The real political argument is whether the targets are revised after the May 2027 election, not whether they are met. For firms and councils, the duties that already bite are reporting, procurement and planning. Those will survive any revision of the targets.
 
@@ -46,7 +48,7 @@ The Act and the CCC's advice are in place. Delay starts at the budgets and build
 | Climate Change Act (NI) 2022     | In force since 6 Jun 2022: net zero 2050, at least 48% by 2030, 80% renewable electricity by 2030 | Unchanged. Muir said he had "no plans" to review the targets (12 Nov 2025). The First Minister said she was open to amending it to get the A5 built (23 May 2026) | The Act is now a dividing line for the 2027 election                                   |
 | Carbon budgets 1–3 (2023–37)     | Not set; deadline end of 2023                                                                     | Approved by the Assembly Dec 2024 (DAERA, 11 Dec 2024): 33%, 48%, 62% average cuts; 2040 target 77%                                                               | About a year late after the collapse of devolution                                     |
 | First Climate Action Plan (s.51) | Not drafted                                                                                       | Draft of 52 policies consulted 19 Jun–8 Oct 2025; response summary 13 Apr 2026; with the Executive (3 Sep 2026); no laying found (30 Oct 2026); Minister still pressing for adoption and plans a second plan (9 Nov 2026) | About 28 months past the statutory date                                                |
-| Fourth carbon budget (2038–42)   | No advice                                                                                         | CCC advised 77% (19 Mar 2025); consulted Jul–Nov 2025; not set, "in due course" (3 Sep 2026); no draft regulations found (30 Oct 2026)                            | Missed the 31 Dec 2025 deadline                                                        |
+| Fourth carbon budget (2038–42)   | No advice                                                                                         | CCC advised 77% (19 Mar 2025); consulted Jul–Nov 2025; "in due course" (3 Sep 2026); set at 77% by SR 2026/202, made 24 Nov 2026                            | Set 11 months after the 31 Dec 2025 deadline                                                        |
 | Climate Commissioner (s.50)      | Regulations not made                                                                              | Regulations approved by the Assembly, DUP and TUV against (Apr 2025). About £1m a year. Not appointed (Oct 2026)                                                  | DUP cited cost; the First Minister called unionist opposition "illogical" (8 Apr 2025) |
 | Just Transition Commission       | Not established                                                                                   | Regulations approved 27 Apr 2026; Chair and 15 members recruited May–Jul 2026; appointments expected by 1 Feb 2027 (DAERA)                                        | Muir pledged to set it up "without delay" (27 Apr 2026)                                |
 | Public body reporting            | Regulations pending                                                                               | All 40 specified bodies filed first reports (11 Jun 2026)                                                                                                         | Reporting Bodies Regulations 2024 now apply                                            |
@@ -86,7 +88,7 @@ DAERA drafts the plan and budgets. Under the Executive's cross-cutting rules, an
 
 | Instrument                    | Who decides                                                                           | Whose approval is needed                                            | Position in Northern Ireland                                   |
 |-------------------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------|
-| Carbon budgets and targets    | DAERA                                                                                 | Executive, then Assembly (draft affirmative); CCC advice considered | Budgets 1–3 set; budget 4 overdue                              |
+| Carbon budgets and targets    | DAERA                                                                                 | Executive, then Assembly (draft affirmative); CCC advice considered | Budgets 1–4 set (budget 4 on 24 Nov 2026, late)                              |
 | Climate Action Plan           | DAERA with all departments                                                            | Executive, then laid before the Assembly                            | With the Executive                                             |
 | Sectoral plans (ss.13–22)     | Each department (DfE energy and industry, DfI transport, DAERA agriculture and waste) | Executive                                                           | Not yet produced (Assembly research, Feb 2026)                 |
 | Climate Commissioner          | Executive Office (FM and dFM jointly)                                                 | Assembly approved regulations                                       | Not appointed                                                  |
@@ -139,7 +141,7 @@ DAERA drafts the plan and budgets. Under the Executive's cross-cutting rules, an
 
 1.  **Executive: agree and lay the Climate Action Plan without further delay.** The statutory date passed in June 2024, and delay raises legal and investment risk.
 
-2.  **DAERA: lay draft regulations for the fourth carbon budget with a statement on the missed deadline.** Openness protects credibility.
+2.  **DAERA: explain the missed deadline for the fourth carbon budget, now set (24 November 2026), and commit to a timetable for its Climate Action Plan.** Openness protects credibility.
 
 3.  **Executive Office: set a date to appoint the Climate Commissioner.** A vacancy invites challenge.
 

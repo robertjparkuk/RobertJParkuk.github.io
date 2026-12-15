@@ -227,7 +227,58 @@ def compliance_vs_voluntary():
         'A footnote says some buyers cancel allowances voluntarily to take them off the market, which is a different claim from an offset; prices from Reuters, 20 November 2026, illustrative.', b)
 
 
+def budget_to_you():
+    """Flow: from the NI carbon budget to the people it reaches."""
+    w, h = 960, 760
+    b = arrow_defs(INK, RED, GREY)
+    b += text(20, 30, 'From the carbon budget to you', 20, INK, 'start', '700')
+    b += text(20, 52, 'How a limit set in Stormont for 2038–2042 reaches firms, councils, farms and homes. The budget sets the total; the plans decide who does what.', 13, MUTED, 'start')
+    # tier 1
+    def blk(x, y, ww, hh, title, rows, hot=False, col=INK):
+        o = f'<rect x="{x}" y="{y}" width="{ww}" height="{hh}" rx="8" fill="{TINT if hot else "#fff"}" stroke="{RED if hot else col}" stroke-width="1.8"/>'
+        o += text(x + ww / 2, y + 24, title, 15, INK, weight='700')
+        o += lines(x + ww / 2, y + 46, rows, 12.5, 18, MUTED)
+        return o
+    b += blk(230, 72, 500, 78, 'The law: carbon budgets', ['33% (2023–27) · 48% · 62% · 77% (2038–42) below the baseline', 'Set by DAERA regulations, approved by the Assembly'], True)
+    b += arr(480, 152, 480, 180, 1, RED)
+    b += blk(230, 182, 500, 78, 'The plans', ['Climate Action Plan for each budget period, sectoral plans', 'for energy, transport, farming, industry, waste, fisheries'])
+    b += arr(480, 262, 480, 290, 1, RED)
+    b += blk(130, 292, 700, 78, 'The tools government uses', ['Grants and support schemes · building and planning rules · public procurement (section 52)',
+                                                           'carbon prices (UK ETS, EU ETS for power, CBAM) · reporting duties · advice and data'])
+    xs = [20, 257, 494, 731]
+    for x in xs:
+        b += arr(480, 372, x + 104, 418, 1, RED)
+    cards = [('Firms', ['Customers, lenders and public', 'buyers ask for carbon data', 'Energy and materials carry', 'a carbon price', 'Support for efficiency', 'and low-carbon heat'],
+              'Do now: an audit-ready', 'carbon inventory'),
+             ('Councils and public bodies', ['Statutory climate reports', 'read against the budgets', 'Duties in planning and', 'procurement', 'Own estate, fleet and', 'buildings to cut'],
+              'Do now: show your baseline', 'and the 33–77% path'),
+             ('Farmers', ['No budget sets a herd size', 'The plans decide farming’s', 'share of the cut', 'Measures likely on slurry,', 'feed, fertiliser and soils', 'Imported fertiliser: CBAM'],
+              'Do now: know your farm’s', 'footprint per litre or kg'),
+             ('Households', ['Heating and travel are about', 'a third of NI emissions', 'Expect rules and support', 'for heat pumps, insulation', 'and electric vehicles', 'Power bills carry the EU price'],
+              'Do now: check grants', 'before replacing a boiler')]
+    for x, (t, rows, d1, d2) in zip(xs, cards):
+        b += f'<rect x="{x}" y="420" width="209" height="250" rx="8" fill="#fff" stroke="{INK}" stroke-width="1.5"/>'
+        b += text(x + 104.5, 446, t, 14.5, INK, weight='700')
+        b += lines(x + 104.5, 474, rows, 12.2, 18, INK)
+        b += f'<rect x="{x+10}" y="{620}" width="189" height="42" rx="6" fill="{TINT}" stroke="{RED}" stroke-width="1"/>'
+        b += text(x + 104.5, 637, d1, 12, RED, weight='700') + text(x + 104.5, 653, d2, 12, RED, weight='700')
+    b += f'<line x1="20" y1="694" x2="940" y2="694" stroke="{RULE}" stroke-width="1"/>'
+    b += text(20, 716, 'Then the checks: progress report in the third year of each budget; final statement two years after it ends; the CCC’s verdict; a make-good plan if it is missed.', 12.5, INK, 'start')
+    b += text(20, 736, 'General information, not advice. The first Climate Action Plan was still with the Executive at DAERA\u2019s last update (3 September 2026).', 12, MUTED, 'start')
+    svg('ni-budget-to-you.svg', w, h, 'From the carbon budget to you',
+        'A flow diagram. At the top, the law: Northern Ireland carbon budgets of 33% for 2023 to 2027, then 48%, 62% and 77% for 2038 to 2042, below the baseline, set by DAERA regulations approved by the Assembly. '
+        'An arrow leads to the plans: a Climate Action Plan for each budget period and sectoral plans for energy, transport, farming, industry, waste and fisheries. '
+        'An arrow leads to the tools government uses: grants and support schemes, building and planning rules, public procurement under section 52, carbon prices (the UK ETS, the EU ETS for power, and CBAM), reporting duties, and advice and data. '
+        'Four arrows lead to four groups. Firms: customers, lenders and public buyers ask for carbon data; energy and materials carry a carbon price; support for efficiency and low-carbon heat. Do now: an audit-ready carbon inventory. '
+        'Councils and public bodies: statutory climate reports are read against the budgets; duties in planning and procurement; their own estate, fleet and buildings to cut. Do now: show your baseline and the 33 to 77% path. '
+        'Farmers: no budget sets a herd size; the plans decide farming\'s share of the cut; measures likely on slurry, feed, fertiliser and soils; imported fertiliser carries the CBAM charge. Do now: know your farm\'s footprint per litre or kilogram. '
+        'Households: heating and travel are about a third of NI emissions; expect rules and support for heat pumps, insulation and electric vehicles; power bills carry the EU carbon price. Do now: check grants before replacing a boiler. '
+        'Below: then the checks, a progress report in the third year of each budget, a final statement two years after it ends, the Climate Change Committee\'s verdict, and a make-good plan if it is missed. '
+        'General information, not advice; the first Climate Action Plan was still with the Executive at DAERA\'s last update on 3 September 2026.', b)
+
+
 if __name__ == '__main__':
     budget_levels(); budget_cycle(); uk_budgets(); ni_budgets()
     cap_and_trade(); compliance_year(); ni_two_markets(); compliance_vs_voluntary()
+    budget_to_you()
     print('ok')
