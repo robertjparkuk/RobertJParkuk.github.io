@@ -34,6 +34,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Eight new diagrams in `assets/learn/`, drawn by `_scripts/learn/batch_f_budgets_trading.py`.
 - `learn.md` description now names carbon budgets and carbon trading.
 - Not changed, needs a follow-up: "The Act that outran its plan" (9 November, updated 16 November) still says the fourth NI carbon budget has not been set. It was made on 24 November 2026 (SR 2026/202).
+
 ### v0.98.1 — 15 December 2026 (pull request, for Robert to merge): postcards as the share images for Focus on 9 to 11
 
 *Robert, 15 December 2026 (WORK): "You could also put those on the blog page itself. So then X grabs the image as a thumbnail."*
