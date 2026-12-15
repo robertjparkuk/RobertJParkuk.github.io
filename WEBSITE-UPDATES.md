@@ -25,6 +25,17 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.101.0 — 15 December 2026 (merged 15 Dec on Robert's "merge 210"): the technology deck
+
+*Robert, 15 December 2026 (WORK): "We must do short articles about all of the future technology ... A bit like a deck of cards ... old tech that we're using now, the tech which is kind of like coming online now based on the old tech, future tech ... and then horizontal tech ... possibly a couple of jokers." Then: "Build as proposed, but also add in water and PFAS ... launch it on the 29th of December."*
+
+- **New tool** `tools/technology-deck.html`: 58 cards. Fourteen jobs as ranks (Ace to King, plus a Knight for Clean water and PFAS), four suits as time (♠ In use, ♣ Arriving, ♦ Next, ♥ Horizon) and two jokers (fusion, solar geoengineering). Each card: hook, four scores, likely-online date, where it is now, when, who, what it means for NI, sources and a last-checked date (15 December 2026). Filter by suit or job; every card has its own link (e.g. `#steel-next`).
+- Built by `Work-files/tech-deck/build/build.py` from one Python file per rank (`cards/*.py`); sources from the matching future technologies map article are added automatically. Re-run after editing a card. `pdf.py` builds the PDFs.
+- **PDFs** in `assets/learn/`: `technology-deck.pdf` (branded booklet, 31 pp, timeline and score chart per job), `technology-deck-booklet-print.pdf` (light print version) and `technology-deck-print.pdf` (print-and-cut cards, 63 × 88 mm, nine to a sheet, with two simple games).
+- **Links both ways:** the future technologies map now opens an item from `#item-N` and shows "In the technology deck" on articles with a card; element deep dives show the deck ranks that link to them (`_data/tech_deck.yml`, generated, read by `_layouts/page.html`).
+- Listed on /tools/ (thumbnail `assets/tools/technology-deck.jpg`) and on /learn/ under Future technologies. Short links `/go/deck` (LinkedIn) and `/go/deck-x` (X) with their own card tags; share image `assets/learn/technology-deck.png`.
+- Launch: Tue 29 December 2026, posts at 16:00 (Focus On Construction posts at 10:30 that day); then one job a week on Tuesdays to 6 April 2027.
+
 ### v0.100.0 — 15 December 2026 (pull request, for Robert to merge): "The business case for…" series and its 00 listing post
 
 *Robert, 15 December 2026 (WORK): "Let's launch the business case for series… every 2 weeks from now until the end of June."*
