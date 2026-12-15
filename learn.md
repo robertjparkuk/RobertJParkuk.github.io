@@ -39,6 +39,8 @@ The [future technologies map]({{ '/tools/future-technologies.html' | relative_ur
 
 Hover over a technology for a three-line description; click it for a short article on what it is, where it stands, the Northern Ireland angle, the law and consents, what you can do now, what is not yet verified, and the sources. The articles were researched in November 2026 from primary and official sources where they exist. Where a law line has been checked against the legislation, that is a research check, not legal advice.
 
+The [technology deck]({{ '/tools/technology-deck.html' | relative_url }}) deals fourteen jobs the economy has to do, from making steel and fertiliser to heating homes and cleaning water, as playing cards in four suits: the technology **in use** today, what is **arriving** now, what comes **next**, and the **horizon**. Each card says where the technology is now, when it is likely, who is working on it and what it means for Northern Ireland, and each is dated so it can be kept up to date. Two jokers, fusion and solar geoengineering, do not fit the clock.
+
 ## Explainers
 
 {% assign theme_order = "Carbon basics|Energy and industry|Land, food and water|Materials and buildings|Claims, credits and markets|Is it true?" | split: "|" %}
