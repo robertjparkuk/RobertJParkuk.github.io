@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.95.0 — 15 December 2026 (pull request, for Robert to merge): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
+### v0.96.0 — 15 December 2026 (pull request, for Robert to merge): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
 
 *Robert, 15 December 2026 (WORK): "Build focus on plastics, construction and timber."*
 
