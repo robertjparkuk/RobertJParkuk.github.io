@@ -116,6 +116,34 @@
       <div class="cw-range" role="img" aria-label="Current 30-day average within the three-year range"><i style="left:calc(${((now - lo) / (hi - lo) * 100).toFixed(1)}% - 2px)"></i></div>
       <div class="cw-range-lab"><span>Lowest £${f(lo, 0)}</span><span>Highest £${f(hi, 0)}</span></div>`;
   }
+  // why: last 30 days vs the same window a year ago
+  (function why() {
+    const end = lastSem.date, start = sem[sem.length - 30]?.date; if (!start) return;
+    const inWin = (rows, a, b) => rows.filter(r => r.date >= a && r.date <= b);
+    const aY = shiftYear(start), bY = shiftYear(end);
+    const m = (rows, key, a, b) => avg(inWin(rows, a, b).map(r => r[key]).filter(v => v != null));
+    const rowsDef = [
+      ["SEM day-ahead price", sem, "gbp", v => "£" + f(v, 0) + "/MWh", null],
+      ["GB gas (SAP)", gas, "p_kwh", v => f(v, 2) + "p/kWh", up => up ? "Pushes it up" : "Pulls it down"],
+      ["EU carbon (auctions)", eua, "eur", v => "€" + f(v, 2) + "/t", up => up ? "Pushes it up" : "Pulls it down"],
+      ["Euros per pound", fx, "eur", v => "€" + f(v, 4), up => up ? "Stronger pound pulls the £ price down" : "Weaker pound pushes the £ price up"],
+    ];
+    const vals = {};
+    $("cw-why").querySelector("tbody").innerHTML = rowsDef.map(([lab, rows, key, fmt, eff]) => {
+      const now = m(rows, key, start, end), then = m(rows, key, aY, bY); vals[lab] = [now, then];
+      if (now == null || then == null) return "";
+      const ch = (now / then - 1) * 100;
+      return `<tr><th scope="row">${lab}</th><td class="k-num">${fmt(now)}</td><td class="k-num">${fmt(then)}</td><td class="k-num">${ch >= 0 ? "+" : ""}${f(ch, 0)}%</td><td>${eff ? eff(ch >= 0) : "The result"}</td></tr>`;
+    }).join("");
+    // rough running cost of a gas plant: 50% efficient, 0.37 tCO2 per MWh of electricity
+    const est = ([g, c, x]) => g * 10 / 0.5 + 0.37 * c / x;
+    const nowE = est([vals["GB gas (SAP)"][0], vals["EU carbon (auctions)"][0], vals["Euros per pound"][0]]);
+    const thenE = est([vals["GB gas (SAP)"][1], vals["EU carbon (auctions)"][1], vals["Euros per pound"][1]]);
+    if (isFinite(nowE) && isFinite(thenE)) {
+      const carbonNow = 0.37 * vals["EU carbon (auctions)"][0] / vals["Euros per pound"][0];
+      $("cw-why-est").innerHTML = `A rough guide: a typical gas power station (about 50% efficient, 0.37 tonnes CO2 per MWh) costs about <b>£${f(nowE, 0)}/MWh</b> to run at the last 30 days' gas and carbon prices, of which about £${f(carbonNow, 0)} is EU carbon. A year ago the same sum gave £${f(thenE, 0)}. The SEM price is usually above this because the dearest stations set it at peak times and on still days. These are assumptions for illustration, not a model of the market.`;
+    }
+  })();
   if (R.ni_cfd) $("cw-cfd").innerHTML = `${R.ni_cfd.status.replace("Northern Ireland has no Contracts for Difference scheme yet. ", "")} <a href="${R.ni_cfd.source_url}">DfE</a>.`;
 
   // ---------- gas

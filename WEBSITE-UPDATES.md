@@ -33,6 +33,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Data: `_scripts/costwatch/fetch_costwatch.py` writes `data/costwatch/costwatch.json` from SEMO (day-ahead result files), Ember (SEM history before December 2025, CC BY 4.0), ONS (gas SAP, OGL), EEX (EUA auctions) and the Bank of England (XUDLERS, XUDLUSS). Hand-kept values (CBAM rates, NI CfD status) are in `data/costwatch/reference.json`.
 - Refresh: the nightly deploy fetches the figures into the build, like Climate now. **No commits are added**: each night starts from the live copy, so history builds up on the site. A failed source keeps its last values and is marked stale. The PR check tries the feeds but never fails on them.
 - Not included yet: forward prices (paid feeds only), daily UK ETS prices (ICE terms), NI retail prices by business size (Utility Regulator, twice yearly). Water, waste, materials, travel, freight and post follow in phases 2 and 3.
+- "Why is the price where it is?" panel (Robert, 15 Dec: "mention about why the price is high … note that Northern Ireland's under EU ETS"): last 30 days against a year ago for SEM, GB gas, EU carbon and the pound; a rough gas-plant running cost; NI generators in the EU ETS under the Windsor Framework, every other NI installation in the UK ETS (DAERA, checked 15 Dec 2026).
 - No prices for advice, no supplier or FX referral links; the page offers the free first call only.
 
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
