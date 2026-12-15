@@ -11,4 +11,4 @@ On 30 December the EU Deforestation Regulation replaces the EU Timber Regulation
 
 <figure class="page-photo"><img src="{{ '/assets/focus-on-timber/2026-12/01-chart.png' | relative_url }}" alt="Stacked bars of 2025 sales by NI wood products firms (within NI £339m, Great Britain £123m, Ireland £123m) and furniture firms (within NI £226m, Great Britain £149m, Ireland £50m)." loading="lazy"></figure>
 
-[Read the short note →]({{ '/blog/focus-on-timber-furniture-forestry-december-2026/' | relative_url }}) · [Download the PDF (3 pages)]({{ '/assets/focus-on-timber/2026-12/Focus-on-Timber-Furniture-and-Forestry-23-December-2026.pdf' | relative_url }})
+[Read the short note →]({{ '/blog/focus-on-timber-furniture-forestry-december-2026/' | relative_url }}) · [Download the PDF (5 pages)]({{ '/assets/focus-on-timber/2026-12/Focus-on-Timber-Furniture-and-Forestry-23-December-2026.pdf' | relative_url }})
