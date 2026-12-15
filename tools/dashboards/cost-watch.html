@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cost Watch: Northern Ireland electricity, gas, carbon and currency prices | Robert J. Park</title>
+<meta name="description" content="Free daily view of the Single Electricity Market day-ahead price for Northern Ireland, the GB gas price, EU carbon auction prices, UK CBAM rates and the pound against the euro and dollar. From SEMO, ONS, EEX, HMRC and the Bank of England.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/dashboards/cost-watch.html">
+<meta property="og:title" content="Cost Watch: Northern Ireland electricity, gas, carbon and currency prices | Robert J. Park">
+<meta property="og:description" content="Free daily view of the Single Electricity Market day-ahead price for Northern Ireland, the GB gas price, EU carbon auction prices, UK CBAM rates and the pound against the euro and dollar. From SEMO, ONS, EEX, HMRC and the Bank of England.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/dashboards/cost-watch.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/dashboards/cost-watch.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+/* Site wrapper and tokens. The dashboard body below keeps its original classes; these tokens map them to the Robert J. Park brand. */
+:root{
+  --color-bg:#FFFFFF; --color-fg:#1B1817; --color-fg-muted:#5F5856; --color-panel:#F6F4F2; --color-border-line:#DDD6D2;
+  --color-ok:#2F7A3B; --color-warn:#B5650F; --color-bad:#B3121B;
+  --cds-chart-grid:#ECE7E4; --cds-chart-muted:#5E6E80; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#B3121B;
+  --font-anthropic-serif:'Fraunces',Georgia,'Times New Roman',serif; --font-anthropic-sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --cds-font-size-caption:14px; --cds-font-size-body:17px; --cds-font-size-heading:20px; --cds-font-size-title:clamp(28px,4vw,40px); --cds-font-weight-medium:600;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:36px;
+  --cds-pad-xs:5px; --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:16px; --cds-radius:8px; --cds-dur-slow:.3s;
+  --red:#B3121B; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:16px;line-height:1.45;
+  padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.site-top{max-width:72rem;margin:0 auto 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.site-top nav a{color:var(--color-fg-muted);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+a{color:var(--red)}
+.k-h2{font-family:var(--font-anthropic-serif);font-weight:600}
+.dash-skeleton{color:var(--color-fg-muted)}
+.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
+.src-list .k-card p{margin:var(--cds-gap-xs) 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.src-list ul{margin:var(--cds-gap-xs) 0 var(--cds-gap-sm);padding-left:1.1em;font-size:var(--cds-font-size-caption)}
+.src-list button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.src-list button:hover{border-color:var(--red)}
+.site-foot{max-width:72rem;margin:var(--cds-gap-xl) auto 0;border-top:1px solid var(--color-border-line);padding-top:14px;font-size:14px;color:var(--color-fg-muted)}
+@media print{.site-top nav,.src-list button{display:none}}
+</style>
+<style>.k-wrap { max-width: 72rem; margin-inline: auto; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.k-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.k-head p { color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg); font-size: var(--cds-font-size-body); max-width: 60rem; }
+.k-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+.k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+.k-tile, .k-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.k-tile .k-lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-tile .k-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0; min-height: 1.3em; }
+.k-tile .k-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-good { color: var(--color-ok); } .k-bad { color: var(--color-bad); }
+.k-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.k-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.k-card .k-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+.k-bars { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 4rem; }
+.k-bar-row { display: grid; grid-template-columns: minmax(6rem, 38%) 1fr auto; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.k-bar-label { color: var(--color-fg); overflow-wrap: anywhere; }
+.k-bar-track { height: 14px; background: var(--cds-chart-grid); border-radius: 7px; overflow: hidden; }
+.k-bar { display: block; height: 100%; background: var(--cds-chart-muted); border-radius: 7px; }
+.k-bar.k-accent { background: var(--cds-chart-status-critical); }
+.k-bars.k-blue .k-bar { background: var(--cds-chart-muted); }
+.k-bar-val { font-variant-numeric: tabular-nums; min-width: 4.5rem; text-align: right; color: var(--color-fg); }
+.k-tablebox { max-height: 34rem; overflow: auto; }
+.k-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+.k-table th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.k-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.k-table td.k-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.k-fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: 4rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.k-dot { width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+.k-callout { border-left: 3px solid var(--cds-chart-reference); padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-md); }
+.k-foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xl); }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+
+
+.k-bar-row.k-hi .k-bar-label{font-weight:600}
+.k-div{position:relative;height:14px;background:var(--cds-chart-grid);border-radius:7px}
+.k-div .k-mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.k-div .k-bar{position:absolute;top:0;height:100%}
+.k-bar.k-pos{background:var(--color-bad)} .k-bar.k-neg{background:var(--color-ok)}
+.k-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--cds-gap-md);font-size:13px}
+.k-src{font-size:13px;color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.k-wide{grid-column:1/-1}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.k-pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}.k-big.k-bad{color:var(--color-bad)}</style>
+<style>
+.cn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:var(--cds-gap-md)}
+.cn-stale{color:var(--color-warn);font-size:var(--cds-font-size-caption)}
+.cn-mix{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0;background:var(--color-border-line)}
+.cn-mix span{display:block;height:100%}
+.cn-spark{display:flex;align-items:flex-end;gap:2px;height:44px;margin:6px 0}
+.cn-spark span{flex:1;background:var(--color-fg-muted);min-height:1px}
+.cn-spark span:last-child{background:var(--red)}
+.k-tile .k-big{font-size:clamp(26px,3.4vw,36px)}
+.cn-row{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--color-border-line);padding:6px 0;font-size:var(--cds-font-size-body)}
+.cn-row b{font-variant-numeric:tabular-nums;font-weight:600}
+</style>
+<style>
+.ep-chart{width:100%;height:auto;display:block}
+.ep-chart text{fill:var(--color-fg-muted);font-size:12px;font-family:var(--font-anthropic-sans)}
+.ep-chart .ep-grid line{stroke:var(--cds-chart-grid)}
+.ep-chart .ep-axis{stroke:var(--color-border-line)}
+.ep-legend{display:flex;flex-wrap:wrap;gap:16px;font-size:var(--cds-font-size-caption);margin:8px 0}
+.ep-legend span{display:inline-flex;align-items:center;gap:6px}
+.ep-legend i{display:inline-block;width:22px;height:0;border-top:3px solid}
+.ep-toggle{display:inline-flex;border:1px solid var(--color-border-line);border-radius:8px;overflow:hidden;margin:6px 0}
+.ep-toggle button{font:inherit;font-size:14px;padding:6px 12px;border:0;background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.ep-toggle button[aria-pressed=true]{background:var(--red);color:#fff}
+.ep-tip{position:absolute;pointer-events:none;background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:6px;padding:6px 8px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.12);display:none;white-space:nowrap}
+.ep-wrap{position:relative}
+.k-table th.k-num{text-align:right}
+.ep-today{border:2px solid var(--red);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg);margin:0 0 var(--cds-gap-lg);font-size:var(--cds-font-size-body)}
+.ep-today b{color:var(--red)}
+</style>
+<style>
+.cw-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 var(--cds-gap-lg)}
+.cw-nav a,.cw-nav span{font-size:14px;padding:4px 12px;border:1px solid var(--color-border-line);border-radius:16px;text-decoration:none;color:var(--color-fg)}
+.cw-nav span{color:var(--color-fg-muted);border-style:dashed}
+.cw-sec{scroll-margin-top:16px}
+.cw-range{position:relative;height:18px;background:var(--cds-chart-grid);border-radius:9px;margin:10px 0 4px}
+.cw-range i{position:absolute;top:-4px;width:4px;height:26px;background:var(--red);border-radius:2px}
+.cw-range-lab{display:flex;justify-content:space-between;font-size:13px;color:var(--color-fg-muted)}
+.cw-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:var(--cds-gap-md);margin-top:var(--cds-gap-md)}
+.cw-status{font-size:13px;color:var(--color-warn)}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img src="/assets/tools-mark.svg" alt="" width="30" height="30"></picture>Robert J. <b>Park</b> · Cost Watch</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a><a href="/site-index/">Site index</a></nav>
+</header>
+<main id="dash-root">
+<div class="k-wrap">
+<header class="k-head"><h1>Cost Watch</h1>
+<p>What the big input costs for a Northern Ireland business are doing: wholesale electricity on the all-island market, wholesale gas, carbon and the pound. Official and exchange data, refreshed every night. Water, waste, materials, fuel, travel, freight and post follow in later phases.</p>
+<p class="ep-today"><b>These are wholesale and market prices, not what your supplier will quote.</b> A business contract adds network, policy and supplier charges on top. Use this to judge whether the market is high or low against its own history when a renewal comes up. It is not a forward price and not financial advice.</p></header>
+<nav class="cw-nav" aria-label="Sections"><a href="#elec">Electricity</a><a href="#gas">Gas</a><a href="#carbon">Carbon</a><a href="#fx">Currency</a><span title="Coming in phase 2">Water and waste</span><span title="Coming in phase 3">Materials and procurement</span></nav>
+
+<div class="k-tiles" id="cw-tiles" aria-live="polite"><p class="dash-skeleton">Loading the latest figures…</p></div>
+
+<section class="cw-sec" id="elec">
+<h2 class="k-h2">Electricity: SEM day-ahead price</h2>
+<p class="k-note">Northern Ireland trades in the all-island Single Electricity Market. The day-ahead auction sets a price for each half-hour of the next day; this is its daily average, in pounds per megawatt hour (£100/MWh = 10p/kWh).</p>
+<div class="k-grid">
+ <div class="k-card k-wide ep-wrap"><h3>Monthly average since the market began, £/MWh</h3>
+  <svg class="ep-chart" id="c-sem-month" viewBox="0 0 900 340" role="img" aria-label="Monthly average SEM day-ahead price in pounds per MWh since October 2018"></svg><div class="ep-tip"></div>
+  <p class="k-src" id="s-sem-month"></p></div>
+ </div><div class="cw-two">
+ <div class="k-card ep-wrap"><h3>Last 90 days, daily, £/MWh</h3>
+  <svg class="ep-chart" id="c-sem-day" viewBox="0 0 560 300" role="img" aria-label="Daily SEM day-ahead price for the last 90 days"></svg><div class="ep-tip"></div>
+  <p class="k-src" id="s-sem-day"></p></div>
+ <div class="k-card"><h3>Renewal check: where is the market now?</h3>
+  <p class="k-note">The last 30 days' average against every 30-day window in the last three years. Low in the range is a better moment to fix than high. It does not tell you where prices go next.</p>
+  <div id="cw-check"></div></div>
+</div>
+<div class="k-card" style="margin-top:var(--cds-gap-md)"><h3>Why is the price where it is?</h3>
+ <p class="k-note">Most hours, the SEM price is set by the gas-fired power station needed to meet the last bit of demand. So three things drive it: the gas price, the carbon price that station pays, and the pound against the euro. Wind changes how often gas sets the price at all.</p>
+ <table class="k-table" id="cw-why"><thead><tr><th scope="col">Driver</th><th scope="col" class="k-num">Last 30 days</th><th scope="col" class="k-num">Same days a year ago</th><th scope="col" class="k-num">Change</th><th scope="col">What it does to the SEM price</th></tr></thead><tbody></tbody></table>
+ <p class="k-note" id="cw-why-est"></p>
+ <ul class="k-note" style="font-size:var(--cds-font-size-body);color:var(--color-fg)">
+  <li><b>Gas.</b> Ireland and Northern Ireland import most of their gas through GB, so the GB price sets the fuel cost of the power stations that usually set the SEM price.</li>
+  <li><b>EU carbon, not UK carbon.</b> Under the Windsor Framework (the former Protocol), Northern Ireland's electricity generators stayed in the EU Emissions Trading System when the UK left it on 1 January 2021. Every other NI installation moved to the UK ETS. So NI power prices carry the EU carbon price, not the UK one (<a href="https://www.daera-ni.gov.uk/articles/emissions-trading-schemes">DAERA</a>, checked 15 December 2026).</li>
+  <li><b>The pound.</b> The SEM trades in euros. When the pound weakens, the same euro price costs more in pounds.</li>
+  <li><b>Wind and interconnectors.</b> On windy days wind sets the price more often and it falls; on still, cold evenings the dearest gas plant sets it. Flows to and from GB on the Moyle, East–West and Greenlink interconnectors tie SEM prices to GB prices. Wind output is not charted here yet.</li>
+  <li><b>Not in this price.</b> Network charges, the capacity market, PSO levy and supplier margin come on top in a business bill. They move on their own timetables.</li>
+ </ul></div>
+<div class="k-callout">No Contracts for Difference apply in Northern Ireland yet. <span id="cw-cfd"></span></div>
+</section>
+
+<section class="cw-sec" id="gas">
+<h2 class="k-h2">Gas: GB System Average Price</h2>
+<p class="k-note">Northern Ireland gas is priced off the GB market. The System Average Price is the daily average of trades on the GB system, in pence per kWh.</p>
+<div class="k-card ep-wrap"><h3>Monthly average since 2018, p/kWh</h3>
+ <svg class="ep-chart" id="c-gas" viewBox="0 0 900 300" role="img" aria-label="Monthly average GB System Average Price of gas since 2018"></svg><div class="ep-tip"></div>
+ <p class="k-src" id="s-gas"></p></div>
+</section>
+
+<section class="cw-sec" id="carbon">
+<h2 class="k-h2">Carbon</h2>
+<div class="k-grid">
+ <div class="k-card k-wide ep-wrap"><h3>EU ETS auction clearing price, €/tCO2, monthly average</h3>
+  <svg class="ep-chart" id="c-eua" viewBox="0 0 900 300" role="img" aria-label="EU emissions allowance auction clearing price, monthly average, since 2021"></svg><div class="ep-tip"></div>
+  <p class="k-src" id="s-eua"></p></div>
+ <div class="k-card"><h3>UK CBAM rates from 1 January 2027</h3>
+  <p class="k-note" id="cbam-status"></p>
+  <table class="k-table" id="cbam-table"><thead><tr><th scope="col">Sector</th><th scope="col" class="k-num">£ per tCO2e</th></tr></thead><tbody></tbody></table>
+  <p class="k-src" id="s-cbam"></p></div>
+ <div class="k-card"><h3>UK ETS price</h3>
+  <p class="k-note">Daily UK allowance prices are published by ICE under its own terms, so they are not shown here yet. HMRC's illustrative CBAM rates use a UK ETS auction price of <b id="uka-price"></b> per tonne. The quarterly average will appear here as HMRC publishes it.</p>
+  <p class="k-note">Selling into the EU? EU CBAM charges are set from the EU price above. Talk to us about which applies: <a href="/cbam-desk/">CBAM Desk</a>.</p></div>
+</div>
+</section>
+
+<section class="cw-sec" id="fx">
+<h2 class="k-h2">Currency</h2>
+<p class="k-note">The SEM is priced in euros and many materials are bought in euros or dollars. Bank of England daily spot rates, 4pm London.</p>
+<div class="k-grid">
+ <div class="k-card ep-wrap"><h3>Euros per pound</h3><svg class="ep-chart" id="c-eur" viewBox="0 0 560 280" role="img" aria-label="Euros per pound, daily, since 2019"></svg><div class="ep-tip"></div></div>
+ <div class="k-card ep-wrap"><h3>US dollars per pound</h3><svg class="ep-chart" id="c-usd" viewBox="0 0 560 280" role="img" aria-label="US dollars per pound, daily, since 2019"></svg><div class="ep-tip"></div></div>
+</div>
+<p class="k-src" id="s-fx"></p>
+<p class="k-note">Rates and trends only. Hedging and currency services are regulated; we do not advise on them or refer for a fee.</p>
+</section>
+
+<p class="k-actions"><a href="/data/costwatch/costwatch.json" download>Download the data (JSON)</a> <a href="/data/costwatch/reference.json" download>Reference values (JSON)</a></p>
+
+<section class="k-card" style="margin-top:var(--cds-gap-xl)"><h3>Sources and method</h3>
+<ul class="k-note" id="cw-sources"></ul>
+<p class="k-note"><b>Electricity.</b> The last year comes from SEMO's own day-ahead market result files (NI-DA market, simple average of 48 half-hours, with SEMOpx's own euro-sterling rate). SEMO keeps about a year of files, so earlier months come from Ember's daily series for the SEM (labelled Ireland), converted to pounds with the Bank of England daily rate. Ember's dates run one day after SEMO's delivery days, so they are moved back a day; once aligned, the two differ by under 1% on a typical day both cover (checked over the 363 days to 14 December 2026). SEMO states no reuse licence, so only daily averages are published here.</p>
+<p class="k-note"><b>What is missing.</b> Forward prices (what a fixed contract for next year would be based on) are traded privately or on paid exchange feeds; none is free. NI retail prices by business size are published twice a year by the Utility Regulator and will be added. Figures are refreshed nightly; a source that fails keeps its last good values and is marked.</p>
+<p class="k-note">Checked 15 December 2026. Rebuild: <code>python3 _scripts/costwatch/fetch_costwatch.py</code></p></section>
+<p class="k-foot">Renewing a contract? <a href="/contact/">Book a free first call</a> · <a href="/tools/dashboards/electricity-prices.html">Household electricity prices since 1986</a> · <a href="/dashboards/">all dashboards</a></p>
+</div>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. General information, not legal or tax advice. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<script src="/assets/js/cost-watch.js" defer></script>
+</body>
+</html>
