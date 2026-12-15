@@ -25,6 +25,20 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.95.0 — 15 December 2026 (pull request, for Robert to merge): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
+
+*Robert, 15 December 2026 (WORK): "Build focus on plastics, construction and timber."*
+
+- **Re-dated** (the 15, 17 and 22 December slots slipped): Plastics, Rubber & Packaging **Fri 18 Dec**; Timber, Furniture & Forestry short note **Wed 23 Dec** (a week before the EUDR starts on 30 Dec); Construction & Building: CBAM on construction products **Tue 29 Dec** (after HMRC's Q1 2027 rates, due by 31 Dec). All posts 07:00 UTC. `_data/focus_on.yml` updated with dates and links; the Quarrying page's "follows on 17 December" now says 29 December (its PDF still says 17 December).
+- **Issue 9, Plastics, Rubber & Packaging:** stub post, full page `blog/focus-on-plastics-rubber-packaging-december-2026/`, 5-page PDF and chart in `assets/focus-on-plastics/2026-12/`. PackUK 2026–27 modulated EPR fees (25 Nov 2026), Plastic Packaging Tax and the April 2027 mass-balance and pre-consumer changes, the EU PPWR in NI (from 12 Aug 2026), DRS from 1 Oct 2027.
+- **New dashboard:** `tools/dashboards/ni-plastics-packaging.html` with an EPR and Plastic Packaging Tax calculator; card in `_data/dashboards.yml`; thumb `assets/dashboards/ni-plastics-packaging.jpg`.
+- **Issue 10, Timber, Furniture & Forestry (short note):** EUDR in NI from 30 Dec 2026 (GOV.UK, 11 Nov 2026), operator, downstream and trader roles after Regulation (EU) 2025/2650, GB-to-NI movements, OPSS as competent authority, Defra's GB consultation. 3-page PDF in `assets/focus-on-timber/2026-12/`. No dashboard (full issue in 2027).
+- **Issue 11, Construction & Building: CBAM on construction products:** HMRC default values for rebar, sections, structures, bolts, aluminium windows and cement, times the illustrative rates; NISRA QCE01 (Q2 2026), QEJOBS01 (Sept 2026) and NIETS03 purchases. 4-page PDF in `assets/focus-on-construction/2026-12/`. Links the existing construction dashboard.
+- **Short links:** `/go/plastics/`, `/go/plastics-x/`, `/go/timber/`, `/go/timber-x/`, `/go/construction-cbam/`, `/go/construction-cbam-x/` (UTM-tagged for LinkedIn and X).
+- No hero fields: none of the three posts takes a home-page slide, so the existing slides (glass, steel, trees) are not displaced.
+- The full pages under `blog/` are static and go live when merged, as with earlier issues; the stub posts appear on their dates.
+- **Before 29 Dec:** if HMRC has published the Q1 2027 CBAM rates, update the Construction figures (they use the 16 Oct illustrative rates and say so).
+
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 
 *Robert, 10 December 2026 (WORK): "hard review from panels"; "heather, bracken, ferns, gorse etc?"; "Adding a section, how are these used in industry?"*
