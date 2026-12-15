@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.94.0 — 15 December 2026 (pull request, for Robert to merge): Learn explainers on carbon budgets and carbon trading
+
+*Robert, 15 December 2026 (WORK): "We need a new paper in learn about what a carbon budget is! Critically it's missing!" and "And carbon trading".*
+
+- New explainer `/learn/what-is-a-carbon-budget/` (Carbon basics, order 22): the global 1.5 °C budget (about 130 GtCO₂ from 1 January 2026, IGCC 2025), the UK's seven budgets (seventh set at 535 MtCO₂e by SI 2026/695, 25 June 2026), NI's four (fourth set at 77% by SR 2026/202, made 24 November 2026), how budgets are set and tested, NI's position against the first budget, three sector examples.
+- New explainer `/learn/what-is-carbon-trading/` (Claims, credits and markets, order 23): cap and trade, UK ETS and EU ETS side by side, NI under the Windsor Framework (EU ETS for electricity only), linking from 2028 on the DESNZ explainer's terms, voluntary credits against allowances, three sector examples.
+- Eight new diagrams in `assets/learn/`, drawn by `_scripts/learn/batch_f_budgets_trading.py`.
+- `learn.md` description now names carbon budgets and carbon trading.
+- Not changed, needs a follow-up: "The Act that outran its plan" (9 November, updated 16 November) still says the fourth NI carbon budget has not been set. It was made on 24 November 2026 (SR 2026/202).
+
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 
 *Robert, 10 December 2026 (WORK): "hard review from panels"; "heather, bracken, ferns, gorse etc?"; "Adding a section, how are these used in industry?"*
