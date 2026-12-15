@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.96.0 — 15 December 2026 (pull request, for Robert to merge): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
+### v0.98.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 19:02): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
 
 *Robert, 15 December 2026 (WORK): "Build focus on plastics, construction and timber."*
 
@@ -41,6 +41,30 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - No hero fields: none of the three posts takes a home-page slide, so the existing slides (glass, steel, trees) are not displaced.
 - The full pages under `blog/` are static and go live when merged, as with earlier issues; the stub posts appear on their dates.
 - **Before 29 Dec:** if HMRC has published the Q1 2027 CBAM rates, update the Construction figures (they use the 16 Oct illustrative rates and say so).
+### v0.97.0 — 15 December 2026 (pull request, for Robert to merge): Cost Watch dashboard, phase 1 (electricity, gas, carbon, currency)
+
+*Robert, 15 December 2026 (WORK): "We need to build an electricity price dashboard … help customers negotiate or renew contracts"; on the feasibility note: "One hub page", "Automatic", forward curve "Yes" (priced separately).*
+
+- New dashboard `tools/dashboards/cost-watch.html`, listed on /dashboards/: SEM day-ahead price for NI (monthly since October 2018, daily for 90 days), a renewal check showing where the last 30 days sit in the three-year range, GB gas System Average Price, EU ETS auction clearing prices, HMRC's illustrative UK CBAM rates, and the pound against the euro and dollar.
+- Data: `_scripts/costwatch/fetch_costwatch.py` writes `data/costwatch/costwatch.json` from SEMO (day-ahead result files), Ember (SEM history before December 2025, CC BY 4.0), ONS (gas SAP, OGL), EEX (EUA auctions) and the Bank of England (XUDLERS, XUDLUSS). Hand-kept values (CBAM rates, NI CfD status) are in `data/costwatch/reference.json`.
+- Refresh: the nightly deploy fetches the figures into the build, like Climate now. **No commits are added**: each night starts from the live copy, so history builds up on the site. A failed source keeps its last values and is marked stale. The PR check tries the feeds but never fails on them.
+- Not included yet: forward prices (paid feeds only), daily UK ETS prices (ICE terms), NI retail prices by business size (Utility Regulator, twice yearly). Water, waste, materials, travel, freight and post follow in phases 2 and 3.
+- "Why is the price where it is?" panel (Robert, 15 Dec: "mention about why the price is high … note that Northern Ireland's under EU ETS"): last 30 days against a year ago for SEM, GB gas, EU carbon and the pound; a rough gas-plant running cost; NI generators in the EU ETS under the Windsor Framework, every other NI installation in the UK ETS (DAERA, checked 15 Dec 2026).
+- No prices for advice, no supplier or FX referral links; the page offers the free first call only.
+
+### v0.95.0 — 15 December 2026: Terra Firma 03, 04 and 05 with Young Explorer packs
+
+*Robert, 15 December 2026 (WORK): "Build terra firma issues 03 and 04. Build issue 05. Build all slipped young explorer 03, 04, 05 with them."*
+
+- **Terra Firma 03, What Lies Beneath** (post dated Thu 17 Dec 07:00): contaminated land, Mobuoy, the never-commenced Part III, who pays, LCRM and remediation, buying and building, PFAS, oil tanks, radon and groundwater, six questions for DAERA. Text from the panel-reviewed draft of 4–5 December; Part III status and DAERA's project page re-read 15 December. Fifteen infographics.
+- **Terra Firma 04, Burns, Sheughs and Rivers** (Fri 18 Dec 07:00): designated and undesignated watercourses, Schedule 6 consent, flooding (45,000 properties at risk; autumn 2023 floods), river status 2024, pollution incidents 2025, Lough Neagh, sewage and septic tanks, building near water, six questions for DfI and DAERA. Sixteen infographics.
+- **Terra Firma 05, Woods, Hedges and the Christmas Tree** (Sat 19 Dec 07:00): real versus artificial tree carbon (Carbon Trust via BCTGA, labelled secondary), woodland cover and targets, hedges and the NI and Republic rules, ash dieback, deer, holly and ivy, six questions for DAERA. Points forward to *Roots and branches* (22 Dec). Fifteen infographics.
+- **Young Explorer 03, 04 and 05**: ten boxed activities each, safety notes, curriculum links, words to know, questions. Pages go live on merge but are listed on /young-explorer/ only from each issue's date (the pack list now checks the date).
+- **Young Explorer infographics**: 8, 7 and 10 diagrams inside the activity boxes (filter bottle, culvert, bug hunt, roof rain sum, tree height, rings, hedge age and more).
+- **PDFs** (Robert, 15 Dec: "branded with a split circle … print-ready copy, no big dark features … lots and lots of infographics"): screen and print versions of all six in `assets/terra-firma/`, each with a split-circle back page. Print versions use separate outline-only figures with no solid dark areas; share cards in `assets/creatives/` and `_data/creatives.yml`.
+- **Schedule**: `_data/terra_firma.yml` re-dated (03 from 9 to 17 Dec, 04 from 14 to 18 Dec, 05 from 18 to 19 Dec) and marked published with links; each shows under "Coming up" until its date.
+- **Short links**: /go/beneath/, /go/burns/, /go/xmastree/ (LinkedIn) and -x versions for X.
+- No hero slides added. No prices. Contact line uses the free first call only.
 
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 
