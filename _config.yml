@@ -69,7 +69,7 @@ exclude:
 # LAUNCH GATES (see LAUNCH-GATES.md). Set a switch to true when the condition is met, then run
 #   python3 _scripts/launch_gates.py
 # to update the pages that cannot read these switches. Everything else updates on the next build.
-pi_cover: false        # professional indemnity cover bound and certificate in hand
+pi_cover: true         # professional indemnity cover bound: Hiscox PL-PSC10004119495/00, £2m PI, from 16 Dec 2026 (switched on in v0.93.4)
 aml_supervised: false  # HMRC anti-money-laundering supervision in place (or confirmed not needed)
 trading_name: "Robert J Park Consultancy"
 address: "4 Mullaghsandall Road, Larne BT40 2LT"

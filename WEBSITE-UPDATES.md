@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.93.4 — 15 December 2026 (pull request, for Robert to merge on or after 16 December): professional indemnity cover in place
+
+*Robert, 15 December 2026 (WORK): "Note the insurance cover update the gates", with the Hiscox policy schedule PL-PSC10004119495/00.*
+
+- **`pi_cover` switched on** in `_config.yml`. Hiscox Business Insurance for Robert J Park Consultancy: professional indemnity (sustainability and environmental) £2m in the aggregate, public and products liability £10m, legal protection £500k and crisis containment £25k, from 16 December 2026, continuing cover.
+- **What changes on the site:** only the Working with me line, which now says Robert holds his own professional indemnity cover for the work he manages and the certificate is available on request. Everything else on the site needs `aml_supervised` as well, which is still `false`, so no price, quotation or tender wording opens and the free first call stays the only offer. `python3 _scripts/launch_gates.py` run: no registry entry uses the PI gate alone, so no files changed.
+- `LAUNCH-GATES.md` records the clearance and notes that tender portal registrations no longer wait for PI cover.
+
 ### v0.93.2 — 14 December 2026 (pull request, for Robert to merge): weekly review panel fixes
 
 *Robert, 14 December 2026 (WORK): "build the fixes", on the 14 December review panel (pane https://claude.ai/artifact/GwrcYnm2uKpBxuUDFzDm1F; Master List card x-website-panel-20261214). The niobium EU CBAM line was already fixed in v0.93.1.*
