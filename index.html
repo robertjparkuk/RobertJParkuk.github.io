@@ -319,7 +319,6 @@ title: Environment · Carbon · Public Affairs
     function tick(){clearInterval(timer);if(!paused&&!hover&&!still)timer=setInterval(next,8000)}
     fetch('{{ "/assets/learn/technology-deck.json" | relative_url }}').then(function(r){return r.json()}).then(function(d){
       var start={{ di }};cards=d.slice(start).concat(d.slice(0,start));
-      for(var k=cards.length-1;k>1;k--){var j=1+Math.floor(Math.random()*k);var t=cards[k];cards[k]=cards[j];cards[j]=t}
       tick();
     }).catch(function(){});
     deal.addEventListener('click',function(){next();tick()});
