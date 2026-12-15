@@ -8,7 +8,7 @@ description: Carbon baselines, climate plans, contaminated land readiness and me
 
 Public sector and membership organisations face the same carbon and environmental questions as business, with added layers of accountability, procurement rules and public scrutiny. My background spans both worlds: technical environmental work, and more than twenty years of communications, public affairs and governance, much of it in and around the public sector.
 {% unless site.pi_cover and site.aml_supervised %}
-> **Opening shortly.** Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place. Until then, I'm glad to have a free first conversation about what you are planning.
+> **Opening shortly.** {% if site.pi_cover %}My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place.{% endif %} Until then, I'm glad to have a free first conversation about what you are planning.
 {% endunless %}
 
 ## For district councils

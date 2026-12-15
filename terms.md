@@ -18,12 +18,16 @@ I work for businesses, councils, public bodies and trade associations, not for p
 
 ## How a job is agreed
 
-- {% unless site.pi_cover and site.aml_supervised %}Paid work starts only once my professional indemnity cover and anti-money-laundering supervision are in place. {% endunless %}Every job starts with a written quotation, which holds for 90 days.
+- {% unless site.pi_cover and site.aml_supervised %}{% if site.pi_cover %}Paid work starts only once my anti-money-laundering supervision is in place. {% else %}Paid work starts only once my professional indemnity cover and anti-money-laundering supervision are in place. {% endif %}{% endunless %}Every job starts with a written quotation, which holds for 90 days.
 - Work begins only when you have accepted a one-page letter of engagement. It sets out the scope, the price, the delivery date, what you supply, payment terms and the limit of my liability.
 - If the letter of engagement and this page differ, the letter of engagement applies.
 - Where a registered or accredited specialist must sign off work (for example an ESOS Lead Assessor, a UKAS-accredited verifier or a site-investigation laboratory), that is stated in the letter, and you may be asked to appoint them directly.
 
-## What my work is, and is not
+{% if site.pi_cover %}## Insurance
+
+I hold professional indemnity insurance (£2 million aggregate) and public liability insurance (£10 million). A copy of the certificate is available on request.
+
+{% endif %}## What my work is, and is not
 
 My advice is on environmental, carbon, energy and policy questions. It is not legal advice, tax advice, or advice on customs classification or origin. Where you need a solicitor, tax adviser or customs specialist, I say so.
 

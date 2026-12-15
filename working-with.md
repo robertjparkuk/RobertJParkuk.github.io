@@ -38,7 +38,7 @@ There are two exceptions, and the proposal says which applies before you sign:
 - **Geo-environmental and site investigation firms** working in Northern Ireland, with accredited laboratories for soil, water and PFAS testing.
 - **Carbon accountants and inventory auditors** for calculation-heavy work.
 
-I name a partner on a proposal before any work starts, so you know exactly who will be on your site and who signs what. Every partner holds their own professional indemnity insurance. {% if site.pi_cover %}I hold my own professional indemnity cover for the work I manage, and a copy of the certificate is available on request.{% else %}My own cover for the work I manage is being arranged, and a certificate is supplied before any paid work starts.{% endif %}
+I name a partner on a proposal before any work starts, so you know exactly who will be on your site and who signs what. Every partner holds their own professional indemnity insurance. {% if site.pi_cover %}I hold my own professional indemnity and public liability insurance for the work I manage, and a copy of the certificate is available on request.{% else %}My own cover for the work I manage is being arranged, and a certificate is supplied before any paid work starts.{% endif %}
 
 ## Where I bring in a customs adviser
 
