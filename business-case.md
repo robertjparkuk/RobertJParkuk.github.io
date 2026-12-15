@@ -8,7 +8,7 @@ lead: "Ideas usually argued on morals or dismissed on cost, tested on whether th
 
 Each piece opens with a claim some readers will disagree with, gives the numbers from official sources with dates, names who pays and who gains, and sets out the case against in full. Each ends with one question to a named audience. Northern Ireland is the starting point, because it sits inside both the UK and EU rulebooks; the questions travel.
 
-{% assign live = site.categories['business-case'] | sort: 'date' %}
+{% assign live = site.categories['business-case'] | default: empty %}
 <ul class="post-list">
 {% for item in site.data.business_case %}
   {% assign found = nil %}
