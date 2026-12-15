@@ -450,3 +450,57 @@
     1200x627: /assets/creatives/2026-12-young-explorer-01-peat-and-the-bog/card-1200x627.jpg
     1080x1080: /assets/creatives/2026-12-young-explorer-01-peat-and-the-bog/card-1080x1080.jpg
     1080x1350: /assets/creatives/2026-12-young-explorer-01-peat-and-the-bog/card-1080x1350.jpg
+- slug: 2026-12-terra-firma-03-what-lies-beneath
+  title: Terra Firma — What Lies Beneath
+  kicker: Terra Firma
+  pdf: /assets/terra-firma/2026-12-terra-firma-03-what-lies-beneath.pdf
+  post: _posts/2026-12-17-terra-firma-what-lies-beneath.md
+  cards:
+    1200x627: /assets/creatives/2026-12-terra-firma-03-what-lies-beneath/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-terra-firma-03-what-lies-beneath/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-terra-firma-03-what-lies-beneath/card-1080x1350.jpg
+- slug: 2026-12-young-explorer-03-what-lies-beneath
+  title: Young Explorer — What Lies Beneath
+  kicker: Young Explorer
+  pdf: /assets/terra-firma/2026-12-young-explorer-03-what-lies-beneath.pdf
+  post: young-explorer/what-lies-beneath.md
+  cards:
+    1200x627: /assets/creatives/2026-12-young-explorer-03-what-lies-beneath/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-young-explorer-03-what-lies-beneath/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-young-explorer-03-what-lies-beneath/card-1080x1350.jpg
+- slug: 2026-12-terra-firma-04-burns-sheughs-and-rivers
+  title: Terra Firma — Burns, Sheughs and Rivers
+  kicker: Terra Firma
+  pdf: /assets/terra-firma/2026-12-terra-firma-04-burns-sheughs-and-rivers.pdf
+  post: _posts/2026-12-18-terra-firma-burns-sheughs-and-rivers.md
+  cards:
+    1200x627: /assets/creatives/2026-12-terra-firma-04-burns-sheughs-and-rivers/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-terra-firma-04-burns-sheughs-and-rivers/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-terra-firma-04-burns-sheughs-and-rivers/card-1080x1350.jpg
+- slug: 2026-12-young-explorer-04-burns-sheughs-and-rivers
+  title: Young Explorer — Burns, Sheughs and Rivers
+  kicker: Young Explorer
+  pdf: /assets/terra-firma/2026-12-young-explorer-04-burns-sheughs-and-rivers.pdf
+  post: young-explorer/burns-sheughs-and-rivers.md
+  cards:
+    1200x627: /assets/creatives/2026-12-young-explorer-04-burns-sheughs-and-rivers/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-young-explorer-04-burns-sheughs-and-rivers/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-young-explorer-04-burns-sheughs-and-rivers/card-1080x1350.jpg
+- slug: 2026-12-terra-firma-05-woods-hedges-and-the-christmas-tree
+  title: Terra Firma — Woods, Hedges and the Christmas Tree
+  kicker: Terra Firma
+  pdf: /assets/terra-firma/2026-12-terra-firma-05-woods-hedges-and-the-christmas-tree.pdf
+  post: _posts/2026-12-19-terra-firma-woods-hedges-and-the-christmas-tree.md
+  cards:
+    1200x627: /assets/creatives/2026-12-terra-firma-05-woods-hedges-and-the-christmas-tree/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-terra-firma-05-woods-hedges-and-the-christmas-tree/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-terra-firma-05-woods-hedges-and-the-christmas-tree/card-1080x1350.jpg
+- slug: 2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree
+  title: Young Explorer — Woods, Hedges and the Christmas Tree
+  kicker: Young Explorer
+  pdf: /assets/terra-firma/2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree.pdf
+  post: young-explorer/woods-hedges-and-the-christmas-tree.md
+  cards:
+    1200x627: /assets/creatives/2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree/card-1200x627.jpg
+    1080x1080: /assets/creatives/2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree/card-1080x1350.jpg

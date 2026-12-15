@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NI Plastics and Packaging dashboard</title>
+<meta name="description" content="Dashboard of Northern Ireland plastics, rubber and packaging: sales by market, packaging EPR fees by recyclability rating, Plastic Packaging Tax, an EPR and PPT calculator, and PPWR and deposit return dates. By Robert J. Park.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/dashboards/ni-plastics-packaging.html">
+<meta property="og:title" content="NI Plastics and Packaging dashboard">
+<meta property="og:description" content="Dashboard of Northern Ireland plastics, rubber and packaging: sales by market, packaging EPR fees by recyclability rating, Plastic Packaging Tax, an EPR and PPT calculator, and PPWR and deposit return dates. By Robert J. Park.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/dashboards/ni-plastics-packaging.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+/* Site wrapper and tokens. The dashboard body below keeps its original classes; these tokens map them to the Robert J. Park brand. */
+:root{
+  --color-bg:#FFFFFF; --color-fg:#1B1817; --color-fg-muted:#5F5856; --color-panel:#F6F4F2; --color-border-line:#DDD6D2;
+  --color-ok:#2F7A3B; --color-warn:#B5650F; --color-bad:#B3121B;
+  --cds-chart-grid:#ECE7E4; --cds-chart-muted:#5E6E80; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#B3121B;
+  --font-anthropic-serif:'Fraunces',Georgia,'Times New Roman',serif; --font-anthropic-sans:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --cds-font-size-caption:14px; --cds-font-size-body:17px; --cds-font-size-heading:20px; --cds-font-size-title:clamp(28px,4vw,40px); --cds-font-weight-medium:600;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:36px;
+  --cds-pad-xs:5px; --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:16px; --cds-radius:8px; --cds-dur-slow:.3s;
+  --red:#B3121B; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --color-bg:#171413; --color-fg:#F1ECE9; --color-fg-muted:#B3AAA6; --color-panel:#221E1D; --color-border-line:#3A3332;
+  --color-ok:#7FC48A; --color-warn:#E9A55A; --color-bad:#F0787C;
+  --cds-chart-grid:#2E2827; --cds-chart-muted:#93A6BA; --cds-chart-reference:#8A817D; --cds-chart-status-critical:#F0787C; --red:#E5484D; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:16px;line-height:1.45;
+  padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.site-top{max-width:72rem;margin:0 auto 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.site-top nav a{color:var(--color-fg-muted);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+a{color:var(--red)}
+.k-h2{font-family:var(--font-anthropic-serif);font-weight:600}
+.dash-skeleton{color:var(--color-fg-muted)}
+.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
+.src-list .k-card p{margin:var(--cds-gap-xs) 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.src-list ul{margin:var(--cds-gap-xs) 0 var(--cds-gap-sm);padding-left:1.1em;font-size:var(--cds-font-size-caption)}
+.src-list button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.src-list button:hover{border-color:var(--red)}
+.site-foot{max-width:72rem;margin:var(--cds-gap-xl) auto 0;border-top:1px solid var(--color-border-line);padding-top:14px;font-size:14px;color:var(--color-fg-muted)}
+@media print{.site-top nav,.src-list button{display:none}}
+</style>
+<style>.k-wrap { max-width: 72rem; margin-inline: auto; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.k-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.k-head p { color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg); font-size: var(--cds-font-size-body); max-width: 60rem; }
+.k-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+.k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
+.k-tile, .k-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.k-tile .k-lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-tile .k-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0; min-height: 1.3em; }
+.k-tile .k-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.k-good { color: var(--color-ok); } .k-bad { color: var(--color-bad); }
+.k-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.k-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.k-card .k-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+.k-bars { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 4rem; }
+.k-bar-row { display: grid; grid-template-columns: minmax(6rem, 38%) 1fr auto; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.k-bar-label { color: var(--color-fg); overflow-wrap: anywhere; }
+.k-bar-track { height: 14px; background: var(--cds-chart-grid); border-radius: 7px; overflow: hidden; }
+.k-bar { display: block; height: 100%; background: var(--cds-chart-muted); border-radius: 7px; }
+.k-bar.k-accent { background: var(--cds-chart-status-critical); }
+.k-bars.k-blue .k-bar { background: var(--cds-chart-muted); }
+.k-bar-val { font-variant-numeric: tabular-nums; min-width: 4.5rem; text-align: right; color: var(--color-fg); }
+.k-tablebox { max-height: 34rem; overflow: auto; }
+.k-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+.k-table th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.k-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.k-table td.k-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.k-fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: 4rem; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.k-dot { width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+.k-callout { border-left: 3px solid var(--cds-chart-reference); padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-md); }
+.k-foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xl); }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+
+
+.k-bar-row.k-hi .k-bar-label{font-weight:600}
+.k-div{position:relative;height:14px;background:var(--cds-chart-grid);border-radius:7px}
+.k-div .k-mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.k-div .k-bar{position:absolute;top:0;height:100%}
+.k-bar.k-pos{background:var(--color-bad)} .k-bar.k-neg{background:var(--color-ok)}
+.k-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--cds-gap-md);font-size:13px}
+.k-src{font-size:13px;color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.k-wide{grid-column:1/-1}
+.k-tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.k-pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+</style>
+<style>
+.pc-form{display:grid;grid-template-columns:1fr;gap:10px 14px;margin:8px 0 12px}
+.pc-form label{display:flex;flex-direction:column;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);gap:4px}
+.pc-form input,.pc-form select{width:100%;box-sizing:border-box;min-width:0;font:inherit;font-size:16px;padding:6px 8px;border:1px solid var(--color-border-line);border-radius:6px;background:var(--color-bg);color:var(--color-fg)}
+.pc-out{font-variant-numeric:tabular-nums}.pc-out b{color:var(--red)}
+@media (max-width:640px){.pc-form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img src="/assets/tools-mark.svg" alt="" width="30" height="30"></picture>Robert J. <b>Park</b> · Dashboards</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+<main id="dash-root">
+<div class="k-wrap">
+<header class="k-head"><h1>NI plastics and packaging</h1>
+<p>Northern Ireland's rubber and plastic products makers sold <b>£982m</b> in 2025, a third of it outside the UK. Their packaging customers now pay EPR fees that depend on design, from <b>£467</b> a tonne for green-rated plastic to <b>£606</b> for red. Most of the EU's packaging regulation has applied in NI since 12 August 2026; deposit return starts on <b>1 October 2027</b>.</p></header>
+<div class="k-tiles"><div class="k-tile"><div class="k-lab">Sales, 2025</div><div class="k-big ">£982m</div><div class="k-sub">Rubber and plastic products (SIC 22), up 41% on 2019</div></div><div class="k-tile"><div class="k-lab">Employee jobs, Sept 2024</div><div class="k-big ">5,379</div><div class="k-sub">Rubber and plastic products</div></div><div class="k-tile"><div class="k-lab">Exported outside the UK</div><div class="k-big ">34%</div><div class="k-sub">£331m; Ireland £191m</div></div><div class="k-tile"><div class="k-lab">EPR fee, red-rated plastic</div><div class="k-big ">£606/t</div><div class="k-sub">Amber £505, green £467 (2026–27)</div></div><div class="k-tile"><div class="k-lab">Plastic Packaging Tax</div><div class="k-big ">£228.82/t</div><div class="k-sub">Under 30% recycled plastic, from April 2026</div></div><div class="k-tile"><div class="k-lab">Deposit return starts</div><div class="k-big ">1 Oct 2027</div><div class="k-sub">20p on PET, steel and aluminium drinks containers</div></div></div>
+<h2 class="k-h2">The figures</h2>
+<div class="k-grid"><section class="k-card" aria-label="EPR and Plastic Packaging Tax calculator"><h3>EPR and Plastic Packaging Tax calculator</h3><p class="k-note">Pick a material and rating to see the 2026–27 bill.</p><form class="pc-form" id="pc" onsubmit="return false">
+<label>Material<select id="pc-m"><option value="467,505,606" selected>Plastic</option><option value="538,581,697">Wood</option><option value="480,518,622">Fibre-based composite</option><option value="274,296,356">Steel</option><option value="269,290,349">Aluminium</option><option value="214,232,278">Other</option><option value="199,215,258">Paper and card</option><option value="192,207,249">Glass</option></select></label>
+<label>Tonnes of household packaging a year<input id="pc-t" type="number" min="0" step="1" value="100"></label>
+<label>Recyclability rating (RAM)<select id="pc-r"><option value="0">Green</option><option value="1">Amber</option><option value="2" selected>Red</option></select></label>
+<label>Plastic with under 30% recycled content you make or import (tonnes)<input id="pc-p" type="number" min="0" step="1" value="100"></label>
+</form>
+<p class="pc-out" id="pc-out" aria-live="polite"></p>
+<script>
+(function(){const f=n=>'£'+Math.round(n).toLocaleString('en-GB');
+function run(){const fee=document.getElementById('pc-m').value.split(',').map(Number)[+document.getElementById('pc-r').value];
+const t=Math.max(0,+document.getElementById('pc-t').value||0),p=Math.max(0,+document.getElementById('pc-p').value||0);
+const epr=fee*t,tax=228.82*p;
+document.getElementById('pc-out').innerHTML='EPR fees: <b>'+f(epr)+'</b> ('+f(fee)+' a tonne). Plastic Packaging Tax: <b>'+f(tax)+'</b>'+(p>0&&p<10?' (below the 10-tonne registration threshold, so probably nil)':'')+'. Together: <b>'+f(epr+(p>=10?tax:0))+'</b> a year.';}
+document.getElementById('pc').addEventListener('input',run);run();})();
+</script>
+<p class="k-note">Estimate only, on 2026–27 fees and the 2026–27 tax rate. EPR fees fall on the obligated producer of household packaging and exclude NIEA's registration fee; the tax falls on the UK manufacturer or importer of the plastic packaging. The two can apply to different firms. Not tax advice.</p><p class="k-src">Source: <a href="https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging/extended-producer-responsibility-for-packaging-confirmed-fees-2026-to-2027" rel="noopener">PackUK and Defra, confirmed fees 2026 to 2027 (25 Nov 2026)</a>; <a href="https://www.gov.uk/government/publications/introduction-of-plastic-packaging-tax/plastic-packaging-tax" rel="noopener">HMRC, Plastic Packaging Tax policy paper (updated 12 Feb 2026)</a></p></section><section class="k-card" aria-label="EPR fees by material and rating, 2026–27"><h3>EPR fees by material and rating, 2026–27</h3><p class="k-note">£ per tonne of household packaging. Red is 1.2 times amber; the green discount depends on what producers report.</p><div class="k-tablebox"><table class="k-table"><thead><tr><th>Material</th><th>Green</th><th>Amber (base)</th><th>Red</th></tr></thead><tbody><tr><td>Plastic</td><td class="k-num">£467</td><td class="k-num">£505</td><td class="k-num">£606</td></tr><tr><td>Wood</td><td class="k-num">£538</td><td class="k-num">£581</td><td class="k-num">£697</td></tr><tr><td>Fibre-based composite</td><td class="k-num">£480</td><td class="k-num">£518</td><td class="k-num">£622</td></tr><tr><td>Steel</td><td class="k-num">£274</td><td class="k-num">£296</td><td class="k-num">£356</td></tr><tr><td>Aluminium</td><td class="k-num">£269</td><td class="k-num">£290</td><td class="k-num">£349</td></tr><tr><td>Other</td><td class="k-num">£214</td><td class="k-num">£232</td><td class="k-num">£278</td></tr><tr><td>Paper and card</td><td class="k-num">£199</td><td class="k-num">£215</td><td class="k-num">£258</td></tr><tr><td>Glass</td><td class="k-num">£192</td><td class="k-num">£207</td><td class="k-num">£249</td></tr></tbody></table></div><div class="k-actions"><a download="epr-fees-2026-27.csv" href="data:text/csv;charset=utf-8,%EF%BB%BFmaterial%2Cgreen%2Camber%2Cred%0D%0APlastic%2C467%2C505%2C606%0D%0AWood%2C538%2C581%2C697%0D%0AFibre-based%20composite%2C480%2C518%2C622%0D%0ASteel%2C274%2C296%2C356%0D%0AAluminium%2C269%2C290%2C349%0D%0AOther%2C214%2C232%2C278%0D%0APaper%20and%20card%2C199%2C215%2C258%0D%0AGlass%2C192%2C207%2C249%0D%0A">Download CSV</a></div><p class="k-src">Source: <a href="https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging/extended-producer-responsibility-for-packaging-confirmed-fees-2026-to-2027" rel="noopener">PackUK and Defra, confirmed fees 2026 to 2027 (25 Nov 2026)</a></p></section><section class="k-card" aria-label="Where NI rubber and plastic products sell, 2025"><h3>Where NI rubber and plastic products sell, 2025</h3><p class="k-note">Sales by destination, £ million, provisional, current prices.</p><div class="k-bars" role="list"><div class="k-bar-row k-hi" role="listitem"><span class="k-bar-label">Within NI</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar k-accent" style="width:90.1%"></span></span><span class="k-bar-val">£308m</span></div><div class="k-bar-row" role="listitem"><span class="k-bar-label">Great Britain</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:100.0%"></span></span><span class="k-bar-val">£342m</span></div><div class="k-bar-row" role="listitem"><span class="k-bar-label">Ireland</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:55.8%"></span></span><span class="k-bar-val">£191m</span></div><div class="k-bar-row" role="listitem"><span class="k-bar-label">Rest of EU</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:24.3%"></span></span><span class="k-bar-val">£83m</span></div><div class="k-bar-row" role="listitem"><span class="k-bar-label">Rest of world</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:17.0%"></span></span><span class="k-bar-val">£58m</span></div></div><div class="k-actions"><a download="ni-sic22-sales-2025.csv" href="data:text/csv;charset=utf-8,%EF%BB%BFdestination%2Cgbp_million%0D%0AWithin%20NI%2C308%0D%0AGreat%20Britain%2C342%0D%0AIreland%2C191%0D%0ARest%20of%20EU%2C83%0D%0ARest%20of%20world%2C58%0D%0A">Download CSV</a></div><p class="k-src">Source: <a href="https://data.nisra.gov.uk/table/NIETS03" rel="noopener">NISRA NIETS03, Trade by SIC2 (NIETS 2025, 26 Nov 2026)</a></p></section><section class="k-card" aria-label="Plastic Packaging Tax rate"><h3>Plastic Packaging Tax rate</h3><p class="k-note">£ per tonne, by date it took effect. No April 2027 rate published at 15 Dec 2026.</p><div class="k-bars" role="list"><div class="k-bar-row" role="listitem"><span class="k-bar-label">April 2022</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:87.4%"></span></span><span class="k-bar-val">£200.00</span></div><div class="k-bar-row" role="listitem"><span class="k-bar-label">April 2023</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:92.1%"></span></span><span class="k-bar-val">£210.82</span></div><div class="k-bar-row" role="listitem"><span class="k-bar-label">April 2024</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:95.2%"></span></span><span class="k-bar-val">£217.85</span></div><div class="k-bar-row" role="listitem"><span class="k-bar-label">April 2025</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar" style="width:97.8%"></span></span><span class="k-bar-val">£223.69</span></div><div class="k-bar-row k-hi" role="listitem"><span class="k-bar-label">April 2026</span><span class="k-bar-track" aria-hidden="true"><span class="k-bar k-accent" style="width:100.0%"></span></span><span class="k-bar-val">£228.82</span></div></div><div class="k-actions"><a download="ppt-rates.csv" href="data:text/csv;charset=utf-8,%EF%BB%BFfrom%2Cgbp_per_tonne%0D%0AApril%202022%2C200.0%0D%0AApril%202023%2C210.82%0D%0AApril%202024%2C217.85%0D%0AApril%202025%2C223.69%0D%0AApril%202026%2C228.82%0D%0A">Download CSV</a></div><p class="k-src">Source: <a href="https://www.gov.uk/government/publications/introduction-of-plastic-packaging-tax/plastic-packaging-tax" rel="noopener">HMRC, Plastic Packaging Tax policy paper (updated 12 Feb 2026)</a></p></section><section class="k-card" aria-label="Dates for plastics and packaging firms in NI"><h3>Dates for plastics and packaging firms in NI</h3><p class="k-note">UK and EU rules that reach NI firms, with status.</p><div class="k-tablebox"><table class="k-table"><thead><tr><th>Date</th><th>What</th><th>Status at 15 Dec 2026</th></tr></thead><tbody><tr><td class="k-num">12 Aug 2026</td><td>EU PPWR applies in NI: declaration of conformity and technical file; PFAS limits for food-contact packaging</td><td>In force</td></tr><tr><td class="k-num">25 Nov 2026</td><td>PackUK confirms 2026–27 EPR fees, modulated red, amber and green</td><td>Published</td></tr><tr><td class="k-num">1 Apr 2027</td><td>PPT: mass balance for chemically recycled plastic; pre-consumer plastic no longer counts</td><td>Announced, legislation to follow</td></tr><tr><td class="k-num">1 Oct 2027</td><td>Deposit return scheme starts in NI and England; 20p deposit</td><td>Regulations made 2025</td></tr><tr><td class="k-num">12 Aug 2028</td><td>PPWR harmonised labels on packaging placed on the NI market</td><td>In EU law</td></tr><tr><td class="k-num">1 Jan 2030</td><td>PPWR recyclability grades, minimum recycled content in plastic packaging, Annex V format restrictions</td><td>In EU law</td></tr><tr><td class="k-num">Not decided</td><td>Whether Great Britain aligns with the PPWR; DAERA says a consultation is being planned</td><td>Open</td></tr></tbody></table></div><p class="k-src">Source: <a href="https://www.daera-ni.gov.uk/articles/packaging-and-packaging-waste" rel="noopener">DAERA, packaging (modified 30 Nov 2026)</a>; <a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj" rel="noopener">Regulation (EU) 2025/40</a>; <a href="https://www.daera-ni.gov.uk/articles/extended-producer-responsibility-deposit-return-scheme-single-use-drinks-containers" rel="noopener">DAERA, deposit return (9 Dec 2026)</a>; <a href="https://www.gov.uk/government/publications/plastic-packaging-tax-mass-balance-approach-and-removal-of-pre-consumer-plastic/plastic-packaging-tax-mass-balance-approach-and-removal-of-pre-consumer-plastic" rel="noopener">HMRC, 26 Nov 2025</a></p></section></div>
+<p class="k-foot">Commentary: <a href="/blog/focus-on-plastics-rubber-packaging-december-2026/">Focus on Plastics, Rubber &amp; Packaging, 18 December 2026</a>. More dashboards: <a href="/dashboards/">all dashboards</a>.</p>
+</div>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Figures checked on 15 December 2026, for publication with the issue of 18 December 2026; see <a href="/blog/focus-on-plastics-rubber-packaging-december-2026/">Focus on Plastics, Rubber &amp; Packaging, 18 December 2026</a> for the commentary. General information, not legal or tax advice. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+</body>
+</html>

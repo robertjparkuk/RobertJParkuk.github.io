@@ -25,7 +25,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.94.0 — 15 December 2026 (pull request, for Robert to merge): Learn explainers on carbon budgets and carbon trading
+### v0.94.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 20:12): Learn explainers on carbon budgets and carbon trading
 
 *Robert, 15 December 2026 (WORK): "We need a new paper in learn about what a carbon budget is! Critically it's missing!" and "And carbon trading".*
 
@@ -34,6 +34,55 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Eight new diagrams in `assets/learn/`, drawn by `_scripts/learn/batch_f_budgets_trading.py`.
 - `learn.md` description now names carbon budgets and carbon trading.
 - Not changed, needs a follow-up: "The Act that outran its plan" (9 November, updated 16 November) still says the fourth NI carbon budget has not been set. It was made on 24 November 2026 (SR 2026/202).
+### v0.98.1 — 15 December 2026 (pull request, for Robert to merge): postcards as the share images for Focus on 9 to 11
+
+*Robert, 15 December 2026 (WORK): "You could also put those on the blog page itself. So then X grabs the image as a thumbnail."*
+
+- The three Focus on blog pages and their six /go/ short links now carry the 1200×627 QR postcard as `og:image` and `twitter:image`, so X and LinkedIn show the postcard as the link card. The /go/ pages had no card tags before, so X would have shown a bare link.
+- The three blog posts show the tall postcard above "Related tools and Learn pages", and their `image:` is now the postcard.
+- Builder (`common.py`) gained a `share=` image for the card, kept separate from the chart.
+
+### v0.98.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 19:02): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
+
+*Robert, 15 December 2026 (WORK): "Build focus on plastics, construction and timber."*
+
+- **Re-dated** (the 15, 17 and 22 December slots slipped): Plastics, Rubber & Packaging **Fri 18 Dec**; Timber, Furniture & Forestry short note **Wed 23 Dec** (a week before the EUDR starts on 30 Dec); Construction & Building: CBAM on construction products **Tue 29 Dec** (after HMRC's Q1 2027 rates, due by 31 Dec). All posts 07:00 UTC. `_data/focus_on.yml` updated with dates and links; the Quarrying page's "follows on 17 December" now says 29 December (its PDF still says 17 December).
+- **Issue 9, Plastics, Rubber & Packaging:** stub post, full page `blog/focus-on-plastics-rubber-packaging-december-2026/`, 6-page PDF (screen and print-ready) and chart in `assets/focus-on-plastics/2026-12/`. PackUK 2026–27 modulated EPR fees (25 Nov 2026), Plastic Packaging Tax and the April 2027 mass-balance and pre-consumer changes, the EU PPWR in NI (from 12 Aug 2026), DRS from 1 Oct 2027.
+- **New dashboard:** `tools/dashboards/ni-plastics-packaging.html` with an EPR and Plastic Packaging Tax calculator; card in `_data/dashboards.yml`; thumb `assets/dashboards/ni-plastics-packaging.jpg`.
+- **Issue 10, Timber, Furniture & Forestry (short note):** EUDR in NI from 30 Dec 2026 (GOV.UK, 11 Nov 2026), operator, downstream and trader roles after Regulation (EU) 2025/2650, GB-to-NI movements, OPSS as competent authority, Defra's GB consultation. 5-page PDF (screen and print-ready) in `assets/focus-on-timber/2026-12/`. No dashboard (full issue in 2027).
+- **Issue 11, Construction & Building: CBAM on construction products:** HMRC default values for rebar, sections, structures, bolts, aluminium windows and cement, times the illustrative rates; NISRA QCE01 (Q2 2026), QEJOBS01 (Sept 2026) and NIETS03 purchases. 5-page PDF (screen and print-ready) in `assets/focus-on-construction/2026-12/`. Links the existing construction dashboard.
+- **Infographics added 15 Dec (Robert: "lots and lots of infographics"):** packaging chain, NI v GB rules, worked-cost bars and a PPT test (Plastics); scope tiles, operator test, four routes and due diligence contents (Timber); charge chain, worked example, CBAM import test and supplier questions (Construction). Print-ready PDFs have no solid dark blocks; the split-circle mark is in every page footer.
+- **Expanded on Robert's first read (15 Dec):** Plastics, now 14 pages: Plastic Packaging Tax history, receipts (£283m to £250m) and behaviour change (HMRC evaluation, 28 Oct 2026), and that it is not ring-fenced; what RAM is; the seven plastics codes; composite packs (cans, tubes, pumps, pouches); medical items; PFAS explained; rubber history, chemistry, recycling and sources (ONS trade data; Ukraine is not a source); the Windsor Framework both ways. Timber, now a full 9-page issue: types of timber, timber in homes, electricity poles and creosote (NI and GB rules differ), home-grown v imported (Canada), CBAM (timber not covered), recycling grades, the Sitka life cycle. Construction, now 9 pages: a CBAM table item by item from screws to piling rigs (HMRC scope list, 30 Sep 2026), rebar, frames and windows, the Ireland share of imports, 1976 v 2026. Each has a Christmas-table box. Fixes from two expert panels applied.
+- **Publishing round (Robert, 15 Dec, 19:02: "we're good to publish each one of them"):** Timber life cycle adds the NI replanting duty (Forestry Act (NI) 2010 ss. 15, 18, 22, 24) and how EPDs count timber carbon (EN 15804 modules); Plastics puts our healthcare-waste question to the BSO in the paper; each stub post gains a "Related tools and Learn pages" list; Timber PDF now 10 pages.
+- **Postcards:** `assets/postcards/focus-on-{plastics,timber,construction}-2026-12-*` (1080×1350 and 1200×627) with the brand QR code to `/go/<issue>-x/`. Photos: Adobe Stock (licensed), Robert's own young tree, and Gérard Griffay on Unsplash.
+- **Short links:** `/go/plastics/`, `/go/plastics-x/`, `/go/timber/`, `/go/timber-x/`, `/go/construction-cbam/`, `/go/construction-cbam-x/` (UTM-tagged for LinkedIn and X).
+- No hero fields: none of the three posts takes a home-page slide, so the existing slides (glass, steel, trees) are not displaced.
+- The full pages under `blog/` are static and go live when merged, as with earlier issues; the stub posts appear on their dates.
+- **Before 29 Dec:** if HMRC has published the Q1 2027 CBAM rates, update the Construction figures (they use the 16 Oct illustrative rates and say so).
+### v0.97.0 — 15 December 2026 (pull request, for Robert to merge): Cost Watch dashboard, phase 1 (electricity, gas, carbon, currency)
+
+*Robert, 15 December 2026 (WORK): "We need to build an electricity price dashboard … help customers negotiate or renew contracts"; on the feasibility note: "One hub page", "Automatic", forward curve "Yes" (priced separately).*
+
+- New dashboard `tools/dashboards/cost-watch.html`, listed on /dashboards/: SEM day-ahead price for NI (monthly since October 2018, daily for 90 days), a renewal check showing where the last 30 days sit in the three-year range, GB gas System Average Price, EU ETS auction clearing prices, HMRC's illustrative UK CBAM rates, and the pound against the euro and dollar.
+- Data: `_scripts/costwatch/fetch_costwatch.py` writes `data/costwatch/costwatch.json` from SEMO (day-ahead result files), Ember (SEM history before December 2025, CC BY 4.0), ONS (gas SAP, OGL), EEX (EUA auctions) and the Bank of England (XUDLERS, XUDLUSS). Hand-kept values (CBAM rates, NI CfD status) are in `data/costwatch/reference.json`.
+- Refresh: the nightly deploy fetches the figures into the build, like Climate now. **No commits are added**: each night starts from the live copy, so history builds up on the site. A failed source keeps its last values and is marked stale. The PR check tries the feeds but never fails on them.
+- Not included yet: forward prices (paid feeds only), daily UK ETS prices (ICE terms), NI retail prices by business size (Utility Regulator, twice yearly). Water, waste, materials, travel, freight and post follow in phases 2 and 3.
+- "Why is the price where it is?" panel (Robert, 15 Dec: "mention about why the price is high … note that Northern Ireland's under EU ETS"): last 30 days against a year ago for SEM, GB gas, EU carbon and the pound; a rough gas-plant running cost; NI generators in the EU ETS under the Windsor Framework, every other NI installation in the UK ETS (DAERA, checked 15 Dec 2026).
+- No prices for advice, no supplier or FX referral links; the page offers the free first call only.
+
+### v0.95.0 — 15 December 2026: Terra Firma 03, 04 and 05 with Young Explorer packs
+
+*Robert, 15 December 2026 (WORK): "Build terra firma issues 03 and 04. Build issue 05. Build all slipped young explorer 03, 04, 05 with them."*
+
+- **Terra Firma 03, What Lies Beneath** (post dated Thu 17 Dec 07:00): contaminated land, Mobuoy, the never-commenced Part III, who pays, LCRM and remediation, buying and building, PFAS, oil tanks, radon and groundwater, six questions for DAERA. Text from the panel-reviewed draft of 4–5 December; Part III status and DAERA's project page re-read 15 December. Fifteen infographics.
+- **Terra Firma 04, Burns, Sheughs and Rivers** (Fri 18 Dec 07:00): designated and undesignated watercourses, Schedule 6 consent, flooding (45,000 properties at risk; autumn 2023 floods), river status 2024, pollution incidents 2025, Lough Neagh, sewage and septic tanks, building near water, six questions for DfI and DAERA. Sixteen infographics.
+- **Terra Firma 05, Woods, Hedges and the Christmas Tree** (Sat 19 Dec 07:00): real versus artificial tree carbon (Carbon Trust via BCTGA, labelled secondary), woodland cover and targets, hedges and the NI and Republic rules, ash dieback, deer, holly and ivy, six questions for DAERA. Points forward to *Roots and branches* (22 Dec). Fifteen infographics.
+- **Young Explorer 03, 04 and 05**: ten boxed activities each, safety notes, curriculum links, words to know, questions. Pages go live on merge but are listed on /young-explorer/ only from each issue's date (the pack list now checks the date).
+- **Young Explorer infographics**: 8, 7 and 10 diagrams inside the activity boxes (filter bottle, culvert, bug hunt, roof rain sum, tree height, rings, hedge age and more).
+- **PDFs** (Robert, 15 Dec: "branded with a split circle … print-ready copy, no big dark features … lots and lots of infographics"): screen and print versions of all six in `assets/terra-firma/`, each with a split-circle back page. Print versions use separate outline-only figures with no solid dark areas; share cards in `assets/creatives/` and `_data/creatives.yml`.
+- **Schedule**: `_data/terra_firma.yml` re-dated (03 from 9 to 17 Dec, 04 from 14 to 18 Dec, 05 from 18 to 19 Dec) and marked published with links; each shows under "Coming up" until its date.
+- **Short links**: /go/beneath/, /go/burns/, /go/xmastree/ (LinkedIn) and -x versions for X.
+- No hero slides added. No prices. Contact line uses the free first call only.
 
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 

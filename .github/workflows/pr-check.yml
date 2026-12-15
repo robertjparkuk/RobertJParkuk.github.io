@@ -146,3 +146,9 @@ jobs:
         run: |
           pip install --quiet pandas odfpy
           python3 _scripts/live/fetch_live.py --check
+
+      - name: Try the Cost Watch feeds (report only, never fails the check)
+        continue-on-error: true
+        run: |
+          pip install --quiet openpyxl
+          python3 _scripts/costwatch/fetch_costwatch.py --check --out /tmp/costwatch.json
