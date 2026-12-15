@@ -25,6 +25,19 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.95.0 — 15 December 2026: Terra Firma 03, 04 and 05 with Young Explorer packs
+
+*Robert, 15 December 2026 (WORK): "Build terra firma issues 03 and 04. Build issue 05. Build all slipped young explorer 03, 04, 05 with them."*
+
+- **Terra Firma 03, What Lies Beneath** (post dated Thu 17 Dec 07:00): contaminated land, Mobuoy, the never-commenced Part III, who pays, LCRM and remediation, buying and building, PFAS, oil tanks, radon and groundwater, six questions for DAERA. Text from the panel-reviewed draft of 4–5 December; Part III status and DAERA's project page re-read 15 December. Four new figures.
+- **Terra Firma 04, Burns, Sheughs and Rivers** (Fri 18 Dec 07:00): designated and undesignated watercourses, Schedule 6 consent, flooding (45,000 properties at risk; autumn 2023 floods), river status 2024, pollution incidents 2025, Lough Neagh, sewage and septic tanks, building near water, six questions for DfI and DAERA. Three new figures.
+- **Terra Firma 05, Woods, Hedges and the Christmas Tree** (Sat 19 Dec 07:00): real versus artificial tree carbon (Carbon Trust via BCTGA, labelled secondary), woodland cover and targets, hedges and the NI and Republic rules, ash dieback, deer, holly and ivy, six questions for DAERA. Points forward to *Roots and branches* (22 Dec). Three new figures.
+- **Young Explorer 03, 04 and 05**: ten boxed activities each, safety notes, curriculum links, words to know, questions. Pages go live on merge but are listed on /young-explorer/ only from each issue's date (the pack list now checks the date).
+- **PDFs**: screen and print versions of all six in `assets/terra-firma/`; share cards in `assets/creatives/` and `_data/creatives.yml`.
+- **Schedule**: `_data/terra_firma.yml` re-dated (03 from 9 to 17 Dec, 04 from 14 to 18 Dec, 05 from 18 to 19 Dec) and marked published with links; each shows under "Coming up" until its date.
+- **Short links**: /go/beneath/, /go/burns/, /go/xmastree/ (LinkedIn) and -x versions for X.
+- No hero slides added. No prices. Contact line uses the free first call only.
+
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 
 *Robert, 10 December 2026 (WORK): "hard review from panels"; "heather, bracken, ferns, gorse etc?"; "Adding a section, how are these used in industry?"*
