@@ -2,7 +2,7 @@
 title: "Focus on Plastics, Rubber & Packaging: 18 December 2026"
 date: 2026-12-18 07:00:00 +0000
 tags: [Plastics, Packaging, EPR, Plastic Packaging Tax, PPWR, Deposit Return, Northern Ireland]
-image: /assets/focus-on-plastics/2026-12/01-chart.png
+image: /assets/postcards/focus-on-plastics-2026-12-1200x627.jpg
 link: /blog/focus-on-plastics-rubber-packaging-december-2026/
 description: "Packaging EPR fees now depend on design: £606 a tonne for red-rated plastic against £467 for green. Plastic Packaging Tax changes in April 2027, the EU PPWR applies in NI, and deposit return starts in October 2027."
 ---
@@ -14,6 +14,8 @@ This issue now also covers the history and results of Plastic Packaging Tax, wha
 <figure class="page-photo"><img src="{{ '/assets/focus-on-plastics/2026-12/01-chart.png' | relative_url }}" alt="Horizontal bars of 2026–27 packaging EPR fees per tonne: plastic red-rated £606, amber £505, green £467; wood £581; fibre-based composite £518; steel £296; aluminium £290; paper and card £215; glass £207." loading="lazy"></figure>
 
 [Read the full briefing →]({{ '/blog/focus-on-plastics-rubber-packaging-december-2026/' | relative_url }}) · [Download the PDF (14 pages)]({{ '/assets/focus-on-plastics/2026-12/Focus-on-Plastics-Rubber-and-Packaging-18-December-2026.pdf' | relative_url }}) · [Try the NI Plastics and Packaging dashboard and calculator]({{ '/tools/dashboards/ni-plastics-packaging.html' | relative_url }})
+
+<figure class="page-photo"><img src="{{ '/assets/postcards/focus-on-plastics-2026-12-1080x1350.jpg' | relative_url }}" alt="Postcard: a cardboard box on a packaging conveyor, headed "Red, amber or green: is your packaging now paying for its design?", with a QR code to this briefing." loading="lazy" style="max-width:420px"><figcaption>Share this issue: scan the QR code or save the postcard.</figcaption></figure>
 
 ### Related tools and Learn pages
 

@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.98.1 — 15 December 2026 (pull request, for Robert to merge): postcards as the share images for Focus on 9 to 11
+
+*Robert, 15 December 2026 (WORK): "You could also put those on the blog page itself. So then X grabs the image as a thumbnail."*
+
+- The three Focus on blog pages and their six /go/ short links now carry the 1200×627 QR postcard as `og:image` and `twitter:image`, so X and LinkedIn show the postcard as the link card. The /go/ pages had no card tags before, so X would have shown a bare link.
+- The three blog posts show the tall postcard above "Related tools and Learn pages", and their `image:` is now the postcard.
+- Builder (`common.py`) gained a `share=` image for the card, kept separate from the chart.
+
 ### v0.98.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 19:02): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
 
 *Robert, 15 December 2026 (WORK): "Build focus on plastics, construction and timber."*
