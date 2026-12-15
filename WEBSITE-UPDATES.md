@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.99.2 — 15 December 2026 (pull request, for Robert to merge before 07:30 on 23 December): Saints or Sinners, issue 1: Brazil
+
+*Robert, 15 December 2026 (WORK): "Saints or Sinners, the Brazil plot. Let's go with that one, with an Argentina section ... So let's flick that one open."*
+
+- New post `_posts/2026-12-23-saints-or-sinners-brazil-and-the-soya-that-isnt.md`, dated 23 December 07:30, with hero fields to 6 January. Four chains (value, politics, regulation, environment), the NI end from HMRC 2025 trade data, an Argentina section (feed, and a nil result for fertiliser), a split verdict and what to do. Secondary sources and open customs questions are flagged in the text.
+- Briefing PDFs (10 pages, screen and print) in `assets/briefings/`; two diagrams in `assets/briefings/saints-or-sinners/`.
+- Short links `/go/brazil/` (LinkedIn) and `/go/brazil-x/` (X) with a social card `assets/social/saints-or-sinners-brazil.jpg`.
+
 ### v0.99.1 — 15 December 2026: policy series page catches up; two carbon pieces refreshed
 
 *Robert, 15 December 2026 (WORK): "Make recommendations on the missed two policy series", then "Both: PR and Brazil pilot".*
