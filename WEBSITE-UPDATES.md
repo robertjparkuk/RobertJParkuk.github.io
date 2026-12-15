@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.99.1 — 15 December 2026: policy series page catches up; two carbon pieces refreshed
+
+*Robert, 15 December 2026 (WORK): "Make recommendations on the missed two policy series", then "Both: PR and Brazil pilot".*
+
+- `policy-series.md`: the description, lead, fallback line and theme paragraph still said "fifteen published, two more to follow shortly". Both held pieces (Irish Sea carbon bill; Carbon borders as industrial policy) went live on 24 November. Now: eighteen pieces, all live, seven themes (adds population and the economy for "Fewer births, longer lives", 10 December). "What is coming" renamed "The themes".
+- "Carbon borders as industrial policy": `last_modified_at` 15 December; HMRC's draft legislation of 23 November (page updated 9 December) added: exemption intended for EU, EEA and Swiss-origin goods imported from 1 January 2027, outside the £50,000 threshold, Royal Assent expected after 1 January so retrospective once enacted, may change. Still "intends to"; no "exempt" as settled. UK CBAM row: quarterly rates published from 1 January 2027; the first not yet out (GOV.UK rates page, updated 9 December). "Not yet concluded or in force" corrected to "not yet signed or in force". Two GOV.UK sources added. Party rows not rechecked; still dated 11 November, and the piece now says so.
+- "The Irish Sea carbon bill": `last_modified_at` 15 December; a "Read alongside" line links the NI ports discussion paper (live 16 December 06:30; the link resolves from then).
+
 ### v0.94.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 20:12): Learn explainers on carbon budgets and carbon trading
 
 *Robert, 15 December 2026 (WORK): "We need a new paper in learn about what a carbon budget is! Critically it's missing!" and "And carbon trading".*
