@@ -33,6 +33,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - "Carbon borders as industrial policy": `last_modified_at` 15 December; HMRC's draft legislation of 23 November (page updated 9 December) added: exemption intended for EU, EEA and Swiss-origin goods imported from 1 January 2027, outside the £50,000 threshold, Royal Assent expected after 1 January so retrospective once enacted, may change. Still "intends to"; no "exempt" as settled. UK CBAM row: quarterly rates published from 1 January 2027; the first not yet out (GOV.UK rates page, updated 9 December). "Not yet concluded or in force" corrected to "not yet signed or in force". Two GOV.UK sources added. Party rows not rechecked; still dated 11 November, and the piece now says so.
 - "The Irish Sea carbon bill": `last_modified_at` 15 December; a "Read alongside" line links the NI ports discussion paper (live 16 December 06:30; the link resolves from then).
 
+### v0.94.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 20:12): Learn explainers on carbon budgets and carbon trading
+
+*Robert, 15 December 2026 (WORK): "We need a new paper in learn about what a carbon budget is! Critically it's missing!" and "And carbon trading".*
+
+- New explainer `/learn/what-is-a-carbon-budget/` (Carbon basics, order 22): the global 1.5 °C budget (about 130 GtCO₂ from 1 January 2026, IGCC 2025), the UK's seven budgets (seventh set at 535 MtCO₂e by SI 2026/695, 25 June 2026), NI's four (fourth set at 77% by SR 2026/202, made 24 November 2026), how budgets are set and tested, NI's position against the first budget, three sector examples.
+- New explainer `/learn/what-is-carbon-trading/` (Claims, credits and markets, order 23): cap and trade, UK ETS and EU ETS side by side, NI under the Windsor Framework (EU ETS for electricity only), linking from 2028 on the DESNZ explainer's terms, voluntary credits against allowances, three sector examples.
+- Eight new diagrams in `assets/learn/`, drawn by `_scripts/learn/batch_f_budgets_trading.py`.
+- `learn.md` description now names carbon budgets and carbon trading.
+- Not changed, needs a follow-up: "The Act that outran its plan" (9 November, updated 16 November) still says the fourth NI carbon budget has not been set. It was made on 24 November 2026 (SR 2026/202).
+
 ### v0.99.0 — 15 December 2026 (pull request, for Robert to merge before 07:00 on 17 December): Terra Firma 03 to 05 and Young Explorer packs expanded after Robert's review
 
 *Robert, 15 December 2026 (WORK): make them all lose the massive split circle on the front page; make sure the Young Explorer packs have a printable PDF; get a panel to review each issue and add life cycles, pollution, clean-up, radar, watercourse ownership, penalties, Larne Lough and its mills, abstraction, watercress, Christmas tree species, Ballyboley, woods and hedges, hedge law, adverse possession, invasive species, clippings, hedge laying, wildlife, berries, hedgehogs and gorse fires.*

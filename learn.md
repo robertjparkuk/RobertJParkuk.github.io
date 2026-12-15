@@ -3,7 +3,7 @@ layout: page
 title: Learn
 permalink: /learn/
 lead: Plain-English explainers on carbon, from the terms people mix up to the rules that put a price on them. Each one has a diagram, worked examples from different sectors, and the standards and laws behind it, with the date they were last checked.
-description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, offsets, the rules behind them, an interactive periodic table of every element and a map of 169 future technologies."
+description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, carbon budgets, carbon trading, offsets, the rules behind them, an interactive periodic table of every element and a map of 169 future technologies."
 ---
 
 ## Terra Firma: briefings on land
