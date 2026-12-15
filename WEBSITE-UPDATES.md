@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.100.0 — 15 December 2026 (pull request, for Robert to merge): "The business case for…" series and its 00 listing post
+
+*Robert, 15 December 2026 (WORK): "Let's launch the business case for series… every 2 weeks from now until the end of June."*
+
+- New post `_posts/2026-12-18-the-business-case-for-asking-a-better-question.md` (00), dated Fri 18 Dec 2026 08:00, category `business-case`, hero slide to 8 Jan 2027 08:00.
+- New series page `/business-case/` reading `_data/business_case.yml` (00 to 13, Fridays 8 Jan to 25 Jun 2027). A piece shows as "coming" until a post with the matching `series_no` is live. Move a piece by editing the YAML.
+- Short links `/go/business-case/` (LinkedIn) and `/go/business-case-x/` (X), with UTM tags.
+- Site index lists the series and labels its posts.
+- `deploy.yml`: Friday deploys at 07:02 and 08:02 UTC, so an 08:00 UK post goes live at 08:02 in both GMT and BST. Summer posts should carry `+0100` in their date.
+
 ### v0.98.1 — 15 December 2026 (pull request, for Robert to merge): postcards as the share images for Focus on 9 to 11
 
 *Robert, 15 December 2026 (WORK): "You could also put those on the blog page itself. So then X grabs the image as a thumbnail."*
