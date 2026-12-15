@@ -35,6 +35,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Links both ways:** the future technologies map now opens an item from `#item-N` and shows "In the technology deck" on articles with a card; element deep dives show the deck ranks that link to them (`_data/tech_deck.yml`, generated, read by `_layouts/page.html`).
 - Listed on /tools/ (thumbnail `assets/tools/technology-deck.jpg`) and on /learn/ under Future technologies. Short links `/go/deck` (LinkedIn) and `/go/deck-x` (X) with their own card tags; share image `assets/learn/technology-deck.png`.
 - Launch: Tue 29 December 2026, posts at 16:00 (Focus On Construction posts at 10:30 that day); then one job a week on Tuesdays to 6 April 2027.
+
 ### v0.99.2 — 15 December 2026 (pull request, for Robert to merge): news piece on NI's fourth carbon budget; "The Act that outran its plan" updated
 
 *Robert, 15 December 2026 (WORK): "we'll do a news article, as it were, for the carbon budget for Northern Ireland as well, and how that compares to previous ones, and when this carbon budget starts and ends, and how it's going to be reported, targeted, and amended as we go forward."*
