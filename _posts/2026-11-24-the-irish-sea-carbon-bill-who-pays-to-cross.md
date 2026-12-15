@@ -12,6 +12,7 @@ hero_lead: "The 50% UK ETS discount on GB–NI ferries is temporary by design. N
 hero_button: "Read the piece"
 hero_button2: ["All policy pieces", "/policy-series/"]
 hero_until: 2026-12-02T07:30:00Z
+last_modified_at: 2026-12-15
 ---
 
 <figure class="page-photo"><img src="{{ '/assets/photos/ferry-lorries-port.jpg' | relative_url }}" alt="A ferry docked at a port with lorries queuing to board" loading="lazy"><figcaption>Every trailer from Great Britain now carries a carbon line on the invoice. <span class="photo-credit">Photo: <a href="https://unsplash.com/@flywrk?utm_source=robertjpark&utm_medium=referral">Abishanth Ahilan</a> on <a href="https://unsplash.com/photos/large-ferry-docked-at-a-port-with-trucks-waiting-GmlA1Ql4M7c?utm_source=robertjpark&utm_medium=referral">Unsplash</a>.</span></figcaption></figure>
@@ -27,6 +28,8 @@ Freight carbon costs fall hardest on a region that depends on sea links. Norther
 The real choice for firms is whether to treat today's small surcharge as the start of a rising cost line. The author argues they should, and that the money raised should come back to NI ports and fleets.
 
 *This piece sets out the arguments on each side; the recommendations are the author's. Facts checked to 30 October 2026; summit lines updated on 21 November 2026 from the joint statement of 20 November 2026.*
+
+*Read alongside: [Northern Ireland's ports: trade, carbon, people and place]({{ '/blog/2026/12/northern-irelands-ports-trade-carbon-people-and-place/' | relative_url }}) (16 December 2026), which takes the carbon price on a crossing port by port.*
 
 ## The lifecycle at a glance
 

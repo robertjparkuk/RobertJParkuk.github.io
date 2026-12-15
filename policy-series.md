@@ -2,8 +2,8 @@
 layout: page
 title: Policy series
 permalink: /policy-series/
-description: Seventeen pieces on where environmental, carbon, energy and waste rules stand in Northern Ireland, who decides them, where the parties stand, and what firms and councils should do. Fifteen published; two more to follow shortly, now that the 20 November UK–EU summit has concluded.
-lead: Where the rules stand in Northern Ireland, who decides them, where the parties stand, and what to do about it. Fifteen pieces are live; two more follow once their facts are rechecked.
+description: Eighteen pieces on where environmental, carbon, energy, waste and population policy stands in Northern Ireland, who decides it, where the parties stand, and what firms and councils should do. All are published and updated as the rules change.
+lead: Where the rules stand in Northern Ireland, who decides them, where the parties stand, and what to do about it. Eighteen pieces, all live, each updated when the rules move.
 ---
 
 Northern Ireland sits between two rulebooks. Some rules are made in Brussels and reach us through the Windsor Framework. Some are made at Westminster and apply UK-wide. Some are Stormont's alone, and some of those have never been switched on. The result is that a manufacturer in Craigavon, a council in Fermanagh or a farm in Antrim can be living under three regimes at once, with nobody setting out how they fit together.
@@ -31,12 +31,12 @@ The pieces set out the arguments on each side. The recommendations are mine. The
 </ul>
 {% endfor %}
 {% else %}
-<p>Thirteen pieces published on 2 November 2026 and two more on 9 November; the last two follow shortly, now that the 20 November UK–EU summit has concluded.</p>
+<p>Eighteen pieces have been published since 2 November 2026.</p>
 {% endif %}
 
-## What is coming
+## The themes
 
-Six themes, seventeen pieces, fifteen of them live and two to follow shortly, now that the 20 November UK–EU summit has concluded: reporting and finance; energy; carbon pricing and trade; waste and resources; chemicals, land and water; and climate law. Each piece is checked against its sources in the week before it publishes, and updated afterwards when the rules move.
+Seven themes and eighteen pieces, all live: reporting and finance; energy; carbon pricing and trade; waste and resources; chemicals, land and water; climate law; and population and the economy. The two carbon pricing pieces held for the 20 November UK–EU summit were published on 24 November 2026. Each piece is checked against its sources before it publishes, and updated afterwards when the rules move.
 
 ## Use them
 
