@@ -25,13 +25,25 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.98.2 — 15 December 2026: policy series page catches up; two carbon pieces refreshed
+### v0.99.1 — 15 December 2026: policy series page catches up; two carbon pieces refreshed
 
 *Robert, 15 December 2026 (WORK): "Make recommendations on the missed two policy series", then "Both: PR and Brazil pilot".*
 
 - `policy-series.md`: the description, lead, fallback line and theme paragraph still said "fifteen published, two more to follow shortly". Both held pieces (Irish Sea carbon bill; Carbon borders as industrial policy) went live on 24 November. Now: eighteen pieces, all live, seven themes (adds population and the economy for "Fewer births, longer lives", 10 December). "What is coming" renamed "The themes".
 - "Carbon borders as industrial policy": `last_modified_at` 15 December; HMRC's draft legislation of 23 November (page updated 9 December) added: exemption intended for EU, EEA and Swiss-origin goods imported from 1 January 2027, outside the £50,000 threshold, Royal Assent expected after 1 January so retrospective once enacted, may change. Still "intends to"; no "exempt" as settled. UK CBAM row: quarterly rates published from 1 January 2027; the first not yet out (GOV.UK rates page, updated 9 December). "Not yet concluded or in force" corrected to "not yet signed or in force". Two GOV.UK sources added. Party rows not rechecked; still dated 11 November, and the piece now says so.
 - "The Irish Sea carbon bill": `last_modified_at` 15 December; a "Read alongside" line links the NI ports discussion paper (live 16 December 06:30; the link resolves from then).
+
+### v0.99.0 — 15 December 2026 (pull request, for Robert to merge before 07:00 on 17 December): Terra Firma 03 to 05 and Young Explorer packs expanded after Robert's review
+
+*Robert, 15 December 2026 (WORK): make them all lose the massive split circle on the front page; make sure the Young Explorer packs have a printable PDF; get a panel to review each issue and add life cycles, pollution, clean-up, radar, watercourse ownership, penalties, Larne Lough and its mills, abstraction, watercress, Christmas tree species, Ballyboley, woods and hedges, hedge law, adverse possession, invasive species, clippings, hedge laying, wildlife, berries, hedgehogs and gorse fires.*
+
+- All 12 PDFs rebuilt (screen and print): the large split circle is gone from the covers (small logo kept; the mark stays on the back page). Print copies use outline-only figures with no dark fills.
+- Terra Firma 03 What Lies Beneath (25 pp): life of a contaminated site, typical pollution and waste crime figures, how contaminants behave underground, the investigation toolkit, radar and geophysics, remediation methods, links to watercourses.
+- Terra Firma 04 Burns, Sheughs and Rivers (21 pp): who owns a watercourse, temporary watercourses, penalties and recent cases, abstraction, growing watercress, Larne Lough and its burns, the old mills of the Larne area.
+- Terra Firma 05 Woods, Hedges and the Christmas Tree (23 pp): Christmas tree species and Ballyboley, feeding old trees to animals, holly and ivy, woods and their uses, planting a hedge (fuchsia's origin), hedge law and adverse possession (general information, see a solicitor), cutting and clippings, hedge laying, wildlife and rewilding, the DAERA invasive species consultation (closes noon 14 January 2027), gorse and wildfire.
+- Young Explorer packs: 13, 13 and 14 activities (was 10 each), new safety notes and "Did you know?" items.
+- 30 new infographics (95 across the six documents), in `assets/terra-firma/2026-12/`.
+- Panel points that could not be checked against a source were cut or softened; open items are listed in each briefing's "Known limits".
 
 ### v0.98.1 — 15 December 2026 (pull request, for Robert to merge): postcards as the share images for Focus on 9 to 11
 
