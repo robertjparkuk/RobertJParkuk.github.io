@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.103.0 — 15 December 2026 (pull request, for Robert to merge): Science in season, five short briefings timed to Royal Institution talks
+
+*Robert, 15 December 2026 (WORK): "create all of these into short, branded with the split circle posts and briefings for the website, for X, and for LinkedIn."*
+
+- Five four-page PDF briefings (screen and print) in `assets/briefings/science-in-season/`, split-circle cover, built from `Work-files/science-in-season/build/build.py` in the project files: 01 Two Irish women who changed science (Lonsdale, Bell Burnell); 02 Bees, farms and the pollinator plan; 03 Space weather and the NI grid; 04 The metals that matter (platinum group metals); 05 Building small (molecular machines and Robert's sea-urchin calcite work).
+- Five posts, future-dated so each goes live the week of its Ri event: Mon 11 Jan, Mon 18 Jan, Mon 15 Feb, Mon 8 Mar and Mon 26 Apr 2027, 07:30. No hero fields, so the home-page slides are unchanged.
+- Social cards in `assets/social/science-in-season-0N-*.jpg`. Short links with UTM tags: `/go/women/`, `/go/bees/`, `/go/spaceweather/`, `/go/platinum/`, `/go/buildingsmall/`, each with an `-x` version.
+- Each piece links to and credits the Royal Institution event and says it is not connected with the Ri. No Ri images.
+
 ### v0.101.0 — 15 December 2026 (merged 15 Dec on Robert's "merge 210"): the technology deck
 
 *Robert, 15 December 2026 (WORK): "We must do short articles about all of the future technology ... A bit like a deck of cards ... old tech that we're using now, the tech which is kind of like coming online now based on the old tech, future tech ... and then horizontal tech ... possibly a couple of jokers." Then: "Build as proposed, but also add in water and PFAS ... launch it on the 29th of December."*
