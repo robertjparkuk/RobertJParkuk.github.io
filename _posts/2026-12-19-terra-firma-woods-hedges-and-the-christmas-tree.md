@@ -343,7 +343,7 @@ The fastest gain is not new hedge but bigger hedge: taller, wider, cut less ofte
 
 **For hedges:** do not plant cherry laurel, rhododendron or cotoneaster beside the countryside; use the native swaps in *Roots and branches* (holly or yew for an evergreen screen). A response to DAERA can ask that horticulture be treated as a pathway.
 
-### Gorse and wildfire: the Mournes, the Antrim hills and the Glenshane Pass
+### Gorse and wildfire: the Mournes, the Glens of Antrim and the Glenshane Pass
 
 <figure class="learn-figure"><img src="{{ '/assets/terra-firma/2026-12/woods_gorse_fire.png' | relative_url }}" alt="Gorse and wildfire: 45 fires and about 720 ha burned in the Mournes in spring 2022; almost 150 fires and a Major Incident in April 2025 (highlighted); no burning of heather and gorse 15 April to 31 August in NI; three areas in DAERA&#x27;s Wildfire Recovery Project: Eastern Mournes, North Antrim Hills and Carn/Glenshane Pass." loading="lazy"><figcaption><strong>Spring is fire season on the hills; three areas now have wildfire plans.</strong> Source: DAERA, 1 June 2022, 7 April 2025 and 1 April 2026; DAERA, 21 April 2020 (burning dates, no instrument named).</figcaption></figure>
 
@@ -356,6 +356,8 @@ The fastest gain is not new hedge but bigger hedge: taller, wider, cut less ofte
 | Mournes, 1 March to 13 April 2022 | 45 wildfires, about 720 ha burned, 546 ha around Spelga; fire spread through "dead grasses, gorse, forestry and heather" | [DAERA, 1 June 2022](https://www.daera-ni.gov.uk/news/wildfire-damage-across-mournes-assessed-daera-and-partner-agencies) |
 | Mournes, early April 2025 | Almost 150 separate fires; NIFRS declared a Major Incident; the Minister called it "rural arson" | [DAERA, 7 April 2025](https://www.daera-ni.gov.uk/news/we-all-have-responsibility-prevent-devastating-wildfires) |
 | Forest Service estate, 2025–26 | 141 ha of fire damage | Forest Service Annual Report, via *Roots and branches* |
+
+**The Glens of Antrim.** There are nine glens, not seven, running down from the Antrim plateau to the east coast. From south to north: **Glenarm**, **Glencloy**, **Glenariff**, **Glenballyeamon**, **Glenaan**, **Glencorp**, **Glendun**, **Glenshesk** and **Glentaisie**. The glen floors are farmland, hedges and woods; the open hill above them, heather, rough grass and gorse, is where hill fires take hold. Glenarm, nearest Larne, is the first glen on the coast road north.
 
 **The plan.** DAERA's Wildfires Action Plan to 2030 (published 1 April 2026) has five objectives (prevention, preparedness, response, recovery, enforcement). Its Wildfire Recovery Project, led by the Pau Costa Foundation and funded by the Carrier Bag Levy, is preparing wildfire management and response plans for exactly the three areas readers ask about: the **Eastern Mournes**, the **North Antrim Hills** and **Carn/Glenshane Pass**, over at least three years ([DAERA, 1 April 2026](https://www.daera-ni.gov.uk/news/minister-muir-publishes-wildfire-action-plan-northern-ireland)).
 
