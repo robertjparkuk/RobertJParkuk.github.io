@@ -2,7 +2,7 @@
 title: "Focus on Construction & Building: CBAM on construction products, 29 December 2026"
 date: 2026-12-29 07:00:00 +0000
 tags: [Construction, CBAM, Steel, Aluminium, Cement, Northern Ireland]
-image: /assets/focus-on-construction/2026-12/01-chart.png
+image: /assets/postcards/focus-on-construction-2026-12-1200x627.jpg
 link: /blog/focus-on-construction-cbam-december-2026/
 description: "UK CBAM starts on 1 January 2027 on imported steel, aluminium and cement goods. What it adds per tonne of rebar, frames, windows and cement on HMRC's default values, who pays, and three things NI builders should do this quarter."
 ---
@@ -14,6 +14,8 @@ It now includes a table of what UK CBAM covers on a building site, from screws, 
 <figure class="page-photo"><img src="{{ '/assets/focus-on-construction/2026-12/01-chart.png' | relative_url }}" alt="Horizontal bars of illustrative UK CBAM charges per tonne on HMRC default values: steel doors and window frames £63.08; steel structures £61.76; scaffolding £61.69; hexagon bolts £58.89; aluminium windows £47.45; aluminium structures £46.90; reinforcing bar £29.46; H sections £25.82; Portland cement £12.07." loading="lazy"></figure>
 
 [Read the full briefing →]({{ '/blog/focus-on-construction-cbam-december-2026/' | relative_url }}) · [Download the PDF (9 pages)]({{ '/assets/focus-on-construction/2026-12/Focus-on-Construction-CBAM-on-Construction-Products-29-December-2026.pdf' | relative_url }}) · [See the NI Construction and Building dashboard]({{ '/tools/dashboards/ni-construction-building.html' | relative_url }})
+
+<figure class="page-photo"><img src="{{ '/assets/postcards/focus-on-construction-2026-12-1080x1350.jpg' | relative_url }}" alt="Postcard: a steelworks at night, headed "Screws in, nails out: what will the carbon border add to your site?" and a QR code to this briefing." loading="lazy" style="max-width:420px"><figcaption>Share this issue: scan the QR code or save the postcard.</figcaption></figure>
 
 ### Related tools and Learn pages
 
