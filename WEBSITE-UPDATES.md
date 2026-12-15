@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.97.0 — 15 December 2026 (pull request, for Robert to merge): Cost Watch dashboard, phase 1 (electricity, gas, carbon, currency)
+
+*Robert, 15 December 2026 (WORK): "We need to build an electricity price dashboard … help customers negotiate or renew contracts"; on the feasibility note: "One hub page", "Automatic", forward curve "Yes" (priced separately).*
+
+- New dashboard `tools/dashboards/cost-watch.html`, listed on /dashboards/: SEM day-ahead price for NI (monthly since October 2018, daily for 90 days), a renewal check showing where the last 30 days sit in the three-year range, GB gas System Average Price, EU ETS auction clearing prices, HMRC's illustrative UK CBAM rates, and the pound against the euro and dollar.
+- Data: `_scripts/costwatch/fetch_costwatch.py` writes `data/costwatch/costwatch.json` from SEMO (day-ahead result files), Ember (SEM history before December 2025, CC BY 4.0), ONS (gas SAP, OGL), EEX (EUA auctions) and the Bank of England (XUDLERS, XUDLUSS). Hand-kept values (CBAM rates, NI CfD status) are in `data/costwatch/reference.json`.
+- Refresh: the nightly deploy fetches the figures into the build, like Climate now. **No commits are added**: each night starts from the live copy, so history builds up on the site. A failed source keeps its last values and is marked stale. The PR check tries the feeds but never fails on them.
+- Not included yet: forward prices (paid feeds only), daily UK ETS prices (ICE terms), NI retail prices by business size (Utility Regulator, twice yearly). Water, waste, materials, travel, freight and post follow in phases 2 and 3.
+- No prices for advice, no supplier or FX referral links; the page offers the free first call only.
+
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 
 *Robert, 10 December 2026 (WORK): "hard review from panels"; "heather, bracken, ferns, gorse etc?"; "Adding a section, how are these used in industry?"*
