@@ -106,6 +106,13 @@
       as_at: "Figures checked 28 November 2026"
       related_title: "Focus on Engineering & Fabrication"
       related: /blog/focus-on-engineering-fabrication-december-2026/
+    - title: "NI Plastics and Packaging"
+      page: /tools/dashboards/ni-plastics-packaging.html
+      thumb: /assets/dashboards/ni-plastics-packaging.jpg
+      summary: "Sales of NI rubber and plastic products makers by market, packaging EPR fees by material and recyclability rating, Plastic Packaging Tax since 2022, a calculator for both, and PPWR and deposit return dates to 2030."
+      as_at: "Figures checked 15 December 2026"
+      related_title: "Focus on Plastics, Rubber & Packaging"
+      related: /blog/focus-on-plastics-rubber-packaging-december-2026/
     - title: "NI Transport and Fleet"
       page: /tools/dashboards/ni-transport-fleet.html
       thumb: /assets/dashboards/ni-transport-fleet.jpg
