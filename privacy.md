@@ -31,8 +31,9 @@ Five tools remember what you enter or how you like to see them, so you don't los
 | The Farm Carbon Data Checker | Your enterprises, record statuses and notes | Your browser's local storage, on your device only |
 | The Carbon Ready Reckoner | The bill figures and settings you enter | Your browser's local storage, on your device only |
 | Future Technologies | Which view you last chose (list or map) | Your browser's local storage, on your device only |
+| Future technology of the week (the small card in the corner) | The week shown, and whether you closed it or chose "Not now" | Your browser's local storage, on your device only |
 
-Local storage is covered by the same rules as cookies (the Privacy and Electronic Communications Regulations 2003), but it needs no consent here because it only keeps what you ask the tool to save. It is never sent to me or anyone else. I cannot see it. To delete it, use **Start again** (Carbon Jigsaw), **Clear** (Crossword) **Start my own farm** (Farm Carbon Data Checker) or the reset button in the Reckoner, or clear this site's data in your browser settings. A private or incognito window keeps nothing after you close it.
+Local storage is covered by the same rules as cookies (the Privacy and Electronic Communications Regulations 2003), but it needs no consent here because it only keeps what you ask the tool to save. It is never sent to me or anyone else. I cannot see it. To delete it, use **Start again** (Carbon Jigsaw), **Clear** (Crossword) **Start my own farm** (Farm Carbon Data Checker), the reset button in the Reckoner, the × on the future technology card (which hides it until the next week), or clear this site's data in your browser settings. A private or incognito window keeps nothing after you close it.
 
 The other tools and guides don't save anything.
 
