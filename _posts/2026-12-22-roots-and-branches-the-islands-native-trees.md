@@ -3,7 +3,7 @@ title: "Roots and branches: the island's native trees"
 date: 2026-12-22 06:30:00 +0000
 image: /assets/social/native-trees.jpg
 tags: ["Trees", "Hedges", "Rewilding", "Nature recovery", "Invasive species", "Forestry", "Northern Ireland", "Ireland"]
-description: "Ireland was about 80% woodland 6,000 years ago and 1% in 1900. The rise and fall of the island's native trees and hedges, hurleys and the shillelagh, the invaders, what DAERA is doing, and five asks for rewilding. A 31-page briefing."
+description: "Ireland was about 80% woodland 6,000 years ago and 1% in 1900. The rise and fall of the island's native trees and hedges, hurleys and the shillelagh, the invaders, what DAERA is doing, and five asks for rewilding. A 33-page briefing."
 rules_checked: "10 December 2026"
 hero_eyebrow: "Trees · Hedges · Rewilding"
 hero_title: "Roots and branches: <em>the island's native trees</em>."
@@ -11,9 +11,9 @@ hero_lead: "Native woodland is a sliver, ash is dying and the hedges hold most o
 hero_until: 2027-01-05T07:30:00Z
 ---
 
-Ireland was about 80% woodland 6,000 years ago and about 1% in 1900. Both jurisdictions have climbed back, mostly with conifer plantation: woodland now covers 8.6% of Northern Ireland and 11.6% of the Republic, the lowest in these islands. Native woodland is a sliver, ash is dying, and the hedges hold most of the native trees and shrubs that are left. This briefing covers the whole island: every native tree and shrub, where the island's trees are grown and what they become, the invaders, and what a rewilding policy would ask of DAERA and of Dublin.
+Ireland was about 80% woodland 6,000 years ago and about 1% in 1900. Both jurisdictions have climbed back, mostly with conifer plantation: woodland now covers 8.6% of Northern Ireland, the lowest in these islands, and 11.6% of the Republic. Native woodland is a sliver, ash is dying, and the hedges hold most of the native trees and shrubs that are left. This briefing covers the whole island: every native tree and shrub, where the island's trees are grown and what they become, the invaders, and what a rewilding policy would ask of DAERA and of Dublin.
 
-**Download the briefing:** [Roots and branches: the island's native trees (PDF, 31 pages)]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12-print.pdf' | relative_url }}), which is light on ink.
+**Download the briefing:** [Roots and branches: the island's native trees (PDF, 33 pages)]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/roots-and-branches-native-trees-2026-12-print.pdf' | relative_url }}), which is light on ink.
 
 ## From 80% to 1%, and part of the way back
 
@@ -29,7 +29,7 @@ The Queen's Green Canopy dedicated four ancient trees in Northern Ireland, all n
 
 - **Seed and nurseries.** We found no published count of NI forest nurseries. DAERA's [Tree Planting Action Plan](https://www.daera-ni.gov.uk/publications/tree-planting-action-plan-2026-2032) (7 July 2026) proposes an NI Nursery Working Group. Ash dieback reached both jurisdictions on imported young trees.
 - **Timber.** Removals in the Republic rose 18% to 5.2 million m³ in 2025, over 99% conifer ([CSO, 5 June 2026](https://www.cso.ie/en/releasesandpublications/ep/p-fwr/forestwoodremovals2025/)). NI sawmills took in 667,000 green tonnes of softwood in 2024 against 392,000 cut in NI (Forest Research).
-- **Hurleys.** Over 80% of the ash planks used for hurleys in the past decade were imported ([Dáil answer, 31 March 2022](https://www.oireachtas.ie/en/debates/question/2022-03-31/115/)), and dieback has made it worse.
+- **Hurleys.** Most of the ash planks used for hurleys in the past decade were imported ([Dáil answer, 31 March 2022](https://www.oireachtas.ie/en/debates/question/2022-03-31/115/)), and dieback has made it worse.
 - **The shillelagh is blackthorn,** not hawthorn. Hawthorn is the hedge itself, and annual flailing is costing it its blossom and haws.
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/briefings/trees/rotation.png' | relative_url }}" alt="How long trees are grown before cutting: poplar in France about 18 years; ash thinnings for hurley butts 15 to 20 years; Sitka spruce 28 to 46 years; oak and beech 80 to 96 years; the Belvoir Oak, never felled, about 500 years." loading="lazy"><figcaption>Sources in the briefing, page 18. In Normandy, poplar grown for about 18 to 20 years becomes Camembert boxes and fruit crates.</figcaption></figure>
@@ -38,7 +38,7 @@ The Queen's Green Canopy dedicated four ancient trees in Northern Ireland, all n
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/briefings/trees/invaders.png' | relative_url }}" alt="Chart of harm to native habitats against value to native wildlife: ivy and hawthorn, both native, high value and low harm; fuchsia as a cut hedge moderate; sycamore in the middle; fuchsia run wild in the west more harmful; Japanese knotweed, cherry laurel and rhododendron high harm and low value." loading="lazy"><figcaption>A judgement from the sources in the briefing, not a measured score. Fuchsia appears twice because its effect depends on management.</figcaption></figure>
 
-Rhododendron and cherry laurel are the invaders that matter in woods: neither is listed in NI law, and laurel is still on sale north and south. Fuchsia is mixed: a useful clipped hedge, but it crowds out native shrubs where it runs wild in the west. Ivy is native and not a parasite.
+Rhododendron and cherry laurel are the invaders that matter in woods: neither is on NI's Schedule 9 list, and laurel is still on sale north and south. Fuchsia is mixed: a useful clipped hedge, but it crowds out native shrubs where it runs wild in the west. Ivy is native and not a parasite.
 
 **A dated hook:** DAERA's [consultation on draft Pathway Action Plans for invasive alien species](https://www.daera-ni.gov.uk/consultations/public-consultation-draft-pathway-action-plans-paps-invasive-alien-species-northern-ireland-reducing-their-introduction-and-spread) closes at noon on **14 January 2027**. It covers angling, boating, escapes from captivity and aquaculture, but not garden and hedging plants, which is how rhododendron, laurel and fuchsia arrived.
 
@@ -52,12 +52,13 @@ DAERA has no rewilding programme as such. The Forest Service verified 304 ha of 
 4. **Protect ancient and veteran trees in law,** including the lone field thorns.
 5. **Let the hedges grow out,** cut every two or three years, and protect them on all land.
 
-Each ask has an NI version, a Republic version and an all-island point. The timing works: NI's parties write manifestos for the May 2027 Assembly election, and the Republic's final Nature Restoration Plan is due by 1 September 2027.
+Each ask has an NI version, a Republic version and an all-island point. The timing works: NI's parties write manifestos for the May 2027 Assembly election, and the Republic's final Nature Restoration Plan is expected by about September 2027.
 
 ## The rest of the briefing
 
-- A full entry for each of 17 native trees and 9 native shrub groups, with Irish and scientific names, status, rise or fall, what lives on it and where to see it.
+- A full entry for each of 18 native trees and 9 native shrub groups, with Irish and scientific names, status, rise or fall, what lives on it and where to see it.
 - The two rulebooks for hedges, north and south, and what lives where in a hedge.
+- Heather, bracken, gorse and ferns, and what these plants have been used for on the farm, in industry and as fuel.
 - Fire on the hills: when burning is banned in each jurisdiction, and why repeated burning keeps the uplands treeless.
 - What lives in a tree: native oak supports about 2,300 species in the UK.
 
