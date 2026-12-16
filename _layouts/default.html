@@ -35,6 +35,7 @@
         <a href="{{ '/learn/' | relative_url }}" {% if p contains '/learn' %}aria-current="page"{% endif %}>Learn</a>
         <a href="{{ '/blog/' | relative_url }}" {% if p contains '/blog' %}aria-current="page"{% endif %}>Blog</a>
         <a href="{{ '/contact/' | relative_url }}" {% if p contains '/contact' %}aria-current="page"{% endif %}>Contact</a>
+        <a class="nav-book" href="{{ '/book/' | relative_url }}" {% if p contains '/book' %}aria-current="page"{% endif %}>Book a free call</a>
       </nav>
       <form class="site-search" role="search" action="{{ '/search/' | relative_url }}" method="get">
         <label for="site-q" class="sr-only">Search the site</label>

@@ -16,6 +16,7 @@ whatsapp: "@robertjpark"   # WhatsApp username (keeps your number private)
 # then paste its sign-up page address here (e.g. a Buttondown or Mailchimp form page)
 # and update the "Weekly digest by email" section of privacy.md.
 digest_signup_url: ""
+booking_form_action: ""   # /book/ form endpoint. Empty = the form opens a ready-written email in the visitor's own app and sends nothing itself (keeps the "no forms" privacy promise). If set to a form service, update privacy.md first.
 
 # Document readers and weekly digest (v0.79.0). Off until set up: see workers/bill-reader/README.md
 # and .github/workflows/weekly-digest.yml. Turning one on also shows its section on the privacy page.

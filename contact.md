@@ -6,6 +6,8 @@ lead: The best way to start is a short conversation about what you need.
 description: Contact Robert J. Park in Larne, Co. Antrim, about CBAM, carbon inventories, ESOS, contaminated land or public affairs, by email, phone or WhatsApp.
 ---
 
+[Book a free 30-minute call]({{ '/book/' | relative_url }}){: .btn} &nbsp;Tell me a little about what you need and when suits, and I'll reply with two or three times.
+
 **Email:** [robert@robertjpark.co.uk](mailto:robert@robertjpark.co.uk)
 
 **Phone:** [{{ site.phone }}](tel:{{ site.phone_intl }}) (work mobile)

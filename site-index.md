@@ -24,7 +24,7 @@ description: "Site index for robertjpark.co.uk: every page, tool, dashboard, bri
   <li><a href="{{ '/policy-series/' | relative_url }}">Policy series</a> · <a href="{{ '/policy-and-law-reform/' | relative_url }}">Policy and law reform</a></li>
   <li><a href="{{ '/business-case/' | relative_url }}">The business case for…</a> (fortnightly op-eds, Fridays 8am)</li>
   <li><a href="{{ '/tools/' | relative_url }}">Tools</a> · <a href="{{ '/dashboards/' | relative_url }}">Dashboards</a> · <a href="{{ '/learn/' | relative_url }}">Learn</a> · <a href="{{ '/blog/' | relative_url }}">Blog</a> · <a href="{{ '/app/' | relative_url }}">Carbon Ready app</a></li>
-  <li><a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/terms/' | relative_url }}">Terms and complaints</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+  <li><a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ '/book/' | relative_url }}">Book a free call</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/terms/' | relative_url }}">Terms and complaints</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
 </ul>
 
 <h2 id="si-papers">Briefings and papers (PDF)</h2>

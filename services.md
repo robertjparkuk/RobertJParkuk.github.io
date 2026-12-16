@@ -21,7 +21,7 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 
 "Led by me" means I am your client manager and project lead from start to finish. You contract with me, and I engage the specialists as my subcontractors; the proposal names each one before work starts. See [who I work with]({{ '/working-with/' | relative_url }}).
 {% unless site.pi_cover and site.aml_supervised %}
-> **Opening shortly.** {% if site.pi_cover %}My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place.{% endif %} Until then, [book a free first call]({{ '/contact/' | relative_url }}) to talk through what you need.
+> **Opening shortly.** {% if site.pi_cover %}My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place.{% endif %} Until then, [book a free first call]({{ '/book/' | relative_url }}) to talk through what you need.
 {% endunless %}
 
 ## CBAM and CSRD
@@ -133,4 +133,4 @@ I also work with district councils, public bodies and trade associations: carbon
 
 Every engagement starts with a conversation about what you actually need. I'd rather help you do the right amount of work well than sell you a bigger project. {% if site.pi_cover and site.aml_supervised %}Water, waste, packaging, pollution and PFAS work is priced per job and quoted case by case.{% else %}Paid work starts once {% if site.pi_cover %}my anti-money-laundering supervision is in place{% else %}my professional indemnity cover and anti-money-laundering supervision are in place{% endif %}; until then, the first call is free.{% endif %}
 
-[Get in touch]({{ '/contact/' | relative_url }}) to talk it through.
+[Book a free first call]({{ '/book/' | relative_url }}){: .btn} or [get in touch]({{ '/contact/' | relative_url }}) to talk it through.

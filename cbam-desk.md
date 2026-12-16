@@ -11,7 +11,7 @@ The UK CBAM starts on 1 January 2027. The EU CBAM has applied to imports since 1
 
 Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) or the [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) lookup. If you're agreeing who carries customs and carbon costs with a buyer or seller, the [Incoterms Chooser]({{ '/tools/incoterms.html' | relative_url }}) sets out who does what under each rule.
 
-> **Bookable now:** a free 30-minute first call. [Email me](mailto:{{ site.email }}?subject=CBAM%20first%20call) or message {{ site.whatsapp }} on WhatsApp.{% unless site.aml_supervised and site.pi_cover %} **Opening shortly:** written Answers, Checks, the Two-Regime Readiness Review, Projects and the monthly Desk. [See what each covers](#fixed-price-services); prices will be published when booking opens.{% endunless %}
+> **Bookable now:** a free 30-minute first call. [Book it here]({{ '/book/?topic=cbam' | relative_url }}), [email me](mailto:{{ site.email }}?subject=CBAM%20first%20call) or message {{ site.whatsapp }} on WhatsApp.{% unless site.aml_supervised and site.pi_cover %} **Opening shortly:** written Answers, Checks, the Two-Regime Readiness Review, Projects and the monthly Desk. [See what each covers](#fixed-price-services); prices will be published when booking opens.{% endunless %}
 
 > **An NI metal fabricator? Your three questions.**
 > 1. *Are my goods CBAM goods?* Steel and aluminium structures, tanks, fixings and other articles usually are: [check your code](#is-your-product-in-scope).
@@ -143,7 +143,7 @@ The free [CBAM data checklist]({{ '/cbam-desk/checklist/' | relative_url }}) lis
 
 ## Get in touch
 
-[Book a first call](mailto:{{ site.email }}?subject=CBAM%20Desk%20first%20call){: .btn}
+[Book a first call]({{ '/book/?topic=cbam' | relative_url }}){: .btn}
 
 Or email {{ site.email }}, call {{ site.phone }}, or message me on [LinkedIn]({{ site.linkedin }}). I reply within one working day. A mutual NDA is available before you send any product or supplier data.
 
