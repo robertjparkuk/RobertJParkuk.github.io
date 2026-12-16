@@ -17,7 +17,7 @@ description: "Book a free 30-minute first call with Robert J. Park, Larne, North
   <p class="small">The call is general information, not legal, tax or customs advice. {% unless site.pi_cover and site.aml_supervised %}Fixed-price written work opens shortly; I'll tell you the day it does.{% endunless %} A mutual non-disclosure agreement is available before you share product, customer or supplier data.</p>
 </section>
 
-<form class="book-form" id="book-form" novalidate data-to="{{ site.email }}"{% if site.booking_form_action and site.booking_form_action != "" %} action="{{ site.booking_form_action }}" method="post"{% endif %}>
+<form class="book-form" id="book-form" novalidate data-to="{{ site.booking_email | default: site.email }}"{% if site.booking_form_action and site.booking_form_action != "" %} action="{{ site.booking_form_action }}" method="post"{% endif %}>
   <h2>Your details</h2>
   <p class="small">Fields marked * are needed. {% if site.booking_form_action and site.booking_form_action != "" %}{% else %}Pressing the button opens an email to me in your own email app, already written. Nothing is sent until you press Send there.{% endif %}</p>
 
@@ -69,7 +69,7 @@ description: "Book a free 30-minute first call with Robert J. Park, Larne, North
   <button type="submit" class="btn">Request my free call</button>
 
   <div class="book-fallback" id="bk-fallback" hidden>
-    <p><strong>No email app opened?</strong> Copy this and send it to <a href="mailto:{{ site.email }}">{{ site.email }}</a>, or message {{ site.whatsapp }} on WhatsApp.</p>
+    <p><strong>No email app opened?</strong> Copy this and send it to <a href="mailto:{{ site.booking_email | default: site.email }}">{{ site.booking_email | default: site.email }}</a>, or message {{ site.whatsapp }} on WhatsApp.</p>
     <textarea id="bk-copy" rows="9" readonly aria-label="Your request, ready to copy"></textarea>
     <button type="button" class="btn btn-ghost" id="bk-copy-btn">Copy the text</button>
   </div>

@@ -25,7 +25,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.104.0 — 16 December 2026 (pull request, for Robert to merge): booking form
+### v0.104.1 — 16 December 2026 (pull request, for Robert to merge): booking form sends to hello@
+
+- The /book/ form now addresses its email (and the copy-and-paste fallback) to hello@robertjpark.co.uk, set by the new `booking_email` in `_config.yml`. hello@ reaches the robert@ mailbox, where a rule can file enquiries. Other contact details are unchanged.
+
+### v0.104.0 — 16 December 2026 (merged 16 Dec): booking form
 
 *Robert, 16 December 2026 (WORK): "Right, let's create a booking form then", after the whole-site review found no booking route.*
 
