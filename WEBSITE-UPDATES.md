@@ -25,6 +25,21 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.93.4 — 16 December 2026 (merged 00:05 on 16 Dec, as Robert chose on 15 Dec): insurance in place
+
+*Robert, 15 December 2026 (WORK): "Note the insurance cover update the gates", with the Hiscox policy schedule PL-PSC10004119495/00.*
+
+- **`pi_cover` switched on** in `_config.yml`. Hiscox Business Insurance for Robert J Park Consultancy: professional indemnity (sustainability and environmental) £2m in the aggregate, public and products liability £10m, legal protection £500k and crisis containment £25k, from 16 December 2026, continuing cover.
+- **What changes on the site (16 December, at the overnight rebuild):** Robert, 15 December: *"We now need to fully update the website replacing the insurance holds with a statement insurance is in place."* Every hold that waited on insurance now says the insurance is in place, and the only remaining hold is anti-money-laundering supervision:
+  - "Opening shortly" banners on Services and Public sector: "My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place."
+  - CBAM Desk booking note, the sample Readiness Review, Policy and law reform, Consultation responses, the two inline Services lines and Terms now name AML supervision only.
+  - Terms has a new **Insurance** section saying professional indemnity and public liability insurance is held, with details given to clients when a contract is being agreed. Limits are deliberately not published: the Hiscox wording (Your obligations, 2.c) says not to reveal the amount of cover except when negotiating a contract, when required by law, or with Hiscox's consent.
+  - Site footer on every page: "Professional indemnity and public liability insurance held."
+  - Working with me names public liability as well as professional indemnity.
+  - Site report reader (static page): the held wording in `_scripts/launch_gates_registry.json` and the page itself carry the same insurance-in-place line.
+  - Still no price, quotation, tender or framework wording: all of that needs `aml_supervised`, which stays `false`.
+- `LAUNCH-GATES.md` records the clearance and notes that tender portal registrations no longer wait for PI cover.
+
 ### v0.103.0 — 15 December 2026 (pull request, for Robert to merge): Science in season, five short briefings timed to Royal Institution talks
 
 *Robert, 15 December 2026 (WORK): "create all of these into short, branded with the split circle posts and briefings for the website, for X, and for LinkedIn."*

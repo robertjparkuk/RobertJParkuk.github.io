@@ -50,7 +50,7 @@ Invest NI publishes a free CBAM toolkit, and HMRC has a free registration checke
 
 {% assign prices_open = false %}{% if site.aml_supervised and site.pi_cover %}{% assign prices_open = true %}{% endif %}
 {% unless prices_open %}
-> **Opening for booking shortly.** Answers, Checks, the Readiness Review, Projects and the CBAM Desk subscription open once my HMRC registration for this kind of advice is complete and my professional indemnity cover is in place. You can book the free first call now, and I'll let you know the day the rest opens. Fixed prices will be published here when booking opens.
+> **Opening for booking shortly.** Answers, Checks, the Readiness Review, Projects and the CBAM Desk subscription open once my HMRC registration for this kind of advice is complete{% unless site.pi_cover %} and my professional indemnity cover is in place{% endunless %}.{% if site.pi_cover %} My professional indemnity and public liability insurance is in place.{% endif %} You can book the free first call now, and I'll let you know the day the rest opens. Fixed prices will be published here when booking opens.
 {% endunless %}
 
 {% if prices_open %}Every price comes from one unit, so you can see how they relate: an Answer is one unit, a Check is two, a Review four and a Project ten.{% else %}The services step up in size, so you can see how they relate: a Check is twice an Answer, a Review four times and a Project ten times.{% endif %}
