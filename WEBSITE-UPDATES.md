@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.104.0 — 16 December 2026 (pull request, for Robert to merge): booking form
+
+*Robert, 16 December 2026 (WORK): "Right, let's create a booking form then", after the whole-site review found no booking route.*
+
+- New page **/book/**: "Book a free first call", with what the 30-minute call covers, and a short form (name, organisation, email, optional phone, topic, when suits, Teams/phone/in person, what's prompted it). `?topic=cbam` and similar preselect the topic.
+- The site stays static and keeps its privacy promise: with `booking_form_action` empty in `_config.yml`, the form sends nothing itself. It writes the request into an email to robert@ in the visitor's own email app and shows the same text to copy if no app opens. Setting `booking_form_action` to a form service later posts the form there instead (update privacy.md first).
+- "Book a free call" button added to the header (all pages), the home hero (replacing "Start a conversation"), Contact (top), CBAM Desk (top line and closing button, with the CBAM topic preselected), Services, Public sector, the Carbon Ready app page, the box at the foot of every post, and the Site index.
+- privacy.md: the "no forms" line now explains what the booking form does.
+- Free first call only: no price or priced product added; launch gates unchanged.
+
 ### v0.93.4 — 16 December 2026 (merged 00:05 on 16 Dec, as Robert chose on 15 Dec): insurance in place
 
 *Robert, 15 December 2026 (WORK): "Note the insurance cover update the gates", with the Hiscox policy schedule PL-PSC10004119495/00.*
