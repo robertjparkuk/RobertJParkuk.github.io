@@ -3,7 +3,7 @@ layout: page
 title: Learn
 permalink: /learn/
 lead: Plain-English explainers on carbon, from the terms people mix up to the rules that put a price on them. Each one has a diagram, worked examples from different sectors, and the standards and laws behind it, with the date they were last checked.
-description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, offsets, the rules behind them, an interactive periodic table of every element and a map of 169 future technologies."
+description: "Plain-English carbon explainers for Northern Ireland businesses, councils and students: embodied carbon, life cycles, greenhouse gases, hydrogen, carbon capture, fertiliser and nitrogen, carbon budgets, carbon trading, offsets, the rules behind them, an interactive periodic table of every element and a map of 169 future technologies."
 ---
 
 ## Terra Firma: briefings on land
@@ -38,6 +38,8 @@ Eight elements have a full briefing of their own, with safety and COSHH notes, U
 The [future technologies map]({{ '/tools/future-technologies.html' | relative_url }}) sets out 169 environmental and energy technologies that people are working on today, in a laboratory, a pilot plant or a working site, and a good many of them in Northern Ireland. They build up in thirteen maps of thirteen, from the most enabling near-term technologies to frontier ideas that cannot yet run at useful scale. Arrows show which technologies make others more relevant, practical, cost-beneficial or necessary. General information, not advice.
 
 Hover over a technology for a three-line description; click it for a short article on what it is, where it stands, the Northern Ireland angle, the law and consents, what you can do now, what is not yet verified, and the sources. The articles were researched in November 2026 from primary and official sources where they exist. Where a law line has been checked against the legislation, that is a research check, not legal advice.
+
+The [technology deck]({{ '/tools/technology-deck.html' | relative_url }}) deals fourteen jobs the economy has to do, from making steel and fertiliser to heating homes and cleaning water, as playing cards in four suits: the technology **in use** today, what is **arriving** now, what comes **next**, and the **horizon**. Each card says where the technology is now, when it is likely, who is working on it and what it means for Northern Ireland, and each is dated so it can be kept up to date. Two jokers, fusion and solar geoengineering, do not fit the clock.
 
 ## Explainers
 
