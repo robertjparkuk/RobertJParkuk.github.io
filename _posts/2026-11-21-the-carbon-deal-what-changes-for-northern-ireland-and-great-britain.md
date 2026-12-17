@@ -106,7 +106,7 @@ Finished machines are not CBAM goods. Fabricated steelwork, tanks, tubes and fas
 
 Cement, rebar, sections, tube and some steel fixings are on the list; check each line by commodity code, because plenty of what a merchant sells is not. On default values and illustrative rates, chargeable Portland cement carries about £12 a tonne (roughly 30p on a 25kg bag) and ribbed rebar about £29 a tonne.
 
-Goods count when they arrive, not when they were ordered. Bringing them from Ireland can reach the £50,000 registration test quickly. A firm that expects to reach it within 30 days is registrable from the first load, and until regulations are made Irish cement counts towards it. EU-origin lines should then drop out; Turkish rebar bought through an Irish wholesaler will not.
+Goods count when they arrive, not when they were ordered. Bringing them from Ireland can reach the £50,000 registration test quickly. A firm that expects to reach it within 30 days is registrable from the first load, and whether Irish cement counts towards it until regulations are made is a customs question: take customs advice. EU-origin lines should then drop out; Turkish rebar bought through an Irish wholesaler will not.
 
 <p class="tool-link">Tool: <a href="{{ '/tools/dashboards/ni-construction-building.html' | relative_url }}">NI Construction and Building dashboard</a></p>
 </div>
@@ -229,7 +229,7 @@ Agriculture is 31.4% of NI emissions and 10% above its 1990 level. Transport is 
 2. **Ask for code and origin.** Ask each one, for every invoice line, the 8-digit commodity code and the country of origin under the non-preferential origin rules. For steel, ask for the country of melt and pour as well; it is a different test and the two can differ. The [CBAM data checklist]({{ '/cbam-desk/checklist/' | relative_url }}) has the questions.
 3. **Run the £50,000 test.** If these goods cross the border from Ireland to you, add up what you expect to buy that way in 2027, at customs value. The test is £50,000 over the past 12 months, counting only from 1 January 2027, or expected in the next 30 days. Once you pass it, register with HMRC by 31 January 2028; registration opens on 1 January 2028 and an agent cannot do it for you. Goods imported before you passed the test are not charged (Finance Act 2026, section 147).
 4. **Keep records from 1 January 2027.** Code, date, value, weight, origin and evidence for any exemption. HMRC requires them of anyone importing these goods, liable or not, for six years, and there are penalties for failing to register, file, pay or keep records. The [UK CBAM Countdown]({{ '/tools/uk-cbam-countdown.html' | relative_url }}) lists what to record.
-5. **Treat the EU-origin exemption as likely, not as law.** HMRC's policy summary, last updated on 2 November before the summit, still said when read on 20 November that no country is exempt.
+5. **Treat the EU-origin exemption as likely, not as law.** HMRC's policy summary, last updated on 2 November before the summit, still said when read on 20 November that no country is exempt. HMRC updated it on 23 November 2026 and published draft legislation for the exemption the same day; it is not law yet (updated 6 December 2026).
 6. **Think before using default values.** A return made on defaults cannot later be amended with actual emissions data.
 
 <p class="actions"><a class="btn" href="{{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}">Open the CBAM Exposure Tracker</a> <a class="btn-ghost" href="{{ '/cbam-desk/' | relative_url }}">Ask the CBAM Desk</a></p>

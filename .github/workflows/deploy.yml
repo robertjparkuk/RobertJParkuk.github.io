@@ -1,5 +1,6 @@
 # Builds and deploys the site with GitHub Actions, and fetches the Climate now
-# figures (data/live/latest.json) into the build. Nothing is committed back to
+# figures (data/live/latest.json) and the Cost Watch prices
+# (data/costwatch/costwatch.json) into the build. Nothing is committed back to
 # the repo, so the nightly refresh adds no commits.
 #
 # Replaces publish-scheduled-posts.yml (29 November 2026). Its times are kept
@@ -12,6 +13,8 @@
 # Times are UTC:
 #   01:00 nightly data refresh (1am GMT; 2am in summer, BST)
 #   07:35, 10:05, 11:05, 12:05 daily; 17:05 Fridays; 06:05 Tuesdays (scheduled posts)
+#   07:02 and 08:02 Fridays: "The business case for…" posts at 08:00 UK time
+#   (07:02 UTC is 08:02 BST in summer; 08:02 UTC is 08:02 GMT in winter)
 
 name: Deploy site
 
@@ -26,6 +29,8 @@ on:
     - cron: "5 12 * * *"
     - cron: "5 17 * * 5"
     - cron: "5 6 * * 2"
+    - cron: "2 7 * * 5"
+    - cron: "2 8 * * 5"
   workflow_dispatch:
 
 permissions:
@@ -48,6 +53,12 @@ jobs:
         run: |
           pip install --quiet pandas odfpy
           python3 _scripts/live/fetch_live.py --out data/live/latest.json
+
+      - name: Fetch the Cost Watch prices (SEM, gas, carbon, currency; keeps the last good values if a source fails)
+        continue-on-error: true
+        run: |
+          pip install --quiet openpyxl
+          python3 _scripts/costwatch/fetch_costwatch.py --out data/costwatch/costwatch.json
 
       - name: Refresh the list of tools, dashboards and puzzles for the Site Index and search
         continue-on-error: true

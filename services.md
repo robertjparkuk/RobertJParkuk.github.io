@@ -19,7 +19,10 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 | [PFAS](#pfas-forever-chemicals) | Led by me, with technical support on operations |
 | [Public affairs and communications](#public-affairs-and-communications) | Me alone |
 
-"Led by me" means I am your client manager and project lead from start to finish. See [who I work with]({{ '/working-with/' | relative_url }}).
+"Led by me" means I am your client manager and project lead from start to finish. You contract with me, and I engage the specialists as my subcontractors; the proposal names each one before work starts. See [who I work with]({{ '/working-with/' | relative_url }}).
+{% unless site.pi_cover and site.aml_supervised %}
+> **Opening shortly.** {% if site.pi_cover %}My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place.{% endif %} Until then, [book a free first call]({{ '/book/' | relative_url }}) to talk through what you need.
+{% endunless %}
 
 ## CBAM and CSRD
 
@@ -28,11 +31,11 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 Northern Ireland manufacturers often trade into both the UK and EU markets, which means navigating two sets of carbon rules at once: the UK CBAM applies across the UK, including Northern Ireland, from 1 January 2027, while goods made in Northern Ireland are outside the EU CBAM. I help you work out:
 
 - whether the UK and EU Carbon Border Adjustment Mechanisms (CBAM) and the Corporate Sustainability Reporting Directive (CSRD) affect you, directly or through your customers
-- whether you are the importer at all: goods arriving in Northern Ireland from Ireland or the rest of the EU may count as UK CBAM imports (my reading of Finance Act 2026, section 144, not yet confirmed by HMRC; a customs adviser should confirm it for your goods), and bolts, brackets, tanks, drums, cans, kegs and foil are CBAM goods, not just raw steel and aluminium
+- whether you are the importer at all: goods arriving in Northern Ireland from Ireland or the rest of the EU may count as UK CBAM imports (my reading of Finance Act 2026, section 144, not yet confirmed by HMRC; a customs adviser should confirm it for your goods; the UK intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027, not yet law at 9 December 2026), and bolts, brackets, tanks, drums, cans, kegs and foil are CBAM goods, not just raw steel and aluminium
 - what emissions and supply-chain data you'll need, and where to get it
 - how to prepare without building a reporting burden you don't need
 
-{% if site.aml_supervised and site.pi_cover %}For fixed-price help, from a £550 written Answer to a monthly desk, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% else %}For fixed-price CBAM help, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}), where you can book a free first call.{% endif %}
+{% if site.aml_supervised and site.pi_cover %}For fixed-price help, from a £550 written Answer to a monthly desk, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% else %}For CBAM help, see the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}), where you can book a free first call.{% endif %}
 
 **Free tools:** [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) · [Is my part a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) · [UK CBAM Countdown]({{ '/tools/uk-cbam-countdown.html' | relative_url }}) · [Which EU rules apply to me?]({{ '/tools/which-eu-rules-apply.html' | relative_url }})
 
@@ -118,16 +121,16 @@ As a member of the Chartered Institute of Public Relations, I support organisati
 - communicating environmental commitments credibly — without greenwash
 - lobbying, where the job needs it
 
-Where the law requires it, I will be on the Register of Consultant Lobbyists before any paid contact with UK Ministers or permanent secretaries on a client's behalf (the register applies to VAT-registered consultants). Policy and public affairs work, including lobbying, is priced per job and quoted case by case.{% if site.aml_supervised and site.pi_cover %} As a guide, it is £1,100 a day (£550 a half day), plus disbursements and out-of-pocket expenses, including travel and subscriptions.{% else %} Disbursements and out-of-pocket expenses, including travel and subscriptions, are charged at cost.{% endif %}
+Where the law requires it, I will be on the Register of Consultant Lobbyists before any paid contact with UK Ministers or permanent secretaries on a client's behalf (the register applies to VAT-registered consultants). {% if site.aml_supervised and site.pi_cover %}Policy and public affairs work, including lobbying, is priced per job and quoted case by case. As a guide, it is £1,100 a day (£550 a half day), plus disbursements and out-of-pocket expenses, including travel and subscriptions.{% else %}Paid policy and public affairs work, including lobbying, starts once {% if site.pi_cover %}my anti-money-laundering supervision is in place{% else %}my professional indemnity cover and anti-money-laundering supervision are in place{% endif %}. Until then, the first call is free.{% endif %}
 
 **Free tools:** [NI Consultations Monitor]({{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}) · [EU Law and the Windsor Framework]({{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }}) · [Policy series]({{ '/policy-series/' | relative_url }}) · [Policy and law reform]({{ '/policy-and-law-reform/' | relative_url }}) (my own, unfunded work) · [Consultation responses]({{ '/public-sector/consultation-responses/' | relative_url }})
 
 ## Councils, public bodies and trade bodies
 
-I also work with district councils, public bodies and trade associations: carbon baselines for council operations, climate planning, waste and public realm, pollution and nuisance, contaminated land readiness, member briefings and consultation responses. I'm open to quotations, supplier frameworks and tenders. [See public sector services]({{ '/public-sector/' | relative_url }}).
+I also work with district councils, public bodies and trade associations: carbon baselines for council operations, climate planning, waste and public realm, pollution and nuisance, contaminated land readiness, member briefings and consultation responses. {% if site.pi_cover and site.aml_supervised %}I'm open to quotations, supplier frameworks and tenders. {% endif %}[See public sector services]({{ '/public-sector/' | relative_url }}).
 
 ## How I work
 
-Every engagement starts with a conversation about what you actually need. I'd rather help you do the right amount of work well than sell you a bigger project. Water, waste, packaging, pollution and PFAS work is priced per job and quoted case by case.
+Every engagement starts with a conversation about what you actually need. I'd rather help you do the right amount of work well than sell you a bigger project. {% if site.pi_cover and site.aml_supervised %}Water, waste, packaging, pollution and PFAS work is priced per job and quoted case by case.{% else %}Paid work starts once {% if site.pi_cover %}my anti-money-laundering supervision is in place{% else %}my professional indemnity cover and anti-money-laundering supervision are in place{% endif %}; until then, the first call is free.{% endif %}
 
-[Get in touch]({{ '/contact/' | relative_url }}) to talk it through.
+[Book a free first call]({{ '/book/' | relative_url }}){: .btn} or [get in touch]({{ '/contact/' | relative_url }}) to talk it through.

@@ -75,7 +75,7 @@ For Northern Ireland, four things change:
 - For passengers there is no new charge, but the carbon element of fares follows the converging price.
 
 ### 7. CBAM goods, both ways
-- **NI importer of EU goods:** UK CBAM starts on 1 January 2027. The UK intends to exempt EU, EEA and Swiss-origin goods from that date, but HMRC still says no country is exempt. Goods made elsewhere and routed through the EU stay liable. See [The 2027 CBAM horizon]({{ '/blog/2026/11/the-2027-cbam-horizon/' | relative_url }}).
+- **NI importer of EU goods:** UK CBAM starts on 1 January 2027. The UK intends to exempt EU, EEA and Swiss-origin goods from that date, and HMRC published draft legislation on 23 November 2026; it is not law yet. Goods made elsewhere and routed through the EU stay liable. See [The 2027 CBAM horizon]({{ '/blog/2026/11/the-2027-cbam-horizon/' | relative_url }}).
 - **NI exporter to the EU:** goods produced or released in NI are already outside EU CBAM. For GB-made goods, the EU exemption is expected from 1 January 2028, subject to EU legislation.
 - **Action:** keep proof of origin for every consignment.
 

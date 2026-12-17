@@ -11,19 +11,20 @@ Land touches almost everything: the water we drink, the carbon we count, what ca
 **[Young Explorer]({{ '/young-explorer/' | relative_url }})** packs go with each briefing. They link it to the town, coast, hill or countryside on your doorstep, with hands-on activities for geography, biology, history, chemistry and physics. Teachers and group leaders can use them alongside their own risk assessments, and can email [hello@robertjpark.co.uk](mailto:hello@robertjpark.co.uk) for anything.
 
 {% assign issues = site.data.terra_firma.issues | sort: 'date' %}
+{%- assign now = site.time | date: '%s' | plus: 0 -%}
 {% assign published = issues | where: 'status', 'published' %}
 {% if published.size > 0 %}
 ## Published
 
 <ul class="post-list">
-{% for i in published %}
+{% for i in published %}{% assign d = i.date | date: '%s' | plus: 0 %}{% if d <= now %}
   <li>
     <p class="meta"><time datetime="{{ i.date | date: '%Y-%m-%d' }}">{{ i.date | date: '%-d %B %Y' }}</time>{% if i.kind %} · {{ i.kind }}{% endif %}</p>
     <h3>{% if i.url %}<a href="{{ i.url | relative_url }}">Terra Firma — {{ i.title }}</a>{% else %}Terra Firma — {{ i.title }}{% endif %}</h3>
     <p>{{ i.summary }}</p>
     <p class="actions">{% if i.url %}<a class="btn-ghost" href="{{ i.url | relative_url }}">Read online</a> {% endif %}{% if i.pdf %}<a class="btn-ghost" href="{{ i.pdf | relative_url }}">Briefing (PDF)</a> {% endif %}{% if i.young_explorer_url %}<a class="btn-ghost" href="{{ i.young_explorer_url | relative_url }}">Young Explorer pack</a>{% endif %}</p>
   </li>
-{% endfor %}
+{% endif %}{% endfor %}
 </ul>
 {% endif %}
 
@@ -35,7 +36,7 @@ Land touches almost everything: the water we drink, the carbon we count, what ca
     <tr><th scope="col">Date</th><th scope="col">Briefing</th><th scope="col">What it covers</th></tr>
   </thead>
   <tbody>
-{% for i in issues %}{% if i.status != 'published' %}
+{% for i in issues %}{% assign d = i.date | date: '%s' | plus: 0 %}{% if i.status != 'published' or d > now %}
     <tr>
       <td><time datetime="{{ i.date | date: '%Y-%m-%d' }}">{{ i.date | date: '%a %-d %b %Y' }}</time></td>
       <td><strong>{{ i.title }}</strong>{% if i.kind %}<br><small>{{ i.kind }}</small>{% endif %}</td>

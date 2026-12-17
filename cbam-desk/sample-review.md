@@ -22,17 +22,17 @@ Example Agri-Engineering Ltd is a fictional County Antrim firm with 45 staff. It
 ## 1. Who is the importer?
 
 - **Steel coil:** the firm is named on the customs declaration, so it is the UK CBAM importer.
-- **Fertiliser:** no customs declaration is made when it crosses from Ireland. Finance Act 2026 section 144(5)(a) still treats it as an import into the UK, and the importer is the person on whose behalf it comes in, which here is the firm. HMRC has not yet published guidance on this case, so this point goes to a customs adviser to confirm.
+- **Fertiliser:** no customs declaration is made when it crosses from Ireland. Whether it is a UK CBAM import is a customs question (Finance Act 2026, section 144(5)(a)); if it is, the importer would be the person on whose behalf it comes in, which here is the firm. HMRC has not yet published guidance on this case, so it goes to a customs adviser to confirm.
 
 ## 2. What applies, and from when
 
 | | UK CBAM | EU CBAM |
 | --- | --- | --- |
 | Steel coil from Turkey | Applies from 1 Jan 2027 | Not relevant |
-| Fertiliser from the Netherlands, via Ireland | Applies from 1 Jan 2027 (see point 1) | Not relevant |
+| Fertiliser from the Netherlands, via Ireland | May apply from 1 Jan 2027: a customs question (see point 1) | Not relevant |
 | Gates sold to Irish merchants | Not relevant | Not subject to CBAM: made in NI (Commission Q&A, Q 7.14) |
 
-The two import lines together are well over £50,000 a year, so the firm must register by 31 January 2028. The first return and payment for 2027 are due by 31 May 2028. Records must be kept from 1 January 2027.
+The two import lines together are well over £50,000 a year, so if the fertiliser counts (point 1) the firm must register by 31 January 2028; the steel alone should be checked against the £50,000 test too. The first return and payment for 2027 are due by 31 May 2028. Records must be kept from 1 January 2027.
 
 ## 3. Roughly what it could cost in 2027
 
@@ -64,6 +64,6 @@ The firm's gates are made in Northern Ireland, so its Irish customers make no CB
 
 ## What the full review adds
 
-A full review is 6–8 pages. It covers every CBAM good you buy and sell and the other UK and EU rules that reach you in Northern Ireland, gives costs under central and high carbon prices, and ends with a 30-minute follow-up call. [See the CBAM Desk]({{ '/cbam-desk/' | relative_url }}).
+A full review is 6–8 pages. It covers every CBAM good you buy and sell and the other UK and EU rules that reach you in Northern Ireland, gives costs under central and high carbon prices, and ends with a 30-minute follow-up call. {% if site.pi_cover and site.aml_supervised %}[See the CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% else %}The review opens for booking shortly, once {% if site.pi_cover %}my anti-money-laundering supervision is in place{% else %}my professional indemnity cover and anti-money-laundering supervision are in place{% endif %}; until then you can [book a free first call on the CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% endif %}
 
 *Sources: HMRC [illustrative rates](https://www.gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam/carbon-border-adjustment-mechanism-cbam-illustrative-cbam-rates-and-worked-example), [default values](https://www.gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam) and [policy summary](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary); [Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/part/5); European Commission [CBAM Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions+and+Answers.pdf). Checked on 11 November 2026.*

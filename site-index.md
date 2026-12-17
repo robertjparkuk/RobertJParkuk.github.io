@@ -22,8 +22,9 @@ description: "Site index for robertjpark.co.uk: every page, tool, dashboard, bri
   <li><a href="{{ '/services/' | relative_url }}">Services</a> · <a href="{{ '/cbam-desk/' | relative_url }}">CBAM Desk</a> · <a href="{{ '/working-with/' | relative_url }}">Who I work with</a></li>
   <li><a href="{{ '/public-sector/' | relative_url }}">Councils, public bodies and trade bodies</a> · <a href="{{ '/public-sector/consultation-responses/' | relative_url }}">Consultation responses</a></li>
   <li><a href="{{ '/policy-series/' | relative_url }}">Policy series</a> · <a href="{{ '/policy-and-law-reform/' | relative_url }}">Policy and law reform</a></li>
+  <li><a href="{{ '/business-case/' | relative_url }}">The business case for…</a> (fortnightly op-eds, Fridays 8am)</li>
   <li><a href="{{ '/tools/' | relative_url }}">Tools</a> · <a href="{{ '/dashboards/' | relative_url }}">Dashboards</a> · <a href="{{ '/learn/' | relative_url }}">Learn</a> · <a href="{{ '/blog/' | relative_url }}">Blog</a> · <a href="{{ '/app/' | relative_url }}">Carbon Ready app</a></li>
-  <li><a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/terms/' | relative_url }}">Terms and complaints</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+  <li><a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ '/book/' | relative_url }}">Book a free call</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/terms/' | relative_url }}">Terms and complaints</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
 </ul>
 
 <h2 id="si-papers">Briefings and papers (PDF)</h2>
@@ -74,6 +75,6 @@ description: "Site index for robertjpark.co.uk: every page, tool, dashboard, bri
 {% for m in months %}
 <h3>{{ m.name }}</h3>
 <ul class="si-list">
-{% for p in m.items %}  <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="si-note">{{ p.date | date: "%-d %b" }}{% if p.categories contains "policy-series" %} · Policy series{% elsif p.categories contains "consultation-responses" %} · Consultation response{% endif %}</span></li>
+{% for p in m.items %}  <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="si-note">{{ p.date | date: "%-d %b" }}{% if p.categories contains "policy-series" %} · Policy series{% elsif p.categories contains "business-case" %} · The business case for…{% elsif p.categories contains "consultation-responses" %} · Consultation response{% endif %}</span></li>
 {% endfor %}</ul>
 {% endfor %}

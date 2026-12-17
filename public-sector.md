@@ -2,11 +2,14 @@
 layout: page
 title: Councils, public bodies & trade bodies
 permalink: /public-sector/
-lead: I work with district councils, public bodies and trade associations across Northern Ireland, and I'm open to quotations, framework opportunities and tenders.
-description: Carbon baselines, climate plans, contaminated land readiness and member briefings for NI councils, public bodies and trade associations. Quotes and tenders welcome.
+lead: I work with district councils, public bodies and trade associations across Northern Ireland.
+description: Carbon baselines, climate plans, contaminated land readiness and member briefings for NI councils, public bodies and trade associations.
 ---
 
 Public sector and membership organisations face the same carbon and environmental questions as business, with added layers of accountability, procurement rules and public scrutiny. My background spans both worlds: technical environmental work, and more than twenty years of communications, public affairs and governance, much of it in and around the public sector.
+{% unless site.pi_cover and site.aml_supervised %}
+> **Opening shortly.** {% if site.pi_cover %}My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place.{% endif %} Until then, I'm glad to have a free first conversation about what you are planning.
+{% endunless %}
 
 ## For district councils
 
@@ -56,7 +59,7 @@ I respond to public consultations across Northern Ireland and publish a selectio
 {% if site.categories['policy-series'] %}
 ## Policy series
 
-Where environmental, carbon, energy and waste rules stand in Northern Ireland, who decides them, where every party stands, and what councils and firms should do. Thirteen pieces published on 2 November 2026, with four more to follow. [Read the policy series]({{ '/policy-series/' | relative_url }}).
+Where environmental, carbon, energy and waste rules stand in Northern Ireland, who decides them, where every party stands, and what councils and firms should do. The first thirteen pieces were published on 2 November 2026; see the series page for the full list. [Read the policy series]({{ '/policy-series/' | relative_url }}).
 
 {% endif %}
 ## EU law and the Windsor Framework
@@ -66,6 +69,6 @@ Which EU laws apply in Northern Ireland, every Stormont Brake case, how NI rules
 
 ## Procurement
 
-I'm happy to provide quotations, capability statements and CVs, to join supplier lists and frameworks, and to respond to tenders, either directly or as part of a consortium. If you're planning work and want to understand what's possible before going to market, I'm also glad to have an informal conversation.
+{% if site.pi_cover and site.aml_supervised %}I'm happy to provide quotations, capability statements and CVs, to join supplier lists and frameworks, and to respond to tenders, either directly or as part of a consortium. If you're planning work and want to understand what's possible before going to market, I'm also glad to have an informal conversation.{% else %}I'm happy to provide capability statements and CVs. If you're planning work and want to understand what's possible before going to market, I'm glad to have an informal conversation.{% endif %}
 
-[Get in touch]({{ '/contact/' | relative_url }}) to discuss a requirement or request a capability statement.
+[Book a free call]({{ '/book/?topic=public' | relative_url }}){: .btn} or [get in touch]({{ '/contact/' | relative_url }}) to discuss a requirement or request a capability statement.

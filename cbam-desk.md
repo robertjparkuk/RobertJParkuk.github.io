@@ -3,15 +3,15 @@ rules_checked: 23 November 2026
 layout: page
 title: CBAM Desk
 permalink: /cbam-desk/
-description: "Plain, fixed-price help for Northern Ireland and UK manufacturers, suppliers and importers caught between the UK and EU carbon border rules. Book a free first call."
-lead: Fixed-price help with the EU and UK carbon border rules, for firms too small for a big consultancy and too exposed to ignore it.
+description: "Plain, quick help for Northern Ireland and UK manufacturers, suppliers and importers caught between the UK and EU carbon border rules. Book a free first call."
+lead: Plain, quick help with the EU and UK carbon border rules, for firms too small for a big consultancy and too exposed to ignore it.
 ---
 
-The UK CBAM starts on 1 January 2027. The EU CBAM has applied to imports since 1 January 2026; EU importers pay for 2026 goods when certificates go on sale on 1 February 2027, at the price fixed for the quarter the goods arrived. If you bring steel, aluminium, cement, fertiliser or hydrogen into the UK, including into Northern Ireland from Ireland or the EU, or your EU customers are asking for the emissions behind what you sell them, you need answers that will stand up, and you need to know the cost before you start.
+The UK CBAM starts on 1 January 2027. The EU CBAM has applied to imports since 1 January 2026; EU importers pay for 2026 goods when certificates go on sale on 1 February 2027, at the price fixed for the quarter the goods arrived. If you bring steel, aluminium, cement, fertiliser or hydrogen into the UK (loads from Ireland or the EU into Northern Ireland may count: [a customs question](#two-ways-this-reaches-you)), or your EU customers are asking for the emissions behind what you sell them, you need answers that will stand up, and you need to know the cost before you start.
 
 Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}) or the [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) lookup. If you're agreeing who carries customs and carbon costs with a buyer or seller, the [Incoterms Chooser]({{ '/tools/incoterms.html' | relative_url }}) sets out who does what under each rule.
 
-> **Bookable now:** a free 30-minute first call. [Email me](mailto:{{ site.email }}?subject=CBAM%20first%20call) or message {{ site.whatsapp }} on WhatsApp.{% unless site.aml_supervised and site.pi_cover %} **Opening shortly:** written Answers, Checks, the Two-Regime Readiness Review, Projects and the monthly Desk. [See what each covers](#fixed-price-services); prices will be published when booking opens.{% endunless %}
+> **Bookable now:** a free 30-minute first call. [Book it here]({{ '/book/?topic=cbam' | relative_url }}), [email me](mailto:{{ site.email }}?subject=CBAM%20first%20call) or message {{ site.whatsapp }} on WhatsApp.{% unless site.aml_supervised and site.pi_cover %} **Opening shortly:** written Answers, Checks, the Two-Regime Readiness Review, Projects and the monthly Desk. [See what each covers](#fixed-price-services); prices will be published when booking opens.{% endunless %}
 
 > **An NI metal fabricator? Your three questions.**
 > 1. *Are my goods CBAM goods?* Steel and aluminium structures, tanks, fixings and other articles usually are: [check your code](#is-your-product-in-scope).
@@ -20,7 +20,7 @@ Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-
 
 ## Two ways this reaches you
 
-**1. You import CBAM goods into the UK.** From 1 January 2027 you are liable once the CBAM goods you import pass £50,000 in value: on any day, if you expect £50,000 or more in the next 30 days, or on the first of the month, if you brought in £50,000 or more in the last 12 months. Register by 31 January 2028; the first return and payment for 2027 are due by 31 May 2028. No country is exempt from the UK CBAM today, and that includes the EU.
+**1. You import CBAM goods into the UK.** From 1 January 2027 you are liable once the CBAM goods you import pass £50,000 in value: on any day, if you expect £50,000 or more in the next 30 days, or on the first of the month, if you brought in £50,000 or more in the last 12 months. Register by 31 January 2028; the first return and payment for 2027 are due by 31 May 2028. The UK intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027. HMRC published draft legislation on 23 November 2026, but it is not law yet: until it is enacted, plan on the charge applying and keep your evidence of origin.
 
 **2. You sell CBAM goods from Great Britain to EU customers.** Your EU customer is the importer. Its CBAM declaration needs your verified emissions, or it must use default values plus a mark-up. Certificates go on sale on 1 February 2027; the first declaration, for 2026 imports, is due by 30 September 2027.
 
@@ -28,7 +28,7 @@ Start with the free [CBAM Exposure Tracker]({{ '/tools/dashboards/cbam-exposure-
 
 **Make goods in Northern Ireland and sell them into the EU?** The European Commission says "Goods produced and/or released for free circulation in Northern Ireland are not subject to CBAM" ([CBAM Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions+and+Answers.pdf), Q 7.14, updated 15 October 2026). Your EU customer has no CBAM declaration to make on them. It may still ask for figures for its own carbon reporting, and the [NI CBAM status letter](#ni-cbam-status-letter) answers that.
 
-**Bring CBAM goods into NI from Ireland or the EU?** Finance Act 2026, section 144(5)(a), treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as an import, and no regulations exclude it. With no customs declaration, the importer is "the person on whose behalf the good is imported" (section 146(4)), which is usually you. This is my reading of the Act. HMRC's guidance does not yet cover this case, and some Invest NI material describes it differently, so the position is **unconfirmed**. I asked HMRC's CBAM policy team on 16 November 2026 and will publish the answer here. Until then, the prudent course is to count these purchases from your invoices towards the £50,000 and take customs advice before January.
+**Bring CBAM goods into NI from Ireland or the EU?** Whether these are UK CBAM imports is a customs question, not yet settled: take customs advice before January. The provision is Finance Act 2026, section 144(5)(a), which treats "a Union good that is imported into the United Kingdom as a result of its entry into Northern Ireland" as an import, and no regulations exclude it. With no customs declaration, the importer is "the person on whose behalf the good is imported" (section 146(4)), which is usually you. That is one reading of the Act. HMRC's guidance does not yet cover this case, and some Invest NI material describes it differently, so the position is **unconfirmed**. I asked HMRC's CBAM policy team on 16 November 2026 and will publish the answer here. Until then, the prudent course is to count these purchases from your invoices towards the £50,000 and take customs advice before January.
 
 ## Is your product in scope?
 
@@ -44,13 +44,13 @@ Check your exact code on the [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-go
 
 **Proposed, not law:** the EU plans to add steel- and aluminium-heavy downstream goods, such as machinery parts, fabrications and vehicle components, from 1 January 2028 ([COM(2025) 989](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29)). The Council and Parliament are negotiating and the list is not final. There is no UK equivalent, and goods made in NI remain outside the EU CBAM either way.
 
-## Fixed-price services
+## What each service covers {#fixed-price-services}
 
 Invest NI publishes a free CBAM toolkit, and HMRC has a free registration checker: use them. What I add is a written, product-by-product answer for both the UK and EU regimes, written for your MD, customer or accountant, including the cases the free tools miss, such as goods from Ireland and the EU and movements from NI to Great Britain.
 
 {% assign prices_open = false %}{% if site.aml_supervised and site.pi_cover %}{% assign prices_open = true %}{% endif %}
 {% unless prices_open %}
-> **Opening for booking shortly.** Answers, Checks, the Readiness Review, Projects and the CBAM Desk subscription open once my HMRC registration for this kind of advice is complete and my professional indemnity cover is in place. You can book the free first call now, and I'll let you know the day the rest opens. Fixed prices will be published here when booking opens.
+> **Opening for booking shortly.** Answers, Checks, the Readiness Review, Projects and the CBAM Desk subscription open once my HMRC registration for this kind of advice is complete{% unless site.pi_cover %} and my professional indemnity cover is in place{% endunless %}.{% if site.pi_cover %} My professional indemnity and public liability insurance is in place.{% endif %} You can book the free first call now, and I'll let you know the day the rest opens. Fixed prices will be published here when booking opens.
 {% endunless %}
 
 {% if prices_open %}Every price comes from one unit, so you can see how they relate: an Answer is one unit, a Check is two, a Review four and a Project ten.{% else %}The services step up in size, so you can see how they relate: a Check is twice an Answer, a Review four times and a Project ten times.{% endif %}
@@ -100,7 +100,7 @@ Customer data requests answered as they arrive. Each quarter you get a liability
 - **Scope is counted in lines, not by material.** Alloy or stainless steel, NPK blends, mixed-material goods and special customs procedures count as two lines. If a job is too big for its level, it moves up one level.
 - **A hard deadline moves the job up one level.** There is no percentage surcharge.
 - **Credit:** {% if prices_open %}£550{% else %}the price of an Answer{% endif %} comes off the next level you book within three months.
-- Prices are fixed and quoted in writing before any work starts, and a quote holds for 90 days. {% if site.vat_registered %}All prices exclude VAT, which is charged at the prevailing rate.{% else %}Prices exclude VAT. VAT registration is in process.{% endif %} The delivery date goes in a one-page letter of engagement setting the scope and the information you supply. Prices change once a year, in January.
+- {% if prices_open %}Prices are fixed and quoted in writing before any work starts, and a quote holds for 90 days. {% if site.vat_registered %}All prices exclude VAT, which is charged at the prevailing rate.{% else %}Prices exclude VAT. VAT registration is in process.{% endif %} The delivery date goes in a one-page letter of engagement setting the scope and the information you supply. Prices change once a year, in January.{% else %}Once booking opens, every job will have a fixed price, confirmed in writing before work starts, and a one-page letter of engagement setting the scope and the information you supply.{% endif %}
 
 If a UK–EU agreement exempts your goods from either CBAM, I will tell you in writing what still applies: goods from other countries, records, and your customers' data requests. You can end the monthly desk on one month's notice.
 
@@ -143,7 +143,7 @@ The free [CBAM data checklist]({{ '/cbam-desk/checklist/' | relative_url }}) lis
 
 ## Get in touch
 
-[Book a first call](mailto:{{ site.email }}?subject=CBAM%20Desk%20first%20call){: .btn}
+[Book a first call]({{ '/book/?topic=cbam' | relative_url }}){: .btn}
 
 Or email {{ site.email }}, call {{ site.phone }}, or message me on [LinkedIn]({{ site.linkedin }}). I reply within one working day. A mutual NDA is available before you send any product or supplier data.
 

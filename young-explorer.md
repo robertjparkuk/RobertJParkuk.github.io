@@ -22,10 +22,11 @@ Email [hello@robertjpark.co.uk](mailto:hello@robertjpark.co.uk) for anything: qu
 </div>
 
 {% assign issues = site.data.terra_firma.issues | sort: 'date' %}
+{%- assign now = site.time | date: '%s' | plus: 0 -%}
 ## Packs
 
 <ul class="post-list">
-{% for i in issues %}{% if i.young_explorer_url %}
+{% for i in issues %}{% assign d = i.date | date: '%s' | plus: 0 %}{% if i.young_explorer_url and d <= now %}
   <li>
     <p class="meta"><time datetime="{{ i.date | date: '%Y-%m-%d' }}">{{ i.date | date: '%-d %B %Y' }}</time> · Issue {{ i.no }}</p>
     <h3><a href="{{ i.young_explorer_url | relative_url }}">Young Explorer — {{ i.title }}</a></h3>
@@ -37,7 +38,7 @@ Email [hello@robertjpark.co.uk](mailto:hello@robertjpark.co.uk) for anything: qu
 
 ## Coming next
 
-{% for i in issues %}{% if i.status != 'published' %}{% if forloop.index < 8 %}- **{{ i.date | date: '%-d %B' }}:** Young Explorer — {{ i.title }}
+{% assign shown = 0 %}{% for i in issues %}{% assign d = i.date | date: '%s' | plus: 0 %}{% if i.status != 'published' or d > now %}{% if shown < 6 %}{% assign shown = shown | plus: 1 %}- **{{ i.date | date: '%-d %B' }}:** Young Explorer — {{ i.title }}
 {% endif %}{% endif %}{% endfor %}
 
 [The full schedule]({{ '/terra-firma/' | relative_url }}) · [Learn]({{ '/learn/' | relative_url }})

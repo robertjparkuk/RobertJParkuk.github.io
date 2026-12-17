@@ -14,7 +14,7 @@ Most fabricators think of CBAM as a steelworks problem. It is not. From **1 Janu
 ## Three Northern Ireland cases
 
 1. **You buy fixings from a distributor in Great Britain.** Goods already in GB are not a UK import, so you have no UK CBAM liability. Check where the distributor sourced them only if your customer asks.
-2. **You buy plate and sections from a stockholder in Ireland.** On my reading of the Finance Act 2026 (section 144(5)(a)), goods arriving in Northern Ireland from Ireland or the rest of the EU count as UK CBAM imports; HMRC has not yet confirmed this. On 20 November 2026 the UK Government said it intends to exempt goods originating in the EU, the EEA and Switzerland from 1 January 2027 ([UK-EU ETS linking agreement: explainer](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer), DESNZ). The power to do that is in section 156 of the Finance Act 2026, by Treasury regulations, and those regulations have not yet been made. Steel rolled in GB and bought back through a Dublin stockholder is UK-origin and out either way. Steel that originated outside the EU, such as Turkish or Indian plate held in a Dublin yard, stays in scope either way. If it has already borne the EU CBAM, the UK rules allow relief for a carbon price paid under another country's CBAM, with evidence.
+2. **You buy plate and sections from a stockholder in Ireland.** Whether goods arriving in Northern Ireland from Ireland or the rest of the EU count as UK CBAM imports is a customs question (Finance Act 2026, section 144(5)(a)); HMRC has not yet answered it, so take customs advice. On 20 November 2026 the UK Government said it intends to exempt goods originating in the EU, the EEA and Switzerland from 1 January 2027 ([UK-EU ETS linking agreement: explainer](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer), DESNZ). HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) for the exemption on 23 November 2026; it is not law yet (updated 6 December 2026). Steel rolled in GB and bought back through a Dublin stockholder is UK-origin and out either way. Steel that originated outside the EU, such as Turkish or Indian plate held in a Dublin yard, stays in scope either way. If it has already borne the EU CBAM, whether that counts as a carbon price for relief under the UK rules (SI 2026/809) is not yet settled, so plan for a possible double charge and keep the evidence (updated 14 December 2026).
 3. **You import welded mesh direct from outside Europe.** You are the importer. The £50,000 threshold is two tests: a forward test (do you expect to import £50,000 or more of CBAM goods in the next 30 days?) and a backward test (have you passed £50,000 in the last 12 months, checked on the first of each month?), counted together across steel, aluminium, cement, fertiliser and hydrogen. Goods of UK origin are excluded. Pass either test and you must register and report: see HMRC's guidance, [Check if you'll need to register for CBAM](https://www.gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam).
 
 ## Worked example (fictional)
@@ -23,12 +23,12 @@ Firm A, a fictional Co. Antrim fabricator, imports in 2027: £38,000 of structur
 
 - GB extrusions: not an import. Out.
 - Fixings from China: in scope.
-- Turkish-origin sections via Dublin: in scope on my reading of the Act, and still in scope if the EU-origin exemption is made, because their origin is Turkey.
-- Total in scope: **£52,000.** That is over £50,000 on the 12-month test, so Firm A is a UK CBAM importer for 2027.
+- Turkish-origin sections via Dublin: possibly in scope (the customs question above), and still in scope if the EU-origin exemption is made, because their origin is Turkey.
+- Total in scope: **£52,000.** That is over £50,000 on the 12-month test, so, if the Dublin lines count as UK CBAM imports and until the EU-origin exemption is law, Firm A would be a UK CBAM importer for 2027. The Irish stockholder line is the customs question to check first.
 
 ## What it costs
 
-The charge itself is modest in 2027. HMRC's default value for hot-rolled coil under CN 7208 10 00 is 2.722 tCO2e a tonne, including the 10% mark-up. At HMRC's illustrative iron and steel rate of £9.69 (published 16 October 2026), that is about **£26 a tonne**, with little or no carbon price relief.
+The charge itself is modest in 2027. HMRC's default value for plain hot-rolled coil, not pickled, 4.75 to 10 mm thick (CN 7208 37 00), is 3.314 tCO2e a tonne, including the 10% mark-up. At HMRC's illustrative iron and steel rate of £9.69 (published 16 October 2026), that is about **£32 a tonne**, with little or no carbon price relief. Other hot-rolled coil codes in CN 7208 range from 2.649 to 3.778.
 
 Fabricated goods carry higher defaults than coil, because more processing sits behind them. On HMRC's tables (16 October 2026, in tCO2e a tonne):
 
@@ -50,6 +50,8 @@ So a tonne of imported bolts or brackets could carry roughly £25 to £68 of CBA
 - List every steel and aluminium purchase for the last 12 months by supplier, CN code, origin and value.
 - Run your codes through the free [Is it a CBAM good?]({{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}) lookup.
 - If you are near £50,000, ask suppliers outside the UK for their installation's emissions now. Default values apply for 2027 and 2028 if they cannot supply them.
+
+*Corrected 10 December 2026: an earlier version used CN 7208 10 00 for plain hot-rolled coil. That code is hot-rolled coil with patterns in relief (chequer coil); the example now uses CN 7208 37 00 (HMRC iron and steel default values, updated 19 November 2026).*
 
 *Rules checked 23 November 2026 against GOV.UK and HMRC. General information, not legal or tax advice. Who the importer is, and what the origin is, are customs questions: where they are unclear, take advice from a customs specialist.*
 

@@ -1,0 +1,63 @@
+{%- comment -%}
+  Future technology of the week (Robert, 15 Dec 2026). Data: _data/futuretech_showcase.yml, built by
+  Work-files/tech-deck/build/showcase.py and refreshed each quarter. The card slides in after a few seconds
+  on the first page a visitor opens in a week; on later pages it waits as a small tab. Closing it hides it
+  until the next week (one local-storage key, listed on /privacy/). Nothing shows when no week matches.
+{%- endcomment -%}
+{%- if site.data.futuretech_showcase and page.url != '/privacy/' -%}
+<aside class="ftw" id="ftw" aria-labelledby="ftw-h" hidden>
+  <style>
+  .ftw{position:fixed;right:16px;bottom:16px;z-index:50;width:min(340px,calc(100vw - 32px));font-size:.95rem}
+  .ftw .box{background:#fff;color:#1a1a1a;border:1px solid #ddd6d2;border-top:6px solid #a61c1c;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.18);padding:14px 16px 14px;transform:translateY(0);transition:transform .35s ease,opacity .35s ease}
+  .ftw.pre .box{transform:translateY(24px);opacity:0}
+  .ftw .kk{font:11.5px 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#a61c1c;margin:0 26px 6px 0}
+  .ftw h2{font-family:Fraunces,Georgia,serif;font-size:1.2rem;line-height:1.15;margin:0 0 6px}
+  .ftw p{margin:0 0 8px;line-height:1.4}
+  .ftw .why{font-size:.85rem;color:#5a5a5a}
+  .ftw .ln{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.9rem;margin:0}
+  .ftw .x{position:absolute;top:10px;right:10px;border:0;background:transparent;font-size:1.3rem;line-height:1;cursor:pointer;color:#5a5a5a;padding:4px 6px}
+  .ftw .tab{display:none;margin-left:auto;border:1px solid #a61c1c;border-radius:999px;background:#fff;color:#a61c1c;font:inherit;font-size:.85rem;padding:6px 12px;box-shadow:0 6px 16px rgba(0,0,0,.14);cursor:pointer}
+  .ftw.min .box{display:none}.ftw.min .tab{display:block}.ftw.min{width:auto}
+  @media (prefers-reduced-motion:reduce){.ftw .box{transition:none}}
+  @media print{.ftw{display:none!important}}
+  </style>
+  <button type="button" class="tab" id="ftw-tab" aria-expanded="false" aria-controls="ftw-box">Future technology of the week</button>
+  <div class="box" id="ftw-box" style="position:relative">
+    <button type="button" class="x" id="ftw-x" aria-label="Close until next week">×</button>
+    <p class="kk">Future technology of the week</p>
+    <h2 id="ftw-h"></h2>
+    <p id="ftw-line"></p>
+    <p class="why" id="ftw-why"></p>
+    <p class="ln"><a id="ftw-a" href="#">Read the article</a><a id="ftw-c" href="#" hidden></a><button type="button" id="ftw-m" style="border:0;background:none;padding:0;font:inherit;color:#5a5a5a;text-decoration:underline;cursor:pointer">Not now</button></p>
+  </div>
+  <script type="application/json" id="ftw-data">{{ site.data.futuretech_showcase.weeks | jsonify }}</script>
+</aside>
+<script>
+(function(){
+  var root=document.getElementById('ftw');if(!root)return;
+  var W;try{W=JSON.parse(document.getElementById('ftw-data').textContent)}catch(e){return}
+  var now=new Date(),cur=null;
+  for(var i=0;i<W.length;i++){var p=W[i].week.split('-'),s=new Date(+p[0],p[1]-1,+p[2]),f=new Date(+p[0],p[1]-1,+p[2]+7);if(now>=s&&now<f){cur=W[i];break}}
+  if(!cur)return;
+  var K='rjp-ftw',st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+  if(st.w!==cur.week)st={w:cur.week};
+  if(st.closed)return;
+  var base='{{ "/tools/future-technologies.html" | relative_url }}';
+  document.getElementById('ftw-h').textContent=cur.title;
+  document.getElementById('ftw-line').textContent=cur.line;
+  var why=document.getElementById('ftw-why');if(cur.why){why.textContent=cur.why}else{why.hidden=true}
+  var a=document.getElementById('ftw-a');a.href=base+'#item-'+cur.item;a.textContent='Read the article ('+cur.map+')';
+  if(cur.card){var c=document.getElementById('ftw-c');c.href=cur.card;c.textContent='Deck card: '+cur.card_name;c.hidden=false}
+  function save(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+  var tab=document.getElementById('ftw-tab');
+  function minimise(){root.classList.add('min');tab.setAttribute('aria-expanded','false')}
+  function expand(){root.classList.remove('min');tab.setAttribute('aria-expanded','true');document.getElementById('ftw-a').focus()}
+  tab.addEventListener('click',expand);
+  document.getElementById('ftw-m').addEventListener('click',function(){minimise();st.seen=1;save();tab.focus()});
+  document.getElementById('ftw-x').addEventListener('click',function(){root.hidden=true;st.closed=1;save()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!root.hidden&&!root.classList.contains('min')){minimise();st.seen=1;save()}});
+  if(st.seen){minimise();root.hidden=false;return}
+  setTimeout(function(){root.classList.add('pre');root.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){root.classList.remove('pre')})});st.seen=1;save()},5000);
+})();
+</script>
+{%- endif -%}

@@ -35,6 +35,7 @@
         <a href="{{ '/learn/' | relative_url }}" {% if p contains '/learn' %}aria-current="page"{% endif %}>Learn</a>
         <a href="{{ '/blog/' | relative_url }}" {% if p contains '/blog' %}aria-current="page"{% endif %}>Blog</a>
         <a href="{{ '/contact/' | relative_url }}" {% if p contains '/contact' %}aria-current="page"{% endif %}>Contact</a>
+        <a class="nav-book" href="{{ '/book/' | relative_url }}" {% if p contains '/book' %}aria-current="page"{% endif %}>Book a free call</a>
       </nav>
       <form class="site-search" role="search" action="{{ '/search/' | relative_url }}" method="get">
         <label for="site-q" class="sr-only">Search the site</label>
@@ -66,10 +67,11 @@
           · <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
         </p>
         {% if page.rules_checked %}<p class="small">Rules last checked against GOV.UK and EUR-Lex on {{ page.rules_checked }}. General information, not legal or tax advice.</p>{% endif %}
-        <p class="small">{{ site.trading_name }} is the trading name of Robert John Park, sole trader, {{ site.address }}. ICO registration {{ site.ico }}. {% if site.vat_registered %}VAT registration {{ site.vat_number }}. All prices exclude VAT, which is charged at the prevailing rate.{% else %}Prices exclude VAT. VAT registration is in process.{% endif %} <a href="{{ '/terms/' | relative_url }}">Terms and complaints</a></p>
+        <p class="small">{{ site.trading_name }} is the trading name of Robert John Park, sole trader, {{ site.address }}. ICO registration {{ site.ico }}. {% if site.pi_cover %}Professional indemnity and public liability insurance held. {% endif %}{% if site.vat_registered %}VAT registration {{ site.vat_number }}.{% if site.pi_cover and site.aml_supervised %} All prices exclude VAT, which is charged at the prevailing rate.{% endif %}{% else %}Prices exclude VAT. VAT registration is in process.{% endif %} <a href="{{ '/terms/' | relative_url }}">Terms and complaints</a></p>
         <p class="small">© {{ 'now' | date: '%Y' }} Robert J. Park</p>
       </div>
     </div>
   </footer>
+  {% include futuretech-popup.html %}
 </body>
 </html>

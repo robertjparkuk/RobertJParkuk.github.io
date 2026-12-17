@@ -79,7 +79,7 @@ You can already dictate into any box in these tools with the microphone key on y
 
 ## Want a second pair of eyes?
 
-A free 30-minute first call: [email me](mailto:{{ site.email }}?subject=Carbon%20Ready%20first%20call) or message {{ site.whatsapp }} on WhatsApp.
+A free 30-minute first call: [book it here]({{ '/book/?topic=carbon' | relative_url }}), [email me](mailto:{{ site.email }}?subject=Carbon%20Ready%20first%20call) or message {{ site.whatsapp }} on WhatsApp.
 
 <p class="small">General information, not legal, tax or customs advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</p>
 

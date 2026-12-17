@@ -1,6 +1,6 @@
 ---
 title: "Fracking: what is burned and what leaks"
-answer: "Fracking cracks open shale rock deep underground to release natural gas, which is mostly methane. Burned, a kilogram of methane makes 2.74 kg of CO₂, less than coal for the same electricity. Leaked, the same kilogram counts as 28–30 kg of CO₂e over 100 years and over 80 over 20. So the leaks decide whether shale gas is a cleaner bridge or not. Northern Ireland has never fracked; a Bill to end all onshore oil and gas licensing, fracking included, completed its Further Consideration Stage on 17 November 2026; its Final Stage is still to come."
+answer: "Fracking cracks open shale rock deep underground to release natural gas, which is mostly methane. Burned, a kilogram of methane makes 2.74 kg of CO₂, less than coal for the same electricity. Leaked, the same kilogram counts as 28–30 kg of CO₂e over 100 years and over 80 over 20. So the leaks decide whether shale gas is a cleaner bridge or not. Northern Ireland has never fracked; a Bill to end all onshore oil and gas licensing, fracking included, completed its Final Stage on 30 November 2026 and awaits Royal Assent."
 description: "Fracking explained: how hydraulic fracturing works, the chemistry of burning methane, how much leaks and why it matters, earthquakes and water, the arguments for and against, the history in Northern Ireland from Fermanagh to Woodburn, and the 2026 Bill to end onshore petroleum licensing."
 theme: "Energy and industry"
 order: 18
@@ -72,7 +72,7 @@ Methane that escapes before it is burned is a far stronger greenhouse gas than t
 
 | Place | Position | Dates |
 |---|---|---|
-| **Northern Ireland** | **Petroleum Exploration and Licensing (Repeal) Bill**: removes the Department for the Economy's power to grant onshore petroleum licences, ending all onshore oil and gas exploration and production, including fracking | Introduced 13 April 2026 (NIA Bill 31/22-27); **Further Consideration Stage completed 17 November 2026**, with no amendments tabled; Final Stage (not yet scheduled) and Royal Assent to come. Once enacted: the Petroleum Exploration and Licensing (Repeal) Act (Northern Ireland) 2026 |
+| **Northern Ireland** | **Petroleum Exploration and Licensing (Repeal) Bill**: removes the Department for the Economy's power to grant onshore petroleum licences, ending all onshore oil and gas exploration and production, including fracking | Introduced 13 April 2026 (NIA Bill 31/22-27); Further Consideration Stage completed 17 November 2026, with no amendments tabled; **Final Stage completed 30 November 2026**; Royal Assent to come (Assembly bill page, read 14 December 2026). Once enacted: the Petroleum Exploration and Licensing (Repeal) Act (Northern Ireland) 2026 |
 | Northern Ireland, meanwhile | No new licence applications accepted or processed (administrative pause); planning policy presumes against unconventional hydrocarbon extraction | Pause since 29 April 2024 (Executive endorsed 5 December 2024); SPPS since September 2015 |
 | **England** | Moratorium on fracking. The Energy Independence Bill (Bill 176, as introduced) does not name fracking: it works through licensing, and in the English onshore area would allow new “transitional energy certificates” only where getting petroleum is incidental to carbon dioxide storage, gas storage or geothermal energy | Moratorium from 2 November 2019, lifted 22 September 2022, reinstated 27 October 2022; Bill announced 13 May 2026, before Parliament (stage not checked) |
 | **Scotland** | Moratorium from January 2015; the Scottish Government does not support unconventional oil and gas | Policy confirmed October 2019 |
@@ -120,7 +120,7 @@ A County Antrim manufacturer compares the footprint of its gas boilers with a sw
 
 A council receives questions from residents about whether fracking could come to its area.
 
-**What to say:** the Department for the Economy has not accepted or processed licence applications since April 2024, planning policy presumes against unconventional extraction, and a Bill to end onshore licensing altogether completed its Further Consideration Stage on 17 November 2026. Check its final stages before giving a firm answer.
+**What to say:** the Department for the Economy has not accepted or processed licence applications since April 2024, planning policy presumes against unconventional extraction, and a Bill to end onshore licensing altogether completed its Final Stage on 30 November 2026 and awaits Royal Assent. Check whether it has received Royal Assent before giving a firm answer.
 
 **The lesson:** answer with dates and stages, not slogans. The position is about to become law, but is not law yet.
 </div>
@@ -147,7 +147,7 @@ A business with a large gas contract wants to understand the climate footprint o
 | Fracking contaminates drinking water | Under some circumstances, mostly spills and faulty wells, not cracks from depth (US EPA 2016; Royal Society and RAEng 2012) |
 | Fracking causes earthquakes | True for small tremors in Lancashire; usually minor, but hard to predict |
 | Fracking would cut NI energy prices | Not supported by research for the Department for the Economy (2021) |
-| NI has banned fracking | Not yet in law: the Bill completed its Further Consideration Stage on 17 November 2026; Final Stage and Royal Assent to come |
+| NI has banned fracking | Not yet in law: the Bill completed its Final Stage on 30 November 2026; Royal Assent to come (read 14 December 2026) |
 
 ## Common mistakes
 

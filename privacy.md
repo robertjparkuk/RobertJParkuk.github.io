@@ -12,7 +12,7 @@ description: "This site collects no data: no analytics, no cookies, no forms. To
 
 - **No tracking.** There are no analytics, no advertising or social-media pixels, and no tracking cookies.
 - **No cookies at all.** This site does not set cookies.
-- **No forms that send anything to me.** If you want to get in touch, you choose to email me or message me yourself.
+- **No forms that send anything to me.** The [booking form]({{ '/book/' | relative_url }}) only writes your request into an email in your own email app; nothing leaves your device until you press Send there. Otherwise you choose to email or message me yourself.
 - **Your tool inputs stay on your device.** The Carbon Jigsaw, the Carbon Crossword and the other tools run in your web browser. Anything you type is processed on your own device and is never sent to me.
 {% if site.readers_live %}- **Opt-in exceptions: the document readers.** You can choose to have a bill (Carbon Jigsaw), a safety data sheet (Safety Data Sheet Checker) or a land report (Site Report Reader) read for you. Only then does a file leave your device, and only to be read. It isn't stored, and I never see it. [Details below](#readers).{% endif %}
 
@@ -31,8 +31,9 @@ Five tools remember what you enter or how you like to see them, so you don't los
 | The Farm Carbon Data Checker | Your enterprises, record statuses and notes | Your browser's local storage, on your device only |
 | The Carbon Ready Reckoner | The bill figures and settings you enter | Your browser's local storage, on your device only |
 | Future Technologies | Which view you last chose (list or map) | Your browser's local storage, on your device only |
+| Future technology of the week (the small card in the corner) | The week shown, and whether you closed it or chose "Not now" | Your browser's local storage, on your device only |
 
-Local storage is covered by the same rules as cookies (the Privacy and Electronic Communications Regulations 2003), but it needs no consent here because it only keeps what you ask the tool to save. It is never sent to me or anyone else. I cannot see it. To delete it, use **Start again** (Carbon Jigsaw), **Clear** (Crossword) **Start my own farm** (Farm Carbon Data Checker) or the reset button in the Reckoner, or clear this site's data in your browser settings. A private or incognito window keeps nothing after you close it.
+Local storage is covered by the same rules as cookies (the Privacy and Electronic Communications Regulations 2003), but it needs no consent here because it only keeps what you ask the tool to save. It is never sent to me or anyone else. I cannot see it. To delete it, use **Start again** (Carbon Jigsaw), **Clear** (Crossword) **Start my own farm** (Farm Carbon Data Checker), the reset button in the Reckoner, the × on the future technology card (which hides it until the next week), or clear this site's data in your browser settings. A private or incognito window keeps nothing after you close it.
 
 The other tools and guides don't save anything.
 

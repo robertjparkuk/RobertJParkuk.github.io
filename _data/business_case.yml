@@ -1,0 +1,59 @@
+# The business case for… running order. Fridays 08:00 UK time.
+# Edit a line here to move a piece; the /business-case/ page reads this file.
+# Once a piece is live, its post (category business-case, series_no) shows instead of the planned line.
+- num: "00"
+  date: 2026-12-18
+  topic: "asking a better question"
+  note: "Why the series, and the running order"
+- num: "01"
+  date: 2027-01-08
+  topic: "a carbon inventory nobody asked for"
+  note: "Firms that measure before they are forced win the supplier and lender conversation"
+- num: "02"
+  date: 2027-01-22
+  topic: "rapid electrification"
+  note: "The cost is in the waiting, not the switching"
+- num: "03"
+  date: 2027-02-05
+  topic: "AI, machine learning and deep learning in a small firm"
+  note: "The return is in the dull data a firm already holds"
+- num: "04"
+  date: 2027-02-19
+  topic: "data centres in Northern Ireland"
+  note: "Heat reuse, grid payments and water, on NI's terms"
+- num: "05"
+  date: 2027-03-05
+  topic: "a Northern Ireland foundry and steel mill"
+  note: "Melting NI scrap here rather than shipping it out and steel back"
+- num: "06"
+  date: 2027-03-19
+  topic: "biomethane"
+  note: "Pay farmers back in two years, or don't bother"
+- num: "07"
+  date: 2027-04-02
+  topic: "exporting Lough Neagh's phosphorus to Great Britain"
+  note: "NI's nutrient surplus is somebody else's fertiliser bill"
+- num: "08"
+  date: 2027-04-16
+  topic: "mining gold in Tyrone"
+  note: "Jobs and royalties against water and trust, in numbers"
+- num: "09"
+  date: 2027-04-30
+  topic: "devolving the Crown Estate"
+  note: "Should NI's seabed rent fund NI's coast and energy?"
+- num: "10"
+  date: 2027-05-14
+  topic: "an independent environmental regulator"
+  note: "Why business should want a separate, tougher referee"
+- num: "11"
+  date: 2027-05-28
+  topic: "rewilding"
+  note: "Can wild land out-earn marginal grazing if it is paid for outcomes?"
+- num: "12"
+  date: 2027-06-11
+  topic: "wind-powered ships"
+  note: "Sails are back because fuel and carbon costs pay for them"
+- num: "13"
+  date: 2027-06-25
+  topic: "doing nothing"
+  note: "Sometimes waiting is the right call, and saying so builds trust"

@@ -13,7 +13,7 @@ ESOS applies across the UK, including Northern Ireland, where the regulator is t
 
 ## The dates that matter
 
-- **5 December 2026:** Phase 3 participants must submit an annual progress update on their action plan, signed off by a board-level director.
+- **5 December 2026 (passed):** Phase 3 participants had to submit an annual progress update on their action plan, signed off by a board-level director. If yours was not filed, talk to your regulator (NIEA in NI) now.
 - **31 December 2026:** the qualification date for Phase 4. If you meet the thresholds on that day, you're in.
 - **5 December 2027:** the Phase 4 compliance deadline. Notification goes through the government's online system, MESOS.
 
@@ -23,7 +23,7 @@ Phase 4 tightens things in a few ways that matter for manufacturers:
 
 - **Action plans now carry weight.** Your assessment has to report progress against previous commitments, and explain where you fell short.
 - **Fewer shortcuts.** Display Energy Certificates and Green Deal assessments no longer count as alternative routes to compliance.
-- **A net zero option.** Participants can choose to use PAS 51215 standards to frame a decarbonisation assessment alongside the energy audit.
+- **A net zero element, postponed.** The net zero element proposed for Phase 4 has been postponed to Phase 5. A decarbonisation assessment under PAS 51215-1 and -2:2025 is voluntary, and the ESOS reporting system cannot yet accept it (GOV.UK, September 2026; updated 14 December 2026).
 
 The board-level sign-off on progress updates is the real shift. ESOS is no longer something you can hand to an assessor and forget.
 

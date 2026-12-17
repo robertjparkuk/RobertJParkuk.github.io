@@ -73,7 +73,7 @@ No official figure exists for the Church's land holdings or global carbon footpr
 
 ## What this means for businesses here
 
-The world's smallest state measures its emissions, sets a base year and publishes dated targets. Most Northern Ireland manufacturers are bigger emitters than the Vatican and publish nothing. Their EU customers will increasingly ask for these numbers under CBAM and CSRD. The Vatican's biggest source turned out to be its vehicles, not its buildings, which is a reminder to measure before you assume. For farms and food processors with land and large power bills, agrivoltaics is worth a serious look.
+The world's smallest state measures its emissions, sets a base year and publishes dated targets. Many of Northern Ireland's larger manufacturers emit more than the Vatican, and most publish nothing. Their EU customers will increasingly ask for these numbers under CBAM and CSRD. The Vatican's biggest source turned out to be its vehicles, not its buildings, which is a reminder to measure before you assume. For farms and food processors with land and large power bills, agrivoltaics is worth a serious look.
 
 If your customers are asking for carbon numbers, {% if site.aml_supervised and site.pi_cover %}the £2,200 [Two-Regime Readiness Review]({{ '/cbam-desk/' | relative_url }}) tells you what applies to you under the UK and EU rules and what to do first.{% else %}a free first call on the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}) is the place to start.{% endif %}
 

@@ -81,6 +81,16 @@
       thumb: /assets/tools/quarry-restoration.jpg
       summary: "Five questions about a worked-out quarry in Northern Ireland, then six after-uses ranked best fit first, each with the consents and NI law that apply, the carbon and money angle, and what to ask first."
       meta: "Chooser · law checked 28 November 2026"
+    - title: "Slurry to Gas"
+      cta: "Open Slurry to Gas"
+      page: /tools/slurry-to-gas.html
+      thumb: /assets/tools/slurry-to-gas.jpg
+      summary: "Herd size or tonnes of dairy slurry in; biogas, energy and the nitrogen and phosphorus left in the digestate out. A first estimate from AFBI Hillsborough figures, with the working shown."
+      meta: "Calculator · your figures stay in your browser · checked 6 December 2026"
+      extra_label: "Read with"
+      extra:
+        - title: "NI Biomethane and Nutrients dashboard"
+          url: /tools/dashboards/ni-biomethane-nutrients.html
     - title: "Peat Checker"
       cta: "Open the Peat Checker"
       page: /tools/peat-checker.html
@@ -109,6 +119,12 @@
       thumb: /assets/tools/joined-up-wheel.jpg
       summary: "Eight environmental issues most firms handle separately, from carbon and energy costs to PFAS, water and public affairs, and the business goals they all feed. Pick an issue to see its triggers, rules and routes in; pick a goal to see what it depends on."
       meta: "Interactive map"
+    - title: "Glass tools"
+      cta: "Open the glass tools"
+      page: /tools/glass-tools.html
+      thumb: /assets/tools/glass-tools.jpg
+      summary: "Three tools in one page: what moves a glass furnace's carbon, what a see-through solar window would really generate at Belfast against roof panels, and where glass has a case, sector by sector. Goes with the Glass after plastic briefing."
+      meta: "Calculators and explorer · as at 6 December 2026"
 
 - group: "CBAM"
   intro: "The EU and UK carbon border charges for Northern Ireland importers and exporters of steel, aluminium, cement, fertiliser and hydrogen, and goods made from them."
@@ -153,6 +169,12 @@
       thumb: /assets/tools/future-technologies.jpg
       summary: "169 environmental and energy technologies in thirteen maps, from the near term to the frontier, each with a sourced article, its Northern Ireland angle and the law that applies."
       meta: "Map"
+    - title: "The technology deck"
+      cta: "Open the technology deck"
+      page: /tools/technology-deck.html
+      thumb: /assets/tools/technology-deck.jpg
+      summary: "58 cards: fourteen jobs, from making steel to cleaning water, each dealt in four suits from the technology in use today to the horizon, plus two jokers. Where each is now, when it is likely, who is working on it and what it means for NI."
+      meta: "Cards · last checked 15 December 2026"
     - title: "ESG Regime Tracker"
       cta: "Open the ESG Regime Tracker"
       page: /tools/esg-regime-tracker.html

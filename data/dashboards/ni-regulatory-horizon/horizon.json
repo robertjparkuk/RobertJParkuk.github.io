@@ -87,8 +87,8 @@
  {
   "id": "H005",
   "date": "2026-12-09",
-  "title": "New EU product liability rules apply to products placed on the NI market",
-  "detail": "The Product Liability Directive (EU) 2024/2853 applies to products placed on the NI market or put into service on or after 9 December 2026. It brings software, digital files and online sellers within strict liability for defective products.",
+  "title": "New EU product liability rules due to reach the NI market",
+  "detail": "The Product Liability Directive (EU) 2024/2853 applies in the EU to products placed on the market or put into service on or after 9 December 2026, and it is listed for Northern Ireland under the Windsor Framework. It brings software, digital files and online sellers within strict liability for defective products. No NI regulations implementing it were found on legislation.gov.uk (checked 28 November 2026), so how it takes effect in NI is not yet settled.",
   "topic": "Products",
   "sectors": [
    "Manufacturers",
@@ -96,7 +96,7 @@
    "Online sellers"
   ],
   "jurisdiction": "NI",
-  "status": "confirmed",
+  "status": "expected",
   "kind": "Rule change",
   "action": "Check your product liability insurance and supply contracts cover products sold into NI from this date, including any software or connected features.",
   "source_title": "Explanatory memorandum on Directive (EU) 2024/2853 (Department for Business and Trade, via the NI Assembly)",
@@ -194,7 +194,7 @@
   "id": "H010",
   "date": "2027-01-01",
   "title": "UK CBAM starts",
-  "detail": "The UK carbon border levy applies across the UK, NI included, to imported aluminium, cement, fertiliser, hydrogen, iron and steel of any non-UK origin, EU included: HMRC's guidance says no jurisdiction is exempt; on 20 November 2026 the government said it intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027, which needs regulations. Liability starts once covered imports pass £50,000: looking back over the last 12 months (tested on the first of each month) or forward over the next 30 days (tested on any day). Union goods entering NI from Ireland or the EU count as imports under Finance Act 2026 s.144(5)(a); HMRC guidance does not yet cover this case. Charged on direct emissions, using global default values in 2027 and 2028 where supplier data is missing.",
+  "detail": "The UK carbon border levy applies across the UK, NI included, to imported aluminium, cement, fertiliser, hydrogen, iron and steel of non-UK origin. On 20 November 2026 the government said it intends to exempt goods of EU, EEA and Swiss origin from 1 January 2027, and HMRC published draft legislation on 23 November 2026; it is not law yet (Royal Assent is expected after 1 January 2027, with retrospective effect). Liability starts once covered imports pass £50,000: looking back over the last 12 months (tested on the first of each month) or forward over the next 30 days (tested on any day). Whether a load from Ireland into NI is a UK CBAM import is a customs question (the provision is Finance Act 2026 s.144(5)(a); HMRC guidance does not yet cover the case): take advice. Charged on direct emissions, using global default values in 2027 and 2028 where supplier data is missing.",
   "topic": "Trade, customs and CBAM",
   "sectors": [
    "Importers",
