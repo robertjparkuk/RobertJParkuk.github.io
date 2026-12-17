@@ -138,7 +138,7 @@ title: Environment · Carbon · Public Affairs
   function setPaused(v){ paused=v; pb.setAttribute('aria-pressed',v?'true':'false'); pb.textContent=v?'Play':'Pause'; }
   pb.addEventListener('click',function(){ setPaused(!paused); });
   var area=box.parentNode;
-  area.addEventListener('mouseenter',function(){ hover=true; }); area.addEventListener('mouseleave',function(){ hover=false; });
+  /* No pause on mouse hover: a pointer resting on the headline made it look stuck. Pause button and keyboard focus still stop it. */
   area.addEventListener('focusin',function(){ hover=true; }); area.addEventListener('focusout',function(){ hover=false; });
   ctr.hidden=false; setPaused(paused); show(0); timer=setInterval(tick,DELAY);
 })();
