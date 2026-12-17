@@ -211,6 +211,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Short links**: /go/beneath/, /go/burns/, /go/xmastree/ (LinkedIn) and -x versions for X.
 - No hero slides added. No prices. Contact line uses the free first call only.
 
+### v0.93.5 — 15 December 2026 (merged 17 December on Robert's yes): CBAM Desk carries HMRC's 3 December answers
+
+*Robert, 14 December 2026 (WORK): yes to the CBAM Desk update from HMRC's CBAM policy team reply of 3 December 2026 (Master List card x-hmrc-cbam-reply-20261203).*
+
+- **CBAM Desk, "Bring CBAM goods into NI from Ireland or the EU?"** Replaced "I asked HMRC ... and will publish the answer here" with HMRC's four answers, each dated: no section 144(10) regulations excluding Union goods entering NI; the importer under section 146(4) depends on the circumstances; the £50,000 value follows regulation 3 of the CBAM (Administrative Provisions) Regulations 2026, not automatically the customs value; NI to GB under section 144(6) is imported on entry to GB. Keeps the customs-question wording and "intends to exempt", not "exempt". `rules_checked` moved to 14 December 2026.
 ### v0.93.3 — 10 December 2026 (merged 15 December on Robert's yes): native trees briefing, panel fixes and new pages
 
 *Robert, 10 December 2026 (WORK): "hard review from panels"; "heather, bracken, ferns, gorse etc?"; "Adding a section, how are these used in industry?"*
