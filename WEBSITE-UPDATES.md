@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.104.3 — 17 December 2026 (pull request, for Robert to merge): Circular Economy Act now proposed
+
+*Robert, 17 December 2026 (WORK): Go ahead on card x-elwatch-20261216-1, raised by the weekly element watch.*
+
+- `guides/circular-economy.html` and `guides/e-waste.html` said the EU Circular Economy Act proposal was "expected 11 Nov 2026". The Commission adopted the package on 15 December 2026 (COM(2026) 1162, COM(2026) 1164, a new WEEE Regulation and an Extractive Waste amendment). The stat, the timeline entry, the e-waste rules row and both source lists now say so, and that it is a proposal, not law.
+
 ### v0.104.2 — 16 December 2026 (pull request, for Robert to merge): headline slides keep turning under the mouse
 
 - The home-page headline slides no longer pause while the mouse pointer rests on them, which made them look stuck. The Pause button and keyboard focus still stop them, and they stay paused for visitors who set "reduce motion".
@@ -1870,7 +1876,7 @@ Each piece has three illustrative scenarios, practical fixes, the strongest coun
 **Changed**
 - `tools.md`: new Guides section linking both.
 
-**Watch:** the EU Circular Economy Act proposal (expected 11 November 2026), England's Circular Economy Growth Plan, and NI's final Circular Economy Strategy. Update both guides when these land.
+**Watch:** the EU Circular Economy Act (proposed 15 December 2026; watch its passage), England's Circular Economy Growth Plan, and NI's final Circular Economy Strategy. Update both guides when these land.
 
 ### v0.3.0 — 16 October 2026: Carbon Jigsaw and Scopes Map
 
@@ -1932,7 +1938,7 @@ Each piece has three illustrative scenarios, practical fixes, the strongest coun
 - [ ] Replace the Carbon Jigsaw's 2026 factors when DESNZ publishes the 2027 set (June 2027)
 
 ### Watch list (update pages when these land)
-- [ ] EU Circular Economy Act proposal, expected 11 November 2026: e-waste and circular economy guides
+- [x] EU Circular Economy Act proposal (15 December 2026): e-waste and circular economy guides updated in v0.104.3
 - [ ] EU Parliament plenary vote on car CO2 standards, 23 November 2026: ESG Regime Tracker
 - [ ] SEAC final opinion on the EU universal PFAS restriction, expected end of 2026: Joined-Up Wheel, Land Repair Helix
 - [ ] England's Circular Economy Growth Plan and NI's final Circular Economy Strategy: circular economy guide
