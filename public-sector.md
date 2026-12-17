@@ -8,7 +8,7 @@ description: Carbon baselines, climate plans, contaminated land readiness and me
 
 Public sector and membership organisations face the same carbon and environmental questions as business, with added layers of accountability, procurement rules and public scrutiny. My background spans both worlds: technical environmental work, and more than twenty years of communications, public affairs and governance, much of it in and around the public sector.
 {% unless site.pi_cover and site.aml_supervised %}
-> **Opening shortly.** Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place. Until then, I'm glad to have a free first conversation about what you are planning.
+> **Opening shortly.** {% if site.pi_cover %}My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place.{% endif %} Until then, I'm glad to have a free first conversation about what you are planning.
 {% endunless %}
 
 ## For district councils
@@ -71,4 +71,4 @@ Which EU laws apply in Northern Ireland, every Stormont Brake case, how NI rules
 
 {% if site.pi_cover and site.aml_supervised %}I'm happy to provide quotations, capability statements and CVs, to join supplier lists and frameworks, and to respond to tenders, either directly or as part of a consortium. If you're planning work and want to understand what's possible before going to market, I'm also glad to have an informal conversation.{% else %}I'm happy to provide capability statements and CVs. If you're planning work and want to understand what's possible before going to market, I'm glad to have an informal conversation.{% endif %}
 
-[Get in touch]({{ '/contact/' | relative_url }}) to discuss a requirement or request a capability statement.
+[Book a free call]({{ '/book/?topic=public' | relative_url }}){: .btn} or [get in touch]({{ '/contact/' | relative_url }}) to discuss a requirement or request a capability statement.

@@ -312,3 +312,24 @@ h3 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; }
 .si-list { padding-left: 1.1rem; }
 .si-list li { margin: 0.2rem 0; }
 .si-inline { line-height: 1.9; }
+
+/* Booking: header button and /book/ form (v0.104.0) */
+.site-nav a.nav-book { background: var(--red); color: #fff; padding: 0.25rem 0.75rem; border-radius: 3px; border-bottom: 0; }
+.site-nav a.nav-book:hover, .site-nav a.nav-book[aria-current="page"] { background: var(--red-dark); color: #fff; }
+.book-grid { display: grid; gap: 2rem; grid-template-columns: 1fr; }
+@media (min-width: 56rem) { .book-grid { grid-template-columns: 2fr 3fr; align-items: start; } }
+.book-covers { background: var(--red-tint); border-left: 4px solid var(--red); padding: 0.25rem 1.25rem 1rem; }
+.book-covers h2, .book-form h2 { margin-top: 1rem; }
+.book-form label { display: block; font-weight: 600; margin: 1rem 0 0.3rem; }
+.book-form label.check { font-weight: 400; margin: 0.35rem 0; display: flex; gap: 0.5rem; align-items: center; }
+.book-form input[type="text"], .book-form input[type="email"], .book-form input[type="tel"], .book-form select, .book-form textarea {
+  width: 100%; max-width: 32rem; font: inherit; padding: 0.55rem 0.65rem; border: 1px solid #767676; border-radius: 3px; background: #fff; color: var(--ink); box-sizing: border-box; }
+.book-form input[type="checkbox"], .book-form input[type="radio"] { width: 1.15rem; height: 1.15rem; accent-color: var(--red); }
+.book-form fieldset { border: 0; padding: 0; margin: 1.25rem 0 0; }
+.book-form legend { font-weight: 600; padding: 0; margin-bottom: 0.3rem; }
+.book-form :focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.book-form .btn { margin-top: 1.5rem; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.book-error { margin-top: 1rem; padding: 0.6rem 0.9rem; border-left: 4px solid var(--red); background: var(--red-tint); font-weight: 600; }
+.book-fallback { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.book-fallback textarea { width: 100%; max-width: 32rem; font-family: inherit; font-size: 0.9rem; }
+.book-form .btn-ghost { border: 2px solid var(--ink); margin-top: 0.75rem; }

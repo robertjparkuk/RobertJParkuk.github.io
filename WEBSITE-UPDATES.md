@@ -25,7 +25,193 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.93.5 — 15 December 2026 (pull request, for Robert to merge): CBAM Desk carries HMRC's 3 December answers
+### v0.105.0 — 17 December 2026 (pull request, for Robert to merge; publishes 21 December; first built 6 December as v0.84.0): element compendium, batch 3, Under pressure: the CBAM metals and hydrogen
+
+*Robert, 6 December 2026 (WORK): "Start batch 3 now and in the pane let me have a colum to comment in to add scope or thoughts. Same style as other element briefigs with lots on infograms and visuals, with the chemiustry, physics and sources".*
+
+- **New paper:** *Under Pressure: steel, aluminium, hydrogen and the carbon border* (`/blog/2026/12/under-pressure-steel-aluminium-hydrogen-and-the-carbon-border/`). Why metals sit in oxides and what it costs to get them out (Ellingham chart); steel routes and the chemistry floor; the aluminium smelter; titanium and chromium; crystals and passive films; hydrogen; supply; carbon footprints and how CBAM counts embedded emissions; UK and EU CBAM and Northern Ireland. Screen and print PDFs.
+- **Six new element briefings, dated 21 December:** hydrogen, iron and steel, aluminium, chromium, titanium and molybdenum, in the batch 2 format (worked examples, demand, carbon footprint table, NI angle, rules as at 6 December 2026, safety, compounds, almanac). Screen and print PDFs.
+- **Infographics** in `assets/learn/elements/`: periodic trends with batch 3 outlined (SVG and PNG), a simplified Ellingham diagram, steel routes, the Hall–Héroult cell, hydrogen carbon by route, iron's crystal phases, passive oxide films, carbon per kilogram, UK and EU CBAM side by side, supply concentration, and six atom cards.
+- **Deep pages** for the six elements now link their briefings; **almanac** gains 27 terms (CBAM, embedded emissions, default values, Ellingham diagram, Kroll and Hall–Héroult processes, martensite and others).
+- **Interactive periodic table:** batch 3 grouped as its own series; the lede names the new paper.
+- **Short links:** `/go/hydrogen/`, `/go/iron/`, `/go/aluminium/`, `/go/chromium/`, `/go/titanium/`, `/go/molybdenum/`, `/go/under-pressure/`.
+
+- **Re-checked 17 December 2026:** every regulatory statement dated 6 December. Changed: chromium(VI) restriction (ECHA delivered the RAC and SEAC opinion to the Commission on 8 December 2026); *Under Pressure* now notes the provisional EU deal of 1 December 2026 to extend CBAM to 417 downstream products from 2028 (not yet law). No change: UK CBAM (HMRC), UK–EU linking (still draft legislation), LCHS (version 4), EH40 (2020 edition), CLP (23rd ATP). Iron briefing now links to *Iron and steel: from ore to offcut* (same day). Titanium 35.7 kg CO2e/kg still flagged unverified.
+### v0.104.3 — 17 December 2026 (pull request, for Robert to merge): Circular Economy Act now proposed
+
+*Robert, 17 December 2026 (WORK): Go ahead on card x-elwatch-20261216-1, raised by the weekly element watch.*
+
+- `guides/circular-economy.html` and `guides/e-waste.html` said the EU Circular Economy Act proposal was "expected 11 Nov 2026". The Commission adopted the package on 15 December 2026 (COM(2026) 1162, COM(2026) 1164, a new WEEE Regulation and an Extractive Waste amendment). The stat, the timeline entry, the e-waste rules row and both source lists now say so, and that it is a proposal, not law.
+
+### v0.104.2 — 16 December 2026 (pull request, for Robert to merge): headline slides keep turning under the mouse
+
+- The home-page headline slides no longer pause while the mouse pointer rests on them, which made them look stuck. The Pause button and keyboard focus still stop them, and they stay paused for visitors who set "reduce motion".
+
+### v0.104.1 — 16 December 2026 (pull request, for Robert to merge): booking form sends to hello@
+
+- The /book/ form now addresses its email (and the copy-and-paste fallback) to hello@robertjpark.co.uk, set by the new `booking_email` in `_config.yml`. hello@ reaches the robert@ mailbox, where a rule can file enquiries. Other contact details are unchanged.
+
+### v0.104.0 — 16 December 2026 (merged 16 Dec): booking form
+
+*Robert, 16 December 2026 (WORK): "Right, let's create a booking form then", after the whole-site review found no booking route.*
+
+- New page **/book/**: "Book a free first call", with what the 30-minute call covers, and a short form (name, organisation, email, optional phone, topic, when suits, Teams/phone/in person, what's prompted it). `?topic=cbam` and similar preselect the topic.
+- The site stays static and keeps its privacy promise: with `booking_form_action` empty in `_config.yml`, the form sends nothing itself. It writes the request into an email to robert@ in the visitor's own email app and shows the same text to copy if no app opens. Setting `booking_form_action` to a form service later posts the form there instead (update privacy.md first).
+- "Book a free call" button added to the header (all pages), the home hero (replacing "Start a conversation"), Contact (top), CBAM Desk (top line and closing button, with the CBAM topic preselected), Services, Public sector, the Carbon Ready app page, the box at the foot of every post, and the Site index.
+- privacy.md: the "no forms" line now explains what the booking form does.
+- Free first call only: no price or priced product added; launch gates unchanged.
+
+### v0.93.4 — 16 December 2026 (merged 00:05 on 16 Dec, as Robert chose on 15 Dec): insurance in place
+
+*Robert, 15 December 2026 (WORK): "Note the insurance cover update the gates", with the Hiscox policy schedule PL-PSC10004119495/00.*
+
+- **`pi_cover` switched on** in `_config.yml`. Hiscox Business Insurance for Robert J Park Consultancy: professional indemnity (sustainability and environmental) £2m in the aggregate, public and products liability £10m, legal protection £500k and crisis containment £25k, from 16 December 2026, continuing cover.
+- **What changes on the site (16 December, at the overnight rebuild):** Robert, 15 December: *"We now need to fully update the website replacing the insurance holds with a statement insurance is in place."* Every hold that waited on insurance now says the insurance is in place, and the only remaining hold is anti-money-laundering supervision:
+  - "Opening shortly" banners on Services and Public sector: "My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place."
+  - CBAM Desk booking note, the sample Readiness Review, Policy and law reform, Consultation responses, the two inline Services lines and Terms now name AML supervision only.
+  - Terms has a new **Insurance** section saying professional indemnity and public liability insurance is held, with details given to clients when a contract is being agreed. Limits are deliberately not published: the Hiscox wording (Your obligations, 2.c) says not to reveal the amount of cover except when negotiating a contract, when required by law, or with Hiscox's consent.
+  - Site footer on every page: "Professional indemnity and public liability insurance held."
+  - Working with me names public liability as well as professional indemnity.
+  - Site report reader (static page): the held wording in `_scripts/launch_gates_registry.json` and the page itself carry the same insurance-in-place line.
+  - Still no price, quotation, tender or framework wording: all of that needs `aml_supervised`, which stays `false`.
+- `LAUNCH-GATES.md` records the clearance and notes that tender portal registrations no longer wait for PI cover.
+
+### v0.103.0 — 15 December 2026 (pull request, for Robert to merge): Science in season, five short briefings timed to Royal Institution talks
+
+*Robert, 15 December 2026 (WORK): "create all of these into short, branded with the split circle posts and briefings for the website, for X, and for LinkedIn."*
+
+- Five four-page PDF briefings (screen and print) in `assets/briefings/science-in-season/`, split-circle cover, built from `Work-files/science-in-season/build/build.py` in the project files: 01 Two Irish women who changed science (Lonsdale, Bell Burnell); 02 Bees, farms and the pollinator plan; 03 Space weather and the NI grid; 04 The metals that matter (platinum group metals); 05 Building small (molecular machines and Robert's sea-urchin calcite work).
+- Five posts, future-dated so each goes live the week of its Ri event: Mon 11 Jan, Mon 18 Jan, Mon 15 Feb, Mon 8 Mar and Mon 26 Apr 2027, 07:30. No hero fields, so the home-page slides are unchanged.
+- Social cards in `assets/social/science-in-season-0N-*.jpg`. Short links with UTM tags: `/go/women/`, `/go/bees/`, `/go/spaceweather/`, `/go/platinum/`, `/go/buildingsmall/`, each with an `-x` version.
+- Each piece links to and credits the Royal Institution event and says it is not connected with the Ri. No Ri images.
+### v0.102.0 — 15 December 2026 (pull request, for Robert to merge): deck fixes from two panels, single cards, a revolving deck on the home page, and the future technology of the week
+
+*Robert, 15 December 2026 (WORK): "Get a couple of panels to run through them ... we've got a future technologies tool. And I wanted to showcase a few of those over the coming year in a schedule. So they just pop up ... we'll update that probably once a quarter ... make each card on this deck into a smaller single card, which then goes on either an X post or a LinkedIn, or indeed is on a revolving deck of cards on the front of the website."*
+
+- **Panel fixes** (science panel 19 points; engineering and NI panel 27): 48 text edits and 3 score changes across the cards, then the deck page and all three PDFs rebuilt. Examples: IDDP-2 measured 426°C (not "nearly 600°C"); oxygen bubbles off in molten oxide electrolysis; TTEP UK&I (formerly EPUKI) owns Ballylumford and Kilroot, and Coolkeeragh is added; 7 Steel UK (formerly Celsa); Port Talbot EAF now late 2028 to early 2029; Cranfield's hydrogen Islander dropped; NI oil heating 63% (NISRA 2025/26); natural gas reached Belfast from 1996; fertiliser card now carries the "intends to exempt EU-origin goods" line. Reports in `Work-files/tech-deck/panels/`.
+- **Single cards:** one page per card at `/deck/<card>/` (58 pages: the card, the back, sources, previous and next), each with its own 1200×627 share image in `assets/learn/deck/` so a LinkedIn or X link shows that card.
+- **Home page:** a revolving deck between the free tools and "A different take on ESG". It deals a new card every 8 seconds, with Pause and "Deal another card" buttons; no motion for visitors who ask for reduced motion. Cards read from `_data/tech_deck_cards.json` and `assets/learn/technology-deck.json`.
+- **Future technology of the week:** a small card slides into the corner of every page once a week, showing one item from the future technologies map with a link to its article (and its deck card where there is one). "Not now" folds it to a tab; × hides it until the next week. Schedule in `_data/futuretech_showcase.yml` (built by `Work-files/tech-deck/build/showcase.py`): 21 and 28 December, then 52 weeks of 2027, one item from each of the 13 sub-maps every quarter. Review dates: Q1 by 18 Dec, Q2 by 19 Mar, Q3 by 18 Jun, Q4 by 17 Sep. Privacy page lists its one local-storage key.
+
+### v0.101.0 — 15 December 2026 (merged 15 Dec on Robert's "merge 210"): the technology deck
+
+*Robert, 15 December 2026 (WORK): "We must do short articles about all of the future technology ... A bit like a deck of cards ... old tech that we're using now, the tech which is kind of like coming online now based on the old tech, future tech ... and then horizontal tech ... possibly a couple of jokers." Then: "Build as proposed, but also add in water and PFAS ... launch it on the 29th of December."*
+
+- **New tool** `tools/technology-deck.html`: 58 cards. Fourteen jobs as ranks (Ace to King, plus a Knight for Clean water and PFAS), four suits as time (♠ In use, ♣ Arriving, ♦ Next, ♥ Horizon) and two jokers (fusion, solar geoengineering). Each card: hook, four scores, likely-online date, where it is now, when, who, what it means for NI, sources and a last-checked date (15 December 2026). Filter by suit or job; every card has its own link (e.g. `#steel-next`).
+- Built by `Work-files/tech-deck/build/build.py` from one Python file per rank (`cards/*.py`); sources from the matching future technologies map article are added automatically. Re-run after editing a card. `pdf.py` builds the PDFs.
+- **PDFs** in `assets/learn/`: `technology-deck.pdf` (branded booklet, 31 pp, timeline and score chart per job), `technology-deck-booklet-print.pdf` (light print version) and `technology-deck-print.pdf` (print-and-cut cards, 63 × 88 mm, nine to a sheet, with two simple games).
+- **Links both ways:** the future technologies map now opens an item from `#item-N` and shows "In the technology deck" on articles with a card; element deep dives show the deck ranks that link to them (`_data/tech_deck.yml`, generated, read by `_layouts/page.html`).
+- Listed on /tools/ (thumbnail `assets/tools/technology-deck.jpg`) and on /learn/ under Future technologies. Short links `/go/deck` (LinkedIn) and `/go/deck-x` (X) with their own card tags; share image `assets/learn/technology-deck.png`.
+- Launch: Tue 29 December 2026, posts at 16:00 (Focus On Construction posts at 10:30 that day); then one job a week on Tuesdays to 6 April 2027.
+
+### v0.100.0 — 15 December 2026 (pull request, for Robert to merge): "The business case for…" series and its 00 listing post
+
+*Robert, 15 December 2026 (WORK): "Let's launch the business case for series… every 2 weeks from now until the end of June."*
+
+- New post `_posts/2026-12-18-the-business-case-for-asking-a-better-question.md` (00), dated Fri 18 Dec 2026 08:00, category `business-case`, hero slide to 8 Jan 2027 08:00.
+- New series page `/business-case/` reading `_data/business_case.yml` (00 to 13, Fridays 8 Jan to 25 Jun 2027). A piece shows as "coming" until a post with the matching `series_no` is live. Move a piece by editing the YAML.
+- Short links `/go/business-case/` (LinkedIn) and `/go/business-case-x/` (X), with UTM tags.
+- Site index lists the series and labels its posts.
+- `deploy.yml`: Friday deploys at 07:02 and 08:02 UTC, so an 08:00 UK post goes live at 08:02 in both GMT and BST. Summer posts should carry `+0100` in their date.
+
+### v0.99.3 — 15 December 2026 (merged 15 Dec on Robert's "merge 209"): Saints or Sinners, issue 1: Brazil
+
+*Robert, 15 December 2026 (WORK): "Saints or Sinners, the Brazil plot. Let's go with that one, with an Argentina section ... So let's flick that one open."*
+
+- New post `_posts/2026-12-23-saints-or-sinners-brazil-and-the-soya-that-isnt.md`, dated 23 December 07:30, with hero fields to 6 January. Four chains (value, politics, regulation, environment), the NI end from HMRC 2025 trade data, an Argentina section (feed, and a nil result for fertiliser), a split verdict and what to do. Secondary sources and open customs questions are flagged in the text.
+- Briefing PDFs (10 pages, screen and print) in `assets/briefings/`; two diagrams in `assets/briefings/saints-or-sinners/`.
+- Short links `/go/brazil/` (LinkedIn) and `/go/brazil-x/` (X) with a social card `assets/social/saints-or-sinners-brazil.jpg`.
+
+### v0.99.2 — 15 December 2026 (merged 15 Dec 20:34 on Robert's yes): news piece on NI's fourth carbon budget; "The Act that outran its plan" updated
+
+*Robert, 15 December 2026 (WORK): "we'll do a news article, as it were, for the carbon budget for Northern Ireland as well, and how that compares to previous ones, and when this carbon budget starts and ends, and how it's going to be reported, targeted, and amended as we go forward."*
+
+- New post, dated 16 December 12:00 (brought forward to 15 December 20:40 in v0.99.3, so the X post can go out tonight; Robert chose this on 15 December): "Northern Ireland's fourth carbon budget: what was set, and what happens next". SR 2026/202 (77%, made 24 November 2026) against budgets one to three; start and end dates; the Act's reporting checks (ss.38, 39, 40, 43, 44, read on legislation.gov.uk); carrying between budgets (s.28) and amendment (s.54); consultation results (DAERA, 9 February 2026). No hero fields, so the headline slides are unchanged.
+- "The Act that outran its plan": dated update line; the fourth budget is now shown as set (late) in the summary, the then-and-now table, the who-decides table and recommendation 2; description and `last_modified_at` updated.
+- Learn, "What is a carbon budget?": links to the new post.
+- Flow diagram "From the carbon budget to you" (`assets/learn/ni-budget-to-you.svg`, drawn by `batch_f_budgets_trading.py`) beside the post's "What it means for you" section (Robert, 15 Dec 20:30: "a bit of a flow diagram that ... runs alongside what it means for you").
+
+### v0.99.1 — 15 December 2026: policy series page catches up; two carbon pieces refreshed
+
+*Robert, 15 December 2026 (WORK): "Make recommendations on the missed two policy series", then "Both: PR and Brazil pilot".*
+
+- `policy-series.md`: the description, lead, fallback line and theme paragraph still said "fifteen published, two more to follow shortly". Both held pieces (Irish Sea carbon bill; Carbon borders as industrial policy) went live on 24 November. Now: eighteen pieces, all live, seven themes (adds population and the economy for "Fewer births, longer lives", 10 December). "What is coming" renamed "The themes".
+- "Carbon borders as industrial policy": `last_modified_at` 15 December; HMRC's draft legislation of 23 November (page updated 9 December) added: exemption intended for EU, EEA and Swiss-origin goods imported from 1 January 2027, outside the £50,000 threshold, Royal Assent expected after 1 January so retrospective once enacted, may change. Still "intends to"; no "exempt" as settled. UK CBAM row: quarterly rates published from 1 January 2027; the first not yet out (GOV.UK rates page, updated 9 December). "Not yet concluded or in force" corrected to "not yet signed or in force". Two GOV.UK sources added. Party rows not rechecked; still dated 11 November, and the piece now says so.
+- "The Irish Sea carbon bill": `last_modified_at` 15 December; a "Read alongside" line links the NI ports discussion paper (live 16 December 06:30; the link resolves from then).
+
+### v0.94.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 20:12): Learn explainers on carbon budgets and carbon trading
+
+*Robert, 15 December 2026 (WORK): "We need a new paper in learn about what a carbon budget is! Critically it's missing!" and "And carbon trading".*
+
+- New explainer `/learn/what-is-a-carbon-budget/` (Carbon basics, order 22): the global 1.5 °C budget (about 130 GtCO₂ from 1 January 2026, IGCC 2025), the UK's seven budgets (seventh set at 535 MtCO₂e by SI 2026/695, 25 June 2026), NI's four (fourth set at 77% by SR 2026/202, made 24 November 2026), how budgets are set and tested, NI's position against the first budget, three sector examples.
+- New explainer `/learn/what-is-carbon-trading/` (Claims, credits and markets, order 23): cap and trade, UK ETS and EU ETS side by side, NI under the Windsor Framework (EU ETS for electricity only), linking from 2028 on the DESNZ explainer's terms, voluntary credits against allowances, three sector examples.
+- Eight new diagrams in `assets/learn/`, drawn by `_scripts/learn/batch_f_budgets_trading.py`.
+- `learn.md` description now names carbon budgets and carbon trading.
+- Not changed, needs a follow-up: "The Act that outran its plan" (9 November, updated 16 November) still says the fourth NI carbon budget has not been set. It was made on 24 November 2026 (SR 2026/202).
+
+### v0.99.0 — 15 December 2026 (pull request, for Robert to merge before 07:00 on 17 December): Terra Firma 03 to 05 and Young Explorer packs expanded after Robert's review
+
+*Robert, 15 December 2026 (WORK): make them all lose the massive split circle on the front page; make sure the Young Explorer packs have a printable PDF; get a panel to review each issue and add life cycles, pollution, clean-up, radar, watercourse ownership, penalties, Larne Lough and its mills, abstraction, watercress, Christmas tree species, Ballyboley, woods and hedges, hedge law, adverse possession, invasive species, clippings, hedge laying, wildlife, berries, hedgehogs and gorse fires.*
+
+- All 12 PDFs rebuilt (screen and print): the large split circle is gone from the covers (small logo kept; the mark stays on the back page). Print copies use outline-only figures with no dark fills.
+- Terra Firma 03 What Lies Beneath (25 pp): life of a contaminated site, typical pollution and waste crime figures, how contaminants behave underground, the investigation toolkit, radar and geophysics, remediation methods, links to watercourses.
+- Terra Firma 04 Burns, Sheughs and Rivers (21 pp): who owns a watercourse, temporary watercourses, penalties and recent cases, abstraction, growing watercress, Larne Lough and its burns, the old mills of the Larne area.
+- Terra Firma 05 Woods, Hedges and the Christmas Tree (23 pp): Christmas tree species and Ballyboley, feeding old trees to animals, holly and ivy, woods and their uses, planting a hedge (fuchsia's origin), hedge law and adverse possession (general information, see a solicitor), cutting and clippings, hedge laying, wildlife and rewilding, the DAERA invasive species consultation (closes noon 14 January 2027), gorse and wildfire.
+- Young Explorer packs: 13, 13 and 14 activities (was 10 each), new safety notes and "Did you know?" items.
+- 30 new infographics (95 across the six documents), in `assets/terra-firma/2026-12/`.
+- Panel points that could not be checked against a source were cut or softened; open items are listed in each briefing's "Known limits".
+
+### v0.98.1 — 15 December 2026 (pull request, for Robert to merge): postcards as the share images for Focus on 9 to 11
+
+*Robert, 15 December 2026 (WORK): "You could also put those on the blog page itself. So then X grabs the image as a thumbnail."*
+
+- The three Focus on blog pages and their six /go/ short links now carry the 1200×627 QR postcard as `og:image` and `twitter:image`, so X and LinkedIn show the postcard as the link card. The /go/ pages had no card tags before, so X would have shown a bare link.
+- The three blog posts show the tall postcard above "Related tools and Learn pages", and their `image:` is now the postcard.
+- Builder (`common.py`) gained a `share=` image for the card, kept separate from the chart.
+
+### v0.98.0 — 15 December 2026 (merged on Robert's yes, 15 Dec 19:02): Focus on issues 9 to 11 (Plastics, Timber, Construction CBAM), re-dated
+
+*Robert, 15 December 2026 (WORK): "Build focus on plastics, construction and timber."*
+
+- **Re-dated** (the 15, 17 and 22 December slots slipped): Plastics, Rubber & Packaging **Fri 18 Dec**; Timber, Furniture & Forestry short note **Wed 23 Dec** (a week before the EUDR starts on 30 Dec); Construction & Building: CBAM on construction products **Tue 29 Dec** (after HMRC's Q1 2027 rates, due by 31 Dec). All posts 07:00 UTC. `_data/focus_on.yml` updated with dates and links; the Quarrying page's "follows on 17 December" now says 29 December (its PDF still says 17 December).
+- **Issue 9, Plastics, Rubber & Packaging:** stub post, full page `blog/focus-on-plastics-rubber-packaging-december-2026/`, 6-page PDF (screen and print-ready) and chart in `assets/focus-on-plastics/2026-12/`. PackUK 2026–27 modulated EPR fees (25 Nov 2026), Plastic Packaging Tax and the April 2027 mass-balance and pre-consumer changes, the EU PPWR in NI (from 12 Aug 2026), DRS from 1 Oct 2027.
+- **New dashboard:** `tools/dashboards/ni-plastics-packaging.html` with an EPR and Plastic Packaging Tax calculator; card in `_data/dashboards.yml`; thumb `assets/dashboards/ni-plastics-packaging.jpg`.
+- **Issue 10, Timber, Furniture & Forestry (short note):** EUDR in NI from 30 Dec 2026 (GOV.UK, 11 Nov 2026), operator, downstream and trader roles after Regulation (EU) 2025/2650, GB-to-NI movements, OPSS as competent authority, Defra's GB consultation. 5-page PDF (screen and print-ready) in `assets/focus-on-timber/2026-12/`. No dashboard (full issue in 2027).
+- **Issue 11, Construction & Building: CBAM on construction products:** HMRC default values for rebar, sections, structures, bolts, aluminium windows and cement, times the illustrative rates; NISRA QCE01 (Q2 2026), QEJOBS01 (Sept 2026) and NIETS03 purchases. 5-page PDF (screen and print-ready) in `assets/focus-on-construction/2026-12/`. Links the existing construction dashboard.
+- **Infographics added 15 Dec (Robert: "lots and lots of infographics"):** packaging chain, NI v GB rules, worked-cost bars and a PPT test (Plastics); scope tiles, operator test, four routes and due diligence contents (Timber); charge chain, worked example, CBAM import test and supplier questions (Construction). Print-ready PDFs have no solid dark blocks; the split-circle mark is in every page footer.
+- **Expanded on Robert's first read (15 Dec):** Plastics, now 14 pages: Plastic Packaging Tax history, receipts (£283m to £250m) and behaviour change (HMRC evaluation, 28 Oct 2026), and that it is not ring-fenced; what RAM is; the seven plastics codes; composite packs (cans, tubes, pumps, pouches); medical items; PFAS explained; rubber history, chemistry, recycling and sources (ONS trade data; Ukraine is not a source); the Windsor Framework both ways. Timber, now a full 9-page issue: types of timber, timber in homes, electricity poles and creosote (NI and GB rules differ), home-grown v imported (Canada), CBAM (timber not covered), recycling grades, the Sitka life cycle. Construction, now 9 pages: a CBAM table item by item from screws to piling rigs (HMRC scope list, 30 Sep 2026), rebar, frames and windows, the Ireland share of imports, 1976 v 2026. Each has a Christmas-table box. Fixes from two expert panels applied.
+- **Publishing round (Robert, 15 Dec, 19:02: "we're good to publish each one of them"):** Timber life cycle adds the NI replanting duty (Forestry Act (NI) 2010 ss. 15, 18, 22, 24) and how EPDs count timber carbon (EN 15804 modules); Plastics puts our healthcare-waste question to the BSO in the paper; each stub post gains a "Related tools and Learn pages" list; Timber PDF now 10 pages.
+- **Postcards:** `assets/postcards/focus-on-{plastics,timber,construction}-2026-12-*` (1080×1350 and 1200×627) with the brand QR code to `/go/<issue>-x/`. Photos: Adobe Stock (licensed), Robert's own young tree, and Gérard Griffay on Unsplash.
+- **Short links:** `/go/plastics/`, `/go/plastics-x/`, `/go/timber/`, `/go/timber-x/`, `/go/construction-cbam/`, `/go/construction-cbam-x/` (UTM-tagged for LinkedIn and X).
+- No hero fields: none of the three posts takes a home-page slide, so the existing slides (glass, steel, trees) are not displaced.
+- The full pages under `blog/` are static and go live when merged, as with earlier issues; the stub posts appear on their dates.
+- **Before 29 Dec:** if HMRC has published the Q1 2027 CBAM rates, update the Construction figures (they use the 16 Oct illustrative rates and say so).
+### v0.97.0 — 15 December 2026 (pull request, for Robert to merge): Cost Watch dashboard, phase 1 (electricity, gas, carbon, currency)
+
+*Robert, 15 December 2026 (WORK): "We need to build an electricity price dashboard … help customers negotiate or renew contracts"; on the feasibility note: "One hub page", "Automatic", forward curve "Yes" (priced separately).*
+
+- New dashboard `tools/dashboards/cost-watch.html`, listed on /dashboards/: SEM day-ahead price for NI (monthly since October 2018, daily for 90 days), a renewal check showing where the last 30 days sit in the three-year range, GB gas System Average Price, EU ETS auction clearing prices, HMRC's illustrative UK CBAM rates, and the pound against the euro and dollar.
+- Data: `_scripts/costwatch/fetch_costwatch.py` writes `data/costwatch/costwatch.json` from SEMO (day-ahead result files), Ember (SEM history before December 2025, CC BY 4.0), ONS (gas SAP, OGL), EEX (EUA auctions) and the Bank of England (XUDLERS, XUDLUSS). Hand-kept values (CBAM rates, NI CfD status) are in `data/costwatch/reference.json`.
+- Refresh: the nightly deploy fetches the figures into the build, like Climate now. **No commits are added**: each night starts from the live copy, so history builds up on the site. A failed source keeps its last values and is marked stale. The PR check tries the feeds but never fails on them.
+- Not included yet: forward prices (paid feeds only), daily UK ETS prices (ICE terms), NI retail prices by business size (Utility Regulator, twice yearly). Water, waste, materials, travel, freight and post follow in phases 2 and 3.
+- "Why is the price where it is?" panel (Robert, 15 Dec: "mention about why the price is high … note that Northern Ireland's under EU ETS"): last 30 days against a year ago for SEM, GB gas, EU carbon and the pound; a rough gas-plant running cost; NI generators in the EU ETS under the Windsor Framework, every other NI installation in the UK ETS (DAERA, checked 15 Dec 2026).
+- No prices for advice, no supplier or FX referral links; the page offers the free first call only.
+
+### v0.95.0 — 15 December 2026: Terra Firma 03, 04 and 05 with Young Explorer packs
+
+*Robert, 15 December 2026 (WORK): "Build terra firma issues 03 and 04. Build issue 05. Build all slipped young explorer 03, 04, 05 with them."*
+
+- **Terra Firma 03, What Lies Beneath** (post dated Thu 17 Dec 07:00): contaminated land, Mobuoy, the never-commenced Part III, who pays, LCRM and remediation, buying and building, PFAS, oil tanks, radon and groundwater, six questions for DAERA. Text from the panel-reviewed draft of 4–5 December; Part III status and DAERA's project page re-read 15 December. Fifteen infographics.
+- **Terra Firma 04, Burns, Sheughs and Rivers** (Fri 18 Dec 07:00): designated and undesignated watercourses, Schedule 6 consent, flooding (45,000 properties at risk; autumn 2023 floods), river status 2024, pollution incidents 2025, Lough Neagh, sewage and septic tanks, building near water, six questions for DfI and DAERA. Sixteen infographics.
+- **Terra Firma 05, Woods, Hedges and the Christmas Tree** (Sat 19 Dec 07:00): real versus artificial tree carbon (Carbon Trust via BCTGA, labelled secondary), woodland cover and targets, hedges and the NI and Republic rules, ash dieback, deer, holly and ivy, six questions for DAERA. Points forward to *Roots and branches* (22 Dec). Fifteen infographics.
+- **Young Explorer 03, 04 and 05**: ten boxed activities each, safety notes, curriculum links, words to know, questions. Pages go live on merge but are listed on /young-explorer/ only from each issue's date (the pack list now checks the date).
+- **Young Explorer infographics**: 8, 7 and 10 diagrams inside the activity boxes (filter bottle, culvert, bug hunt, roof rain sum, tree height, rings, hedge age and more).
+- **PDFs** (Robert, 15 Dec: "branded with a split circle … print-ready copy, no big dark features … lots and lots of infographics"): screen and print versions of all six in `assets/terra-firma/`, each with a split-circle back page. Print versions use separate outline-only figures with no solid dark areas; share cards in `assets/creatives/` and `_data/creatives.yml`.
+- **Schedule**: `_data/terra_firma.yml` re-dated (03 from 9 to 17 Dec, 04 from 14 to 18 Dec, 05 from 18 to 19 Dec) and marked published with links; each shows under "Coming up" until its date.
+- **Short links**: /go/beneath/, /go/burns/, /go/xmastree/ (LinkedIn) and -x versions for X.
+- No hero slides added. No prices. Contact line uses the free first call only.
+
+### v0.93.5 — 15 December 2026 (merged 17 December on Robert's yes): CBAM Desk carries HMRC's 3 December answers
 
 *Robert, 14 December 2026 (WORK): yes to the CBAM Desk update from HMRC's CBAM policy team reply of 3 December 2026 (Master List card x-hmrc-cbam-reply-20261203).*
 
@@ -1707,7 +1893,7 @@ Each piece has three illustrative scenarios, practical fixes, the strongest coun
 **Changed**
 - `tools.md`: new Guides section linking both.
 
-**Watch:** the EU Circular Economy Act proposal (expected 11 November 2026), England's Circular Economy Growth Plan, and NI's final Circular Economy Strategy. Update both guides when these land.
+**Watch:** the EU Circular Economy Act (proposed 15 December 2026; watch its passage), England's Circular Economy Growth Plan, and NI's final Circular Economy Strategy. Update both guides when these land.
 
 ### v0.3.0 — 16 October 2026: Carbon Jigsaw and Scopes Map
 
@@ -1769,7 +1955,7 @@ Each piece has three illustrative scenarios, practical fixes, the strongest coun
 - [ ] Replace the Carbon Jigsaw's 2026 factors when DESNZ publishes the 2027 set (June 2027)
 
 ### Watch list (update pages when these land)
-- [ ] EU Circular Economy Act proposal, expected 11 November 2026: e-waste and circular economy guides
+- [x] EU Circular Economy Act proposal (15 December 2026): e-waste and circular economy guides updated in v0.104.3
 - [ ] EU Parliament plenary vote on car CO2 standards, 23 November 2026: ESG Regime Tracker
 - [ ] SEAC final opinion on the EU universal PFAS restriction, expected end of 2026: Joined-Up Wheel, Land Repair Helix
 - [ ] England's Circular Economy Growth Plan and NI's final Circular Economy Strategy: circular economy guide

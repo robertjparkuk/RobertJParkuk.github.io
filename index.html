@@ -25,7 +25,7 @@ title: Environment · Carbon · Public Affairs
           <p class="hero-h">Carbon and environmental compliance for manufacturers working <em>across two regimes</em>.</p>
           <p class="lead">Northern Ireland businesses sit between UK and EU rules. I help small and mid-sized firms make sense of CBAM, CSRD and carbon reporting — and turn the work into something the board can actually use.</p>
           <div class="actions">
-            <a class="btn" href="{{ '/contact/' | relative_url }}">Start a conversation</a>
+            <a class="btn" href="{{ '/book/' | relative_url }}">Book a free 30-minute call</a>
             <a class="btn btn-ghost" href="{{ '/services/' | relative_url }}">What I do</a>
           </div>
         </div>
@@ -138,7 +138,7 @@ title: Environment · Carbon · Public Affairs
   function setPaused(v){ paused=v; pb.setAttribute('aria-pressed',v?'true':'false'); pb.textContent=v?'Play':'Pause'; }
   pb.addEventListener('click',function(){ setPaused(!paused); });
   var area=box.parentNode;
-  area.addEventListener('mouseenter',function(){ hover=true; }); area.addEventListener('mouseleave',function(){ hover=false; });
+  /* No pause on mouse hover: a pointer resting on the headline made it look stuck. Pause button and keyboard focus still stop it. */
   area.addEventListener('focusin',function(){ hover=true; }); area.addEventListener('focusout',function(){ hover=false; });
   ctr.hidden=false; setPaused(paused); show(0); timer=setInterval(tick,DELAY);
 })();
@@ -234,6 +234,102 @@ title: Environment · Carbon · Public Affairs
     <p><a class="btn" href="{{ '/tools/' | relative_url }}">All tools, guides and puzzles</a></p>
   </div>
 </section>
+
+{%- comment -%}
+  The technology deck, revolving (Robert, 15 Dec 2026: "a revolving deck of cards on the front of the website").
+  Cards come from _data/tech_deck_cards.json, written by the deck builder. The first card shown changes daily at build;
+  the browser then deals a new card every 8 seconds, with a pause button (WCAG 2.2.2) and no motion if the visitor prefers reduced motion.
+{%- endcomment -%}
+{%- assign deck = site.data.tech_deck_cards -%}
+{%- if deck -%}
+{%- assign dnow = site.time | date: "%j" | plus: 0 -%}
+{%- assign di = dnow | modulo: deck.size -%}
+{%- assign dc = deck[di] -%}
+<section class="section deck-band" aria-labelledby="deck-band-h">
+  <style>
+  .deck-band-grid{display:grid;grid-template-columns:1fr minmax(280px,360px);gap:2.5rem;align-items:center}
+  .deck-stage{position:relative;height:440px;perspective:900px}
+  .deck-stage .gh{position:absolute;inset:0;border-radius:18px;background:#fff;border:1px solid #ddd6d2;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+  .deck-stage .gh1{transform:rotate(-6deg) translate(-12px,6px)}.deck-stage .gh2{transform:rotate(-3deg) translate(-5px,2px)}
+  .dcard{position:absolute;inset:0;display:flex;flex-direction:column;border-radius:18px;background:#fff;border:1px solid #ddd6d2;box-shadow:0 12px 28px rgba(0,0,0,.15);padding:18px 20px 18px 66px;color:#1a1a1a;text-decoration:none;transition:transform .45s ease,opacity .45s ease}
+  .dcard:hover,.dcard:focus-visible{box-shadow:0 16px 34px rgba(0,0,0,.2)}
+  .dcard.out{transform:translateX(-60%) rotate(-14deg);opacity:0}.dcard.in{transform:translateY(14px) rotate(2deg);opacity:0}
+  .dcard.s-S{border-top:8px solid #1a1a1a}.dcard.s-C{border-top:8px solid #6b6b6b}.dcard.s-D{border-top:8px solid #d06262}.dcard.s-H{border-top:8px solid #a61c1c}.dcard.s-J{border-top:8px double #a61c1c;background:#faf3f3}
+  .dcard .cn{position:absolute;top:14px;left:14px;display:flex;flex-direction:column;align-items:center;line-height:1;font-family:Fraunces,Georgia,serif}
+  .dcard .cn b{font-size:28px}.dcard .cn span{font-size:25px}.dcard .cn.br{top:auto;left:auto;bottom:14px;right:14px;transform:rotate(180deg)}
+  .dcard.red .cn,.dcard.red .kd{color:#a61c1c}
+  .dcard .kd{font:12px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:#5a5a5a;margin:2px 0 8px}
+  .dcard .nm{font-family:Fraunces,Georgia,serif;font-size:1.55rem;line-height:1.12;margin:0 0 .5rem}
+  .dcard .hk{margin:0;font-size:1rem;line-height:1.4}
+  .dcard .bs{display:grid;gap:5px;margin:auto 30px 10px 0}
+  .dcard .b{display:grid;grid-template-columns:108px 1fr 20px;gap:6px;align-items:center;font-size:.8rem;color:#5a5a5a}
+  .dcard .b i{display:block;height:9px;border:1px solid #ddd6d2;border-radius:5px;background:#f6f4f2;overflow:hidden}.dcard .b i i{border:0;border-radius:0;background:#1a1a1a;height:100%}
+  .dcard.red .b i i{background:#a61c1c}.dcard .b em{font-style:normal;font-weight:700;color:#1a1a1a;text-align:right}
+  .dcard .on{font-weight:600;font-size:.9rem;margin:0 38px 0 0}
+  .deck-ctrl{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+  .deck-ctrl button{font:inherit;font-size:.95rem;border:2px solid var(--ink,#1a1a1a);background:transparent;color:inherit;border-radius:6px;padding:.45rem .9rem;cursor:pointer}
+  .deck-suits{color:#5a5a5a;font-size:.95rem}.deck-suits b{color:#1a1a1a}.deck-suits b.r{color:#a61c1c}
+  @media (max-width:760px){.deck-band-grid{grid-template-columns:1fr}.deck-stage{height:420px;max-width:360px}}
+  @media (prefers-reduced-motion:reduce){.dcard{transition:none}}
+  </style>
+  <div class="wrap deck-band-grid">
+    <div>
+      <p class="eyebrow">New · 58 cards</p>
+      <h2 id="deck-band-h">The technology deck</h2>
+      <p class="lead">From the kit doing the job today to what is still on the horizon. Fourteen jobs, from making steel to cleaning water, four cards each, plus two jokers. Where each technology is now, when it is likely, who is working on it, and what it means for Northern Ireland.</p>
+      <p class="deck-suits"><b>♠ In use</b> · <b>♣ Arriving</b> · <b class="r">♦ Next</b> · <b class="r">♥ Horizon</b></p>
+      <div class="deck-ctrl">
+        <a class="btn" href="{{ '/tools/technology-deck.html' | relative_url }}">Open the whole deck</a>
+        <button type="button" id="deck-deal">Deal another card</button>
+        <button type="button" id="deck-pause" aria-pressed="false">Pause</button>
+      </div>
+    </div>
+    <div class="deck-stage" aria-live="polite" aria-atomic="true">
+      <div class="gh gh1" aria-hidden="true"></div><div class="gh gh2" aria-hidden="true"></div>
+      <a class="dcard s-{{ dc.suit }}{% if dc.red %} red{% endif %}" id="deck-card" href="{{ dc.url | relative_url }}">
+        <span class="cn" aria-hidden="true"><b>{{ dc.rank }}</b><span>{{ dc.sym }}</span></span>
+        <span class="cn br" aria-hidden="true"><b>{{ dc.rank }}</b><span>{{ dc.sym }}</span></span>
+        <span class="kd">{{ dc.sym }} {{ dc.sname }} · {{ dc.job }}</span>
+        <span class="nm">{{ dc.name }}</span>
+        <span class="hk">{{ dc.hook }}</span>
+        <span class="bs"><span class="b"><span>Ready</span><i><i style="width:{{ dc.scores.ready | times: 10 }}%"></i></i><em>{{ dc.scores.ready }}</em></span><span class="b"><span>Carbon cut</span><i><i style="width:{{ dc.scores.carbon | times: 10 }}%"></i></i><em>{{ dc.scores.carbon }}</em></span><span class="b"><span>Matters to NI</span><i><i style="width:{{ dc.scores.ni | times: 10 }}%"></i></i><em>{{ dc.scores.ni }}</em></span><span class="b"><span>Date confidence</span><i><i style="width:{{ dc.scores.sure | times: 10 }}%"></i></i><em>{{ dc.scores.sure }}</em></span></span>
+        <span class="on">{{ dc.online }}</span>
+      </a>
+    </div>
+  </div>
+  <script>
+  (function(){
+    var el=document.getElementById('deck-card'),deal=document.getElementById('deck-deal'),pz=document.getElementById('deck-pause');
+    if(!el||!window.fetch)return;
+    var cards=[],i=0,timer=null,paused=false,hover=false,still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+    function bar(l,v){return '<span class="b"><span>'+l+'</span><i><i style="width:'+v*10+'%"></i></i><em>'+v+'</em></span>'}
+    function paint(c){
+      el.className='dcard s-'+c.suit+(c.red?' red':'');el.href=c.url;
+      el.innerHTML='<span class="cn" aria-hidden="true"><b>'+c.rank+'</b><span>'+c.sym+'</span></span><span class="cn br" aria-hidden="true"><b>'+c.rank+'</b><span>'+c.sym+'</span></span>'+
+        '<span class="kd">'+c.sym+' '+esc(c.sname)+' · '+esc(c.job)+'</span><span class="nm">'+esc(c.name)+'</span><span class="hk">'+esc(c.hook)+'</span>'+
+        '<span class="bs">'+bar('Ready',c.scores.ready)+bar('Carbon cut',c.scores.carbon)+bar('Matters to NI',c.scores.ni)+bar('Date confidence',c.scores.sure)+'</span><span class="on">'+esc(c.online)+'</span>';
+    }
+    function next(){
+      if(!cards.length)return;i=(i+1)%cards.length;var c=cards[i];
+      if(still){paint(c);return}
+      el.classList.add('out');
+      setTimeout(function(){paint(c);el.classList.add('in');requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.remove('in')})})},450);
+    }
+    function tick(){clearInterval(timer);if(!paused&&!hover&&!still)timer=setInterval(next,8000)}
+    fetch('{{ "/assets/learn/technology-deck.json" | relative_url }}').then(function(r){return r.json()}).then(function(d){
+      var start={{ di }};cards=d.slice(start).concat(d.slice(0,start));
+      tick();
+    }).catch(function(){});
+    deal.addEventListener('click',function(){next();tick()});
+    pz.addEventListener('click',function(){paused=!paused;pz.setAttribute('aria-pressed',paused);pz.textContent=paused?'Play':'Pause';tick()});
+    var st=el.parentNode;st.addEventListener('mouseenter',function(){hover=true;tick()});st.addEventListener('mouseleave',function(){hover=false;tick()});
+    st.addEventListener('focusin',function(){hover=true;tick()});st.addEventListener('focusout',function(){hover=false;tick()});
+    if(still){pz.hidden=true}
+  })();
+  </script>
+</section>
+{%- endif %}
 
 <section class="section section-alt">
   <div class="wrap split">

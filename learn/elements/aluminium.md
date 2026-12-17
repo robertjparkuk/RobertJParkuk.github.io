@@ -13,6 +13,8 @@ element: Al
 
 [See Aluminium in the interactive periodic table]({{ '/tools/periodic-table.html#al' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Aluminium has a full briefing in the *Under pressure: the CBAM metals and hydrogen* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/aluminium-frozen-electricity-that-can-be-melted-again/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/aluminium-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Primary aluminium is one of the most electricity-hungry materials and its smelting releases perfluorocarbons. Recycled aluminium uses a small fraction of the energy. Aluminium is a CBAM good in the EU and from 2027 in the UK.

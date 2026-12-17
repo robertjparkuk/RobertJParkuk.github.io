@@ -169,6 +169,12 @@
       thumb: /assets/tools/future-technologies.jpg
       summary: "169 environmental and energy technologies in thirteen maps, from the near term to the frontier, each with a sourced article, its Northern Ireland angle and the law that applies."
       meta: "Map"
+    - title: "The technology deck"
+      cta: "Open the technology deck"
+      page: /tools/technology-deck.html
+      thumb: /assets/tools/technology-deck.jpg
+      summary: "58 cards: fourteen jobs, from making steel to cleaning water, each dealt in four suits from the technology in use today to the horizon, plus two jokers. Where each is now, when it is likely, who is working on it and what it means for NI."
+      meta: "Cards · last checked 15 December 2026"
     - title: "ESG Regime Tracker"
       cta: "Open the ESG Regime Tracker"
       page: /tools/esg-regime-tracker.html

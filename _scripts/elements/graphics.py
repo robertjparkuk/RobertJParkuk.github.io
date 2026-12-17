@@ -20,7 +20,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from base import ELEMENTS, position
 from featured_batteries import PHYS as _PHYS1
 from featured_magnets import PHYS2
-PHYS = {**_PHYS1, **PHYS2}
+from featured_cbam import PHYS3
+PHYS = {**_PHYS1, **PHYS2, **PHYS3}
 
 ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--') and not a.isdigit()), '.'))
 RED, INK, MUTED, RULE, PALE, BLUE = '#a61c1c', '#1a1a1a', '#5a5a5a', '#d6cfcb', '#faf3f3', '#2f5d8a'
@@ -94,7 +95,7 @@ def atom_card(sym):
     bar(156, 'Covalent radius (pm)', p['rcov'], 50, 250, [(57, 'F 57'), (128, 'Li 128'), (166, 'Na'), (244, 'Cs 244')], f"{p['rcov']} pm")
     bar(220, f"Standard potential, {p['couple']} (V)", p['e0'], -3.2, 1.0,
         [(-3.04, 'Li −3.04'), (-1.66, 'Al'), (0, 'H₂ 0'), (0.34, 'Cu'), (0.8, 'Ag')], f"{p['e0']:+.2f} V".replace('-', '−'))
-    o.append(T(x, 296, f"{p.get('ionlabel', 'Ion in batteries and salts')}: {p['ion']}, about {p['rion']} pm across (Shannon, 6-coordinate).", 12, INK))
+    o.append(T(x, 296, p.get('iontext') or f"{p.get('ionlabel', 'Ion in batteries and salts')}: {p['ion']}, about {p['rion']} pm across (Shannon, 6-coordinate).", 12, INK))
     return foot(o, W, H, 'Sources: Pauling; Cordero et al. 2008; Shannon 1976; potentials at 25 °C.')
 
 # ------------------------------------------------------- linking trends graphic
@@ -401,6 +402,11 @@ if __name__ == '__main__':
     if '--batch' in sys.argv and sys.argv[sys.argv.index('--batch') + 1] == '2':
         import graphics_magnets
         for n, svg in graphics_magnets.build().items():
+            open(os.path.join(out, n), 'w', encoding='utf-8').write(svg); print(n)
+        sys.exit(0)
+    if '--batch' in sys.argv and sys.argv[sys.argv.index('--batch') + 1] == '3':
+        import graphics_cbam
+        for n, svg in graphics_cbam.build().items():
             open(os.path.join(out, n), 'w', encoding='utf-8').write(svg); print(n)
         sys.exit(0)
     batch = list(_PHYS1)

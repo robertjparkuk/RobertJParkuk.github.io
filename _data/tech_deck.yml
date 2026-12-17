@@ -1,0 +1,63 @@
+# Built by Work-files/tech-deck/build/build.py. Do not edit by hand.
+elements:
+  C:
+    - {rank: "A", job: "Making steel", url: "/tools/technology-deck.html#rank-steel"}
+    - {rank: "2", job: "Cement and concrete", url: "/tools/technology-deck.html#rank-cement"}
+    - {rank: "10", job: "Flying", url: "/tools/technology-deck.html#rank-air"}
+    - {rank: "Q", job: "Plastics and materials", url: "/tools/technology-deck.html#rank-plastics"}
+    - {rank: "K", job: "Taking carbon back", url: "/tools/technology-deck.html#rank-carbon"}
+  Ca:
+    - {rank: "2", job: "Cement and concrete", url: "/tools/technology-deck.html#rank-cement"}
+  Cl:
+    - {rank: "Kn", job: "Clean water and PFAS", url: "/tools/technology-deck.html#rank-water"}
+  Co:
+    - {rank: "6", job: "Storing electricity", url: "/tools/technology-deck.html#rank-storage"}
+  F:
+    - {rank: "Kn", job: "Clean water and PFAS", url: "/tools/technology-deck.html#rank-water"}
+    - {rank: "Q", job: "Plastics and materials", url: "/tools/technology-deck.html#rank-plastics"}
+  Fe:
+    - {rank: "A", job: "Making steel", url: "/tools/technology-deck.html#rank-steel"}
+  Ga:
+    - {rank: "J", job: "Computing and data", url: "/tools/technology-deck.html#rank-computing"}
+  Ge:
+    - {rank: "J", job: "Computing and data", url: "/tools/technology-deck.html#rank-computing"}
+  H:
+    - {rank: "3", job: "Nitrogen for fields", url: "/tools/technology-deck.html#rank-nitrogen"}
+    - {rank: "10", job: "Flying", url: "/tools/technology-deck.html#rank-air"}
+    - {rank: "★", job: "The jokers", url: "/tools/technology-deck.html#rank-jokers"}
+  La:
+    - {rank: "4", job: "Phosphorus", url: "/tools/technology-deck.html#rank-phosphorus"}
+  Li:
+    - {rank: "6", job: "Storing electricity", url: "/tools/technology-deck.html#rank-storage"}
+    - {rank: "8", job: "Moving by road", url: "/tools/technology-deck.html#rank-road"}
+    - {rank: "★", job: "The jokers", url: "/tools/technology-deck.html#rank-jokers"}
+  Mn:
+    - {rank: "A", job: "Making steel", url: "/tools/technology-deck.html#rank-steel"}
+  N:
+    - {rank: "3", job: "Nitrogen for fields", url: "/tools/technology-deck.html#rank-nitrogen"}
+    - {rank: "9", job: "Moving by sea", url: "/tools/technology-deck.html#rank-sea"}
+  Na:
+    - {rank: "6", job: "Storing electricity", url: "/tools/technology-deck.html#rank-storage"}
+  Nb:
+    - {rank: "A", job: "Making steel", url: "/tools/technology-deck.html#rank-steel"}
+    - {rank: "J", job: "Computing and data", url: "/tools/technology-deck.html#rank-computing"}
+  Nd:
+    - {rank: "5", job: "Making electricity", url: "/tools/technology-deck.html#rank-electricity"}
+    - {rank: "8", job: "Moving by road", url: "/tools/technology-deck.html#rank-road"}
+  Ni:
+    - {rank: "6", job: "Storing electricity", url: "/tools/technology-deck.html#rank-storage"}
+  P:
+    - {rank: "4", job: "Phosphorus", url: "/tools/technology-deck.html#rank-phosphorus"}
+  S:
+    - {rank: "9", job: "Moving by sea", url: "/tools/technology-deck.html#rank-sea"}
+    - {rank: "★", job: "The jokers", url: "/tools/technology-deck.html#rank-jokers"}
+  Sc:
+    - {rank: "J", job: "Computing and data", url: "/tools/technology-deck.html#rank-computing"}
+  Si:
+    - {rank: "2", job: "Cement and concrete", url: "/tools/technology-deck.html#rank-cement"}
+    - {rank: "J", job: "Computing and data", url: "/tools/technology-deck.html#rank-computing"}
+  Sm:
+    - {rank: "8", job: "Moving by road", url: "/tools/technology-deck.html#rank-road"}
+  V:
+    - {rank: "A", job: "Making steel", url: "/tools/technology-deck.html#rank-steel"}
+    - {rank: "6", job: "Storing electricity", url: "/tools/technology-deck.html#rank-storage"}

@@ -13,6 +13,8 @@ element: Mo
 
 [See Molybdenum in the interactive periodic table]({{ '/tools/periodic-table.html#mo' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Molybdenum has a full briefing in the *Under pressure: the CBAM metals and hydrogen* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/molybdenum-the-steel-stiffener-and-the-copper-thief-in-the-field/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/molybdenum-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Molybdenum strengthens steel for wind turbines and pipelines; molybdenum catalysts remove sulfur from fuels.
