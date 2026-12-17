@@ -15,8 +15,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from featured import F, CHECKED, series_members, SERIES_LAND
 from featured_batteries import PHYS as _PHYS1, CHECKED_B1, SERIES_B1
 from featured_magnets import PHYS2, CHECKED_B2, SERIES_B2, DATE_B2
-PHYS = {**_PHYS1, **PHYS2}
-from almanac import A
+from featured_cbam import PHYS3, CHECKED_B3, SERIES_B3, DATE_B3
+PHYS = {**_PHYS1, **PHYS2, **PHYS3}
+from almanac import A, SKIP_B3
 from base import ELEMENTS
 
 ROOT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--') and not a.isdigit()), '.'))
@@ -33,10 +34,21 @@ PAPERS = [dict(tmpl='_electric-dreams', slug='together-in-electric-dreams', date
           dict(tmpl='_opposites-attract', slug='opposites-attract-magnets-fuel-cells-and-the-rare-earths', date=DATE_B2, time='06:30:00',
                checked='6 December 2026', series=SERIES_B2, title='Opposites Attract',
                post='/blog/2026/12/opposites-attract-magnets-fuel-cells-and-the-rare-earths/',
-               pdf='/assets/briefings/elements/opposites-attract.pdf', batch=2, related='paper2')]
+               pdf='/assets/briefings/elements/opposites-attract.pdf', batch=2, related='paper2'),
+          dict(tmpl='_under-pressure', slug='under-pressure-steel-aluminium-hydrogen-and-the-carbon-border', date=DATE_B3, time='06:30:00',
+               checked=CHECKED_B3, series=SERIES_B3, title='Under Pressure',
+               post='/blog/2026/12/under-pressure-steel-aluminium-hydrogen-and-the-carbon-border/',
+               pdf='/assets/briefings/elements/under-pressure.pdf', batch=3, related='paper3')]
 
 # Further reading: other posts on the site, by file stem in _posts/ (titles and URLs read from the posts themselves).
 RELATED = {
+ 'H': ['2026-12-21-under-pressure-steel-aluminium-hydrogen-and-the-carbon-border', '2026-12-21-iron-and-steel-the-metal-under-the-carbon-border', '2026-12-21-aluminium-frozen-electricity-that-can-be-melted-again', '2026-11-25-nitrogen-from-the-air-through-the-cow-into-the-lough-and-the-sky', '2026-11-09-fertiliser-a-small-tax-a-big-bill-and-a-lough', '2026-11-09-focus-on-transport-fleet-november-2026', '2026-11-02-the-price-of-a-separate-grid', '2026-11-21-the-2027-cbam-horizon', '2026-11-21-the-2028-ets-horizon', '2026-11-30-carbon-the-element-we-count', '2026-12-14-scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter', '2026-12-14-zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth'],
+ 'Fe': ['2026-12-21-iron-and-steel-from-ore-to-offcut', '2026-12-21-under-pressure-steel-aluminium-hydrogen-and-the-carbon-border', '2026-12-21-hydrogen-fuel-feedstock-and-the-colour-question', '2026-12-21-chromium-the-shine-on-stainless-and-the-hexavalent-problem', '2026-12-21-molybdenum-the-steel-stiffener-and-the-copper-thief-in-the-field', '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash', '2026-12-14-niobium-a-pinch-in-the-steel-the-mri-magnet-and-the-fast-charging-battery', '2026-12-07-vanadium-four-colours-one-element-and-the-flow-battery', '2026-11-21-the-2027-cbam-horizon', '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer', '2026-11-24-carbon-borders-as-industrial-policy-cbam-the-ets-and-reindustrialising-britain', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-11-30-carbon-the-element-we-count'],
+ 'Al': ['2026-12-21-under-pressure-steel-aluminium-hydrogen-and-the-carbon-border', '2026-12-21-iron-and-steel-the-metal-under-the-carbon-border', '2026-12-21-titanium-strong-light-and-mostly-white-paint', '2026-12-14-scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter', '2026-11-29-magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers', '2026-11-02-the-price-of-a-separate-grid', '2026-11-21-the-2027-cbam-horizon', '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer', '2026-10-16-cbam-and-csrd-for-ni-manufacturers', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-11-02-gold-in-the-bin', '2026-11-02-northern-irelands-waste-bill'],
+ 'Cr': ['2026-12-21-under-pressure-steel-aluminium-hydrogen-and-the-carbon-border', '2026-12-21-iron-and-steel-the-metal-under-the-carbon-border', '2026-12-21-molybdenum-the-steel-stiffener-and-the-copper-thief-in-the-field', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash', '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries', '2026-10-16-contaminated-land-in-northern-ireland', '2026-12-01-terra-firma-the-language-of-land', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-11-21-the-2027-cbam-horizon', '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer'],
+ 'Ti': ['2026-12-21-under-pressure-steel-aluminium-hydrogen-and-the-carbon-border', '2026-12-21-aluminium-frozen-electricity-that-can-be-melted-again', '2026-12-21-iron-and-steel-the-metal-under-the-carbon-border', '2026-12-14-zirconium-the-metal-neutrons-ignore-and-the-ceramic-in-fuel-cells-and-teeth', '2026-12-14-scandium-a-pinch-in-the-fuel-cell-the-alloy-and-the-5g-filter', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-11-21-the-2027-cbam-horizon', '2026-10-16-contaminated-land-in-northern-ireland'],
+ 'Mo': ['2026-12-21-under-pressure-steel-aluminium-hydrogen-and-the-carbon-border', '2026-12-21-iron-and-steel-the-metal-under-the-carbon-border', '2026-12-21-chromium-the-shine-on-stainless-and-the-hexavalent-problem', '2026-12-07-nickel-stainless-steel-long-range-batteries-and-an-itchy-rash', '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12', '2026-12-07-manganese-the-quiet-metal-in-steel-soil-and-batteries', '2026-11-02-focus-on-agriculture-november-2026', '2026-11-29-magnesium-the-metal-in-every-leaf-and-the-cause-of-grass-staggers', '2026-11-25-nitrogen-from-the-air-through-the-cow-into-the-lough-and-the-sky', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-11-21-the-2027-cbam-horizon'],
+ 'paper3': ['2026-12-21-iron-and-steel-from-ore-to-offcut', '2026-12-21-hydrogen-fuel-feedstock-and-the-colour-question', '2026-12-21-iron-and-steel-the-metal-under-the-carbon-border', '2026-12-21-aluminium-frozen-electricity-that-can-be-melted-again', '2026-12-21-chromium-the-shine-on-stainless-and-the-hexavalent-problem', '2026-12-21-titanium-strong-light-and-mostly-white-paint', '2026-12-21-molybdenum-the-steel-stiffener-and-the-copper-thief-in-the-field', '2026-11-21-the-2027-cbam-horizon', '2026-11-24-carbon-borders-as-industrial-policy-cbam-the-ets-and-reindustrialising-britain', '2026-12-01-bolts-brackets-and-tanks-when-a-fabricator-is-a-cbam-importer', '2026-10-16-cbam-and-csrd-for-ni-manufacturers', '2026-11-21-the-carbon-deal-what-changes-for-northern-ireland-and-great-britain', '2026-11-21-the-2028-ets-horizon', '2026-11-05-focus-on-metals-manufacturing-november-2026', '2026-12-03-focus-on-engineering-fabrication-december-2026', '2026-12-04-focus-on-quarrying-cement-minerals-december-2026', '2026-11-30-carbon-the-element-we-count', '2026-12-07-together-in-electric-dreams'],
  'Li': ['2026-11-02-the-end-of-the-paper-trail-digital-waste-tracking', '2026-11-02-gold-in-the-bin', '2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of', '2026-12-07-together-in-electric-dreams', '2026-12-07-sodium-the-salt-that-could-power-the-grid', '2026-12-07-cobalt-the-blue-metal-in-batteries-blades-and-b12',
         '2026-11-27-fluorine-in-your-fridge-your-frying-pan-and-your-teeth', '2026-11-24-phosphorus-the-nutrient-that-fed-the-farms-and-fouled-the-lough',
         '2026-11-30-carbon-the-element-we-count', '2026-11-02-northern-irelands-waste-bill', '2026-11-09-focus-on-transport-fleet-november-2026',
@@ -164,9 +176,9 @@ def compounds(sym):
             o.append(f"| {label if i == 0 else ''} | {a} | {b} |")
     return '\n'.join(o)
 
-def almanac(text):
+def almanac(text, skip=()):
     body = text.split('## Sources')[0]
-    hits = [(k, d) for k, (rx, d) in A.items() if re.search(rx, body, 0 if re.match(r'\\b[A-Z]{2}', rx) else re.I)]
+    hits = [(k, d) for k, (rx, d) in A.items() if k not in skip and re.search(rx, body, 0 if re.match(r'\\b[A-Z]{2}', rx) else re.I)]
     if not hits: return ''
     return '## Almanac\n\n' + '\n'.join(f'- **{k}.** {d}' for k, d in sorted(hits, key=lambda h: h[0].lower())) + '\n\n'
 
@@ -183,15 +195,15 @@ def footer(name, pdf, series, checked, n_in_series):
     return (f"*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. "
             f"Download [*{name}* (PDF)]({{{{ '{pdf}' | relative_url }}}}), or the [print version (PDF)]({{{{ '{pdf.replace('.pdf', '-print.pdf')}' | relative_url }}}}). "
             f"{part} [interactive periodic table]({{{{ '/tools/periodic-table.html' | relative_url }}}}). "
-            f"This is general information as at {checked}, not legal, safety or agronomic advice. {AI}*")
+            f"This is general information as at {checked}, not legal, {'tax, customs, ' if series == SERIES_B3 else ''}safety or agronomic advice. {AI}*")
 
 def fill(t, date, time, checked):
     t = t.replace('{{DATE}}', f'{date} {time} +0000').replace('{{CHECKED}}', checked)
     t = re.sub(r'\{\{IMG:([^|]+)\|([^|]+)\|([^}]+)\}\}', lambda m: img(m.group(1), m.group(2), m.group(3)), t)
     return t
 
-def finish(t):
-    t = t.replace('## Sources', almanac(t) + '## Sources', 1)
+def finish(t, skip=()):
+    t = t.replace('## Sources', almanac(t, skip) + '## Sources', 1)
     return t
 
 def write(t, date, slug):
@@ -211,7 +223,7 @@ if __name__ == '__main__':
             t = t.replace('## The chemistry and physics\n', '## The chemistry and physics\n\n' + atom(sym) + '\n', 1)
         n_series = len(series_members(sym))
         t = t.replace('{{FOOTER}}', footer(NAMES[sym], f['pdf'], f['series'], f['checked'], n_series))
-        if f.get('batch', 0) >= 1: t = finish(set_further(t, sym))
+        if f.get('batch', 0) >= 1: t = finish(set_further(t, sym), SKIP_B3 if f.get('batch') == 3 else ())
         write(t, f['date'], slug)
     for p in PAPERS:
         if ONLY is not None and p['batch'] != ONLY: continue
@@ -219,4 +231,4 @@ if __name__ == '__main__':
         t = fill(t, p['date'], p['time'], p['checked'])
         n_series = len([k for k in F if F[k]['series'] == p['series']])
         t = t.replace('{{FOOTER}}', footer(p['title'], p['pdf'], p['series'], p['checked'], n_series))
-        write(finish(set_further(t, p['related'])), p['date'], p['slug'])
+        write(finish(set_further(t, p['related']), SKIP_B3 if p['batch'] == 3 else ()), p['date'], p['slug'])

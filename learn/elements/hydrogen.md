@@ -13,6 +13,8 @@ element: H
 
 [See Hydrogen in the interactive periodic table]({{ '/tools/periodic-table.html#h' | relative_url }}) · [All element deep dives]({{ '/learn/elements/' | relative_url }})
 
+**Full briefing:** Hydrogen has a full briefing in the *Under pressure: the CBAM metals and hydrogen* series, with COSHH, exposure limits, UN numbers and the rules in Northern Ireland. [Read the briefing]({{ '/blog/2026/12/hydrogen-fuel-feedstock-and-the-colour-question/' | relative_url }}) or [download the PDF]({{ '/assets/briefings/elements/hydrogen-briefing.pdf' | relative_url }}).
+
 ## Climate and carbon
 
 Hydrogen burns without CO₂, so it is promoted for steel, fertiliser, shipping and heavy transport. Its climate value depends on how it is made: most today comes from natural gas without capture. Leaked hydrogen also slows the breakdown of methane, so it warms indirectly. Hydrogen is a good covered by EU CBAM.

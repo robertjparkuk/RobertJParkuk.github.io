@@ -7,7 +7,7 @@ D = {
  health="An essential nutrient for immunity and growth. Breathing zinc fume from welding galvanised steel causes 'metal fume fever'.",
  industry="Galvanising, die-cast parts, brass, rubber and sunscreen.",
  compounds=[("Zinc oxide", "white sunscreen and nappy cream"), ("Zinc sulfide", "glows in the dark when mixed with copper"), ("Brass", "copper and zinc"), ("Zinc phosphide", "a rodenticide that releases phosphine in the stomach")],
- ni="Ireland's Tara mine, near Navan, is one of Europe's largest zinc mines."),
+ ni="The nearest large zinc mine is across the border: Ireland's Tara mine, near Navan in County Meath, is one of Europe's largest."),
 'Mn': dict(
  climate="Manganese makes steel tougher and is used in battery cathodes. Its oxides on the ocean floor hold metals of interest to deep-sea miners.",
  land="Manganese dissolves in waterlogged, acid and peaty ground and stains water supplies black. In heavily limed soils it can run short, especially for cereals.",
