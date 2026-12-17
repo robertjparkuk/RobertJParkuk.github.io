@@ -16,7 +16,7 @@ Titanium is a silver-grey metal, about 4.5 g/cm³ against steel's 7.9. It is the
 
 - **Number 22,** a transition metal. Configuration [Ar] 3d² 4s². Forms a very stable Ti⁴⁺ state.
 - **Two industries:** titanium dioxide pigment (most of the tonnage) and titanium metal (most of the value per kilogram).
-- **Not a CBAM good** in itself. Titanium is not in the EU or UK carbon border mechanisms (as at 6 December 2026).
+- **Not a CBAM good** in itself. Titanium is not in the EU or UK carbon border mechanisms (as at 17 December 2026).
 - **Critical:** titanium metal is on the EU list of strategic raw materials ([Regulation (EU) 2024/1252](https://eur-lex.europa.eu/eli/reg/2024/1252/oj), Annex I).
 
 ## The chemistry and physics
@@ -72,7 +72,7 @@ A widely cited life-cycle study put titanium made by the Kroll process at about 
 - **Paint and plastics.** Every paint and plastics maker in Northern Ireland buys titanium dioxide, nearly all imported.
 - **Land.** Titanium dioxide is inert in soil and of little concern in contaminated land work.
 
-## The rules (as at 6 December 2026)
+## The rules (as at 17 December 2026)
 
 - **Titanium dioxide classification:** the EU classified some powder forms of TiO₂ as a suspected carcinogen by inhalation (Carc. 2) by Delegated Regulation (EU) 2020/217. The EU General Court annulled that classification on 23 November 2022, and the Court of Justice upheld the annulment on 1 August 2025 (Case C-71/23 P). The Commission published a notice on its removal (C/2025/6670, Official Journal 10 December 2025). Suppliers' safety data sheets may lag; check the date of yours.
 - **Food:** titanium dioxide (E171) has been banned as a food additive in the EU since 7 August 2022 (Commission Regulation (EU) 2022/63); Great Britain has not followed. Northern Ireland applies the EU food additive rules under the Windsor Framework, so the ban applies there (Food Standards Agency guidance).
@@ -92,7 +92,7 @@ COSHH applies to TiO₂ dust in paint and plastics making and to fine titanium p
 
 | Form | Classification (CLP) |
 |---|---|
-| Titanium (metal) | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet. |
+| Titanium (metal) | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 17 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet. |
 | Titanium dioxide | No harmonised classification. The EU's listing of TiO₂ powder (Delegated Regulation (EU) 2020/217) as a suspected carcinogen by inhalation (Carc. 2, H351) was annulled by the General Court in November 2022, upheld by the Court of Justice on 1 August 2025. |
 
 | Substance | Workplace exposure limit (EH40/2005) |
@@ -173,8 +173,8 @@ COSHH applies to TiO₂ dust in paint and plastics making and to fine titanium p
 - [Regulation (EU) 2024/1252](https://eur-lex.europa.eu/eli/reg/2024/1252/oj) (Critical Raw Materials Act).
 - HSE, [EH40/2005](https://www.hse.gov.uk/pubns/books/eh40.htm); UNECE, [ADR 2025](https://unece.org/transport/standards/transport/dangerous-goods/adr-2025-agreement-concerning-international-carriage).
 
-Regulatory statements checked 6 December 2026.
+Regulatory statements checked 17 December 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Titanium* (PDF)]({{ '/assets/briefings/elements/titanium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/titanium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Titanium* (PDF)]({{ '/assets/briefings/elements/titanium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/titanium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 17 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

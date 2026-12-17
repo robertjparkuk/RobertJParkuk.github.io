@@ -36,6 +36,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - **Interactive periodic table:** batch 3 grouped as its own series; the lede names the new paper.
 - **Short links:** `/go/hydrogen/`, `/go/iron/`, `/go/aluminium/`, `/go/chromium/`, `/go/titanium/`, `/go/molybdenum/`, `/go/under-pressure/`.
 
+- **Re-checked 17 December 2026:** every regulatory statement dated 6 December. Changed: chromium(VI) restriction (ECHA delivered the RAC and SEAC opinion to the Commission on 8 December 2026); *Under Pressure* now notes the provisional EU deal of 1 December 2026 to extend CBAM to 417 downstream products from 2028 (not yet law). No change: UK CBAM (HMRC), UK–EU linking (still draft legislation), LCHS (version 4), EH40 (2020 edition), CLP (23rd ATP). Iron briefing now links to *Iron and steel: from ore to offcut* (same day). Titanium 35.7 kg CO2e/kg still flagged unverified.
 ### v0.104.3 — 17 December 2026 (pull request, for Robert to merge): Circular Economy Act now proposed
 
 *Robert, 17 December 2026 (WORK): Go ahead on card x-elwatch-20261216-1, raised by the weekly element watch.*

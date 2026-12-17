@@ -74,7 +74,7 @@ Teagasc advises that excess molybdenum in herbage induces copper deficiency in g
 - **Grassland copper.** Parts of Ireland are known for high molybdenum soils, often over shales and some peats, and for copper deficiency in cattle and sheep. Teagasc maps several areas in the Republic. In Northern Ireland, the Tellus survey run by the Geological Survey of Northern Ireland mapped soil molybdenum across the region ([Department for the Economy, geochemistry](https://www.economy-ni.gov.uk/articles/geochemistry)); a farm soil test is the place to start for any one field.
 - **Steel imports and CBAM.** Alloy and stainless steels are iron and steel goods under UK CBAM from 1 January 2027.
 
-## The rules (as at 6 December 2026)
+## The rules (as at 17 December 2026)
 
 - **Classification:** molybdenum metal has no harmonised CLP entry; molybdenum trioxide is harmonised (index 042-001-00-9) as a suspected carcinogen (Carc. 2 H351), eye irritant and respiratory irritant.
 - **Workplace limits (EH40/2005):** molybdenum compounds (as Mo), soluble 5 mg/m³ (8-hour) and 10 mg/m³ (15-minute); insoluble 10 and 20 mg/m³.
@@ -95,7 +95,7 @@ COSHH applies to molybdenum oxide and compound dusts in catalyst, pigment and al
 
 | Form | Classification (CLP) |
 |---|---|
-| Molybdenum (metal) | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet. |
+| Molybdenum (metal) | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 17 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet. |
 | Molybdenum trioxide (MoO₃) | Carc. 2, H351; Eye Irrit. 2, H319; STOT SE 3, H335 (EU CLP Annex VI, 042-001-00-9) |
 
 | Substance | Workplace exposure limit (EH40/2005) |
@@ -183,8 +183,8 @@ COSHH applies to molybdenum oxide and compound dusts in catalyst, pigment and al
 - Teagasc, [Molybdenum in grassland](https://teagasc.ie/environment/soil/soil-fertility/crop-nutrition/trace-elements/grassland/molybdenum/); Teagasc, [Copper in grassland](https://teagasc.ie/environment/soil/soil-fertility/crop-nutrition/trace-elements/grassland/copper/).
 - HSE, [EH40/2005](https://www.hse.gov.uk/pubns/books/eh40.htm).
 
-Regulatory statements checked 6 December 2026.
+Regulatory statements checked 17 December 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Molybdenum* (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Molybdenum* (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/molybdenum-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 17 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

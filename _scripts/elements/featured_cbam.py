@@ -1,7 +1,7 @@
 """Element compendium, batch 3: the CBAM metals and hydrogen (hydrogen, iron, aluminium,
 chromium, titanium, molybdenum). Same structure as featured_magnets.py; merged in featured.py.
 
-Checked 6 December 2026 against:
+Checked 6 December 2026, re-checked 17 December 2026, against:
 - HSE EH40/2005 Workplace exposure limits, 4th edition (2020), Table 1 (read on hse.gov.uk).
 - CLP Regulation (EC) No 1272/2008, Annex VI, via PubChem's compilation of ECHA data (zirconium
   used as a control in batch 2): harmonised entries for hydrogen (001-001-00-9), aluminium powder
@@ -14,7 +14,7 @@ Checked 6 December 2026 against:
   Hydrogen Review 2024 and 2025; IAI; IMOA (2024 LCI, via Stainless Steel World, May 2025).
 """
 
-CHECKED_B3 = "6 December 2026"
+CHECKED_B3 = "17 December 2026"
 SERIES_B3 = "Under pressure: the CBAM metals and hydrogen"
 DATE_B3 = '2026-12-21'
 
@@ -23,7 +23,7 @@ F = {}
 def _p(slug): return f'/blog/2026/12/{slug}/'
 def _pdf(name): return f'/assets/briefings/elements/{name}-briefing.pdf'
 
-NO_HARM = "No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet."
+NO_HARM = "No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 17 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet."
 
 F['H'] = dict(
  series=SERIES_B3, batch=3, date=DATE_B3,
@@ -127,7 +127,7 @@ F['Cr'] = dict(
  geo="Chromite (FeCr₂O₄) is the only ore. World output was about 51 million tonnes in 2025, 45% from South Africa's Bushveld Complex (USGS, as tabulated by Brazil's ANM). Antrim's basalt soils carry naturally high chromium, a background that site investigations must allow for.",
  chem="Element 24, configuration [Ar] 3d⁵ 4s¹. Chromium(III) is stable and of low toxicity; chromium(VI), as chromate and dichromate, is a strong oxidant, soluble and carcinogenic. On stainless steel, chromium forms a film of Cr₂O₃ a few nanometres thick that heals itself if scratched.",
  land="Chromium(III) is common in soils and binds tightly. Chromium(VI) from plating, tanning or chromate wood preservatives is mobile in groundwater. Remediation often reduces Cr(VI) to Cr(III) in place.",
- future="Trivalent chrome plating replacing hexavalent; an EU restriction to replace the slow authorisation system for Cr(VI) (proposed 2025; ECHA's socio-economic committee adopted its final opinion on 19 November 2026; the Commission decides next); more stainless scrap recycling; and lower-carbon ferrochrome.",
+ future="Trivalent chrome plating replacing hexavalent; an EU restriction to replace the slow authorisation system for Cr(VI) (proposed 2025; ECHA's committees' final opinion went to the Commission on 8 December 2026; the Commission drafts the restriction and member states vote); more stainless scrap recycling; and lower-carbon ferrochrome.",
  safety=dict(
   coshh="COSHH applies, with extra duties for chromium(VI): it is a carcinogen, so exposure must be reduced as low as reasonably practicable, with health surveillance where exposure is significant. REACH authorisation applies to Cr(VI) uses in Northern Ireland (EU REACH) and Great Britain (UK REACH).",
   classes=[("Chromium (metal)", NO_HARM),

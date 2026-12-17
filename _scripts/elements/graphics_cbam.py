@@ -195,7 +195,7 @@ def cbam_uk_eu():
             ('Northern Ireland', 'Ask a customs adviser how EU CBAM bites on NI goods', 'Applies throughout the UK, including NI')]
     o = head(W, H, 'UK and EU CBAM side by side', 'A two-column table comparing EU and UK carbon border adjustment mechanisms: ' + '; '.join(f'{a}: EU {b}; UK {c}' for a, b, c in rows) + '.')
     o.append(T(24, 38, 'Two carbon borders: EU and UK CBAM side by side', 20, INK, 700))
-    o.append(T(24, 58, 'As at 6 December 2026. Simplified: check the regulations and HMRC guidance for your goods.', 12.5, MUTED))
+    o.append(T(24, 58, 'As at 17 December 2026. Simplified: check the regulations and HMRC guidance for your goods.', 12.5, MUTED))
     cx = [24, 220, 510]
     o.append(f'<rect x="{cx[1]-6}" y="76" width="284" height="30" fill="{PALE}"/>')
     o.append(f'<rect x="{cx[2]-6}" y="76" width="272" height="30" fill="{PALE}"/>')

@@ -97,7 +97,7 @@ Port Talbot's blast furnaces closed in 2024. Tata Steel UK began building an ele
 - **Antrim's iron.** Iron ore was worked in County Antrim from at least the 18th century up to the 1920s, from the laterite beds between the basalt lava flows; the Geological Survey of Northern Ireland has records of 780 shafts and adits. The Glenravel valley became Ireland's biggest iron ore producer in the 1870s and 1880s ([BGS Earthwise](https://earthwise.bgs.ac.uk/index.php/Bulk_minerals,_mineral_resources,_Northern_Ireland); [Earth Science Conservation Review](https://www2.habitas.org.uk/escr/summary.php?item=706)). The red soils and ochres along the Antrim coast are the same iron-rich weathering.
 - **Shipbuilding.** Belfast's shipyards were built on steel, and the region's engineering and fabrication skills grew up around them.
 
-## The rules (as at 6 December 2026)
+## The rules (as at 17 December 2026)
 
 - **UK CBAM:** iron and steel are CBAM goods for imports from 1 January 2027; the registration threshold is £50,000 of CBAM goods in twelve months; HMRC says registration opens on 1 January 2028.
 - **EU CBAM:** definitive period from 1 January 2026; importers of more than 50 tonnes a year of steel, aluminium, cement and fertilisers are covered (there is no such threshold for hydrogen or electricity); certificates go on sale from 1 February 2027 (Regulation (EU) 2025/2083).
@@ -117,7 +117,7 @@ COSHH applies to welding, cutting and grinding fume. HSE's position since 2019 i
 
 | Form | Classification (CLP) |
 |---|---|
-| Iron (metal) | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 6 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet. |
+| Iron (metal) | No harmonised entry in EU CLP Annex VI, up to and including the 23rd ATP (checked 17 December 2026); this is the list that applies in Northern Ireland. In Great Britain, check the GB MCL List. Suppliers self-classify: check the supplier's safety data sheet. |
 | Iron oxides | No harmonised entry. Fine powders can be self-heating; check the supplier's safety data sheet. |
 
 | Substance | Workplace exposure limit (EH40/2005) |
@@ -156,6 +156,7 @@ COSHH applies to welding, cutting and grinding fume. HSE's position since 2019 i
 
 ## Further reading on this site
 
+- [Iron and steel: from ore to offcut]({{ '/blog/2026/12/iron-and-steel-from-ore-to-offcut/' | relative_url }})
 - [Under Pressure: steel, aluminium, hydrogen and the carbon border]({{ '/blog/2026/12/under-pressure-steel-aluminium-hydrogen-and-the-carbon-border/' | relative_url }})
 - [Hydrogen: fuel, feedstock and the colour question]({{ '/blog/2026/12/hydrogen-fuel-feedstock-and-the-colour-question/' | relative_url }})
 - [Chromium: the shine on stainless and the hexavalent problem]({{ '/blog/2026/12/chromium-the-shine-on-stainless-and-the-hexavalent-problem/' | relative_url }})
@@ -216,8 +217,8 @@ COSHH applies to welding, cutting and grinding fume. HSE's position since 2019 i
 - British Geological Survey, [Bulk minerals, mineral resources, Northern Ireland](https://earthwise.bgs.ac.uk/index.php/Bulk_minerals,_mineral_resources,_Northern_Ireland) (Earthwise).
 - HSE, [EH40/2005](https://www.hse.gov.uk/pubns/books/eh40.htm); HSE, [Change in enforcement expectations for mild steel welding fume](https://www.hse.gov.uk/safetybulletins/mild-steel-welding-fume.htm) (2019).
 
-Regulatory statements checked 6 December 2026.
+Regulatory statements checked 17 December 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Iron* (PDF)]({{ '/assets/briefings/elements/iron-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/iron-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Iron* (PDF)]({{ '/assets/briefings/elements/iron-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/iron-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 17 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

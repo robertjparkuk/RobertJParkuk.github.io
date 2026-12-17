@@ -86,7 +86,7 @@ Remelting scrap needs only a small fraction of the energy of smelting, because t
 - **Recycling stays local.** Aluminium scrap is valuable and collected widely; keeping it sorted by alloy keeps more of its value here.
 - **Customs:** whether aluminium from the Republic of Ireland into Northern Ireland counts as a UK CBAM import is a customs question; ask a customs adviser.
 
-## The rules (as at 6 December 2026)
+## The rules (as at 17 December 2026)
 
 - **UK CBAM:** aluminium is a CBAM good for imports from 1 January 2027; threshold £50,000 of CBAM goods in twelve months; registration opens 1 January 2028 (HMRC).
 - **EU CBAM:** in scope from 1 January 2026; the 50-tonne annual exemption covers aluminium (Regulation (EU) 2025/2083). Indirect emissions from electricity are not counted for aluminium in the EU mechanism.
@@ -196,8 +196,8 @@ COSHH applies to aluminium dust from grinding and polishing and to welding fume.
 - British Geological Survey, [Bulk minerals, mineral resources, Northern Ireland](https://earthwise.bgs.ac.uk/index.php/Bulk_minerals,_mineral_resources,_Northern_Ireland) (Earthwise).
 - HSE, [EH40/2005](https://www.hse.gov.uk/pubns/books/eh40.htm); UNECE, [ADR 2025](https://unece.org/transport/standards/transport/dangerous-goods/adr-2025-agreement-concerning-international-carriage).
 
-Regulatory statements checked 6 December 2026.
+Regulatory statements checked 17 December 2026.
 
 ---
 
-*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Aluminium* (PDF)]({{ '/assets/briefings/elements/aluminium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/aluminium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 6 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Robert J. Park is an environment, carbon and public affairs consultant based in Larne, Northern Ireland. Download [*Aluminium* (PDF)]({{ '/assets/briefings/elements/aluminium-briefing.pdf' | relative_url }}), or the [print version (PDF)]({{ '/assets/briefings/elements/aluminium-briefing-print.pdf' | relative_url }}). This is part of the *Under pressure: the CBAM metals and hydrogen* batch (6 briefings and an opening paper) in the element compendium, a growing library on what each element does, how it is used now and how it is likely to be used; every briefing is linked from the [interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}). This is general information as at 17 December 2026, not legal, tax, customs, safety or agronomic advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
