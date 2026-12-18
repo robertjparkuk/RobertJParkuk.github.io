@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, 'build.py'), encoding='utf-8').read()
 exec(src[:src.index('\nD = {}')])  # helpers (esc, tile, csv_href) and CSS only
 
-AS_AT = '11 December 2026'
+AS_AT = '18 December 2026'
 WINDOW_FROM = '22 April 2025'
 TODAY = dt.datetime.strptime(AS_AT, '%d %B %Y')
 DATA = os.path.join(ROOT, 'data', 'dashboards', 'ni-consultations')
@@ -23,6 +23,7 @@ rows = json.load(open(os.path.join(DATA, 'consultations.json'), encoding='utf-8'
 access = json.load(open(os.path.join(DATA, 'council_access.json'), encoding='utf-8'))
 
 CHANGES = [  # newest first: date, what changed
+    ('18 Dec 2026', 'Weekly refresh: 15 rolled to closed by date (476 in all), including Derry and Strabane’s Central Riverfront project and Strabane Canal Basin public realm consultations, DfI’s Quay Street car park abandonment in Lisburn and DfI’s loading bay and Derry parking orders. For the second week running no consultations were added and no responses checked, because the run could not open any consultation pages; the next refresh will catch up.'),
     ('11 Dec 2026', 'Weekly refresh: 12 rolled to closed by date (476 in all), including Armagh, Banbridge and Craigavon’s draft Local Development Plan Strategy, DfI’s Sailortown pedestrian and cycling scheme and Belfast’s draft playing pitches strategy. No consultations were added and no responses checked this week, because the run could not open any consultation pages; the next refresh will catch up.'),
     ('4 Dec 2026', 'Weekly refresh: 8 added (476 in all), including the A21 Comber to Newtownards greenway pre-application consultation, two Utility Regulator consultations on fuel security licence changes and domestic consumers on non-domestic energy contracts, and HMRC draft legislation on chemical recycling in Plastic Packaging Tax; 11 rolled to closed, including the DfI pavement and footway parking regulations; DfI’s 2026 Speed Limit Review response report recorded; closing dates corrected for DfE’s biomethane request for information and added for DoJ’s magistrates’ sentencing consultation. Most council pages could not be opened this week.'),
     ('27 Nov 2026', 'Weekly refresh: 13 added (468 in all), including DfC’s Grosvenor Road and Sandy Row public realm scheme in Belfast, the future of Magherafelt Courthouse, DfE’s domestic energy efficiency and low carbon heat programme for owner occupiers, an electricity generation licence for Ards Battery Storage, the Utility Regulator’s draft 2027/28 work programme and DfT’s proposals to extend the Renewable Transport Fuel Obligation; 3 rolled to closed; responses recorded for DfI’s Road Maintenance Strategy, DAERA’s animal welfare policy reforms and the draft Air Quality (Amendment) Regulations. Council pages could not be checked this week.'),
