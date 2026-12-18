@@ -83,6 +83,8 @@ image: /assets/og-image.jpg
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
   <symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14.3 4.9"/><path d="M4 12A8 8 0 0 1 18.3 7.1"/><path d="M18 3v4.5h-4.5M6 21v-4.5h4.5"/></symbol>
   <symbol id="i-kid" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 11l4-1 4 1M9 21l3-6 3 6"/></symbol>
+  <symbol id="i-gavel" viewBox="0 0 24 24"><path d="M14 4l6 6M11 7l6 6M12.5 5.5l-4 4 6 6 4-4"/><path d="M10.5 12.5L3 20"/></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></symbol>
 </svg>
 
@@ -167,6 +169,18 @@ image: /assets/og-image.jpg
 </div>
 <p style="font-size:.85rem;margin-top:.6rem"><strong>Coming up:</strong> Terra Firma 05, <em>Woods, hedges and the Christmas tree</em>, with its Young Explorer pack (Sat 19 Dec) · a 54-card technology deck (29 Dec) · in the new year, papers on phosphorus, data centres and mining.</p>
 
+<h2><span class="tag">Public affairs</span> Policy, law and who decides</h2>
+<p style="font-size:.92rem">Northern Ireland sits under both UK and EU rules, so what Stormont, Westminster and Brussels decide lands on the same business. I follow the Bills, consultations and rules that matter, write responses, and draft proposals for reform. Politically neutral and not funded by clients.</p>
+<div class="tiles">
+  <a class="tile" href="{{ '/policy-series/' | relative_url }}"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-scroll"/></svg></span><span><strong>Policy series</strong><em>Eighteen pieces: where the rules stand, who decides, and what to do</em></span></a>
+  <a class="tile" href="{{ '/public-sector/consultation-responses/' | relative_url }}"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-word"/></svg></span><span><strong>Consultation responses</strong><em>Published responses, the latest on biomethane (15 Dec)</em></span></a>
+  <a class="tile" href="{{ '/policy-and-law-reform/' | relative_url }}"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-gavel"/></svg></span><span><strong>Policy and law reform</strong><em>Draft Bills and reform proposals on environment, land and the public realm</em></span></a>
+  <a class="tile" href="{{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-radar"/></svg></span><span><strong>NI Consultations Monitor</strong><em>What is open now, and when it closes</em></span></a>
+  <a class="tile" href="{{ '/tools/dashboards/ni-regulatory-horizon.html' | relative_url }}"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span><span><strong>Regulatory Horizon</strong><em>Dated rule changes coming for NI firms</em></span></a>
+  <a class="tile" href="{{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }}"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg></span><span><strong>EU law and the Windsor Framework</strong><em>Which EU law applies in NI, and how it changes</em></span></a>
+</div>
+<p style="font-size:.85rem;margin-top:.6rem"><strong>In January:</strong> evidence for an Assembly committee's scrutiny of an agriculture Bill, with a focus on how ministers' regulations get checked.</p>
+
 <h2><span class="tag">Tools</span> Try these free</h2>
 <div class="tools">
   <a class="tool" href="{{ '/tools/which-eu-rules-apply.html' | relative_url }}"><img src="{{ '/assets/tools/which-eu-rules-apply.jpg' | relative_url }}" alt="" loading="lazy"><span class="b"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg></span><span><strong>Which EU rules apply to me?</strong><em>The Windsor Framework checker: answer a few questions about what you make, sell or move, and see which EU and UK rules reach a Northern Ireland business.</em></span></span></a>
@@ -224,7 +238,7 @@ image: /assets/og-image.jpg
   <span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span>
   <div>
     <p style="margin:0 0 .4rem"><strong>British Irish Trading Alliance members: which rule change between the UK and Ireland is taking up most of your time this winter?</strong></p>
-    <p style="margin:0 0 .4rem">Tell me and I'll put it in next Friday's Scramble. If it's something you'd like to talk through, a <a href="{{ '/book/' | relative_url }}">first call is free</a>, 30 minutes by Teams or phone, with no obligation. Or email <a href="mailto:robert@robertjpark.co.uk">robert@robertjpark.co.uk</a>.</p>
+    <p style="margin:0 0 .4rem">Tell me and I'll put it in next Friday's Scramble. If it's a rule to comply with, a consultation to answer or a case to put to government, a <a href="{{ '/book/' | relative_url }}">first call is free</a>, 30 minutes by Teams or phone, with no obligation. Or email <a href="mailto:robert@robertjpark.co.uk">robert@robertjpark.co.uk</a>.</p>
     <p style="margin:0;font-size:.85rem">Robert J. Park · Environment · Carbon · Public Affairs · Larne, Northern Ireland</p>
   </div>
 </div>
