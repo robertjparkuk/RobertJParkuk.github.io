@@ -25,6 +25,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.106.1 — 18 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 18 December (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 15 consultations rolled to closed – awaiting response by closing date (C011–C013, C384, C404, C411, C434, C436, C441, C444, C445, C450, C451, C457, C469); 476 in all. No consultations added, no responses recorded and no dates corrected: for the second week running the scheduled run could not open any web page (every fetch was refused), so nothing new could be verified.
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 18 December 2026 and a CHANGES line added; page and CSV rebuilt (78 open, 21 closing in the next 14 days, 7 open with high relevance).
+
 ### v0.106.0 — 18 December 2026 (pull request, for Robert to merge before 08:00): The Friday Scramble, issue 1
 
 *Robert, 18 December 2026 (WORK): "lets create something - the Friday Scamble - something i can put to them, a one pager on everythiung interesting not just carbon, phosphoris or cbam. bita contexted" · "one page on the website i can post the link, including new, fun and work" · "soft sell" · "infograph and icon heavy".*
