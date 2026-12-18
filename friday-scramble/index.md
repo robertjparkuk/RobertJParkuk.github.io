@@ -94,6 +94,7 @@ image: /assets/og-image.jpg
   <img src="{{ '/assets/brand/mark.png' | relative_url }}" alt="Robert J. Park split-circle mark">
   <div><div class="t">The Friday <span>Scramble</span></div><div class="s">Robert J. <b>Park</b> · Environment · Carbon · Public Affairs · Issue 1 · 18 December 2026</div></div>
 </header>
+<p style="font-size:.88rem;margin:-.3rem 0 1rem"><strong>Download:</strong> <a href="{{ '/assets/friday-scramble/friday-scramble-01-2026-12-18.pdf' | relative_url }}">PDF (6 pages, clickable links)</a> · <a href="{{ '/assets/friday-scramble/friday-scramble-01-2026-12-18-print.pdf' | relative_url }}">print copy</a></p>
 
 <div class="stats" role="list" aria-label="The week in four numbers">
   <div class="stat" role="listitem"><b>4%</b><span>Bank Rate, held on 17 December</span><small>Bank of England · next decision 4 Feb 2027</small></div>
