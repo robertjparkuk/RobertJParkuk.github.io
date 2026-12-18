@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.106.0 — 18 December 2026 (pull request, for Robert to merge before 08:00): The Friday Scramble, issue 1
+
+*Robert, 18 December 2026 (WORK): "lets create something - the Friday Scamble - something i can put to them, a one pager on everythiung interesting not just carbon, phosphoris or cbam. bita contexted" · "one page on the website i can post the link, including new, fun and work" · "soft sell" · "infograph and icon heavy".*
+
+- New page `/friday-scramble/` (`friday-scramble/index.md`): branded masthead; four-number stat strip; New (European Partnership Bill, UK–EU SPS agreement, hereditary peers, Bank Rate, EU Council presidency, ETA for residents of Ireland, youth scheme, UK CBAM); Work (this week's live posts and Learn pages); Public affairs (policy series, consultation responses, law reform, consultations monitor, Regulatory Horizon, EU law dashboard); Tools (Which EU rules apply, NI plastics and packaging dashboard, circular economy reality check); Fun (candle, Newgrange solstice, Young Explorer, word of the week, Ryder Cup, quiz); dated timeline; soft sell to the free first call. Every status claim dated and linked to its source. No prices.
+
 ### v0.105.0 — 17 December 2026 (pull request, for Robert to merge; publishes 21 December; first built 6 December as v0.84.0): element compendium, batch 3, Under pressure: the CBAM metals and hydrogen
 
 *Robert, 6 December 2026 (WORK): "Start batch 3 now and in the pane let me have a colum to comment in to add scope or thoughts. Same style as other element briefigs with lots on infograms and visuals, with the chemiustry, physics and sources".*
