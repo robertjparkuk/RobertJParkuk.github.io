@@ -1,6 +1,6 @@
 ---
 title: "Where did it grow? The EU deforestation rules and Northern Ireland"
-date: 2026-12-22 07:00:00 +0000
+date: 2026-12-22 00:01:00 +0000
 tags: ["EUDR", "Deforestation", "Windsor Framework", "Timber", "Agriculture", "Northern Ireland"]
 image: /assets/social/eudr-checker.jpg
 description: "From 30 December 2026 the EU Deforestation Regulation applies in Northern Ireland but not in Great Britain. Who is caught, from what date, and a free checker that tells you your role and your to-do list."
