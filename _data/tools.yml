@@ -49,6 +49,16 @@
       thumb: /assets/tools/which-eu-rules-apply.jpg
       summary: "For NI businesses caught between UK and EU rules. Tick what you make and where your goods go, and get the EU and UK rules that matter to you, with dates and official sources. Updated with the Windsor Framework dashboard."
       meta: "Checked 13 November 2026 · updated every Friday"
+    - title: "EU Deforestation Checker"
+      cta: "Open the EU Deforestation Checker"
+      page: /tools/eudr-checker.html
+      thumb: /assets/tools/eudr-checker.jpg
+      summary: "The EU Deforestation Regulation applies in Northern Ireland from 30 December 2026. Pick a product, how it reaches you and the size of your firm. See your role, your start date and what to file or keep, with a ready-made request for your supplier."
+      meta: "Checker · law as at 21 December 2026"
+      extra_label: "Read with"
+      extra:
+        - title: "Where did it grow? The briefing"
+          url: /blog/2026/12/where-did-it-grow-eu-deforestation-rules-northern-ireland/
     - title: "Incoterms Chooser"
       cta: "Open the Incoterms Chooser"
       page: /tools/incoterms.html
