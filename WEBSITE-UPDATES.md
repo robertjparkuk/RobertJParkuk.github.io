@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
+
+*Robert, 21 December 2026 (WORK): "We need a briefing on and tool for the eu deforestation regulation".*
+
+- New tool `/tools/eudr-checker.html` (logic and product list in `assets/js/eudr-checker.js`): product or code search across Annex I of Regulation (EU) 2023/1115 as amended to 18 September 2026, route, firm size, country risk and production date. Returns role, start date, enforcer, to-do list and a supplier request. Runs in the browser only.
+- New post *Where did it grow? The EU deforestation rules and Northern Ireland*, with an 11-page briefing (screen and print PDFs) and a headline slide until 5 January 2027.
+- Short links `/go/eudr/` and `/go/eudr-x/`, share image, tools grid card.
+- `tools/esg-regime-tracker.html`: the EUDR row said "proposed"; it is now "phasing in", with current dates and a GOV.UK source.
+- Not found as at 21 December 2026, and said so on the page: regulations setting NI penalties; any DAERA offer to file declarations for small producers. Check both when the page is next updated.
+
 ### v0.106.1 — 18 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 18 December (PATCH)
 
 - `data/dashboards/ni-consultations/consultations.json`: 15 consultations rolled to closed – awaiting response by closing date (C011–C013, C384, C404, C411, C434, C436, C441, C444, C445, C450, C451, C457, C469); 476 in all. No consultations added, no responses recorded and no dates corrected: for the second week running the scheduled run could not open any web page (every fetch was refused), so nothing new could be verified.
