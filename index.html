@@ -60,6 +60,24 @@ title: Environment · Carbon · Public Affairs
           </div>
         </div>
 {%- endif -%}
+{%- comment -%}
+  From 1 January 2027: UK CBAM has started. Replaces the Republic-origin slide above.
+  Added 23 December 2026 (v0.107.1). Review by 31 January 2027; next dated matter is the
+  April to June rate. No prices: the button follows the launch gates.
+{%- endcomment -%}
+{%- assign u_from = "2027-01-01T00:00:00Z" | date: "%s" | plus: 0 -%}
+{%- assign u_until = "2027-01-31T23:59:00Z" | date: "%s" | plus: 0 -%}
+{%- if now_s >= u_from and now_s < u_until %}
+        <div class="hero-slide" role="group" aria-roledescription="slide" data-from="2027-01-01T00:00:00Z" data-until="2027-01-31T23:59:00Z" hidden>
+          <p class="eyebrow">UK CBAM · in force from 1 January 2027</p>
+          <p class="hero-h">The carbon border has started. <em>Your 2027 records start today.</em></p>
+          <p class="lead">Imports of aluminium, cement, fertiliser, hydrogen, iron and steel goods into the UK, Northern Ireland included, now carry UK CBAM. Nothing is paid until 2028, but this year's imports are the ones that count. The UK intends to exempt goods of EU origin, but that is still draft law, and whether a load from the Republic is a UK CBAM import is a customs question HMRC has not yet answered. <a href="{{ '/blog/2027/01/uk-cbam-has-started/' | relative_url }}">What applies now</a>.</p>
+          <div class="actions">
+            <a class="btn" href="{{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}">Is it a CBAM good?</a>
+            <a class="btn btn-ghost" href="{{ '/cbam-desk/' | relative_url }}">{% if site.aml_supervised and site.pi_cover %}Two-Regime Readiness Review, £2,200{% else %}CBAM Desk: free first call{% endif %}</a>
+          </div>
+        </div>
+{%- endif -%}
 {%- comment -%} 3. One free tool. Review by the date below. {%- endcomment -%}
 {%- assign t_until = "2027-01-31T23:59:00Z" | date: "%s" | plus: 0 -%}
 {%- if now_s < t_until %}
