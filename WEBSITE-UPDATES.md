@@ -29,7 +29,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 *Robert, 15 December 2026 (WORK): "Create a briefing about data centres…"; 23 December 2026: "Letrs finish ioff the … data centres" briefing.*
 
-- New post *Data centres: power, heat and place*, dated Tuesday 5 January 2027 06:30, with a 25-page briefing (screen and print PDFs in `assets/briefings/`), six infographics in `assets/briefings/data-centres/` and a headline slide until 19 January 2027.
+- New post *Data centres: power, heat and place*, dated Wednesday 6 January 2027 06:30, with a 25-page briefing (screen and print PDFs in `assets/briefings/`), six infographics in `assets/briefings/data-centres/` and a headline slide until 20 January 2027.
 - Short links `/go/datacentres/` (LinkedIn) and `/go/datacentres-x/` (X), and share image `assets/social/data-centres.jpg` (no photo).
 - Statuses checked 23 December 2026. Left open and said so in the briefing: whether the EU data centre reporting rules reach Northern Ireland under the Windsor Framework.
 

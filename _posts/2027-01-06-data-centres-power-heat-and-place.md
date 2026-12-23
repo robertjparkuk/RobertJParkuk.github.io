@@ -1,6 +1,6 @@
 ---
 title: "Data centres: power, heat and place"
-date: 2027-01-05 06:30:00 +0000
+date: 2027-01-06 06:30:00 +0000
 image: /assets/social/data-centres.jpg
 tags: ["Data centres", "Electricity", "Heat", "Planning", "Water", "Carbon", "Northern Ireland"]
 description: "A 300 MW data centre at Kilroot would use about 30% of Northern Ireland's electricity. What data centres are, the power, water and carbon they need, the heat they throw away, and the questions NI councils should ask. A 25-page briefing."
@@ -8,7 +8,7 @@ rules_checked: "23 December 2026"
 hero_eyebrow: "Data centres · Grid · Heat"
 hero_title: "Data centres: <em>power, heat and place</em>."
 hero_lead: "Every watt a data centre buys comes out as heat. What a 300 MW site at Kilroot would mean for Northern Ireland's grid, water and councils, and where the heat could go."
-hero_until: 2027-01-19T07:30:00Z
+hero_until: 2027-01-20T07:30:00Z
 ---
 
 A data centre is a building that turns electricity into computing, and then into warm air or warm water. The computing is the product. The heat, today, is mostly thrown away. Northern Ireland has no data centre policy, and it has a 300 MW proposal at Kilroot in the grid queue. This briefing sets out what data centres are, what they need, and what NI should decide before the first large one arrives.
