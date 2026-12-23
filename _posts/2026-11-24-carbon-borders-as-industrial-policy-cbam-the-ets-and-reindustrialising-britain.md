@@ -15,6 +15,8 @@ hero_until: 2026-12-07T07:30:00Z
 last_modified_at: 2026-12-15
 ---
 
+> **Update, 23 December 2026.** HMRC published the actual UK CBAM rates for January to March 2027 on 17 December 2026: iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55 and hydrogen £9.85 per tonne of CO2e ([HMRC, Rates for the CBAM](https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam)). Figures below are October's illustrative rates (iron and steel £9.69), kept as published; at £10.33 a tonne of blast-furnace steel embodying about 2 tCO₂e carries roughly £21 before relief. A new rate is set each quarter.
+
 <figure class="page-photo"><img src="{{ '/assets/photos/steelworks-night.jpg' | relative_url }}" alt="A steelworks lit up at night" loading="lazy"><figcaption>Both carbon border charges will apply to UK trade from January 2027. <span class="photo-credit">Photo: <a href="https://unsplash.com/@ggriffay?utm_source=robertjpark&utm_medium=referral">Gérard Griffay</a> on <a href="https://unsplash.com/photos/industrial-complex-illuminated-at-night-with-red-lights-bhpyQFlKysQ?utm_source=robertjpark&utm_medium=referral">Unsplash</a>.</span></figcaption></figure>
 
 *Part of the [Policy series]({{ '/policy-series/' | relative_url }}): where the rules stand in Northern Ireland, who decides them, and what to do about it. Updated as the rules change.*

@@ -113,18 +113,18 @@ If a UK–EU agreement exempts your goods from either CBAM, I will tell you in w
 
 ## Two worked examples
 
-These figures use HMRC's illustrative 2027 rates and published default values; they are not a quote.
+These figures use HMRC's rates for January to March 2027 (published 17 December 2026) and published default values; they are not a quote.
 
-**Fertiliser, UK CBAM, 2027.** Calcium ammonium nitrate at 27% nitrogen (CN 3102 40 10) has an HMRC default of 2.120 tCO2e a tonne. At the illustrative rate of £1.45 that is about **£3.07 a tonne**, or about £3,070 for 1,000 tonnes. Ammonium nitrate (CN 3102 30 90) has a default of 2.600, about **£3.77 a tonne**. Fertiliser defaults carry no UK mark-up. The importer pays, which is often the merchant or co-op, not the farm. Check the code on your invoice, because the higher-nitrogen CAN code has a different default. HMRC publishes each quarter's rates by the start of that quarter, so the real rates for January to March 2027 are due by 1 January 2027.
+**Fertiliser, UK CBAM, 2027.** Calcium ammonium nitrate at 27% nitrogen (CN 3102 40 10) has an HMRC default of 2.120 tCO2e a tonne. At the January to March 2027 rate of £1.55 that is about **£3.29 a tonne**, or about £3,290 for 1,000 tonnes. Ammonium nitrate (CN 3102 30 90) has a default of 2.600, about **£4.03 a tonne**. Fertiliser defaults carry no UK mark-up. The importer pays, which is often the merchant or co-op, not the farm. Check the code on your invoice, because the higher-nitrogen CAN code has a different default. HMRC sets a new rate each quarter; the January to March 2027 rates were published on 17 December 2026.
 
 **Default or actual? 500 tonnes of hot-rolled steel coil.**
 
-- **UK, 2027:** 500 t × 2.722 (HMRC default, including the 10% mark-up) × £9.69 = **£13,188**. A mill 20% better than the default would save about £2,638, which is probably less than one verification.
+- **UK, 2027:** 500 t × 2.722 (HMRC default, including the 10% mark-up) × £10.33 = **£14,059**. A mill 20% better than the default would save about £2,812, which is probably less than one verification.
 - **EU, goods imported in Q3 2026:** on default values the EU importer owes about **€54,588** after the free-allocation adjustment. Verified data from a mill 20% below the default saves about €29,900, and about €39,800 for 2027 imports.
 
 - **EU-origin coil into NI, 2027:** the UK sum above is the law until the exemption is enacted. The government said on 20 November 2026 that it intends to exempt goods of EU origin from 1 January 2027, and HMRC published draft legislation on 23 November 2026, expected to become law after 1 January 2027 with retrospective effect. Keep the origin evidence.
 
-So verified actual data usually pays for EU customers, because EU defaults carry a 10–30% mark-up, but often does not for UK imports at today's illustrative rates. If a plant is dirtier than the default, it should not verify at all. I run that sum for you.
+So verified actual data usually pays for EU customers, because EU defaults carry a 10–30% mark-up, but often does not for UK imports at the January to March 2027 rates. If a plant is dirtier than the default, it should not verify at all. I run that sum for you.
 
 ## What's changing
 
