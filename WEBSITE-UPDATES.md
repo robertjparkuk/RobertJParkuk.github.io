@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.109.0 — 23 December 2026 (pull request, for Robert to merge): Common Travel Area Journey Checker
+
+*Robert, 23 December 2026 (WORK): "a helpful tool that possibly could be located on the website. Something very simple about how your journey is, what you're taking with you, and what the rules are."*
+
+- New tool `/tools/journey-checker.html` (rules in `assets/js/journey-checker.js`): six places (Great Britain, Northern Ireland, the Republic, Isle of Man, Jersey, Guernsey), who is travelling, and six things to take (pets, horses, used farm machinery, food from animals, fruit and vegetables, plants and seeds). Each answer is marked Fine to go, Arrange first, Not allowed or Ask first, with dated official links. Runs in the browser only.
+- Includes the ETA change of 5 January 2027 (SI 2026/1344).
+- Review by 31 December 2026: the Irish Short Stay Visa Waiver Programme ends that day unless extended. Next: 1 March 2028, when the planned UK-EU food and plant agreement starts.
+- Tools grid card, site index entry and share image.
+
 ### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
 
 *Robert, 21 December 2026 (WORK): "We need a briefing on and tool for the eu deforestation regulation".*

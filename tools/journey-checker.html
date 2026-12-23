@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+<title>Common Travel Area Journey Checker | Robert J. Park</title>
+<meta name="description" content="Travelling between Great Britain, Northern Ireland, the Republic, the Isle of Man, Jersey or Guernsey? Say who is going and what you are taking, and see the rules for people, pets, horses, farm machinery, food and plants.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/journey-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Common Travel Area Journey Checker">
+<meta property="og:description" content="Who is going, what are you taking, and what are the rules? One quick check for journeys between the UK, Ireland, the Isle of Man and the Channel Islands.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/journey-checker.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/social/journey-checker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://robertjpark.co.uk/assets/social/journey-checker.jpg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--bg:#fff;--fg:#1A1A1A;--mut:#574F4C;--panel:#F6F4F2;--line:#CFC7C2;--red:#A61C1C;--btn:#A61C1C;--btnfg:#fff;--ok:#24632F;--warn:#7A4A06;--field:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171413;--fg:#F1ECE9;--mut:#C4BBB7;--panel:#221E1D;--line:#5A504D;--red:#F28A8D;--btn:#A61C1C;--btnfg:#fff;--ok:#8FD09A;--warn:#EDB06B;--field:#171413;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171413;--fg:#F1ECE9;--mut:#C4BBB7;--panel:#221E1D;--line:#5A504D;--red:#F28A8D;--btn:#A61C1C;--btnfg:#fff;--ok:#8FD09A;--warn:#EDB06B;--field:#171413;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.5 'Source Sans 3','Segoe UI',system-ui,sans-serif;padding:24px 16px 48px}
+a{color:var(--red)}
+.wrap,.site-top,.site-foot{max-width:60rem;margin-inline:auto}
+.site-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}.site-top nav a{color:var(--mut);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+h1{font-size:clamp(28px,4.5vw,40px);line-height:1.15;margin:0 0 8px}
+h2{font-size:23px;line-height:1.25;margin:0 0 8px}
+h3{font-size:18px;margin:20px 0 6px}
+.lead{color:var(--mut);max-width:46rem;margin:0 0 20px}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:14px 18px 16px;margin:0 0 16px;min-width:0}
+legend{font-weight:700;font-size:18px;padding:0 6px}
+.hint{color:var(--mut);font-size:15px;margin:0 0 10px}
+input[type=search],select{font:inherit;width:100%;max-width:32rem;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--field);color:var(--fg)}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer}
+input[type=radio],input[type=checkbox]{width:19px;height:19px;flex:none;margin:3px 0 0;accent-color:var(--btn)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 24px}
+button{font:inherit;font-weight:600;border-radius:6px;padding:11px 20px;cursor:pointer;border:2px solid var(--btn);background:var(--btn);color:var(--btnfg)}
+button.alt{background:transparent;color:var(--fg);border-color:var(--mut)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#res:focus{outline:none}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:12px 20px}
+.two label{display:block;font-weight:600;margin:0 0 4px}
+.sub{border-left:4px solid var(--line);padding:2px 0 2px 14px;margin:12px 0 0}
+.sub p{font-weight:600;margin:0 0 4px}
+.card{border:1px solid var(--line);border-left:7px solid var(--mut);border-radius:8px;padding:14px 18px;margin:0 0 14px;background:var(--panel);break-inside:avoid}
+.card.ok{border-left-color:var(--ok)}.card.do{border-left-color:var(--warn)}.card.no{border-left-color:var(--red)}
+.card h3{margin:2px 0 6px;font-size:20px;line-height:1.3}
+.card ul{padding-left:1.2em;margin:0 0 8px}.card li{margin:0 0 5px}
+.tag{margin:0;font-size:15px;color:var(--mut)}
+.tag b{display:inline-block;border:2px solid var(--mut);border-radius:4px;padding:0 8px;margin-right:6px;color:var(--fg)}
+.ok .tag b{border-color:var(--ok);color:var(--ok)}.do .tag b{border-color:var(--warn);color:var(--warn)}.no .tag b{border-color:var(--red);color:var(--red)}
+.src{font-size:14px;color:var(--mut);margin:0;overflow-wrap:anywhere}
+.box{border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:16px 0}
+.box h3{margin-top:0}
+.err{color:var(--red);font-weight:600}
+.small{font-size:15px;color:var(--mut)}
+.site-foot{border-top:1px solid var(--line);padding-top:14px;margin-top:36px;font-size:15px;color:var(--mut)}
+[hidden]{display:none!important}
+@media print{.site-top nav,form,.btns,.noprint{display:none!important}body{font-size:11pt;padding:0}}
+</style>
+<style id="rjp-brand">
+/* Brand: split-circle mark, red #A61C1C and ink #1A1A1A (reverse: #E0484A and white), Source Sans 3 headings */
+.rjp-mark{flex:none;display:block}
+.rjp-mark .r{fill:#A61C1C}.rjp-mark .k{fill:#1A1A1A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rjp-mark .r{fill:#E0484A}:root:not([data-theme="light"]) .rjp-mark .k{fill:#FFFFFF}}
+:root[data-theme="dark"] .rjp-mark .r{fill:#E0484A}:root[data-theme="dark"] .rjp-mark .k{fill:#FFFFFF}
+h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><svg class="rjp-mark" width="25" height="30" viewBox="0 0 100 120" aria-hidden="true" focusable="false"><path class="r" d="M53.67 10C26.05 10 3.67 32.39 3.67 60s22.38 50 50 50v-8.67C30.84 101.33 12.33 82.83 12.33 60S30.84 18.67 53.67 18.67Z"/><path class="k" d="M60 97c20.43 0 37-16.57 37-37S80.43 23 60 23v8.67c15.65 0 28.33 12.68 28.33 28.33S75.65 88.33 60 88.33Z"/><path class="r" d="M56 115h2V5.33h-2Z"/></svg>Robert J. <b>Park</b> · Tools</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+<main class="wrap">
+<h1>Common Travel Area Journey Checker</h1>
+<p class="lead">For journeys between Great Britain, Northern Ireland, the Republic of Ireland, the Isle of Man, Jersey and Guernsey. Say who is going and what you are taking, and see the rules. Checked on 23 December 2026. Nothing you enter leaves your browser.</p>
+<form id="f" novalidate>
+<fieldset><legend>1. Your journey</legend>
+<div class="two"><div><label for="from">From</label><select id="from"></select></div><div><label for="to">To</label><select id="to"></select></div></div>
+<div id="modes" class="sub" role="radiogroup" aria-labelledby="ml" hidden><p id="ml">How will you travel?</p><div class="opts">
+<label><input type="radio" name="mode" value="sea"><span>Ferry</span></label>
+<label><input type="radio" name="mode" value="air"><span>Plane</span></label></div></div>
+<p id="landnote" class="small" hidden>By road or rail across the land border.</p>
+</fieldset>
+
+<fieldset><legend>2. Who is travelling?</legend>
+<p class="hint">Check one person at a time if your group has different passports.</p>
+<div class="opts">
+<label><input type="radio" name="who" value="bi"><span>A British or Irish citizen</span></label>
+<label><input type="radio" name="who" value="uk"><span>Not British or Irish, but with permission to live, work or study in the UK or the islands, including settled status</span></label>
+<label><input type="radio" name="who" value="ie"><span>Not British or Irish, but living lawfully in the Republic</span></label>
+<label><input type="radio" name="who" value="visitor"><span>A visitor from anywhere else</span></label>
+<label><input type="radio" name="who" value="ref"><span>A refugee, or someone waiting for an asylum decision</span></label>
+</div>
+<div id="visaq" class="sub" role="radiogroup" aria-labelledby="vleg" hidden><p id="vleg">Does your nationality need a visa?</p><div class="opts">
+<label><input type="radio" name="visa" value="eu"><span>I have an EU, EEA or Swiss passport</span></label>
+<label><input type="radio" name="visa" value="novisa"><span>Another passport, and no visa is needed for a short visit</span></label>
+<label><input type="radio" name="visa" value="visa"><span>Yes, a visa is needed</span></label>
+<label><input type="radio" name="visa" value="unsure"><span>Not sure</span></label></div>
+<a class="small" id="vlink" href="https://www.gov.uk/check-uk-visa" rel="noopener">Check on the official list</a></div>
+<div id="refq" class="sub" role="radiogroup" aria-labelledby="rl" hidden><p id="rl">Which fits you?</p><div class="opts">
+<label><input type="radio" name="ref" value="uk"><span>Refugee, with a travel document issued by the UK</span></label>
+<label><input type="radio" name="ref" value="ie"><span>Refugee, with a travel document issued by Ireland</span></label>
+<label><input type="radio" name="ref" value="claim"><span>Waiting for an asylum decision in either country</span></label></div></div>
+</fieldset>
+
+<fieldset><legend>3. What are you taking?</legend>
+<p class="hint">Tick all that apply, or none.</p>
+<div class="opts" id="items" role="group" aria-label="What are you taking?"></div>
+<div id="ownerq" class="sub" role="radiogroup" aria-labelledby="ol" hidden><p id="ol">Where does the pet live?</p><div class="opts">
+<label><input type="radio" name="owner" value="GB"><span>Great Britain</span></label>
+<label><input type="radio" name="owner" value="NI"><span>Northern Ireland</span></label>
+<label><input type="radio" name="owner" value="IE"><span>The Republic of Ireland</span></label>
+<label><input type="radio" name="owner" value="IS"><span>The Isle of Man, Jersey or Guernsey</span></label></div></div>
+</fieldset>
+<div class="btns"><button type="submit">Show me the rules</button><button type="reset" class="alt">Start again</button></div>
+<p class="err" id="err" role="alert"></p>
+</form>
+<div id="res" tabindex="-1" aria-labelledby="rt"></div>
+
+<section class="box"><h3>About this checker</h3>
+<p>General information, not immigration, veterinary, customs or legal advice. Rules change, sometimes overnight after a disease outbreak, so follow the official link in each answer before you travel. Where the official pages are silent or unclear, the answer says so.</p>
+<p>It covers ordinary private journeys. It does not cover goods for sale, farm livestock, birds and other pets, more than five pets, private boats and planes, medicines, cash, alcohol, tobacco or tax on shopping. For those, start with <a href="https://www.gov.uk/bringing-goods-into-uk-personal-use" rel="noopener">GOV.UK</a> or <a href="https://www.revenue.ie/en/customs/individuals/index.aspx" rel="noopener">Revenue</a> in Ireland.</p>
+<p>AI was used to build this tool and to find and read the official sources listed.</p>
+</section>
+<p>Related: <a href="/tools/which-eu-rules-apply.html">Which EU rules apply to me?</a></p>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Checked on 23 December 2026. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<script src="/assets/js/journey-checker.js"></script>
+</body>
+</html>

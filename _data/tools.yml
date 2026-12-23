@@ -59,6 +59,12 @@
       extra:
         - title: "Where did it grow? The briefing"
           url: /blog/2026/12/where-did-it-grow-eu-deforestation-rules-northern-ireland/
+    - title: "Common Travel Area Journey Checker"
+      cta: "Open the Journey Checker"
+      page: /tools/journey-checker.html
+      thumb: /assets/tools/journey-checker.jpg
+      summary: "Travelling between Great Britain, Northern Ireland, the Republic, the Isle of Man or the Channel Islands? Say who is going and what you are taking. See the rules for passports, visas and ETAs, pets, horses, used farm machinery, food and plants, with official links."
+      meta: "Checker · rules as at 23 December 2026"
     - title: "Incoterms Chooser"
       cta: "Open the Incoterms Chooser"
       page: /tools/incoterms.html
