@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.107.1 — 23 December 2026 (pull request, for Robert to merge before 29 December): Focus on Construction moved to HMRC's January to March 2027 CBAM rates (PATCH)
+
+- HMRC published the UK CBAM rates for 1 January to 31 March 2027 on 17 December (GOV.UK, "Rates for the Carbon Border Adjustment Mechanism (CBAM)"): iron and steel £10.33, aluminium £10.43, cement £9.36 per tCO2e. The 29 December issue used October's illustrative rates (£9.69, £9.79, £8.78).
+- `blog/focus-on-construction-cbam-december-2026/`: every per-tonne figure, chart, table and the worked example recalculated. Headline figures now about £31 a tonne of rebar (was £29) and £66 a tonne of a steel structure (was £62); worked example about £14,200 (was £13,300). Timeline, captions and sources updated.
+- Screen and print PDFs and `01-chart.png` rebuilt; stub post text and chart alt text updated.
+- The scheduled LinkedIn and X posts for 29 December still say £29 and £62 and need editing separately.
+
 ### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
 
 *Robert, 21 December 2026 (WORK): "We need a briefing on and tool for the eu deforestation regulation".*
