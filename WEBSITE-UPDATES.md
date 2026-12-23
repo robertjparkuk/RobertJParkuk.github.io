@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.108.0 — 23 December 2026 (pull request, for Robert to merge): Gold in the hills, the mining briefing
+
+*Robert, 15 December 2026 (WORK): asked for a briefing on mining in Northern Ireland and the Republic, with a feature on the Dalradian mine and its neighbour across the border. 23 December 2026: "Lets finish off ... mining".*
+
+- New post *Gold in the hills: mining on the island of Ireland*, dated Wed 13 January 2027 06:30, with a 20-page briefing (screen and print PDFs) and a headline slide until 27 January 2027.
+- Five infographics in `assets/briefings/mining/` (map, process, routes, metal flow, timeline), share image `assets/social/gold-in-the-hills.jpg`.
+- Short links `/go/mining/` (LinkedIn) and `/go/mining-x/` (X).
+- All 46 sources tested on 16 December 2026; planning status re-checked 23 December 2026 (PAC page unchanged since 12 November; reports due by end February 2028).
+
 ### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
 
 *Robert, 21 December 2026 (WORK): "We need a briefing on and tool for the eu deforestation regulation".*
