@@ -25,7 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.110.0 — 24 December 2026 (pull request, for Robert to merge tonight): Twelve Predictions, series page and Day 1 (MINOR)
+### v0.111.0 — 24 December 2026: Twelve Predictions, Days 2 to 12 (MINOR)
+
+*Robert, 24 December 2026 (WORK), approved Day 2, Days 3 to 6 and Days 7 to 12, each as "merge and post".*
+
+- Eleven posts, dated 00:01 on 26 December 2026 to 5 January 2027. Each stays unpublished until its date, then needs a deploy after midnight.
+- Each has a screen and a print PDF in `assets/briefings/twelve-predictions/`, a share image in `assets/social/`, and short links `/go/12p-<slug>/` and `/go/12p-<slug>-x/`. The PDFs are reachable by direct address before their day, but no page links to them until then.
+- Dated facts to re-check before their day: Day 2 (electric car mandate response), Day 11 (clean power target), Day 12 (stage of the European Partnership Bill).
+
+### v0.110.0 — 24 December 2026 (merged 24 December, PR #230): Twelve Predictions, series page and Day 1 (MINOR)
 
 *Robert, 24 December 2026 (WORK): "lets get the twelve prediction out on schedule".*
 
