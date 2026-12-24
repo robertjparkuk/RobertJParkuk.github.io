@@ -25,6 +25,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.110.0 — 24 December 2026 (pull request, for Robert to merge tonight): Twelve Predictions, series page and Day 1 (MINOR)
+
+*Robert, 24 December 2026 (WORK): "lets get the twelve prediction out on schedule".*
+
+- New series page `/twelve-predictions/`, driven by `_data/twelve_predictions.yml`: twelve pieces, one a day, 25 December 2026 to 5 January 2027. Links each piece once its post is live, shows its lead odds, and says how the set will be marked at Christmas 2027.
+- New post for 25 December, 00:01, *Belfast's ticket to the Moon* (Space), with a 6-page PDF (screen and print), share image and home-page slide until 6 January.
+- Short links `/go/12p/`, `/go/12p-x/` (series), `/go/12p-space/`, `/go/12p-space-x/` (Day 1). Site index updated.
+- Facts checked on 24 December 2026. Secondary sources are labelled in the piece. Not found: any record of the NASA Authorization Act 2026 being signed.
+
 ### v0.107.2 — 23 December 2026 (pull request, for Robert to merge): the rest of the site moved to HMRC's January to March 2027 CBAM rates (PATCH)
 
 - HMRC's Q1 2027 UK CBAM rates (17 December 2026): iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55, hydrogen £9.85 per tCO2e. These replace October's illustrative rates (£9.69, £9.79, £8.78, £1.45, £9.24) wherever the site presents a rate as current.

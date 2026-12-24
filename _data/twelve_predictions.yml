@@ -1,0 +1,39 @@
+# Twelve Predictions: 12 months to 12 years. One a day, 25 December 2026 to 5 January 2027.
+# /twelve-predictions/ reads this file. Once a post (category twelve-predictions, series_no) is live, it is linked.
+# At Christmas 2027, add `result:` to each line to mark it.
+- num: "01"
+  date: 2026-12-25
+  topic: "Space"
+- num: "02"
+  date: 2026-12-26
+  topic: "Travel"
+- num: "03"
+  date: 2026-12-27
+  topic: "Particle physics"
+- num: "04"
+  date: 2026-12-28
+  topic: "Artificial intelligence"
+- num: "05"
+  date: 2026-12-29
+  topic: "Banking beyond blockchain"
+- num: "06"
+  date: 2026-12-30
+  topic: "The future supermarket"
+- num: "07"
+  date: 2026-12-31
+  topic: "Time and the future of work"
+- num: "08"
+  date: 2027-01-01
+  topic: "Agenda 2030 and life on land"
+- num: "09"
+  date: 2027-01-02
+  topic: "Materials and construction"
+- num: "10"
+  date: 2027-01-03
+  topic: "Why net zero became contested"
+- num: "11"
+  date: 2027-01-04
+  topic: "Electricity security"
+- num: "12"
+  date: 2027-01-05
+  topic: "The European Partnership Bill"
