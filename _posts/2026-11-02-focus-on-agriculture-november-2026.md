@@ -7,6 +7,8 @@ permalink: /blog/focus-on-agriculture-november-2026/
 description: "HMRC's first illustrative UK CBAM rate for fertiliser is far lower than feared, but the charge still starts on 1 January 2027. Plus the Nature Recovery Strategy, a better-paid Forest Expansion Scheme, cattle genotyping and three things a farm can do this month."
 ---
 
+> **Update, 23 December 2026.** HMRC published the actual UK CBAM rates for January to March 2027 on 17 December 2026: iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55 and hydrogen £9.85 per tonne of CO2e ([HMRC, Rates for the CBAM](https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam)). For fertiliser that is £1.55, so calcium ammonium nitrate at 27% nitrogen carries about £3.29 a tonne and ammonium nitrate about £4.03; the figures below use October's illustrative £1.45, kept as published. A new rate is set each quarter.
+
 *Saving agriculture, saving the land: how innovation is building food security and better husbandry in Northern Ireland.*
 
 HMRC's first illustrative UK CBAM rate for fertiliser, £1.45 per tonne of CO2e, is far lower than the trade feared, but the charge still starts on 1 January 2027 and real rates come before Christmas. On the land, a new Nature Recovery Strategy (27 October) and a better-paid Forest Expansion Scheme raise the stakes for how every farm uses its ground.

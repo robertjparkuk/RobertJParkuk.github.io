@@ -15,6 +15,8 @@ hero_button2: ["All policy pieces", "/policy-series/"]
 hero_until: 2026-11-23T12:00:00Z
 ---
 
+> **Update, 23 December 2026.** HMRC published the actual UK CBAM rates for January to March 2027 on 17 December 2026: iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55 and hydrogen £9.85 per tonne of CO2e ([HMRC, Rates for the CBAM](https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam)). Figures below that use October's illustrative fertiliser rate of £1.45 rise by about 7% at £1.55. A new rate is set each quarter.
+
 *Update, 21 November 2026: the UK–EU summit of 20 November concluded an agreement to link the UK and EU carbon markets. The UK government says it intends to exempt goods of EU origin from UK CBAM from 1 January 2027; that is not yet law. This piece is as published; see [what changes, and when]({% post_url 2026-11-21-the-carbon-deal-what-changes-for-northern-ireland-and-great-britain %}) and [what the summit agreed]({% post_url 2026-11-21-the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take %}).*
 
 <figure class="page-photo"><img src="{{ '/assets/photos/farm-panorama.jpg' | relative_url }}" alt="Green grassland at sunrise with a feed mill and grain silos behind a line of trees" loading="lazy"><figcaption>The carbon charge on a tonne of fertiliser is small. The nutrient rules are what will shape how much NI farms buy and spread.</figcaption></figure>

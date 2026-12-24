@@ -38,9 +38,9 @@ The two import lines together are well over £50,000 a year, so if the fertilise
 
 | Line | Calculation | Estimate |
 | --- | --- | --- |
-| Steel coil (CN 7208) | 500 t × 2.722 tCO2e/t (default, including 10% mark-up) × £9.69 | £13,188 |
-| CAN fertiliser (CN 3102 40 10) | 1,000 t × 2.120 tCO2e/t (default, no mark-up) × £1.45 | £3,074 |
-| **Total** | | **about £16,260** |
+| Steel coil (CN 7208) | 500 t × 2.722 tCO2e/t (default, including 10% mark-up) × £10.33 | £14,059 |
+| CAN fertiliser (CN 3102 40 10) | 1,000 t × 2.120 tCO2e/t (default, no mark-up) × £1.55 | £3,286 |
+| **Total** | | **about £17,350** |
 
 ## 4. Default or actual?
 
@@ -66,4 +66,4 @@ The firm's gates are made in Northern Ireland, so its Irish customers make no CB
 
 A full review is 6–8 pages. It covers every CBAM good you buy and sell and the other UK and EU rules that reach you in Northern Ireland, gives costs under central and high carbon prices, and ends with a 30-minute follow-up call. {% if site.pi_cover and site.aml_supervised %}[See the CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% else %}The review opens for booking shortly, once {% if site.pi_cover %}my anti-money-laundering supervision is in place{% else %}my professional indemnity cover and anti-money-laundering supervision are in place{% endif %}; until then you can [book a free first call on the CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% endif %}
 
-*Sources: HMRC [illustrative rates](https://www.gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam/carbon-border-adjustment-mechanism-cbam-illustrative-cbam-rates-and-worked-example), [default values](https://www.gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam) and [policy summary](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary); [Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/part/5); European Commission [CBAM Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions+and+Answers.pdf). Checked on 11 November 2026.*
+*Sources: HMRC [rates for January to March 2027](https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam) (17 December 2026), [default values](https://www.gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam) and [policy summary](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary); [Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/part/5); European Commission [CBAM Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions+and+Answers.pdf). Checked on 11 November 2026.*

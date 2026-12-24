@@ -5,6 +5,8 @@ tags: [CBAM, CSRD, Northern Ireland]
 description: "What the EU and UK carbon border rules and the slimmed-down CSRD mean for Northern Ireland manufacturers, and what to do before January 2027."
 ---
 
+> **Update, 23 December 2026.** HMRC published the actual UK CBAM rates for January to March 2027 on 17 December 2026: iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55 and hydrogen £9.85 per tonne of CO2e ([HMRC, Rates for the CBAM](https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam)). The figures below are October's illustrative rates (iron and steel £9.69), kept as published. A new rate is set each quarter.
+
 *Update, 21 November 2026: the UK–EU summit of 20 November concluded an agreement to link the UK and EU carbon markets. The UK government says it intends to exempt goods of EU origin from UK CBAM from 1 January 2027; that is not yet law. This piece is as published; see [what changes, and when]({% post_url 2026-11-21-the-carbon-deal-what-changes-for-northern-ireland-and-great-britain %}) and [what the summit agreed]({% post_url 2026-11-21-the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take %}).*
 
 <div class="update-box" role="note" markdown="1">

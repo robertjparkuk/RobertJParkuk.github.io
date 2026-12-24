@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.107.2 — 23 December 2026 (pull request, for Robert to merge): the rest of the site moved to HMRC's January to March 2027 CBAM rates (PATCH)
+
+- HMRC's Q1 2027 UK CBAM rates (17 December 2026): iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55, hydrogen £9.85 per tCO2e. These replace October's illustrative rates (£9.69, £9.79, £8.78, £1.45, £9.24) wherever the site presents a rate as current.
+- Recalculated on the new rates: CBAM Desk worked examples (coil £14,059, CAN £3.29/t), sample review (total about £17,350), UK CBAM Countdown, CBAM Exposure Tracker (headline card, comparison table, worked example, fertiliser row, callout, sources), NI Engineering and Fabrication dashboard (rate bars and CSV), NI Regulatory Horizon item H011 (JSON, CSV and HTML, by hand), Cost Watch reference values and note, Focus on Quarrying page, chart, stub and PDF (clinker £13.41/t), Iron and steel briefing post and both PDFs (plate about £30/t; worked example £9,114), Bolts, brackets and tanks (coil about £34/t; fixings £27 to £72), Focus on Agriculture December news line.
+- Older dated pieces kept as published, with an "Update, 23 December 2026" note giving the new rates and adjusted headline figures: CBAM and CSRD for NI manufacturers (16 Oct), Focus on Agriculture November, Fertiliser (9 Nov), The carbon deal (21 Nov), Carbon borders as industrial policy (24 Nov).
+- Sources pointing to HMRC's 16 October illustrative-rates page stay where they document October's figures.
+
 ### v0.107.1 — 23 December 2026 (pull request, for Robert to merge before 29 December): Focus on Construction moved to HMRC's January to March 2027 CBAM rates, and the "UK CBAM has started" slide and post for 1 January
 
 - HMRC published the UK CBAM rates for 1 January to 31 March 2027 on 17 December (GOV.UK, "Rates for the Carbon Border Adjustment Mechanism (CBAM)"): iron and steel £10.33, aluminium £10.43, cement £9.36 per tCO2e. The 29 December issue used October's illustrative rates (£9.69, £9.79, £8.78).
