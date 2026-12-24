@@ -67,6 +67,6 @@ As at 24 December 2026 the Bill has had its second reading in the Commons. Its c
 
 That is the twelfth. Next Christmas I will mark all twelve in public, right and wrong. Thank you for reading.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. General information, not legal, tax or customs advice; take specialist advice on your own case. Disclosure: I have drafted amendments to this Bill for Lord Moylan. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. General information, not legal, tax or customs advice; take specialist advice on your own case. Disclosure: I have drafted amendments to this Bill. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [All twelve predictions]({{ '/twelve-predictions/' | relative_url }}) · [The second UK–EU summit]({{ '/blog/2026/11/the-second-uk-eu-summit-what-was-agreed-and-what-it-will-take/' | relative_url }}) · [EU law and the Windsor Framework]({{ '/tools/dashboards/eu-law-windsor-framework.html' | relative_url }})

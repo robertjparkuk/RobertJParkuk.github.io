@@ -25,7 +25,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
-### v0.111.0 — 24 December 2026: Twelve Predictions, Days 2 to 12 (MINOR)
+### v0.111.1 — 24 December 2026: Twelve Predictions, Day 12 disclosure line shortened (PATCH)
+
+- Disclosure line shortened, at Robert's request, in the Day 12 post and its screen and print PDFs.
+
+### v0.111.0 — 24 December 2026 (merged 24 December, PR #231): Twelve Predictions, Days 2 to 12 (MINOR)
 
 *Robert, 24 December 2026 (WORK), approved Day 2, Days 3 to 6 and Days 7 to 12, each as "merge and post".*
 
