@@ -40,7 +40,7 @@ The UK generates nearly five times the scrap its steelmakers use. The Steel Stra
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/briefings/steel/defaults.png' | relative_url }}" alt="HMRC default values in tonnes of CO2e per tonne: hot-rolled plate 2.941; other steel articles up to 4.124; cans up to 4.662; steel structures up to 6.523; bolts and screws up to 6.804; gas cylinders up to 6.949; tanks up to 7.050." loading="lazy"><figcaption>HMRC iron and steel default values (16 October 2026, updated 19 November 2026). Check your own codes on GOV.UK.</figcaption></figure>
 
-At HMRC's illustrative iron and steel rate of £9.69 a tonne of CO₂e (16 October 2026), a tonne of imported plate carries about £28 of UK CBAM on default values, and a tonne of tanks or fixings up to about £68. The first real rate is due before 1 January. In the briefing's worked example, verified data from a scrap-based mill cuts the charge on an order of plate by more than two-thirds. For most small importers the bigger cost in 2027 is the registration, records and return.
+At HMRC's iron and steel rate for January to March 2027, £10.33 a tonne of CO₂e (published 17 December 2026), a tonne of imported plate carries about £30 of UK CBAM on default values, and a tonne of tanks or fixings up to about £73. A new rate is set each quarter. In the briefing's worked example, verified data from a scrap-based mill cuts the charge on an order of plate by more than two-thirds. For most small importers the bigger cost in 2027 is the registration, records and return.
 
 ## The rest of the briefing
 

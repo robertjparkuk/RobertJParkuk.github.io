@@ -28,7 +28,7 @@ Firm A, a fictional Co. Antrim fabricator, imports in 2027: £38,000 of structur
 
 ## What it costs
 
-The charge itself is modest in 2027. HMRC's default value for plain hot-rolled coil, not pickled, 4.75 to 10 mm thick (CN 7208 37 00), is 3.314 tCO2e a tonne, including the 10% mark-up. At HMRC's illustrative iron and steel rate of £9.69 (published 16 October 2026), that is about **£32 a tonne**, with little or no carbon price relief. Other hot-rolled coil codes in CN 7208 range from 2.649 to 3.778.
+The charge itself is modest in 2027. HMRC's default value for plain hot-rolled coil, not pickled, 4.75 to 10 mm thick (CN 7208 37 00), is 3.314 tCO2e a tonne, including the 10% mark-up. At HMRC's iron and steel rate for January to March 2027, £10.33 (published 17 December 2026), that is about **£34 a tonne**, with little or no carbon price relief. Other hot-rolled coil codes in CN 7208 range from 2.649 to 3.778.
 
 Fabricated goods carry higher defaults than coil, because more processing sits behind them. On HMRC's tables (16 October 2026, in tCO2e a tonne):
 
@@ -43,7 +43,7 @@ Fabricated goods carry higher defaults than coil, because more processing sits b
 | Aluminium structures | 7610 | 3.987 to 4.847 |
 | Other aluminium articles | 7616 | 4.547 to 5.768 |
 
-So a tonne of imported bolts or brackets could carry roughly £25 to £68 of CBAM at the illustrative rate. The illustrative rate is not the 2027 rate: HMRC publishes the actual rate before each quarter starts. Check your own codes on GOV.UK's default values pages. For most small importers, the registration, records and annual return are the larger burden.
+So a tonne of imported bolts or brackets could carry roughly £27 to £72 of CBAM at the January to March 2027 rate. HMRC sets a new rate for each quarter. Check your own codes on GOV.UK's default values pages. For most small importers, the registration, records and annual return are the larger burden.
 
 ## What to do this month
 
