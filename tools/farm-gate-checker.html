@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+<title>Farm Gate Checker: keep disease off the farm | Robert J. Park</title>
+<meta name="description" content="See the animal disease rules for the stock you keep in Northern Ireland, walk the farm and print your first three jobs, and work out TB, BVD, isolation and slurry dates.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/farm-gate-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Farm Gate Checker for Northern Ireland">
+<meta property="og:description" content="See the animal disease rules for the stock you keep in Northern Ireland, walk the farm and print your first three jobs, and work out TB, BVD, isolation and slurry dates.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/farm-gate-checker.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/social/farm-gate-checker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://robertjpark.co.uk/assets/social/farm-gate-checker.jpg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--bg:#fff;--fg:#1A1A1A;--mut:#574F4C;--panel:#F6F4F2;--line:#CFC7C2;--red:#A61C1C;--btn:#A61C1C;--btnfg:#fff;--ok:#24632F;--warn:#7A4A06;--field:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171413;--fg:#F1ECE9;--mut:#C4BBB7;--panel:#221E1D;--line:#5A504D;--red:#F28A8D;--btn:#A61C1C;--btnfg:#fff;--ok:#8FD09A;--warn:#EDB06B;--field:#171413;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171413;--fg:#F1ECE9;--mut:#C4BBB7;--panel:#221E1D;--line:#5A504D;--red:#F28A8D;--btn:#A61C1C;--btnfg:#fff;--ok:#8FD09A;--warn:#EDB06B;--field:#171413;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.5 'Source Sans 3','Segoe UI',system-ui,sans-serif;padding:24px 16px 48px}
+a{color:var(--red)}
+.wrap,.site-top,.site-foot{max-width:60rem;margin-inline:auto}
+.site-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-decoration:none}
+.brand b{color:var(--red)}
+.site-top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}.site-top nav a{color:var(--mut);text-decoration:none}.site-top nav a:hover{color:var(--red)}
+h1{font-size:clamp(28px,4.5vw,40px);line-height:1.15;margin:0 0 8px}
+h2{font-size:23px;line-height:1.25;margin:0 0 8px}
+h3{font-size:18px;margin:20px 0 6px}
+.lead{color:var(--mut);max-width:46rem;margin:0 0 20px}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:14px 18px 16px;margin:0 0 16px;min-width:0}
+legend{font-weight:700;font-size:18px;padding:0 6px}
+.hint{color:var(--mut);font-size:15px;margin:0 0 10px}
+input[type=search],select{font:inherit;width:100%;max-width:32rem;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--field);color:var(--fg)}
+.list{list-style:none;margin:10px 0 0;padding:0;max-height:19rem;overflow:auto;border:1px solid var(--line);border-radius:6px}
+.list li+li{border-top:1px solid var(--line)}
+.list label,.opts label{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;cursor:pointer}
+.opts label{padding:6px 0}
+.list label:hover{background:var(--panel)}
+input[type=radio],input[type=checkbox]{width:19px;height:19px;flex:none;margin:3px 0 0;accent-color:var(--btn)}
+.code{font:500 14px 'IBM Plex Mono',ui-monospace,monospace;color:var(--mut);display:block}
+.none{padding:12px;color:var(--mut)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 24px}
+button{font:inherit;font-weight:600;border-radius:6px;padding:11px 20px;cursor:pointer;border:2px solid var(--btn);background:var(--btn);color:var(--btnfg)}
+button.alt{background:transparent;color:var(--fg);border-color:var(--mut)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#res:focus{outline:none}
+.verdict{border:1px solid var(--line);border-top:6px solid var(--red);border-radius:8px;padding:18px 20px;margin:0 0 16px;background:var(--panel)}
+.verdict.no{border-top-color:var(--ok)}.verdict.later{border-top-color:var(--warn)}
+.verdict p{margin:0 0 6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:12px 24px;margin:14px 0 0}
+.facts dt{font-size:14px;color:var(--mut)}.facts dd{margin:0;font-weight:600}
+.todo{padding-left:1.3em;margin:0 0 8px}.todo li{margin:0 0 7px}
+.box{border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:16px 0}
+.box h3{margin-top:0}
+textarea{width:100%;min-height:17rem;font:400 15px/1.5 'Source Sans 3',sans-serif;padding:12px;border:1px solid var(--mut);border-radius:6px;background:var(--field);color:var(--fg)}
+.err{color:var(--red);font-weight:600}
+.small{font-size:15px;color:var(--mut)}
+.site-foot{border-top:1px solid var(--line);padding-top:14px;margin-top:36px;font-size:15px;color:var(--mut)}
+[hidden]{display:none!important}
+.sick{border:2px solid var(--red);border-radius:8px;padding:16px 20px;margin:0 0 20px}.sick p{margin:0 0 10px}
+.btn{display:inline-block;background:var(--btn);color:var(--btnfg);font-weight:700;padding:12px 20px;border-radius:6px;text-decoration:none}
+summary{cursor:pointer;font-weight:600;padding:6px 0}h4{font-size:17px;margin:12px 0 4px}
+.opts.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2px 24px}
+.part{border-top:1px solid var(--line);padding-top:22px;margin-top:28px}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:2px 9px;border-radius:4px;border:1.5px solid var(--mut)}.tag.law{background:var(--btn);border-color:var(--btn);color:#fff}.tag.policy{border-color:var(--red);color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:8px;padding:12px 16px}.card h4{margin:0 0 4px}.card p{margin:0 0 6px}.card.old{border:2px dashed var(--warn)}
+.warn{color:var(--warn)}.num{color:var(--red)}
+fieldset.q{padding:10px 14px 12px;margin:0 0 10px}fieldset.q legend{font-size:17px;font-weight:600;float:left;width:100%;padding:0;margin:0 0 8px}fieldset.q .seg{clear:both}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.seg label{position:relative;cursor:pointer}.seg input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:6px;border:1.5px solid var(--mut);border-radius:6px;font-size:16px;line-height:1.2}
+.seg input:checked+span{background:var(--fg);color:var(--bg);border-color:var(--fg);font-weight:700}.seg input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+@media (max-width:30rem){.seg{grid-template-columns:1fr 1fr}}
+#plan:focus{outline:none}.sign,.printonly{display:none}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:16px}.dates .box{margin:0}
+.dates label{display:block;margin:0 0 10px;font-size:16px}input[type=date]{display:block;font:inherit;width:100%;max-width:16rem;padding:9px 12px;margin-top:3px;border:1px solid var(--mut);border-radius:6px;background:var(--field);color:var(--fg)}
+.ans{border-left:5px solid var(--ok);background:var(--panel);padding:10px 14px;margin:8px 0 0}.ans.later{border-color:var(--warn)}.ans.bad{border-color:var(--red)}.ans p{margin:3px 0 0;font-size:16px}
+@media print{.sick,.site-foot,main>section:not(.part),main>fieldset,.lead,#walk,#walkbtns,.part>.hint,#w-h{display:none!important}.sign,.printonly{display:block;margin-top:6px}.verdict{background:#fff;border:0;padding:0}.part{border:0;margin:0;padding:0}.todo li{break-inside:avoid;margin-bottom:12px}}
+@media print{.site-top nav,form,.btns,.noprint{display:none!important}body{font-size:11pt;padding:0}}
+</style>
+<style id="rjp-brand">
+/* Brand: split-circle mark, red #A61C1C and ink #1A1A1A (reverse: #E0484A and white), Source Sans 3 headings */
+.rjp-mark{flex:none;display:block}
+.rjp-mark .r{fill:#A61C1C}.rjp-mark .k{fill:#1A1A1A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rjp-mark .r{fill:#E0484A}:root:not([data-theme="light"]) .rjp-mark .k{fill:#FFFFFF}}
+:root[data-theme="dark"] .rjp-mark .r{fill:#E0484A}:root[data-theme="dark"] .rjp-mark .k{fill:#FFFFFF}
+h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
+</style>
+</head>
+<body>
+<header class="site-top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><svg class="rjp-mark" width="25" height="30" viewBox="0 0 100 120" aria-hidden="true" focusable="false"><path class="r" d="M53.67 10C26.05 10 3.67 32.39 3.67 60s22.38 50 50 50v-8.67C30.84 101.33 12.33 82.83 12.33 60S30.84 18.67 53.67 18.67Z"/><path class="k" d="M60 97c20.43 0 37-16.57 37-37S80.43 23 60 23v8.67c15.65 0 28.33 12.68 28.33 28.33S75.65 88.33 60 88.33Z"/><path class="r" d="M56 115h2V5.33h-2Z"/></svg>Robert J. <b>Park</b> · Tools</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+<main class="wrap">
+<h1>Farm Gate Checker</h1>
+<p class="lead">For anyone in Northern Ireland who keeps animals, from a dairy herd to four hens. See the disease rules for your stock, walk the farm and print your first three jobs, and work out the dates. Rules and advice as at <span id="checked">25 December 2026</span>. Nothing you enter leaves your device, and nothing is saved.</p>
+
+<section class="sick" aria-labelledby="sick-h"><h2 id="sick-h">Is an animal sick now?</h2>
+<p>Keep it in and apart, move nothing on or off the farm, and ring. You do not need proof.</p>
+<p class="ring"><a class="btn" href="tel:+443002007840">Ring DAERA: 0300 200 7840</a> <span>or your own vet</span></p>
+<details><summary>Signs to look for</summary><div id="signs"></div><p class="small">One sign alone may be something ordinary. Some infected animals look perfectly well. Your vet decides, not this page.</p></details></section>
+
+<fieldset><legend>1. What do you keep?</legend><div class="opts two" id="animals"></div></fieldset>
+
+<section aria-labelledby="r-h"><h2 id="r-h">2. The rules for your animals</h2><p class="small" id="rulecount" role="status"></p><div id="rules"></div></section>
+
+<section aria-labelledby="w-h" class="part"><h2 id="w-h">3. Walk the farm</h2>
+<p class="hint">Take your phone round the yard. Be honest: nobody else sees it.</p>
+<div id="walk"></div>
+<div class="btns" id="walkbtns" hidden><button type="button" id="go">Show my first three jobs</button><button type="button" class="alt" id="again">Start again</button></div>
+<div id="plan" tabindex="-1" aria-live="polite"></div></section>
+
+<section aria-labelledby="d-h" class="part noprint"><h2 id="d-h">4. Work out a date</h2>
+<div class="dates" id="dates">
+<div class="box"><h3>TB: will her pregnancy count?</h3><p class="hint">Fill in either date, or both.</p>
+<label>Vet examined her on <input type="date" id="d-exam"></label><label>Valuation is on <input type="date" id="d-val"></label><label>Due to calve on (optional) <input type="date" id="d-due"></label><div id="o-tb" role="status"></div></div>
+<div class="box"><h3>Isolation: when can they join the rest?</h3><label>Arrived or came home on <input type="date" id="d-in"></label><div id="o-iso" role="status"></div></div>
+<div class="box"><h3>BVD: how long is the hold?</h3><label>Last positive animal left on <input type="date" id="d-bvd"></label><div id="o-bvd" role="status"></div></div>
+<div class="box"><h3>Slurry: when can cattle graze?</h3><label>Spread on <input type="date" id="d-sl"></label><div id="o-sl" role="status"></div></div>
+</div></section>
+
+<section class="box noprint"><h3>About this checker</h3>
+<p>A guide, not veterinary or legal advice. Your vet and DAERA come first. It covers the main rules for common farm animals and leaves out others, such as movement standstills, cross-compliance and the detail of the nutrient rules. Each entry links to its source. An entry that is likely to change shows a warning once its recheck date has passed.</p>
+<p>Main sources: DAERA, AFBI, GOV.UK and, for one slurry interval, the TB Hub in Great Britain. AFBI’s guidance is not dated.</p>
+<p>AI was used to lay out this tool and to generate leads from the consultant’s research, knowledge and questioning; the rules were checked against the official sources listed.</p></section>
+<p class="noprint">Related: <a href="/focus-on/">Focus on Agriculture</a> · <a href="/tools/farm-data-checker/">Farm Carbon Data Checker</a> · <a href="/tools/slurry-to-gas.html">Slurry to gas</a></p>
+</main>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Checked on 25 December 2026. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<script src="/assets/js/farm-gate-checker.js"></script>
+</body>
+</html>

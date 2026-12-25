@@ -43,6 +43,12 @@
       extra:
         - title: "Focus on Agriculture, October 2026"
           url: /blog/focus-on-agriculture-october-2026/
+    - title: "Farm Gate Checker"
+      cta: "Open the Farm Gate Checker"
+      page: /tools/farm-gate-checker.html
+      thumb: /assets/tools/farm-gate-checker.jpg
+      summary: "For anyone in Northern Ireland who keeps animals, from a dairy herd to four hens. See the disease rules for your stock, walk the farm and print your first three jobs, and work out TB, BVD, isolation and slurry dates."
+      meta: "Checker · rules as at 25 December 2026"
     - title: "Which EU rules apply to me?"
       cta: "Open Which EU rules apply to me?"
       page: /tools/which-eu-rules-apply.html
