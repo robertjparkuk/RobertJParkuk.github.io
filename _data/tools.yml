@@ -101,6 +101,26 @@
       extra:
         - title: "NI Biomethane and Nutrients dashboard"
           url: /tools/dashboards/ni-biomethane-nutrients.html
+    - title: "Data Centre Calculator"
+      cta: "Open the Data Centre Calculator"
+      page: /tools/data-centre-calculator.html
+      thumb: /assets/tools/data-centre-calculator.jpg
+      summary: "Megawatts in; GWh a year, share of Northern Ireland's electricity use and peak, the renewable share after it connects, carbon on the all-island SEM factor and water out. Presets for the Kilroot and Foyle proposals."
+      meta: "Calculator · your figures stay in your browser · checked 25 December 2026"
+      extra_label: "Read with"
+      extra:
+        - title: "Heat-reuse matcher"
+          url: /tools/heat-reuse-matcher.html
+    - title: "Heat-reuse Matcher"
+      cta: "Open the Heat-reuse Matcher"
+      page: /tools/heat-reuse-matcher.html
+      thumb: /assets/tools/heat-reuse-matcher.jpg
+      summary: "What could a data centre's waste heat warm? Match it to a heat network, a biomethane hub, a pool or greenhouses, and see whether a heat pump is needed, its electricity, homes served and gas saved."
+      meta: "Calculator · your figures stay in your browser · checked 25 December 2026"
+      extra_label: "Read with"
+      extra:
+        - title: "Slurry to Gas"
+          url: /tools/slurry-to-gas.html
     - title: "Peat Checker"
       cta: "Open the Peat Checker"
       page: /tools/peat-checker.html

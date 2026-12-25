@@ -32,6 +32,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New post *Data centres: power, heat and place*, dated Wednesday 6 January 2027 06:30, with a 25-page briefing (screen and print PDFs in `assets/briefings/`), six infographics in `assets/briefings/data-centres/` and a headline slide until 20 January 2027.
 - Short links `/go/datacentres/` (LinkedIn) and `/go/datacentres-x/` (X), and share image `assets/social/data-centres.jpg` (no photo).
 - Statuses checked 23 December 2026. Left open and said so in the briefing: whether the EU data centre reporting rules reach Northern Ireland under the Windsor Framework.
+- **25 December 2026 update** (Robert: "Let's do a deep 2-panel review of this briefing and link it back into energy posts…"): two review panels' corrections applied; briefing now 31 pages with new pages on the all-island and GB grids, wind turned down, heat and biomethane, who decides in NI, and demand to 2035. Six more infographics in the post, links to earlier energy, grid, biomethane, council-plan and carbon-budget posts. Two new tools, `/tools/data-centre-calculator.html` and `/tools/heat-reuse-matcher.html`, added to `_data/tools.yml` and `_data/static_pages.yml` with thumbnails; their "Read the briefing" button appears from 6 January 06:30. Statuses checked 25 December 2026.
 
 ### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
 

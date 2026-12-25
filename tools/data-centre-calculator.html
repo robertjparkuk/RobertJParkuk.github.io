@@ -1,0 +1,190 @@
+---
+layout: null
+permalink: /tools/data-centre-calculator.html
+---
+{%- assign dc_t = site.time | date: '%Y%m%d%H%M' | plus: 0 -%}{%- if dc_t >= 202701060630 -%}{%- assign dc_live = true -%}{%- endif -%}
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data centre calculator: what would it mean for Northern Ireland?</title>
+<meta name="description" content="Turn a data centre's size into GWh a year, its share of Northern Ireland's electricity use and peak, the renewable share after it connects, tonnes of CO2 on the all-island SEM factor, and water. By Robert J. Park.">
+<link rel="canonical" href="https://robertjpark.co.uk/tools/data-centre-calculator.html">
+<meta property="og:title" content="Data centre calculator for Northern Ireland">
+<meta property="og:description" content="Megawatts in; GWh, share of NI demand, carbon on the SEM factor and water out. Working shown.">
+<meta property="og:url" content="https://robertjpark.co.uk/tools/data-centre-calculator.html">
+<meta property="og:image" content="https://robertjpark.co.uk/assets/social/data-centres.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--paper:#FFFFFF;--ink:#1A1A1A;--muted:#5F5856;--rule:#DDD6D2;--tint:#F6F4F2;--red:#A61C1C;
+  --display:'Source Sans 3','Segoe UI',system-ui,sans-serif;--body:'Source Sans 3','Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#171413;--ink:#F1ECE9;--muted:#B3AAA6;--rule:#3A3332;--tint:#221E1D;--red:#E0484A;color-scheme:dark}}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;padding:24px max(16px,env(safe-area-inset-left,0px)) 48px}
+.wrap{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:26px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.brand b{color:var(--red)}
+.top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}.top nav a{color:var(--muted);text-decoration:none}
+a{color:var(--red)}
+h1{font-family:var(--display);font-size:clamp(32px,5vw,50px);line-height:1.05;margin:8px 0 0}
+h2{font-family:var(--display);font-size:clamp(23px,3vw,31px);line-height:1.1;margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0}
+.lede{margin:0;color:var(--muted);max-width:68ch;font-size:19px}
+.sec{display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--ink);padding-top:18px}
+.note{font-size:14.5px;color:var(--muted);max-width:78ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:16px}
+fieldset{border:1px solid var(--rule);border-radius:8px;padding:14px 16px;margin:0;display:flex;flex-direction:column;gap:12px}
+legend{font-weight:700;padding:0 6px}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+label small{font-weight:400;color:var(--muted)}
+input[type=number]{font:inherit;padding:8px 10px;border:2px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);width:100%;max-width:14rem}
+.chk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}.chk input{margin-top:5px;accent-color:var(--red);width:18px;height:18px;flex:none}
+.radio{display:flex;gap:18px;flex-wrap:wrap}.radio label{flex-direction:row;align-items:center;gap:8px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:12px}
+select{font:inherit;padding:8px 10px;border:2px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);max-width:22rem}
+.presets{display:flex;gap:8px;flex-wrap:wrap}.presets button{font:inherit;font-size:14px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:6px;padding:5px 10px;cursor:pointer}.presets button:hover{border-color:var(--red);color:var(--red)}
+.bar{height:14px;background:var(--rule);border-radius:3px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--red)}
+.tile{background:var(--tint);border-top:4px solid var(--red);padding:12px 14px;border-radius:6px}
+.tile b{display:block;font-family:var(--display);font-size:30px;line-height:1.1}
+.tile span{font-size:14px;color:var(--muted)}
+.work{background:var(--tint);border-radius:8px;padding:14px 16px;font-family:var(--mono);font-size:14px;white-space:pre-wrap;margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cta{border:2px solid var(--ink);border-radius:8px;padding:16px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.btn{display:inline-block;font-weight:700;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff;padding:8px 14px;border-radius:6px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.small{font-size:14px;color:var(--muted)}
+@media print{.top nav,.cta{display:none}}
+</style>
+
+<style id="rjp-brand">
+/* Brand: split-circle mark, red #A61C1C and ink #1A1A1A (reverse: #E0484A and white), Source Sans 3 headings */
+.rjp-mark{flex:none;display:block}
+.rjp-mark .r{fill:#A61C1C}.rjp-mark .k{fill:#1A1A1A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rjp-mark .r{fill:#E0484A}:root:not([data-theme="light"]) .rjp-mark .k{fill:#FFFFFF}}
+:root[data-theme="dark"] .rjp-mark .r{fill:#E0484A}:root[data-theme="dark"] .rjp-mark .k{fill:#FFFFFF}
+h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/" aria-label="Robert J. Park home"><picture style="display:flex"><source srcset="/assets/tools-mark-reverse.svg" media="(prefers-color-scheme: dark)"><svg class="rjp-mark" width="25" height="30" viewBox="0 0 100 120" aria-hidden="true" focusable="false"><path class="r" d="M53.67 10C26.05 10 3.67 32.39 3.67 60s22.38 50 50 50v-8.67C30.84 101.33 12.33 82.83 12.33 60S30.84 18.67 53.67 18.67Z"/><path class="k" d="M60 97c20.43 0 37-16.57 37-37S80.43 23 60 23v8.67c15.65 0 28.33 12.68 28.33 28.33S75.65 88.33 60 88.33Z"/><path class="r" d="M56 115h2V5.33h-2Z"/></svg></picture>Robert J. <b>Park</b> · Tools</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/dashboards/">Dashboards</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav>
+</header>
+
+<div>
+<p class="eyebrow">Free tool · Northern Ireland · first estimate only</p>
+<h1>Data centre calculator</h1>
+<p class="lede">What would a data centre of a given size mean for Northern Ireland's grid, carbon and water? Pick a preset or enter your own figures. Nothing you type leaves your browser.</p>
+</div>
+
+<section class="sec" aria-labelledby="h-in">
+<h2 id="h-in">1. The site</h2>
+<div class="presets" aria-label="Presets">
+ <button type="button" data-p="300,mec,1.3,80,0.2">Kilroot proposal (300 MW grid capacity)</button>
+ <button type="button" data-p="100,it,1.3,80,0.2">Foyle Port (100 MW)</button>
+ <button type="button" data-p="10,it,1.25,70,0.05">Regional AI site (10 MW)</button>
+ <button type="button" data-p="1,it,1.5,60,0.0">Council or hospital server room (1 MW)</button>
+</div>
+<form id="f" class="grid" onsubmit="return false">
+<fieldset>
+ <legend>Size</legend>
+ <label>Megawatts <input id="mw" type="number" min="0" step="0.1" value="100" inputmode="decimal"></label>
+ <div class="radio" role="radiogroup" aria-label="What the megawatts measure">
+  <label><input type="radio" name="basis" value="it" checked> IT load</label>
+  <label><input type="radio" name="basis" value="mec"> Grid capacity (whole site)</label>
+ </div>
+ <label>PUE <small>whole-site energy ÷ IT energy; England's draft policy expects 1.3</small><input id="pue" type="number" min="1" max="3" step="0.01" value="1.3" inputmode="decimal"></label>
+ <label>Average load, % <small>sites ramp up over years and rarely run flat out</small><input id="load" type="number" min="1" max="100" step="1" value="80" inputmode="numeric"></label>
+</fieldset>
+<fieldset>
+ <legend>Carbon and water</legend>
+ <label>Grid factor
+  <select id="fac">
+   <option value="0.163" selected>SEM average 2024: 0.163 kg CO₂/kWh (location-based)</option>
+   <option value="0.223">SEM average 2023: 0.223</option>
+   <option value="0.341">SEM residual mix 2024: 0.341 (market-based, no contracts)</option>
+   <option value="0.37">Marginal gas, about 0.37 (author's estimate)</option>
+   <option value="0.177">UK DESNZ 2025: 0.177 (not for NI sites)</option>
+  </select></label>
+ <label>WUE, litres per kWh of IT energy <small>0 for closed loops; 0.2 to 0.3 a typical average; evaporative sites more</small><input id="wue" type="number" min="0" max="5" step="0.01" value="0.2" inputmode="decimal"></label>
+ <label class="chk"><input id="newren" type="checkbox"> New renewables matched to 80% of its demand, as Ireland now requires</label>
+</fieldset>
+</form>
+</section>
+
+<section class="sec" aria-labelledby="h-out" aria-live="polite">
+<h2 id="h-out">2. What it means</h2>
+<div class="out">
+ <div class="tile"><b id="o_gwh">–</b><span>GWh a year, whole site</span></div>
+ <div class="tile"><b id="o_share">–</b><span>of NI's electricity use (8,869 GWh a year)</span><div class="bar"><i id="b_share"></i></div></div>
+ <div class="tile"><b id="o_peak">–</b><span>of NI's 1,498 MW peak, at full site load</span><div class="bar"><i id="b_peak"></i></div></div>
+ <div class="tile"><b id="o_ren">–</b><span>NI renewable share after it connects (50% today)</span></div>
+ <div class="tile"><b id="o_co2">–</b><span>tonnes of CO₂ a year at the chosen factor</span></div>
+ <div class="tile"><b id="o_water">–</b><span>million litres of water a day on average (NI Water supplies about 605)</span></div>
+ <div class="tile"><b id="o_heat">–</b><span>GWh of heat a year, nearly all IT energy, mostly wasted today</span></div>
+ <div class="tile"><b id="o_ie">–</b><span>of what Ireland's data centres used in 2025 (7,663 GWh)</span></div>
+</div>
+<pre class="work" id="work"></pre>
+<p class="note">The 80% renewables target for 2030 is in the Climate Change Act (Northern Ireland) 2022. Grid capacity (maximum import capacity) is a ceiling: real demand is usually lower. Use the heat figure in the <a href="/tools/heat-reuse-matcher.html">heat-reuse matcher</a>.</p>
+</section>
+
+<section class="sec" aria-labelledby="h-src">
+<h2 id="h-src">3. Sources</h2>
+<ul class="note">
+<li>NI electricity use, 8,869 GWh (gross final consumption, 12 months to September 2026) and 50% renewable: <a href="https://www.economy-ni.gov.uk/articles/electricity-consumption-and-renewable-generation-statistics">DfE, 3 December 2026</a>.</li>
+<li>NI transmission peak 1,498 MW, 8 January 2025: SONI, All-Island Resource Adequacy Assessment 2026–2035.</li>
+<li>SEM factors: <a href="https://www.semcommittee.com/files/semcommittee/2025-11/sem-fuel-mix-disclosure-and-co2-emissions-report-2024.pdf">SEM Committee fuel mix disclosure 2024</a> (SEM-25-060, 14 November 2025). Use the SEM factor, not the GB one, for NI sites.</li>
+<li>Ireland's data centres, 7,663 GWh in 2025: <a href="https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/">CSO, July 2026</a>.</li>
+<li>NI Water supply about 605 million litres a day: NI Water to Derry City and Strabane council, October 2026 (as reported).</li>
+</ul>
+</section>
+<section class="sec" aria-labelledby="h-next">
+<h2 id="h-next">Read more</h2>
+<div class="cta">
+ <div><b>Data centres: power, heat and place.</b> A 31-page briefing on the grid, water, carbon, heat, biomethane and who decides in Northern Ireland.</div>
+ <div style="display:flex;gap:10px;flex-wrap:wrap">{% if dc_live %}<a class="btn" href="/blog/2027/01/data-centres-power-heat-and-place/">Read the briefing</a>{% endif %}<a class="btn ghost" href="/assets/briefings/data-centres-power-heat-and-place-2026-12.pdf">Briefing (PDF)</a><a class="btn ghost" href="/tools/heat-reuse-matcher.html">Heat-reuse matcher</a><a class="btn ghost" href="/contact/">Book a free first call</a></div>
+</div>
+<p class="small">General information and a first estimate only; not engineering, planning, legal or investment advice. AI was used to lay out this page and check the arithmetic; figures were checked against the sources listed. Checked 25 December 2026. Robert J. Park · Environment · Carbon · Public Affairs · <a href="/contact/">Contact</a></p>
+</section>
+</div>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},NI=8869,PEAK=1498,REN=4435,IE=7663,WAT=605;
+  function n(v,d){return (+v).toLocaleString('en-GB',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+  function val(i){var v=parseFloat($(i).value);return isFinite(v)&&v>=0?v:0}
+  function upd(){
+    var mw=val('mw'),pue=Math.max(1,val('pue')),ld=Math.min(100,val('load'))/100,fac=parseFloat($('fac').value),wue=val('wue');
+    var it=document.querySelector('input[name=basis]:checked').value==='it';
+    var siteMax=it?mw*pue:mw, itMax=it?mw:mw/pue;
+    var siteGWh=siteMax*ld*8.76, itGWh=itMax*ld*8.76;
+    var ren=REN+($('newren').checked?0.8*siteGWh:0), share=siteGWh/NI, peak=siteMax/PEAK, renAfter=ren/(NI+siteGWh);
+    var co2=siteGWh*fac*1000*($('newren').checked?1:1), water=itGWh*1e6*wue/365/1e6;
+    $('o_gwh').textContent=n(siteGWh, siteGWh<10?1:0);
+    $('o_share').textContent=n(share*100,1)+'%'; $('b_share').style.width=Math.min(100,share*100)+'%';
+    $('o_peak').textContent=n(peak*100,1)+'%'; $('b_peak').style.width=Math.min(100,peak*100)+'%';
+    $('o_ren').textContent=n(renAfter*100,0)+'%';
+    $('o_co2').textContent=n(Math.round(co2/100)*100);
+    $('o_water').textContent=n(water, water<1?2:1);
+    $('o_heat').textContent=n(itGWh, itGWh<10?1:0);
+    $('o_ie').textContent=n(siteGWh/IE*100,1)+'%';
+    $('work').textContent=
+      'Site load at full output: '+n(siteMax,1)+' MW'+(it?' ('+n(mw,1)+' MW IT × PUE '+pue+')':' (grid capacity)')+'\n'+
+      'Energy: '+n(siteMax,1)+' MW × '+n(ld*100)+'% × 8,760 h = '+n(siteGWh,1)+' GWh a year\n'+
+      'Share of NI use: '+n(siteGWh,1)+' ÷ 8,869 = '+n(share*100,1)+'%\n'+
+      'Renewable share: '+n(ren)+' ÷ ('+n(NI)+' + '+n(siteGWh)+') = '+n(renAfter*100,1)+'%'+($('newren').checked?' (with new renewables equal to 80% of the site)':'')+'\n'+
+      'Carbon: '+n(siteGWh,1)+' GWh × '+fac+' kg/kWh = '+n(co2)+' t CO2 (location-based unless you chose the residual mix)\n'+
+      'Water: '+n(itGWh,1)+' GWh IT × '+wue+' L/kWh ÷ 365 = '+n(water,2)+' million litres a day on average; hot days run higher';
+  }
+  document.querySelectorAll('.presets button').forEach(function(b){b.addEventListener('click',function(){
+    var p=b.dataset.p.split(',');$('mw').value=p[0];document.querySelector('input[name=basis][value='+p[1]+']').checked=true;$('pue').value=p[2];$('load').value=p[3];$('wue').value=p[4];upd();});});
+  $('f').addEventListener('input',upd);$('f').addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
