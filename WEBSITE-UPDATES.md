@@ -29,10 +29,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 *Robert, 15 December 2026 (WORK): asked for a briefing on mining in Northern Ireland and the Republic, with a feature on the Dalradian mine and its neighbour across the border. 23 December 2026: "Lets finish off ... mining".*
 
-- New post *Gold in the hills: mining on the island of Ireland*, dated Wed 13 January 2027 06:30, with a 20-page briefing (screen and print PDFs) and a headline slide until 27 January 2027.
+- New post *Gold in the hills: mining on the island of Ireland*, dated Wed 13 January 2027 06:30, with a 22-page briefing (screen and print PDFs) and a headline slide until 27 January 2027.
 - Five infographics in `assets/briefings/mining/` (map, process, routes, metal flow, timeline), share image `assets/social/gold-in-the-hills.jpg`.
 - Short links `/go/mining/` (LinkedIn) and `/go/mining-x/` (X).
 - All 46 sources tested on 16 December 2026; planning status re-checked 23 December 2026 (PAC page unchanged since 12 November; reports due by end February 2028).
+- 25 December 2026, after a two-panel review (Robert, 25 Dec: "Do a deep 2-panel review"): briefing now 22 pages. Corrected the grade (reserve 6.45 g/t, not an implied 12.5), Pallas Green, Conroy's trends, cobalt, the copper/CBAM note and who decides (Executive test from the 2024 Islandmagee ruling); added the Wheaton stream, a page on what the island digs and its growth areas, a page on which minerals cross the carbon border (Q1 2027 rates), a who-decides flow, and cross-links to Terra Firma, contaminated land and Focus on Quarrying. Six new infographics.
 
 ### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
 
