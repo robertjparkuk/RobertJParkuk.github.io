@@ -33,7 +33,8 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 - Replaced "HMRC has not yet answered" with the position already on the CBAM Desk: HM Treasury had made no regulations excluding Union goods entering Northern Ireland, and who the importer is depends on the circumstances. Whether a load counts is still described as a customs question.
 - Changed in the 1 January post (UK CBAM has started), the December and January CBAM slides on the home page, and Bolts, brackets and tanks.
-- Other pages still carrying the old wording: CBAM and CSRD (16 October), The 2027 CBAM horizon, Focus on Construction, the CBAM Exposure Tracker and the Friday Scramble page.
+- Same correction in CBAM and CSRD (16 October), The 2027 CBAM horizon, Focus on Construction and Focus on Timber (pages, screen and print PDFs), Focus on Engineering (page), the CBAM Exposure Tracker and the Friday Scramble page.
+- Left as published: the PDFs of Focus on Engineering (3 December) and Friday Scramble issue 1 (18 December), and the 5 November note in Focus on Metals.
 
 ### v0.111.0 — 24 December 2026 (merged 24 December, PR #231): Twelve Predictions, Days 2 to 12 (MINOR)
 

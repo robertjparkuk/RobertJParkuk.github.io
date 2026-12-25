@@ -150,7 +150,7 @@ image: /assets/og-image.jpg
 
   <article class="card">
     <h3><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-steel"/></svg></span>Two weeks to UK CBAM</h3>
-    <p>The UK carbon border charge starts on <strong>1 January 2027</strong> for iron and steel, aluminium, cement, fertilisers and hydrogen. The UK intends to exempt EU-origin goods; that is not yet law. Whether a load from the Republic into Northern Ireland counts is a customs question HMRC has not yet answered.</p>
+    <p>The UK carbon border charge starts on <strong>1 January 2027</strong> for iron and steel, aluminium, cement, fertilisers and hydrogen. The UK intends to exempt EU-origin goods; that is not yet law. Whether a load from the Republic into Northern Ireland counts is a customs question that depends on the circumstances. HMRC said on 3 December 2026 that no regulations exclude such goods. Take customs advice.</p>
     <p class="src">Status at 18 Dec 2026 · <a href="{{ '/cbam-desk/' | relative_url }}">CBAM Desk</a></p>
   </article>
 
