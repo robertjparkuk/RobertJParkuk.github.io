@@ -25,6 +25,22 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.112.1 — 26 December 2026 (pull request, for Robert to merge): Island Minerals Map, HMRC wording (PATCH)
+
+- Two lines on goods from the Republic still said HMRC "has not yet answered". They now match the v0.111.3 correction.
+
+### v0.112.0 — 25 December 2026 (pull request, for Robert to merge): Farm Gate Checker (MINOR)
+
+- New tool `/tools/farm-gate-checker.html` (rules, questions and date sums in `assets/js/farm-gate-checker.js`), the companion to Focus on Agriculture, January 2027 (farm biosecurity). Four parts: what to do about a sick animal, with signs and the DAERA number; the rules for the animals you tick, each labelled law, DAERA policy or advice, with its source; a farm walk that prints a job list; and date helpers for TB pregnancy examinations, isolation, BVD holds and slurry.
+- No score and no "safe" result. Nothing is stored or sent. Entries likely to change carry a recheck date, after which the page tells the reader to check DAERA (bird housing: 31 January 2027).
+- Added to the Tools page and the site index, with thumbnail and share image.
+- To re-check: DAERA's pages differ on whether the 41-week BVD hold runs from removal of the last positive or 21 days later. The tool shows both.
+
+### v0.111.4 — 26 December 2026: Saints or Sinners: Brazil, correction on HMRC's regional method (PATCH)
+
+- Post and both PDFs (page 5): HMRC credits regional trade by where the importing business's employees are, not by the importer's address. Dated correction note added to the post. No figures changed.
+- Source: HMRC, Regional trade in goods statistics methodology, section 2.5.
+
 ### v0.111.2 — 25 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 25 December (PATCH)
 
 - `data/dashboards/ni-consultations/consultations.json`: 7 consultations added (C479–C485; 483 in all): DAERA draft fourth River Basin Management Plan 2028–2033 (high, closes 21 Jun 2027); DfI E-Scooter Policy call for evidence (closes 2 Mar 2027); DfI Parking Places (Disabled Persons' Vehicles) (Amendment) Order 2027 (closes 31 Dec 2026); Irish Language Commissioner draft standards of best practice (closes 22 Mar 2027); DfC Eligible Loan Deduction Scheme (upcoming, 13 Jan to 6 Apr 2027); Ards and North Down renaming of Marine Gardens, Bangor, and naming of the Portavogie War Memorial square (both close 17 Jan 2027; dates unverified). 14 rolled to closed – awaiting response by closing date (C005–C010, C391, C396, C398, C402, C413, C439, C458, C476). 3 responses recorded: C066 heat networks (DfE, 9 Dec 2026), C260 protection of the water environment (DAERA, 10 Apr 2026) and C301 NICCAP3 (DAERA, 30 Oct 2025). C007 opening date added (28 Sep 2026).
@@ -34,6 +50,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 ### v0.111.1 — 24 December 2026: Twelve Predictions, Day 12 disclosure line shortened (PATCH)
 
 - Disclosure line shortened, at Robert's request, in the Day 12 post and its screen and print PDFs.
+
+### v0.111.3 — 25 December 2026 (pull request, for Robert to merge before 1 January): HMRC's 3 December reply on goods from the Republic (PATCH)
+
+- Replaced "HMRC has not yet answered" with the position already on the CBAM Desk: HM Treasury had made no regulations excluding Union goods entering Northern Ireland, and who the importer is depends on the circumstances. Whether a load counts is still described as a customs question.
+- Changed in the 1 January post (UK CBAM has started), the December and January CBAM slides on the home page, and Bolts, brackets and tanks.
+- Same correction in CBAM and CSRD (16 October), The 2027 CBAM horizon, Focus on Construction and Focus on Timber (pages, screen and print PDFs), Focus on Engineering (page), the CBAM Exposure Tracker and the Friday Scramble page.
+- Left as published: the PDFs of Focus on Engineering (3 December) and Friday Scramble issue 1 (18 December), and the 5 November note in Focus on Metals.
 
 ### v0.111.0 — 24 December 2026 (merged 24 December, PR #231): Twelve Predictions, Days 2 to 12 (MINOR)
 
@@ -51,6 +74,17 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New post for 25 December, 00:01, *Belfast's ticket to the Moon* (Space), with a 6-page PDF (screen and print), share image and home-page slide until 6 January.
 - Short links `/go/12p/`, `/go/12p-x/` (series), `/go/12p-space/`, `/go/12p-space-x/` (Day 1). Site index updated.
 - Facts checked on 24 December 2026. Secondary sources are labelled in the piece. Not found: any record of the NASA Authorization Act 2026 being signed.
+
+### v0.108.0 — 23 December 2026 (pull request, for Robert to merge): Gold in the hills, the mining briefing
+
+*Robert, 15 December 2026 (WORK): asked for a briefing on mining in Northern Ireland and the Republic, with a feature on the Dalradian mine and its neighbour across the border. 23 December 2026: "Lets finish off ... mining".*
+
+- New post *Gold in the hills: mining on the island of Ireland*, dated Wed 13 January 2027 06:30, with a 22-page briefing (screen and print PDFs) and a headline slide until 27 January 2027.
+- Five infographics in `assets/briefings/mining/` (map, process, routes, metal flow, timeline), share image `assets/social/gold-in-the-hills.jpg`.
+- Short links `/go/mining/` (LinkedIn) and `/go/mining-x/` (X).
+- All 46 sources tested on 16 December 2026; planning status re-checked 23 December 2026 (PAC page unchanged since 12 November; reports due by end February 2028).
+- 25 December 2026, after a two-panel review (Robert, 25 Dec: "Do a deep 2-panel review"): briefing now 22 pages. Corrected the grade (reserve 6.45 g/t, not an implied 12.5), Pallas Green, Conroy's trends, cobalt, the copper/CBAM note and who decides (Executive test from the 2024 Islandmagee ruling); added the Wheaton stream, a page on what the island digs and its growth areas, a page on which minerals cross the carbon border (Q1 2027 rates), a who-decides flow, and cross-links to Terra Firma, contaminated land and Focus on Quarrying. Six new infographics.
+- 26 December 2026: new tool, Island Minerals Map (/tools/island-minerals-map.html), on Robert's choice: 19 mines, quarries, cement works, prospects, critical minerals areas and storage sites, North and South, each with minerals, status, CBAM status and links. Listed under Maps and trackers.
 
 ### v0.107.2 — 23 December 2026 (pull request, for Robert to merge): the rest of the site moved to HMRC's January to March 2027 CBAM rates (PATCH)
 

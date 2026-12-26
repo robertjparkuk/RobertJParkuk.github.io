@@ -73,7 +73,7 @@ This is where the series earns its keep. Customs records log the country goods w
 
 Three limits on these figures:
 - SITC 08 covers all animal feed, not only soya meal, and HMRC does not publish product detail by region.
-- HMRC assigns regional trade to the address of the importing business. Feed bought for NI farms by a firm registered in Great Britain is counted elsewhere.
+- HMRC credits regional trade to the places where the importing business has its employees. Feed bought for NI farms by a firm with staff only in Great Britain is counted there.
 - Feed moving from Great Britain to Northern Ireland is not in these figures at all.
 
 ## Argentina: the neighbour in the numbers
@@ -111,6 +111,8 @@ Not on the evidence. The EU's new Mercosur beef quota is about 1.5% of EU beef p
 ## How the figures were built
 
 HMRC overseas trade statistics and regional trade statistics were queried through HMRC's uktradeinfo API on 15 December 2026, for calendar 2025, imports from EU and non-EU countries, by net mass and value. Ireland's imports came from Eurostat Comext (dataset DS-045409, HS 2304, 3102 and 3105). The raw queries and results are kept with the working files and can be shared on request. The "behind Ireland" reading combines the two sets and is an estimate, not a measured flow.
+
+*Corrected 26 December 2026: an earlier version said HMRC assigns regional trade by the importer's address. It goes by where the business's employees are ([HMRC, regional trade methodology](https://www.gov.uk/government/statistics/overseas-trade-statistics-methodologies/regional-trade-in-goods-statistics-methodology)). No figures changed.*
 
 *Photo: from the site's own library. Not legal, tax or customs advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 

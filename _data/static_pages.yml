@@ -177,6 +177,10 @@
   url: /tools/farm-data-checker/
   description: 'A free checklist for Northern Ireland farms: which records a Scope 1, 2 and 3 carbon report needs, where to find each one, and the gaps to fill first.'
 - section: Tools
+  title: Farm Gate Checker
+  url: /tools/farm-gate-checker.html
+  description: 'See the animal disease rules for the stock you keep in Northern Ireland, walk the farm and print your first three jobs, and work out TB, BVD, isolation and slurry dates.'
+- section: Tools
   title: Future technologies map
   url: /tools/future-technologies.html
   description: 169 environmental and energy technologies that people are working on today, many in Northern Ireland, in an interactive dependency map with a short sourced article on each.
