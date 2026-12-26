@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.112.0 — 25 December 2026 (pull request, for Robert to merge): Farm Gate Checker (MINOR)
+
+- New tool `/tools/farm-gate-checker.html` (rules, questions and date sums in `assets/js/farm-gate-checker.js`), the companion to Focus on Agriculture, January 2027 (farm biosecurity). Four parts: what to do about a sick animal, with signs and the DAERA number; the rules for the animals you tick, each labelled law, DAERA policy or advice, with its source; a farm walk that prints a job list; and date helpers for TB pregnancy examinations, isolation, BVD holds and slurry.
+- No score and no "safe" result. Nothing is stored or sent. Entries likely to change carry a recheck date, after which the page tells the reader to check DAERA (bird housing: 31 January 2027).
+- Added to the Tools page and the site index, with thumbnail and share image.
+- To re-check: DAERA's pages differ on whether the 41-week BVD hold runs from removal of the last positive or 21 days later. The tool shows both.
+
 ### v0.111.1 — 24 December 2026: Twelve Predictions, Day 12 disclosure line shortened (PATCH)
 
 - Disclosure line shortened, at Robert's request, in the Day 12 post and its screen and print PDFs.
