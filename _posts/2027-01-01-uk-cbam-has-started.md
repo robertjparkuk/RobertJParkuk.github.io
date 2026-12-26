@@ -27,7 +27,7 @@ HMRC published the first quarter's rates on 17 December 2026, in pounds per tonn
 ## What is still draft
 
 - **Goods of EU origin.** The UK government said on 20 November 2026 that it intends to exempt goods of EU, EEA and Swiss origin from UK CBAM from 1 January 2027, and HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) on 23 November 2026. As at 23 December 2026 it was not law. It would apply back to 1 January 2027 once made, but until then keep evidence of origin for every load.
-- **Loads from the Republic into Northern Ireland.** Whether goods brought from the Republic into NI count as a UK CBAM import is a customs question HMRC has not yet answered (Finance Act 2026 s.144(5)(a)); take customs advice.
+- **Loads from the Republic into Northern Ireland.** Whether goods brought from the Republic into NI count as a UK CBAM import is a customs question that depends on the circumstances, so take customs advice. The provision is Finance Act 2026, section 144(5)(a). HMRC told me on 3 December 2026 that HM Treasury had made no regulations excluding Union goods entering Northern Ireland, and that who the importer is depends on the circumstances of the import. Its answers are on the [CBAM Desk](/cbam-desk/).
 - **The EU side.** The EU is expected to stop charging EU CBAM on UK goods from 1 January 2028, when the UK and EU carbon markets are due to link. That is not law either.
 
 ## Four things to do in January
