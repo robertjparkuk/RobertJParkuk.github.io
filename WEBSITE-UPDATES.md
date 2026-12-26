@@ -41,6 +41,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Post and both PDFs (page 5): HMRC credits regional trade by where the importing business's employees are, not by the importer's address. Dated correction note added to the post. No figures changed.
 - Source: HMRC, Regional trade in goods statistics methodology, section 2.5.
 
+### v0.111.2 — 25 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 25 December (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 7 consultations added (C479–C485; 483 in all): DAERA draft fourth River Basin Management Plan 2028–2033 (high, closes 21 Jun 2027); DfI E-Scooter Policy call for evidence (closes 2 Mar 2027); DfI Parking Places (Disabled Persons' Vehicles) (Amendment) Order 2027 (closes 31 Dec 2026); Irish Language Commissioner draft standards of best practice (closes 22 Mar 2027); DfC Eligible Loan Deduction Scheme (upcoming, 13 Jan to 6 Apr 2027); Ards and North Down renaming of Marine Gardens, Bangor, and naming of the Portavogie War Memorial square (both close 17 Jan 2027; dates unverified). 14 rolled to closed – awaiting response by closing date (C005–C010, C391, C396, C398, C402, C413, C439, C458, C476). 3 responses recorded: C066 heat networks (DfE, 9 Dec 2026), C260 protection of the water environment (DAERA, 10 Apr 2026) and C301 NICCAP3 (DAERA, 30 Oct 2025). C007 opening date added (28 Sep 2026).
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 25 December 2026 and a CHANGES line added; page and CSV rebuilt (70 open, 14 closing in the next 14 days, 5 open with high relevance).
+- Not checked: Belfast, Armagh Banbridge and Craigavon, Fermanagh and Omagh, Newry Mourne and Down, Mid and East Antrim and Derry and Strabane council pages, the full NI Citizen Space finder and GOV.UK/Defra/MHCLG lists could not be opened by the run.
+
 ### v0.111.1 — 24 December 2026: Twelve Predictions, Day 12 disclosure line shortened (PATCH)
 
 - Disclosure line shortened, at Robert's request, in the Day 12 post and its screen and print PDFs.
