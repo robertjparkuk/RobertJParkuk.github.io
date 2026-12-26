@@ -25,6 +25,10 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.112.1 — 26 December 2026 (pull request, for Robert to merge): Island Minerals Map, HMRC wording (PATCH)
+
+- Two lines on goods from the Republic still said HMRC "has not yet answered". They now match the v0.111.3 correction.
+
 ### v0.112.0 — 25 December 2026 (pull request, for Robert to merge): Farm Gate Checker (MINOR)
 
 - New tool `/tools/farm-gate-checker.html` (rules, questions and date sums in `assets/js/farm-gate-checker.js`), the companion to Focus on Agriculture, January 2027 (farm biosecurity). Four parts: what to do about a sick animal, with signs and the DAERA number; the rules for the animals you tick, each labelled law, DAERA policy or advice, with its source; a farm walk that prints a job list; and date helpers for TB pregnancy examinations, isolation, BVD holds and slurry.
