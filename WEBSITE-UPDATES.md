@@ -32,6 +32,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Added to the Tools page and the site index, with thumbnail and share image.
 - To re-check: DAERA's pages differ on whether the 41-week BVD hold runs from removal of the last positive or 21 days later. The tool shows both.
 
+### v0.111.4 — 26 December 2026: Saints or Sinners: Brazil, correction on HMRC's regional method (PATCH)
+
+- Post and both PDFs (page 5): HMRC credits regional trade by where the importing business's employees are, not by the importer's address. Dated correction note added to the post. No figures changed.
+- Source: HMRC, Regional trade in goods statistics methodology, section 2.5.
+
 ### v0.111.1 — 24 December 2026: Twelve Predictions, Day 12 disclosure line shortened (PATCH)
 
 - Disclosure line shortened, at Robert's request, in the Day 12 post and its screen and print PDFs.
