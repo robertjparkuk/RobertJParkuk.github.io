@@ -34,6 +34,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Short links `/go/mining/` (LinkedIn) and `/go/mining-x/` (X).
 - All 46 sources tested on 16 December 2026; planning status re-checked 23 December 2026 (PAC page unchanged since 12 November; reports due by end February 2028).
 - 25 December 2026, after a two-panel review (Robert, 25 Dec: "Do a deep 2-panel review"): briefing now 22 pages. Corrected the grade (reserve 6.45 g/t, not an implied 12.5), Pallas Green, Conroy's trends, cobalt, the copper/CBAM note and who decides (Executive test from the 2024 Islandmagee ruling); added the Wheaton stream, a page on what the island digs and its growth areas, a page on which minerals cross the carbon border (Q1 2027 rates), a who-decides flow, and cross-links to Terra Firma, contaminated land and Focus on Quarrying. Six new infographics.
+- 26 December 2026: new tool, Island Minerals Map (/tools/island-minerals-map.html), on Robert's choice: 19 mines, quarries, cement works, prospects, critical minerals areas and storage sites, North and South, each with minerals, status, CBAM status and links. Listed under Maps and trackers.
 
 ### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
 

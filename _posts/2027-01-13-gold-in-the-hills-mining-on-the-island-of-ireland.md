@@ -82,6 +82,8 @@ UK CBAM starts on 1 January 2027. Of everything dug on this island, only cement 
 - What the island mines now: Tara, Kilroot, Magheracloone and the quarries.
 - Nine dated predictions, with confidence levels, to be checked against what happens.
 
+Every site in this briefing, and the island's quarries, cement works and critical minerals areas, is on the new [Island Minerals Map](/tools/island-minerals-map.html), with its status and whether its product is a CBAM good.
+
 ## Read it with the ground series
 
 - Terra Firma: [The Language of Land]({{ '/terra-firma/the-language-of-land/' | relative_url }}), [Peat and the Bog]({{ '/terra-firma/peat-and-the-bog/' | relative_url }}), [The Living Skin]({{ '/terra-firma/the-living-skin/' | relative_url }}), [What Lies Beneath]({{ '/terra-firma/what-lies-beneath/' | relative_url }}) and [Burns, Sheughs and Rivers]({{ '/terra-firma/burns-sheughs-and-rivers/' | relative_url }}).
