@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.113.0 — 27 December 2026 (pull request, for Robert to merge): Farm Gate Checker, for everyone (MINOR)
+
+- The Farm Gate Checker now says it is for everyone: pet owners, countryside lovers, smallholders, large farms and everyone in between. Two new choices, "Dogs or cats" and "No animals: I walk, visit or live nearby", have their own rules and questions, sourced from nidirect, DAERA, GOV.UK and AFBI (checked 27 December 2026).
+- Friendlier wording throughout: ideas and places to start instead of jobs and orders. Legal duties are still marked as law.
+- Four one-tap examples for people who are just looking, and an "Email a suggestion" section that opens the visitor's own email app, addressed to robert@robertjpark.co.uk. Nothing is stored or sent by the page.
+- New share image and thumbnail; Tools page and site index text updated.
+
 ### v0.112.1 — 26 December 2026 (pull request, for Robert to merge): Island Minerals Map, HMRC wording (PATCH)
 
 - Two lines on goods from the Republic still said HMRC "has not yet answered". They now match the v0.111.3 correction.

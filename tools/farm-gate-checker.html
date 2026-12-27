@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/mark.svg">
-<title>Farm Gate Checker: keep disease off the farm | Robert J. Park</title>
-<meta name="description" content="See the animal disease rules for the stock you keep in Northern Ireland, walk the farm and print your first three jobs, and work out TB, BVD, isolation and slurry dates.">
+<title>Farm Gate Checker: a free tool for everyone | Robert J. Park</title>
+<meta name="description" content="A free tool for everyone in Northern Ireland, from pet owners and walkers to smallholders and large farms. See the animal disease rules that fit you, have a look round, and work out key dates.">
 <link rel="canonical" href="https://robertjpark.co.uk/tools/farm-gate-checker.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Farm Gate Checker for Northern Ireland">
-<meta property="og:description" content="See the animal disease rules for the stock you keep in Northern Ireland, walk the farm and print your first three jobs, and work out TB, BVD, isolation and slurry dates.">
+<meta property="og:title" content="Farm Gate Checker: for everyone in Northern Ireland">
+<meta property="og:description" content="A free tool for everyone in Northern Ireland, from pet owners and walkers to smallholders and large farms. See the animal disease rules that fit you, have a look round, and work out key dates.">
 <meta property="og:url" content="https://robertjpark.co.uk/tools/farm-gate-checker.html">
 <meta property="og:image" content="https://robertjpark.co.uk/assets/social/farm-gate-checker.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -64,6 +64,7 @@ textarea{width:100%;min-height:17rem;font:400 15px/1.5 'Source Sans 3',sans-seri
 .sick{border:2px solid var(--red);border-radius:8px;padding:16px 20px;margin:0 0 20px}.sick p{margin:0 0 10px}
 .btn{display:inline-block;background:var(--btn);color:var(--btnfg);font-weight:700;padding:12px 20px;border-radius:6px;text-decoration:none}
 summary{cursor:pointer;font-weight:600;padding:6px 0}h4{font-size:17px;margin:12px 0 4px}
+#examples{margin:0 0 12px}#examples button{padding:8px 14px;font-size:16px}#improve{border-top:6px solid var(--red)}
 .opts.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2px 24px}
 .part{border-top:1px solid var(--line);padding-top:22px;margin-top:28px}
 .tag{display:inline-block;font-size:14px;font-weight:700;padding:2px 9px;border-radius:4px;border:1.5px solid var(--mut)}.tag.law{background:var(--btn);border-color:var(--btn);color:#fff}.tag.policy{border-color:var(--red);color:var(--red)}
@@ -98,24 +99,26 @@ h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
 </header>
 <main class="wrap">
 <h1>Farm Gate Checker</h1>
-<p class="lead">For anyone in Northern Ireland who keeps animals, from a dairy herd to four hens. See the disease rules for your stock, walk the farm and print your first three jobs, and work out the dates. Rules and advice as at <span id="checked">25 December 2026</span>. Nothing you enter leaves your device, and nothing is saved.</p>
+<p class="lead"><b>This is for everyone:</b> pet owners, countryside lovers, smallholders, large farms and everyone in between. Healthy farm animals matter to all of us in Northern Ireland, and we can all do a little to help.</p>
+<p class="lead">Farmers know most of this already. The checker puts the rules, the dates and the official links in one place. There are no scores and no marks, so have a play with it, then <a href="#improve">tell me how to make it better</a>. Nothing you enter leaves your device, and nothing is saved.</p>
 
-<section class="sick" aria-labelledby="sick-h"><h2 id="sick-h">Is an animal sick now?</h2>
-<p>Keep it in and apart, move nothing on or off the farm, and ring. You do not need proof.</p>
+<section class="sick" aria-labelledby="sick-h"><h2 id="sick-h">Is a farm animal or bird sick now?</h2>
+<p>If it is yours, keep it apart, hold off moving anything on or off, and ring. You don’t need proof. If you are passing by, tell the farmer. For a dog or cat, ring your own vet.</p>
 <p class="ring"><a class="btn" href="tel:+443002007840">Ring DAERA: 0300 200 7840</a> <span>or your own vet</span></p>
 <details><summary>Signs to look for</summary><div id="signs"></div><p class="small">One sign alone may be something ordinary. Some infected animals look perfectly well. Your vet decides, not this page.</p></details></section>
 
-<fieldset><legend>1. What do you keep?</legend><div class="opts two" id="animals"></div></fieldset>
+<fieldset><legend>1. Which of these fits you?</legend><p class="hint">Tick as many as you like. Just looking? Tap an example.</p><div class="btns" id="examples"></div><div class="opts two" id="animals"></div></fieldset>
 
-<section aria-labelledby="r-h"><h2 id="r-h">2. The rules for your animals</h2><p class="small" id="rulecount" role="status"></p><div id="rules"></div></section>
+<section aria-labelledby="r-h"><h2 id="r-h">2. The rules that fit you</h2><p class="small" id="rulecount" role="status"></p><div id="rules"></div></section>
 
-<section aria-labelledby="w-h" class="part"><h2 id="w-h">3. Walk the farm</h2>
-<p class="hint">Take your phone round the yard. Be honest: nobody else sees it.</p>
+<section aria-labelledby="w-h" class="part"><h2 id="w-h">3. Have a look round</h2>
+<p class="hint">Take your phone round the yard, the hen house or your usual walk. There are no wrong answers, and nobody else sees them.</p>
 <div id="walk"></div>
-<div class="btns" id="walkbtns" hidden><button type="button" id="go">Show my first three jobs</button><button type="button" class="alt" id="again">Start again</button></div>
+<div class="btns" id="walkbtns" hidden><button type="button" id="go">Show me where to start</button><button type="button" class="alt" id="again">Start again</button></div>
 <div id="plan" tabindex="-1" aria-live="polite"></div></section>
 
 <section aria-labelledby="d-h" class="part noprint"><h2 id="d-h">4. Work out a date</h2>
+<p class="hint">These four are mostly for people with farm animals, but anyone can put in a date and see how the rules work.</p>
 <div class="dates" id="dates">
 <div class="box"><h3>TB: will her pregnancy count?</h3><p class="hint">Fill in either date, or both.</p>
 <label>Vet examined her on <input type="date" id="d-exam"></label><label>Valuation is on <input type="date" id="d-val"></label><label>Due to calve on (optional) <input type="date" id="d-due"></label><div id="o-tb" role="status"></div></div>
@@ -124,13 +127,18 @@ h1{font-weight:700!important;letter-spacing:-0.005em}h2{letter-spacing:-0.005em}
 <div class="box"><h3>Slurry: when can cattle graze?</h3><label>Spread on <input type="date" id="d-sl"></label><div id="o-sl" role="status"></div></div>
 </div></section>
 
+<section class="box noprint" id="improve"><h2>Help me make it better</h2>
+<p>Have a play with it, on your own place or a made-up one. Then send me an email. What was missing, unclear or wrong? What would you add? You don’t need to be a farmer or an expert, and one line is plenty.</p>
+<p><a class="btn" href="mailto:robert@robertjpark.co.uk?subject=Farm%20Gate%20Checker%3A%20a%20suggestion&amp;body=What%20I%20tried%3A%0A%0AWhat%20would%20make%20it%20better%3A%0A%0A">Email a suggestion</a></p>
+<p class="small">The button opens your own email app. Or write to robert@robertjpark.co.uk. Please leave out herd numbers and other private details.</p></section>
+
 <section class="box noprint"><h3>About this checker</h3>
-<p>A guide, not veterinary or legal advice. Your vet and DAERA come first. It covers the main rules for common farm animals and leaves out others, such as movement standstills, cross-compliance and the detail of the nutrient rules. Each entry links to its source. An entry that is likely to change shows a warning once its recheck date has passed.</p>
-<p>Main sources: DAERA, AFBI, GOV.UK and, for one slurry interval, the TB Hub in Great Britain. AFBI’s guidance is not dated.</p>
+<p>Farm rules were checked on <span id="checked">25 December 2026</span>, and the pet and countryside entries on 27 December 2026. This is a guide, not veterinary or legal advice. Your vet and DAERA come first. It covers the main rules for common farm animals, dogs and cats and leaves out others, such as movement standstills, cross-compliance and the detail of the nutrient rules. Each entry links to its source. An entry that is likely to change shows a warning once its recheck date has passed.</p>
+<p>Main sources: DAERA, AFBI, nidirect, GOV.UK and, for one slurry interval, the TB Hub in Great Britain. AFBI’s guidance is not dated.</p>
 <p>AI was used to lay out this tool and to generate leads from the consultant’s research, knowledge and questioning; the rules were checked against the official sources listed.</p></section>
 <p class="noprint">Related: <a href="/focus-on/">Focus on Agriculture</a> · <a href="/tools/farm-data-checker/">Farm Carbon Data Checker</a> · <a href="/tools/slurry-to-gas.html">Slurry to gas</a></p>
 </main>
-<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Checked on 25 December 2026. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Checked on 25 and 27 December 2026. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
 <script src="/assets/js/farm-gate-checker.js"></script>
 </body>
 </html>
