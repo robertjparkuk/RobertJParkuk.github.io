@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.117.0 — 29 December 2026 (pull request, for Robert to merge before 9 January): Cardboard and paper, with four tools (MINOR)
+
+- New briefing post dated 9 January 2027, 07:30: "Cardboard and paper: where fibre beats plastic, and where it does not", with screen and print PDFs (34 pages), seven figures, a share card, `/go/cardboard/` (LinkedIn) and `/go/cardboard-x/` (X), and a home-page slide until 23 January. It stays off the blog until its date, then needs a deploy that morning.
+- New page `/tools/cardboard-tools.html`: film or sleeve calculator, fibre explorer, box footprint and timeline. Its card on the Tools page appears from 9 January 07:30 (`from:` in `_data/tools.yml`). The page and PDFs open by direct address once merged.
+- Evidence as at 29 December 2026. Re-check just before 9 January: the Commission's guidelines consultation on multipack film (closes 14 January) and the EU deforestation rules, which apply from 30 December 2026.
+
 ### v0.116.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Your Value Chain, January 2027, with three tools (MINOR)
 
 - New issue dated 5 January 2027, 07:00: "Who is asking, what you must answer, and what you may be able to refuse". Web page, screen and print PDFs (14 pages), postcards, `/go/value-chain/` and `/go/value-chain-x/`, a home-page slide until 19 January, and the link on the Focus On schedule. It stays hidden from the blog until its date.

@@ -142,6 +142,13 @@
       thumb: /assets/tools/glass-tools.jpg
       summary: "Three tools in one page: what moves a glass furnace's carbon, what a see-through solar window would really generate at Belfast against roof panels, and where glass has a case, sector by sector. Goes with the Glass after plastic briefing."
       meta: "Calculators and explorer · as at 6 December 2026"
+    - title: "Cardboard and paper tools"
+      from: 202701090730
+      cta: "Open the cardboard and paper tools"
+      page: /tools/cardboard-tools.html
+      thumb: /assets/tools/cardboard-tools.jpg
+      summary: "Four tools in one page: film or sleeve, compared on fees, plastic tax and carbon; what each kind of paper is good for; what a box adds up to over its life; and paper through time. Goes with the Cardboard and paper briefing."
+      meta: "Calculators, explorer and timeline · as at 29 December 2026"
     - title: "Who's asking? Supplier request sorter"
       from: 202701050700
       cta: "Sort a request"
