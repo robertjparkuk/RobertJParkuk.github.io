@@ -25,6 +25,18 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.114.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Agriculture, January 2027 (MINOR)
+
+- New issue dated 4 January 2027, 07:00: "Shut the gate: keeping disease off the farm". Web page, screen and print PDFs, chart, share card, `/go/agri-jan/` and `/go/agri-jan-x/`, and the link on the Focus On schedule. It stays hidden from the blog until its date.
+- Figures checked to 29 December 2026. Re-check bird flu, bluetongue, foot and mouth, the Nutrients Action Programme and TB testing just before 4 January.
+- Home-page slide until 18 January 2027.
+
+### v0.113.0 — 27 December 2026 (pull request, for Robert to merge): Farm Gate Checker, for everyone (MINOR)
+
+- The Farm Gate Checker now says it is for everyone: pet owners, countryside lovers, smallholders, large farms and everyone in between. Two new choices, "Dogs or cats" and "No animals: I walk, visit or live nearby", have their own rules and questions, sourced from nidirect, DAERA, GOV.UK and AFBI (checked 27 December 2026).
+- Friendlier wording throughout: ideas and places to start instead of jobs and orders. Legal duties are still marked as law.
+- Four one-tap examples for people who are just looking, and an "Email a suggestion" section that opens the visitor's own email app, addressed to robert@robertjpark.co.uk. Nothing is stored or sent by the page.
+- New share image and thumbnail; Tools page and site index text updated.
 ### v0.112.2 — 29 December 2026 (pull request, for Robert to merge before 1 January): weekly review panel fixes of 28 December (PATCH)
 
 - **HMRC's 3 December reply on goods from the Republic, the wordings v0.111.3 missed.** Pages that still said HMRC "has not yet published guidance", "not yet confirmed by HMRC" or "guidance does not yet cover the case" now give HMRC's position (no regulations excluding Union goods entering NI; who the importer is depends on the circumstances), with "a customs question" kept: Services, Working with me, the sample review, Embodied v embedded, the iron and steel post (21 Dec), CBAM and CSRD (16 Oct note), Carbon borders as industrial policy, UK CBAM Countdown, Incoterms, Which EU rules apply (also drops "often the Northern Ireland buyer"), CBAM Exposure Tracker (table row and data; "usually you" replaced with HMRC's wording), NI Regulatory Horizon item H010 (JSON, CSV and HTML, by hand), and the Metals Focus On page (dated update note). Twelve dates to Easter no longer says steel from a Dublin merchant "can still count"; the CBAM checklist's origin line now calls it a customs question.
