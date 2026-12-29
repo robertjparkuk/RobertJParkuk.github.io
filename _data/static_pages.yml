@@ -169,6 +169,14 @@
   url: /tools/esg-regime-tracker.html
   description: 'ESG Regime Tracker: carbon and sustainability rules across the UK, Northern Ireland, the EU and beyond, then (2023) and now (2026). By Robert J. Park.'
 - section: Tools
+  title: Data Centre Calculator for Northern Ireland
+  url: /tools/data-centre-calculator.html
+  description: Turn a data centre's size into GWh a year, its share of Northern Ireland's electricity use and peak, carbon on the all-island SEM factor and water use.
+- section: Tools
+  title: Heat-reuse Matcher for data centres
+  url: /tools/heat-reuse-matcher.html
+  description: Match a data centre's waste heat to a heat network, biomethane hub, pool or greenhouse, with heat pump electricity, homes served and gas saved.
+- section: Tools
   title: EU Deforestation Checker for Northern Ireland
   url: /tools/eudr-checker.html
   description: Pick a product, how it reaches you and the size of your firm. See whether the EU Deforestation Regulation applies in Northern Ireland, from what date, and what you have to file or keep.
