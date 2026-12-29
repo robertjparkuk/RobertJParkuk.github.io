@@ -141,6 +141,12 @@
       thumb: /assets/tools/glass-tools.jpg
       summary: "Three tools in one page: what moves a glass furnace's carbon, what a see-through solar window would really generate at Belfast against roof panels, and where glass has a case, sector by sector. Goes with the Glass after plastic briefing."
       meta: "Calculators and explorer · as at 6 December 2026"
+    - title: "Wood and trees tools"
+      cta: "Open the wood and trees tools"
+      page: /tools/wood-tools.html
+      thumb: /assets/tools/wood-tools.jpg
+      summary: "A species explorer for 27 timber trees (native or not in Northern Ireland, Britain and the Nordic countries, range, uses and what to watch for) and a map of where our timber is imported from. Goes with the Seeing the wood from the trees briefing."
+      meta: "Explorer and map · as at 29 December 2026"
 
 - group: "CBAM"
   intro: "The EU and UK carbon border charges for Northern Ireland importers and exporters of steel, aluminium, cement, fertiliser and hydrogen, and goods made from them."

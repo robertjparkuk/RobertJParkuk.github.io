@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.116.0 — 29 December 2026 (pull request, for Robert to merge): Seeing the wood from the trees (MINOR)
+
+- New briefing post dated Saturday 16 January 2027, 07:30 UTC, with screen and print PDFs (28 pages), five infographics, share image, `/go/wood/` and `/go/wood-x/`. The post stays hidden until its date; the PDFs, tools page and short links go live on merge, so merge close to the date.
+- New tools page `/tools/wood-tools.html`: species explorer (27 trees) and import map. Added to the Tools page with a thumbnail.
+- Evidence as at 29 December 2026. Before 16 January, re-check the UK CBAM exemption for EU-origin goods, which was still a draft clause.
+- Home-page slide until 30 January 2027.
+
 ### v0.115.0 — 29 December 2026 (pull request, for Robert to merge): Terra Firma 06, Mud, and its Young Explorer pack (MINOR)
 
 - New briefing `/terra-firma/mud/`, dated 11 January 2027, 07:00, with 22 figures and screen and print PDFs. It stays off the blog and the Terra Firma list until its date, then needs a deploy that morning.
