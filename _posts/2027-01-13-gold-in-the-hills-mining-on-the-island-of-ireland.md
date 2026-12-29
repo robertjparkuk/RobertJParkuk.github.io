@@ -3,8 +3,8 @@ title: "Gold in the hills: mining on the island of Ireland"
 date: 2027-01-13 06:30:00 +0000
 image: /assets/social/gold-in-the-hills.jpg
 tags: ["Mining", "Critical minerals", "Planning", "Environment", "Northern Ireland", "All-island"]
-description: "The same gold belts run under both sides of the border. The Curraghinalt gold mine in the Sperrins, its neighbours at Omagh and Clontibret, the 52-day inquiry, and where the gold, silver and copper would go. A 22-page briefing, with which mineral products cross the carbon border."
-rules_checked: "25 December 2026"
+description: "The same gold belts run under both sides of the border. The Curraghinalt gold mine in the Sperrins, its neighbours at Omagh and Clontibret, the 52-day inquiry, and where the gold, silver and copper would go. A 26-page briefing, with what the metal becomes, what happens to the waste and the mine after closure, and which mineral products cross the carbon border."
+rules_checked: "29 December 2026"
 hero_eyebrow: "Mining · Planning · Critical minerals"
 hero_title: "Gold in the hills: <em>mining on the island of Ireland</em>."
 hero_lead: "One valley in Tyrone, a nine-year inquiry, and where the gold, silver and copper would go."
@@ -13,7 +13,7 @@ hero_until: 2027-01-27T07:30:00Z
 
 Northern Ireland and the Republic share the same rocks, and the same gold belts run across the border. The island already mines zinc, salt, gypsum and stone. Whether it becomes a gold producer turns on one decision about one valley in Co Tyrone, which is not expected before 2028. This briefing sets out how the Curraghinalt mine would work, what the inquiry weighed, who would get the money, and where the metal would go.
 
-**Download the briefing:** [Gold in the hills: mining on the island of Ireland (PDF, 22 pages)]({{ '/assets/briefings/gold-in-the-hills-mining-briefing-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/gold-in-the-hills-mining-briefing-2026-12-print.pdf' | relative_url }}), which is light on ink.
+**Download the briefing:** [Gold in the hills: mining on the island of Ireland (PDF, 26 pages)]({{ '/assets/briefings/gold-in-the-hills-mining-briefing-2026-12.pdf' | relative_url }}), or the [print version]({{ '/assets/briefings/gold-in-the-hills-mining-briefing-2026-12-print.pdf' | relative_url }}), which is light on ink.
 
 ## Rocks across a border
 
@@ -45,13 +45,27 @@ The planning application went in in November 2017. The Planning Appeals Commissi
 
 None of the metal would be refined in Northern Ireland. The UK has had no copper refinery since 1999 ([BGS, OR/25/050](https://nora.nerc.ac.uk/id/eprint/540737/1/OR25050.pdf)), so the concentrate would go to a smelter in continental Europe or Asia. The Crown Estate owns the gold and silver in Northern Ireland and would take a 4% royalty on gold sales, on evidence given at the inquiry ([The Detail](https://thedetail.tv/articles/royal-family-make-millions-sperrins-gold-mine-dalradian-inquiry), secondary). The briefing sets out who else gets what, and which costs, such as policing explosives, fall on the public.
 
+## What the metal becomes
+
+<figure class="learn-figure infographic"><img src="{{ '/assets/briefings/mining/gold-uses.png' | relative_url }}" alt="Bar chart of world gold demand by use in 2025, in tonnes: jewellery 1,638; bars and coins 1,374; central banks 863; ETFs 801; technology 323." loading="lazy"><figcaption>World gold demand by use, 2025 (World Gold Council, 29 January 2026).</figcaption></figure>
+
+Most gold is never used up. Of the 5,002 tonnes bought worldwide in 2025, only 323 tonnes went into technology, mostly electronics; the rest went into jewellery, bars, coins and central bank vaults, and 28% of supply was recycled ([World Gold Council](https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025)). Copper goes mainly into buildings, electrical goods and vehicles, and tellurium mostly into thin-film solar panels ([USGS, 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf)). In my view the stronger case for this island's metals is copper and the critical by-products, paired with recycling: the UK exports £1.06bn of copper scrap a year because it has no refinery to process it ([BGS](https://nora.nerc.ac.uk/id/eprint/540737/1/OR25050.pdf)).
+
 ## When, and for how long
 
-<figure class="learn-figure infographic"><img src="{{ '/assets/briefings/mining/timeline.png' | relative_url }}" alt="Timeline from 2010 to 2060: exploration to 2017, planning application and inquiry to 2028, then decision and any legal challenge, an 18 to 24 month build, mining for 20 to 25 years to the mid-2050s, and one year of closure followed by five years of monitoring." loading="lazy"><figcaption>Author's projection. Dates to February 2028 are the Commission's; later bars assume a 2028 decision, no successful legal challenge, and the company's own build and mine-life figures.</figcaption></figure>
+<figure class="learn-figure infographic"><img src="{{ '/assets/briefings/mining/timeline.png' | relative_url }}" alt="Timeline from 2010 to 2070: exploration to 2017, planning application and inquiry to 2028, then decision and any legal challenge, an 18 to 24 month build, mining for 20 to 25 years to the mid-2050s, and one year of closure followed by 15 years of monitoring, to about 2070." loading="lazy"><figcaption>Author's projection. Dates to February 2028 are the Commission's; later bars assume a 2028 decision, no successful legal challenge, and the company's own build and mine-life figures.</figcaption></figure>
 
 If every step went the company's way, the first gold would leave the Sperrins about 2031. In 2024 the Court of Appeal quashed the Islandmagee gas storage consents because a significant, controversial and cross-cutting decision had not gone to the Executive ([summary of judgment, 17 June 2024](https://judiciaryni.uk/files/judiciaryni/2024-06/Summary%20of%20judgment%20-%20In%20re%20No%20Gas%20Caverns%20Ltd%20and%20Friends%20of%20the%20Earth_0.pdf)). In my view Curraghinalt meets that test, so expect the decision to go to the Executive formed after the 6 May 2027 Assembly election, and to face judicial review whichever way it goes.
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/briefings/mining/who-decides.png' | relative_url }}" alt="Flow: PAC reports to DfI and DAERA by end February 2028; DAERA decides whether to consult again; ministers for planning and water; the Executive if the matter is significant, controversial and cross-cutting; the decision; then any judicial review, which must be brought promptly and within three months." loading="lazy"><figcaption>The Executive step is the author's reading of the 2024 Islandmagee ruling.</figcaption></figure>
+
+## After the mine: waste, water and closure
+
+<figure class="learn-figure infographic"><img src="{{ '/assets/briefings/mining/waste-flow.png' | relative_url }}" alt="Flow: 8.7 million tonnes of ore and rock go to the mill and flotation. Concentrate goes by lorry to a smelter abroad. Tailings go either into paste backfill underground, below the water table, or onto a filtered dry stack at 15% moisture. About 70% of waste rock goes back underground. At closure the workings are sealed and flooded over about 15 years, and the 28 hectare dry stack, up to 54 metres high, is capped with clay and soil and returned to farmland or heath." loading="lazy"><figcaption>Author's diagram from Dalradian's inquiry evidence (Turley, October 2024; SRK, 2017 and December 2025).</figcaption></figure>
+
+Nearly every tonne dug comes back out as waste. Curraghinalt would put cemented tailings and most waste rock back underground and press the rest into a lined, capped "dry stack" with no slurry pond to fail. Dalradian has lengthened post-closure monitoring from five to 15 years, to match the time it expects groundwater to take to refill the workings, and cites a £20m bond ([SRK, December 2025](https://www.infrastructure-ni.gov.uk/sites/default/files/2026-02/dalradian-mine-soe-tbr4-closure.pdf)). The Department's own reviewer found that manganese and molybdenum "may require long-term management" after closure ([Golder, 2021](https://www.daera-ni.gov.uk/sites/default/files/2025-10/DAERA%2024-109%20PHREEQC%20Modelling%20Review.pdf)). So in my view monitoring should end when water targets are met, not on a date, and the bond should be sized to match.
+
+Old mines on this island show both outcomes. Avoca's copper workings still pollute the Avoca River, and Silvermines' 8 million tonnes of tailings had to be capped by the State ([gov.ie](https://www.gov.ie/en/publication/2aebd-historic-mines-rehabilitation)). Lisheen, which closed in 2015, is now the National Bioeconomy Campus. Northern Ireland has more than 2,400 known abandoned mine workings ([nidirect](https://www.nidirect.gov.uk/articles/abandoned-mines)). The briefing also sets out the after-uses worth testing at Curraghinalt, including heat from the flooded workings, as already supplies about 750 homes at Seaham in County Durham.
 
 ## What the island digs, and where the growth is
 
@@ -76,7 +90,7 @@ UK CBAM starts on 1 January 2027. Of everything dug on this island, only cement 
 ## The rest of the briefing
 
 - The neighbours: the Omagh mine at Cavanacaw, now wholly owned by the trader Ocean Partners, and Conroy Gold's "Discs of Gold" across the border.
-- Water, habitats, carbon, closure, and what an honest test of "environmental enhancement" would look like.
+- Water, habitats and carbon, and what an honest test of "environmental enhancement" would look like.
 - Jobs, skills, the community fund, and the engineering legacy.
 - Licensing and permits North and South, and the UK and EU critical-mineral targets.
 - What the island mines now: Tara, Kilroot, Magheracloone and the quarries.
@@ -90,6 +104,6 @@ Every site in this briefing, and the island's quarries, cement works and critica
 - Land contamination: [Contaminated land in Northern Ireland]({% post_url 2026-10-16-contaminated-land-in-northern-ireland %}) and [The land law Stormont never switched on]({% post_url 2026-11-02-the-land-law-stormont-never-switched-on %}).
 - Minerals: [Antimony, the critical mineral nobody has heard of]({% post_url 2026-11-28-antimony-the-critical-mineral-nobody-has-heard-of %}), [Radon, the gas from the ground]({% post_url 2026-11-23-radon-the-gas-from-the-ground-a-tighter-house-can-trap %}) and [Iron and steel: from ore to offcut]({% post_url 2026-12-21-iron-and-steel-from-ore-to-offcut %}).
 
-*Planning and regulatory status checked 25 December 2026. Figures given by companies about their own projects are their own, and are untested until the Commission reports. Predictions are the author's. General information, not legal or planning advice. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Planning and regulatory status checked 29 December 2026. Figures given by companies about their own projects are their own, and are untested until the Commission reports. Predictions are the author's. General information, not legal or planning advice. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 *Need a hand? Book a free first call: [robert@robertjpark.co.uk](mailto:robert@robertjpark.co.uk) or 07450 349480.*
