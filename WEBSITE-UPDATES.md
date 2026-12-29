@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.116.0 — 29 December 2026 (pull request, for Robert to merge): Seeing the wood from the trees (MINOR)
+
+- New briefing post dated Saturday 16 January 2027, 07:30 UTC, with screen and print PDFs (28 pages), five infographics, share image, `/go/wood/` and `/go/wood-x/`. The post stays hidden until its date; the PDFs, tools page and short links go live on merge, so merge close to the date.
+- New tools page `/tools/wood-tools.html`: species explorer (27 trees) and import map. Added to the Tools page with a thumbnail.
+- Evidence as at 29 December 2026. Before 16 January, re-check the UK CBAM exemption for EU-origin goods, which was still a draft clause.
+- Home-page slide until 30 January 2027.
+
 ### v0.114.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Agriculture, January 2027 (MINOR)
 
 - New issue dated 4 January 2027, 07:00: "Shut the gate: keeping disease off the farm". Web page, screen and print PDFs, chart, share card, `/go/agri-jan/` and `/go/agri-jan-x/`, and the link on the Focus On schedule. It stays hidden from the blog until its date.
