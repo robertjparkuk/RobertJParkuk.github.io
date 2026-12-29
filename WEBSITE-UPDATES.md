@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.112.2 — 29 December 2026 (pull request, for Robert to merge before 1 January): weekly review panel fixes of 28 December (PATCH)
+
+- **HMRC's 3 December reply on goods from the Republic, the wordings v0.111.3 missed.** Pages that still said HMRC "has not yet published guidance", "not yet confirmed by HMRC" or "guidance does not yet cover the case" now give HMRC's position (no regulations excluding Union goods entering NI; who the importer is depends on the circumstances), with "a customs question" kept: Services, Working with me, the sample review, Embodied v embedded, the iron and steel post (21 Dec), CBAM and CSRD (16 Oct note), Carbon borders as industrial policy, UK CBAM Countdown, Incoterms, Which EU rules apply (also drops "often the Northern Ireland buyer"), CBAM Exposure Tracker (table row and data; "usually you" replaced with HMRC's wording), NI Regulatory Horizon item H010 (JSON, CSV and HTML, by hand), and the Metals Focus On page (dated update note). Twelve dates to Easter no longer says steel from a Dublin merchant "can still count"; the CBAM checklist's origin line now calls it a customs question.
+- **Focus on Engineering PDF (3 December):** re-rendered from the current page so its "Bought from Ireland or the EU" box matches HMRC's 3 December reply (was "HMRC has not confirmed it"). Still 7 pages; footer kept.
+- **Terms:** "Every job starts with a written quotation, which holds for 90 days" now shows only when both `pi_cover` and `aml_supervised` are true (LAUNCH-GATES.md updated).
+- **Fourth carbon budget:** the NI carbon budgets dashboard now shows it as set (SR 2026/202, 77%, made 24 November 2026), with the Regulations added to its sources; `_scripts/dashboards/budgets_build.py` matches.
+- **Biomethane consultation (closed 15 December):** marked closed on Slurry to gas (now links to Robert's response), the biomethane and nutrients dashboard (tile, dates table and description) and Focus on Agriculture, December.
+- **EPR fees:** the Waste Bill post now gives the Year 2 fees PackUK and Defra confirmed on 25 November 2026 (plastic £467 green, £505 amber, £606 red per tonne).
+- Not changed (for Robert): the neutrality set, the poultry post's third-party allegation, the nitrogen page's EU CBAM date, the Christmas decorations VAT date, the sample review's steel saving at October's rate, the ports post's fixed-link figures, and the home page and Which EU rules apply paid-work lines.
+
 ### v0.112.1 — 26 December 2026 (pull request, for Robert to merge): Island Minerals Map, HMRC wording (PATCH)
 
 - Two lines on goods from the Republic still said HMRC "has not yet answered". They now match the v0.111.3 correction.
