@@ -80,3 +80,5 @@ The European Commission has proposed adding about 180 steel- and aluminium-heavy
 Not sure about one product? {% if site.aml_supervised and site.pi_cover %}A written answer for one product costs £550. See the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).{% else %}Book a free first call on the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}) and I'll tell you where to look.{% endif %}
 
 *General information, not legal or tax advice. Classification is a customs matter: where a heading is marked "check", ask your customs agent. Checked on 18 November 2026 against Regulation (EU) 2023/956, Annex I, and GOV.UK's iron and steel, aluminium and cement lists (16 July 2026).*
+
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

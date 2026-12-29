@@ -101,4 +101,4 @@ These are questions for HMRC, Isle of Man Customs and Immigration, the Jersey an
 
 A free 30-minute first call is available through the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

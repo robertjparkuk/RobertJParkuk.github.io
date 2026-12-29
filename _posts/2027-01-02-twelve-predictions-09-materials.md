@@ -65,6 +65,6 @@ No UK building regulation makes a builder report the carbon spent making a build
 
 Tomorrow: how two words came to divide us.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [Block, lime, brick or prefab?]({{ '/learn/block-lime-brick-or-prefab/' | relative_url }}) · [Embodied carbon or embedded emissions]({{ '/learn/embodied-vs-embedded-carbon/' | relative_url }}) · [Glass after plastic]({{ '/blog/2026/12/glass-after-plastic/' | relative_url }})

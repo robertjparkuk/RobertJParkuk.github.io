@@ -34,4 +34,4 @@ Lower fertility eases total environmental load but deepens the pension and care 
 
 **[Read the full paper, with charts, sources and the tracker]({{ '/guides/fewer-births-longer-lives.html' | relative_url }})**
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

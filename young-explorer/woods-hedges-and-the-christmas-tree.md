@@ -217,4 +217,4 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 
 *Prepared by Robert J. Park (robertjpark.co.uk). For education and community use. Not legal or safety advice: follow your school's or group's own risk assessment.*
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed in the [full briefing]({{ '/terra-firma/woods-hedges-and-the-christmas-tree/' | relative_url }}).*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed in the [full briefing]({{ '/terra-firma/woods-hedges-and-the-christmas-tree/' | relative_url }}).*

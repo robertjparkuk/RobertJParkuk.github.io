@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.114.1 — 29 December 2026 (pull request, for Robert to merge before 4 January): one AI statement everywhere (PATCH)
+
+- New site-wide rule (Robert, 29 December 2026). Every briefing, series issue, tool and PDF now says, word for word: "AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed." Tool pages say "tool" instead of "document". It replaces the lines of 21 and 26 November 2026.
+- 181 PDFs updated in place: 155 had an earlier line and 26 had none. Page counts, links and all other text are unchanged. Focus on Agriculture for 4 January is included.
+- Web pages: the line is replaced wherever an earlier one stood, and added to the older tools, dashboards, guides, puzzles and Focus On pages that had none. The post, Learn, digest and deck layouts now add it to any page that does not carry it (`ai_statement` in `_config.yml`).
+- `HOW-TO-POST.md`, `HOW-TO-LEARN.md` and the build scripts carry the new line.
+- Not changed: consultation responses, which stay as submitted, and the made-up sample bills and site plans.
+
 ### v0.114.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Agriculture, January 2027 (MINOR)
 
 - New issue dated 4 January 2027, 07:00: "Shut the gate: keeping disease off the farm". Web page, screen and print PDFs, chart, share card, `/go/agri-jan/` and `/go/agri-jan-x/`, and the link on the Focus On schedule. It stays hidden from the blog until its date.

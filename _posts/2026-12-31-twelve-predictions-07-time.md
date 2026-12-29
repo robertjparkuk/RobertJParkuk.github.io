@@ -68,6 +68,6 @@ Forwards, yes. Raise a clock by [33 centimetres](https://www.nist.gov/news-event
 
 Tomorrow, for New Year's Day: the trees we promised to plant.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [The law on the books is not the law on the ground]({{ '/blog/2026/11/the-law-on-the-books-is-not-the-law-on-the-ground/' | relative_url }}) · [Regulatory Horizon]({{ '/tools/dashboards/ni-regulatory-horizon.html' | relative_url }})

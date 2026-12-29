@@ -247,7 +247,7 @@ output{font-family:var(--serif);font-size:26px;font-weight:600}
 <ol class="src">__SOURCES__</ol>
 </section>
 </main>
-<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Figures as at __ASAT__; see {% if agri_live %}<a href="/blog/focus-on-agriculture-december-2026/">Focus on Agriculture, December 2026</a>{% else %}Focus on Agriculture, December 2026 (published 10 December){% endif %} for the commentary. AI was used to lay out this page; figures were checked against the sources listed. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Figures as at __ASAT__; see {% if agri_live %}<a href="/blog/focus-on-agriculture-december-2026/">Focus on Agriculture, December 2026</a>{% else %}Focus on Agriculture, December 2026 (published 10 December){% endif %} for the commentary. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
 </div>
 <script>
 (function(){

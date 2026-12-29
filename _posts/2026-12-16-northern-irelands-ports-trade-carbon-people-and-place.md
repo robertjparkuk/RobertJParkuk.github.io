@@ -53,4 +53,4 @@ The paper ends with fourteen recommendations: seven for the Assembly, DfI and DA
 
 Status is as at 10 December 2026. Items marked "unconfirmed" in the paper have not been checked against a primary source and should be treated as indicative; corrections are welcome. This is a discussion paper, not legal, tax or customs advice; take specialist advice on customs status and CBAM liability.
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

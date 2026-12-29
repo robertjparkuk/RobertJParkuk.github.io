@@ -144,4 +144,4 @@ If your customers or suppliers are asking about carbon border charges, book a fr
 - [BBC: Longest-ever UN climate talks end with no deal (23 Nov 2026)](https://www.bbc.co.uk/news/articles/cqwy06zrd26lo)
 - [Carbon Brief: DeBriefed, 13 November 2026](https://www.carbonbrief.org/debriefed-13-november-2026-make-or-bake-electrification-push-climate-finance-down-70)
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

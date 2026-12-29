@@ -34,4 +34,4 @@ None of the twelve stands alone. The European Partnership Bill links two carbon 
 
 *This series is discussion, not investment, legal or tax advice.*
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

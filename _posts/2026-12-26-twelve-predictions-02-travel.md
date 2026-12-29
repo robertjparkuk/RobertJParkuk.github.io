@@ -65,6 +65,6 @@ Lorry convoys look like a dead end. National Highways linked three lorries, a dr
 
 Tomorrow: particle physics.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. Discussion, not legal, tax or investment advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. Discussion, not legal, tax or investment advice. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [NI Transport and Fleet dashboard]({{ '/tools/dashboards/ni-transport-fleet.html' | relative_url }}) · [The Irish Sea carbon bill]({{ '/blog/2026/11/the-irish-sea-carbon-bill-who-pays-to-cross/' | relative_url }})

@@ -210,4 +210,4 @@ Every term in this guide can be looked up for your own street or field, free or 
 
 **Keep learning:** [Terra Firma — Peat and the Bog](/terra-firma/peat-and-the-bog/) · [The land law Stormont never switched on](/blog/2026/11/the-land-law-stormont-never-switched-on/) · [Who cuts the hedge?](/blog/2026/11/who-cuts-the-hedge-northern-ireland/)
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

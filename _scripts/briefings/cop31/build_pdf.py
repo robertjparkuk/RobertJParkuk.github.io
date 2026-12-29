@@ -56,14 +56,14 @@ if __name__ == '__main__':
     post = open(ROOT + '/_posts/2026-11-30-cop31-in-plain-english.md', encoding='utf-8').read().split('---', 2)[2]
     m = re.search(r'^\*(Status as at.*?)\*\s*$', post, flags=re.M); status = m.group(1); post = post.replace(m.group(0), '', 1)
     post = re.sub(r'<p class="actions">.*?</p>\s*', '', post, flags=re.S)
-    post = re.sub(r'^\*AI was used to lay out this document.*?\*\s*$', '', post, flags=re.M)
+    post = re.sub(r'^\*AI was used.*?\*\s*$', '', post, flags=re.M)
     lead = post.strip().split('\n\n')[0]; post = post.replace(lead, '', 1)
     post = re.sub(r'<a href="[^"]*"><img', '<img', post).replace('</a><figcaption>', '<figcaption>')
     post = re.sub(r'\s*Tap or click to enlarge\.', '', post).replace('<figcaption></figcaption>', '')
     post = post.replace('## Next step', '## Talk it through')
     body = markdown.markdown(liquid(post), extensions=['tables', 'md_in_html'])
     body = body.replace('<div class="answer-box">', '<div class="box">').replace(SITE + '/assets/briefings/cop31/', 'file://' + ROOT + '/assets/briefings/cop31/')
-    body += "<p class='prov'>AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. Robert J. Park &middot; Environment &middot; Carbon &middot; Public Affairs &middot; robertjpark.co.uk &middot; robert@robertjpark.co.uk &middot; 07450 349480 &middot; WhatsApp @robertjpark &middot; X @RJPConsultingNI</p>"
+    body += "<p class='prov'>AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. Robert J. Park &middot; Environment &middot; Carbon &middot; Public Affairs &middot; robertjpark.co.uk &middot; robert@robertjpark.co.uk &middot; 07450 349480 &middot; WhatsApp @robertjpark &middot; X @RJPConsultingNI</p>"
     doc = page("COP31 in plain English: what happened in Antalya, and what comes next",
                "Briefing &middot; Climate &middot; COP31 &middot; CBAM &middot; Northern Ireland",
                "Briefing &middot; 30 November 2026<br>COP31 in plain English<br>Status as at 29 November 2026",

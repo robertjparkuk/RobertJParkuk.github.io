@@ -73,4 +73,4 @@ robert@robertjpark.co.uk · 07450 349480 · robertjpark.co.uk
 - [Directive (EU) 2026/470](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L0470) (Omnibus I), OJ 26 February 2026; transposition, Article 5(1)
 - [Commission Delegated Regulation (EU) 2026/1560](https://eur-lex.europa.eu/eli/reg_del/2026/1560/oj) (voluntary standard and value-chain cap), OJ 21 September 2026, and its [explanatory memorandum, C(2026) 5011](https://data.consilium.europa.eu/doc/document/ST-11697-2026-INIT/en/pdf)
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. Not legal or tax advice. Regulatory statements are as at 27 November 2026.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. Not legal or tax advice. Regulatory statements are as at 27 November 2026.*

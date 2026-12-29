@@ -61,6 +61,6 @@ The Bank of England said it would [decide in 2026](https://www.bankofengland.co.
 
 Tomorrow: will the big shop survive?
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. General information, not financial advice. Robert J. Park is not authorised by the FCA. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. General information, not financial advice. Robert J. Park is not authorised by the FCA. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [Green money, fewer rules]({{ '/blog/2026/11/green-money-fewer-rules-what-sustainable-finance-now-asks-of-northern-ireland/' | relative_url }}) · [Ireland, Europe's weak flank]({{ '/blog/2026/11/ireland-europes-weak-flank/' | relative_url }})

@@ -51,3 +51,5 @@ Goods made in Northern Ireland are outside the EU CBAM, so an NI producer's EU c
 Want help turning this into a plan? See the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).
 
 *General information, not legal or tax advice. Checked on 11 November 2026.*
+
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

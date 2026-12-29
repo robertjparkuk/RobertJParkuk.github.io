@@ -393,4 +393,4 @@ Added 15 December 2026, all read that day:
 
 *Schools and families: the [Young Explorer pack]({{ '/young-explorer/burns-sheughs-and-rivers/' | relative_url }}) turns this briefing into hands-on activities. Next in the series: [Terra Firma 05, Woods, Hedges and the Christmas Tree]({{ '/terra-firma/woods-hedges-and-the-christmas-tree/' | relative_url }}), 19 December 2026.*
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

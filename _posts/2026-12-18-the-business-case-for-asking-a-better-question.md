@@ -55,4 +55,4 @@ Argue with me. Each piece ends with one question to a named audience, and the be
 
 *This series is discussion, not investment, legal or tax advice. Robert J. Park is an independent environmental, carbon and public-affairs consultant in Larne, Northern Ireland. A first call is free: [robert@robertjpark.co.uk](mailto:robert@robertjpark.co.uk).*
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

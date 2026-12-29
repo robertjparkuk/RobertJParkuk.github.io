@@ -100,7 +100,7 @@ def doc(url, meta, eyebrow, table_sym, checked, version):
 <div class="end">Online version: <a href="https://{web}">{web}</a><br>
 Robert J. Park · Environment · Carbon · Public Affairs · robert@robertjpark.co.uk · 07450 349480 · WhatsApp @robertjpark · X @RJPConsultingNI<br>
 General information as at {checked}, not legal, safety or agronomic advice. Work from current safety data sheets and your own COSHH assessment.
-AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</div>
+AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</div>
 </body></html>"""
 
 def jobs():

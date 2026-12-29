@@ -56,4 +56,4 @@ Northern Ireland and the Republic should plan for, and champion, small and advan
 - [Crystals in Confinement: from sea urchins to soil]({% post_url 2026-10-27-crystals-in-confinement %})
 - Element briefings: [uranium]({{ '/learn/elements/uranium/' | relative_url }}), [caesium]({{ '/learn/elements/caesium/' | relative_url }}), [iodine]({{ '/learn/elements/iodine/' | relative_url }}), [radon]({{ '/learn/elements/radon/' | relative_url }})
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

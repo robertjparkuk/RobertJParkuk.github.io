@@ -246,7 +246,7 @@ image: /assets/og-image.jpg
 
 <div class="notes">
   <p><strong>Notes.</strong> Status claims are as at 18 December 2026 and checked against the sources linked in each item. Planned measures (the SPS agreement, the youth scheme and the UK's intended exemption for EU-origin goods from UK CBAM) are not law until the regulations are made. This page is general information, not legal, tax or customs advice; take specialist advice for your own case.</p>
-  <p>AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</p>
+  <p>AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</p>
 </div>
 
 </div>

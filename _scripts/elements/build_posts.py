@@ -182,7 +182,7 @@ def almanac(text, skip=()):
     if not hits: return ''
     return '## Almanac\n\n' + '\n'.join(f'- **{k}.** {d}' for k, d in sorted(hits, key=lambda h: h[0].lower())) + '\n\n'
 
-AI = ("AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; "
+AI = ("AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; "
       "figures were checked against the official sources listed.")
 
 def footer(name, pdf, series, checked, n_in_series):

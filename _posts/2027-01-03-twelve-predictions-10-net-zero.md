@@ -63,6 +63,6 @@ Leaks, motors, insulation and wasted heat usually pass all three. They were good
 
 Tomorrow: the kettle goes on across Northern Ireland. Where does the power come from?
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [The Act that outran its plan]({{ '/blog/2026/11/the-act-that-outran-its-plan/' | relative_url }}) · [NI emissions against its carbon budgets]({{ '/tools/dashboards/ni-carbon-budgets.html' | relative_url }}) · [COP31 in plain English]({{ '/blog/2026/11/cop31-in-plain-english/' | relative_url }})

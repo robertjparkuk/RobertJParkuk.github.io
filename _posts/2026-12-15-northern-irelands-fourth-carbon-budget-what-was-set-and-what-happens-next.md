@@ -105,4 +105,4 @@ Checked 15 December 2026.
 - [Carbon Budget Order 2026](https://www.legislation.gov.uk/uksi/2026/695/made) (UK seventh budget, 535 MtCO₂e) and DESNZ's announcement of 2 June 2026 (about 87% below 1990).
 - **Not checked against a primary source today:** the Assembly vote on the draft regulations (date and numbers not found; the regulations record approval); the reason for NI's lower level than the UK's, which is my summary of the CCC's advice, not a quotation. The tonnes in the table are my arithmetic.
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
