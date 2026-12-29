@@ -43,6 +43,12 @@
       extra:
         - title: "Focus on Agriculture, October 2026"
           url: /blog/focus-on-agriculture-october-2026/
+    - title: "Farm Gate Checker"
+      cta: "Open the Farm Gate Checker"
+      page: /tools/farm-gate-checker.html
+      thumb: /assets/tools/farm-gate-checker.jpg
+      summary: "A free tool for everyone in Northern Ireland, from pet owners and walkers to smallholders and large farms. See the animal disease rules that fit you, have a look round, and work out key dates. Have a play, then email your suggestions."
+      meta: "Checker · for everyone · rules as at 27 December 2026"
     - title: "Which EU rules apply to me?"
       cta: "Open Which EU rules apply to me?"
       page: /tools/which-eu-rules-apply.html
@@ -173,6 +179,12 @@
       thumb: /assets/tools/scopes-map.jpg
       summary: "Scope 1, 2 and 3 on one diagram, with all fifteen Scope 3 categories and their definitions, plus the grey zones clients ask about: leaks before or after the meter, borehole water, grey-fleet mileage and landlord-supplied energy."
       meta: "Reference map"
+    - title: "Island Minerals Map"
+      cta: "Open the Island Minerals Map"
+      page: /tools/island-minerals-map.html
+      thumb: /assets/tools/island-minerals-map.jpg
+      summary: "Mines, quarries, cement works, prospects, critical minerals areas and storage sites across Northern Ireland and Ireland. Each shows its minerals, its status and whether its product is a CBAM good."
+      meta: "Map · statuses checked 26 December 2026"
     - title: "The interactive periodic table"
       cta: "Open the periodic table"
       page: /tools/periodic-table.html

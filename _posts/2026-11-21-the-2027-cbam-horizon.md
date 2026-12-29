@@ -12,7 +12,7 @@ card: /assets/creatives/2026-11-the-2027-cbam-horizon-briefing/card-1200x627.jpg
 ---
 
 <div class="answer-box" markdown="1">
-**In brief.** From 1 January 2027 the UK carbon border adjustment mechanism (CBAM) charges iron and steel, aluminium, cement, fertiliser and hydrogen imported into the UK. Whether a good that comes into Northern Ireland from Ireland counts as a UK CBAM import is a customs question HMRC has not yet answered, so take customs advice. The EU's own CBAM, in force since 1 January 2026, does not apply to goods produced or released in Northern Ireland. So Northern Ireland sits between two carbon borders, and the route a consignment takes can decide the bill.
+**In brief.** From 1 January 2027 the UK carbon border adjustment mechanism (CBAM) charges iron and steel, aluminium, cement, fertiliser and hydrogen imported into the UK. Whether a good that comes into Northern Ireland from Ireland counts as a UK CBAM import is a customs question that depends on the circumstances, so take customs advice. HMRC told me on 3 December 2026 that no regulations exclude Union goods entering Northern Ireland; its answers are on the [CBAM Desk](/cbam-desk/). The EU's own CBAM, in force since 1 January 2026, does not apply to goods produced or released in Northern Ireland. So Northern Ireland sits between two carbon borders, and the route a consignment takes can decide the bill.
 
 - Goods made in the UK, including Great Britain (GB), are out of scope.
 - The UK intends to exempt EU, EEA and Swiss-origin goods from 1 January 2027, and HMRC published draft legislation on 23 November 2026. It is not law yet.

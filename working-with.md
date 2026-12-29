@@ -60,7 +60,7 @@ On CBAM, some points are settled and some are not. I keep them apart.
 - "At risk" or UK Internal Market Scheme routing.
 - Any arrangement close to the £50,000 UK threshold. I will not structure imports to stay under it.
 
-HMRC has not yet published guidance on goods arriving in Northern Ireland from Ireland or the EU without a customs declaration. Until it does, I flag that point in every piece of CBAM work.
+HMRC said on 3 December 2026 that HM Treasury has made no regulations excluding Union goods entering Northern Ireland, and that who the importer is depends on the circumstances of the import (see the [CBAM Desk](/cbam-desk/)). Whether a particular load from Ireland or the EU counts is still a customs question, so I flag that point in every piece of CBAM work.
 
 ## Where I send people first
 

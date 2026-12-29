@@ -27,7 +27,7 @@ Under both the EU and UK CBAM, embedded emissions are counted inside fixed syste
 
 - **Commodity code** (eight or ten digits) for every CBAM good.
 - **Value** of each consignment, to run the £50,000 test: on any day, the next 30 days; on the first of each month, the last 12 months.
-- **Country of origin** of every consignment. This includes goods from Ireland or the EU delivered into Northern Ireland without a customs declaration: count them from your invoices.
+- **Country of origin** of every consignment. Include goods from Ireland or the EU delivered into Northern Ireland without a customs declaration, counted from your invoices: whether they are UK CBAM imports is a customs question, so keep the records until a customs adviser has confirmed it for your goods.
 - **Net mass** of each consignment.
 - **Supplier emissions data:** verified actual emissions for each installation, or a note that you will use HMRC's default values.
 - **Carbon price relief evidence:** HMRC's carbon pricing verification form, completed by a verifier for the producing installation, if you plan to claim relief.

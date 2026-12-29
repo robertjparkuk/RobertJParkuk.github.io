@@ -1,19 +1,34 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-23",
   "uk_cbam_illustrative": {
-    "published": "2026-10-16",
-    "status": "Illustrative only. HMRC says rates for 1 January to 31 March 2027 will be published before the end of 2026, then at the start of each quarter. Neither is a forecast or a liability.",
+    "published": "2026-12-17",
+    "status": "Rates for 1 January to 31 March 2027, published by HMRC on 17 December 2026. A new rate is set each quarter, from the previous quarter's UK ETS auctions. October's illustrative rates (iron and steel £9.69) used an auction price of £58.15.",
     "uk_ets_price_gbp": 58.15,
     "reduction_factor_2027": 0.975,
     "rates": [
-      {"sector": "Iron and steel", "gbp_per_t": 9.69},
-      {"sector": "Aluminium", "gbp_per_t": 9.79},
-      {"sector": "Cement", "gbp_per_t": 8.78},
-      {"sector": "Hydrogen", "gbp_per_t": 9.24},
-      {"sector": "Fertiliser", "gbp_per_t": 1.45}
+      {
+        "sector": "Iron and steel",
+        "gbp_per_t": 10.33
+      },
+      {
+        "sector": "Aluminium",
+        "gbp_per_t": 10.43
+      },
+      {
+        "sector": "Cement",
+        "gbp_per_t": 9.36
+      },
+      {
+        "sector": "Hydrogen",
+        "gbp_per_t": 9.85
+      },
+      {
+        "sector": "Fertiliser",
+        "gbp_per_t": 1.55
+      }
     ],
-    "source": "HMRC, Carbon Border Adjustment Mechanism (CBAM): illustrative CBAM rates and worked example",
-    "source_url": "https://www.gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam/carbon-border-adjustment-mechanism-cbam-illustrative-cbam-rates-and-worked-example"
+    "source": "HMRC, Rates for the Carbon Border Adjustment Mechanism (CBAM)",
+    "source_url": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam"
   },
   "ni_cfd": {
     "status": "Northern Ireland has no Contracts for Difference scheme yet. DfE published the final design of the Renewable Electricity Price Guarantee on 19 September 2025 and expects the first auction in early 2027.",

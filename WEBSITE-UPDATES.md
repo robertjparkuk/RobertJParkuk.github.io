@@ -25,6 +25,78 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.114.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Agriculture, January 2027 (MINOR)
+
+- New issue dated 4 January 2027, 07:00: "Shut the gate: keeping disease off the farm". Web page, screen and print PDFs, chart, share card, `/go/agri-jan/` and `/go/agri-jan-x/`, and the link on the Focus On schedule. It stays hidden from the blog until its date.
+- Figures checked to 29 December 2026. Re-check bird flu, bluetongue, foot and mouth, the Nutrients Action Programme and TB testing just before 4 January.
+- Home-page slide until 18 January 2027.
+
+### v0.113.0 — 27 December 2026 (pull request, for Robert to merge): Farm Gate Checker, for everyone (MINOR)
+
+- The Farm Gate Checker now says it is for everyone: pet owners, countryside lovers, smallholders, large farms and everyone in between. Two new choices, "Dogs or cats" and "No animals: I walk, visit or live nearby", have their own rules and questions, sourced from nidirect, DAERA, GOV.UK and AFBI (checked 27 December 2026).
+- Friendlier wording throughout: ideas and places to start instead of jobs and orders. Legal duties are still marked as law.
+- Four one-tap examples for people who are just looking, and an "Email a suggestion" section that opens the visitor's own email app, addressed to robert@robertjpark.co.uk. Nothing is stored or sent by the page.
+- New share image and thumbnail; Tools page and site index text updated.
+### v0.112.2 — 29 December 2026 (pull request, for Robert to merge before 1 January): weekly review panel fixes of 28 December (PATCH)
+
+- **HMRC's 3 December reply on goods from the Republic, the wordings v0.111.3 missed.** Pages that still said HMRC "has not yet published guidance", "not yet confirmed by HMRC" or "guidance does not yet cover the case" now give HMRC's position (no regulations excluding Union goods entering NI; who the importer is depends on the circumstances), with "a customs question" kept: Services, Working with me, the sample review, Embodied v embedded, the iron and steel post (21 Dec), CBAM and CSRD (16 Oct note), Carbon borders as industrial policy, UK CBAM Countdown, Incoterms, Which EU rules apply (also drops "often the Northern Ireland buyer"), CBAM Exposure Tracker (table row and data; "usually you" replaced with HMRC's wording), NI Regulatory Horizon item H010 (JSON, CSV and HTML, by hand), and the Metals Focus On page (dated update note). Twelve dates to Easter no longer says steel from a Dublin merchant "can still count"; the CBAM checklist's origin line now calls it a customs question.
+- **Focus on Engineering PDF (3 December):** re-rendered from the current page so its "Bought from Ireland or the EU" box matches HMRC's 3 December reply (was "HMRC has not confirmed it"). Still 7 pages; footer kept.
+- **Terms:** "Every job starts with a written quotation, which holds for 90 days" now shows only when both `pi_cover` and `aml_supervised` are true (LAUNCH-GATES.md updated).
+- **Fourth carbon budget:** the NI carbon budgets dashboard now shows it as set (SR 2026/202, 77%, made 24 November 2026), with the Regulations added to its sources; `_scripts/dashboards/budgets_build.py` matches.
+- **Biomethane consultation (closed 15 December):** marked closed on Slurry to gas (now links to Robert's response), the biomethane and nutrients dashboard (tile, dates table and description) and Focus on Agriculture, December.
+- **EPR fees:** the Waste Bill post now gives the Year 2 fees PackUK and Defra confirmed on 25 November 2026 (plastic £467 green, £505 amber, £606 red per tonne).
+- Not changed (for Robert): the neutrality set, the poultry post's third-party allegation, the nitrogen page's EU CBAM date, the Christmas decorations VAT date, the sample review's steel saving at October's rate, the ports post's fixed-link figures, and the home page and Which EU rules apply paid-work lines.
+
+### v0.112.1 — 26 December 2026 (pull request, for Robert to merge): Island Minerals Map, HMRC wording (PATCH)
+
+- Two lines on goods from the Republic still said HMRC "has not yet answered". They now match the v0.111.3 correction.
+
+### v0.112.0 — 25 December 2026 (pull request, for Robert to merge): Farm Gate Checker (MINOR)
+
+- New tool `/tools/farm-gate-checker.html` (rules, questions and date sums in `assets/js/farm-gate-checker.js`), the companion to Focus on Agriculture, January 2027 (farm biosecurity). Four parts: what to do about a sick animal, with signs and the DAERA number; the rules for the animals you tick, each labelled law, DAERA policy or advice, with its source; a farm walk that prints a job list; and date helpers for TB pregnancy examinations, isolation, BVD holds and slurry.
+- No score and no "safe" result. Nothing is stored or sent. Entries likely to change carry a recheck date, after which the page tells the reader to check DAERA (bird housing: 31 January 2027).
+- Added to the Tools page and the site index, with thumbnail and share image.
+- To re-check: DAERA's pages differ on whether the 41-week BVD hold runs from removal of the last positive or 21 days later. The tool shows both.
+
+### v0.111.4 — 26 December 2026: Saints or Sinners: Brazil, correction on HMRC's regional method (PATCH)
+
+- Post and both PDFs (page 5): HMRC credits regional trade by where the importing business's employees are, not by the importer's address. Dated correction note added to the post. No figures changed.
+- Source: HMRC, Regional trade in goods statistics methodology, section 2.5.
+
+### v0.111.2 — 25 December 2026 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 25 December (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 7 consultations added (C479–C485; 483 in all): DAERA draft fourth River Basin Management Plan 2028–2033 (high, closes 21 Jun 2027); DfI E-Scooter Policy call for evidence (closes 2 Mar 2027); DfI Parking Places (Disabled Persons' Vehicles) (Amendment) Order 2027 (closes 31 Dec 2026); Irish Language Commissioner draft standards of best practice (closes 22 Mar 2027); DfC Eligible Loan Deduction Scheme (upcoming, 13 Jan to 6 Apr 2027); Ards and North Down renaming of Marine Gardens, Bangor, and naming of the Portavogie War Memorial square (both close 17 Jan 2027; dates unverified). 14 rolled to closed – awaiting response by closing date (C005–C010, C391, C396, C398, C402, C413, C439, C458, C476). 3 responses recorded: C066 heat networks (DfE, 9 Dec 2026), C260 protection of the water environment (DAERA, 10 Apr 2026) and C301 NICCAP3 (DAERA, 30 Oct 2025). C007 opening date added (28 Sep 2026).
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 25 December 2026 and a CHANGES line added; page and CSV rebuilt (70 open, 14 closing in the next 14 days, 5 open with high relevance).
+- Not checked: Belfast, Armagh Banbridge and Craigavon, Fermanagh and Omagh, Newry Mourne and Down, Mid and East Antrim and Derry and Strabane council pages, the full NI Citizen Space finder and GOV.UK/Defra/MHCLG lists could not be opened by the run.
+
+### v0.111.1 — 24 December 2026: Twelve Predictions, Day 12 disclosure line shortened (PATCH)
+
+- Disclosure line shortened, at Robert's request, in the Day 12 post and its screen and print PDFs.
+
+### v0.111.3 — 25 December 2026 (pull request, for Robert to merge before 1 January): HMRC's 3 December reply on goods from the Republic (PATCH)
+
+- Replaced "HMRC has not yet answered" with the position already on the CBAM Desk: HM Treasury had made no regulations excluding Union goods entering Northern Ireland, and who the importer is depends on the circumstances. Whether a load counts is still described as a customs question.
+- Changed in the 1 January post (UK CBAM has started), the December and January CBAM slides on the home page, and Bolts, brackets and tanks.
+- Same correction in CBAM and CSRD (16 October), The 2027 CBAM horizon, Focus on Construction and Focus on Timber (pages, screen and print PDFs), Focus on Engineering (page), the CBAM Exposure Tracker and the Friday Scramble page.
+- Left as published: the PDFs of Focus on Engineering (3 December) and Friday Scramble issue 1 (18 December), and the 5 November note in Focus on Metals.
+
+### v0.111.0 — 24 December 2026 (merged 24 December, PR #231): Twelve Predictions, Days 2 to 12 (MINOR)
+
+*Robert, 24 December 2026 (WORK), approved Day 2, Days 3 to 6 and Days 7 to 12, each as "merge and post".*
+
+- Eleven posts, dated 00:01 on 26 December 2026 to 5 January 2027. Each stays unpublished until its date, then needs a deploy after midnight.
+- Each has a screen and a print PDF in `assets/briefings/twelve-predictions/`, a share image in `assets/social/`, and short links `/go/12p-<slug>/` and `/go/12p-<slug>-x/`. The PDFs are reachable by direct address before their day, but no page links to them until then.
+- Dated facts to re-check before their day: Day 2 (electric car mandate response), Day 11 (clean power target), Day 12 (stage of the European Partnership Bill).
+
+### v0.110.0 — 24 December 2026 (merged 24 December, PR #230): Twelve Predictions, series page and Day 1 (MINOR)
+
+*Robert, 24 December 2026 (WORK): "lets get the twelve prediction out on schedule".*
+
+- New series page `/twelve-predictions/`, driven by `_data/twelve_predictions.yml`: twelve pieces, one a day, 25 December 2026 to 5 January 2027. Links each piece once its post is live, shows its lead odds, and says how the set will be marked at Christmas 2027.
+- New post for 25 December, 00:01, *Belfast's ticket to the Moon* (Space), with a 6-page PDF (screen and print), share image and home-page slide until 6 January.
+- Short links `/go/12p/`, `/go/12p-x/` (series), `/go/12p-space/`, `/go/12p-space-x/` (Day 1). Site index updated.
+- Facts checked on 24 December 2026. Secondary sources are labelled in the piece. Not found: any record of the NASA Authorization Act 2026 being signed.
+
 ### v0.109.0 — 23 December 2026 (pull request, for Robert to merge): Common Travel Area Journey Checker
 
 *Robert, 23 December 2026 (WORK): "a helpful tool that possibly could be located on the website. Something very simple about how your journey is, what you're taking with you, and what the rules are."*
@@ -33,6 +105,33 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Includes the ETA change of 5 January 2027 (SI 2026/1344).
 - Review by 31 December 2026: the Irish Short Stay Visa Waiver Programme ends that day unless extended. Next: 1 March 2028, when the planned UK-EU food and plant agreement starts.
 - Tools grid card, site index entry and share image.
+
+### v0.108.0 — 23 December 2026 (pull request, for Robert to merge): Gold in the hills, the mining briefing
+
+*Robert, 15 December 2026 (WORK): asked for a briefing on mining in Northern Ireland and the Republic, with a feature on the Dalradian mine and its neighbour across the border. 23 December 2026: "Lets finish off ... mining".*
+
+- New post *Gold in the hills: mining on the island of Ireland*, dated Wed 13 January 2027 06:30, with a 22-page briefing (screen and print PDFs) and a headline slide until 27 January 2027.
+- Five infographics in `assets/briefings/mining/` (map, process, routes, metal flow, timeline), share image `assets/social/gold-in-the-hills.jpg`.
+- Short links `/go/mining/` (LinkedIn) and `/go/mining-x/` (X).
+- All 46 sources tested on 16 December 2026; planning status re-checked 23 December 2026 (PAC page unchanged since 12 November; reports due by end February 2028).
+- 25 December 2026, after a two-panel review (Robert, 25 Dec: "Do a deep 2-panel review"): briefing now 22 pages. Corrected the grade (reserve 6.45 g/t, not an implied 12.5), Pallas Green, Conroy's trends, cobalt, the copper/CBAM note and who decides (Executive test from the 2024 Islandmagee ruling); added the Wheaton stream, a page on what the island digs and its growth areas, a page on which minerals cross the carbon border (Q1 2027 rates), a who-decides flow, and cross-links to Terra Firma, contaminated land and Focus on Quarrying. Six new infographics.
+- 26 December 2026: new tool, Island Minerals Map (/tools/island-minerals-map.html), on Robert's choice: 19 mines, quarries, cement works, prospects, critical minerals areas and storage sites, North and South, each with minerals, status, CBAM status and links. Listed under Maps and trackers.
+
+### v0.107.2 — 23 December 2026 (pull request, for Robert to merge): the rest of the site moved to HMRC's January to March 2027 CBAM rates (PATCH)
+
+- HMRC's Q1 2027 UK CBAM rates (17 December 2026): iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55, hydrogen £9.85 per tCO2e. These replace October's illustrative rates (£9.69, £9.79, £8.78, £1.45, £9.24) wherever the site presents a rate as current.
+- Recalculated on the new rates: CBAM Desk worked examples (coil £14,059, CAN £3.29/t), sample review (total about £17,350), UK CBAM Countdown, CBAM Exposure Tracker (headline card, comparison table, worked example, fertiliser row, callout, sources), NI Engineering and Fabrication dashboard (rate bars and CSV), NI Regulatory Horizon item H011 (JSON, CSV and HTML, by hand), Cost Watch reference values and note, Focus on Quarrying page, chart, stub and PDF (clinker £13.41/t), Iron and steel briefing post and both PDFs (plate about £30/t; worked example £9,114), Bolts, brackets and tanks (coil about £34/t; fixings £27 to £72), Focus on Agriculture December news line.
+- Older dated pieces kept as published, with an "Update, 23 December 2026" note giving the new rates and adjusted headline figures: CBAM and CSRD for NI manufacturers (16 Oct), Focus on Agriculture November, Fertiliser (9 Nov), The carbon deal (21 Nov), Carbon borders as industrial policy (24 Nov).
+- Sources pointing to HMRC's 16 October illustrative-rates page stay where they document October's figures.
+
+### v0.107.1 — 23 December 2026 (pull request, for Robert to merge before 29 December): Focus on Construction moved to HMRC's January to March 2027 CBAM rates, and the "UK CBAM has started" slide and post for 1 January
+
+- HMRC published the UK CBAM rates for 1 January to 31 March 2027 on 17 December (GOV.UK, "Rates for the Carbon Border Adjustment Mechanism (CBAM)"): iron and steel £10.33, aluminium £10.43, cement £9.36 per tCO2e. The 29 December issue used October's illustrative rates (£9.69, £9.79, £8.78).
+- `blog/focus-on-construction-cbam-december-2026/`: every per-tonne figure, chart, table and the worked example recalculated. Headline figures now about £31 a tonne of rebar (was £29) and £66 a tonne of a steel structure (was £62); worked example about £14,200 (was £13,300). Timeline, captions and sources updated.
+- Screen and print PDFs and `01-chart.png` rebuilt; stub post text and chart alt text updated.
+- The scheduled LinkedIn and X posts for 29 December still say £29 and £62 and need editing separately.
+- New home-page slide 2 from 1 January 2027 to 31 January 2027, "The carbon border has started", replacing the Republic-origin slide that ends at midnight on 31 December. No prices; the button follows the launch gates.
+- New post `_posts/2027-01-01-uk-cbam-has-started.md` (00:30 on 1 January, live at the 01:00 build): what applies from 1 January, the January to March rates, what is still draft (EU-origin exemption; Republic-to-NI loads), four things to do in January. Status checked on GOV.UK 23 December 2026.
 
 ### v0.107.0 — 22 December 2026 (pull request, for Robert to merge): EU deforestation briefing and checker
 

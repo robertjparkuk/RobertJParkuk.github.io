@@ -6,6 +6,8 @@ tags: [CBAM, Carbon, Trade, UK-EU summit, Northern Ireland, Manufacturing, Agric
 description: "The UK and EU agreed on 20 November 2026 to link their carbon markets from 2028. What it means for carbon border charges in Northern Ireland and Great Britain in 2027 and 2028, by type of business, with the tools to check your own position."
 ---
 
+> **Update, 23 December 2026.** HMRC published the actual UK CBAM rates for January to March 2027 on 17 December 2026: iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55 and hydrogen £9.85 per tonne of CO2e ([HMRC, Rates for the CBAM](https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam)). At those rates the per-tonne figures below, worked on October's illustrative rates, rise by about 7%: roughly £26 to £48 for steel sections, £27 to £45 for plate, £28 to £39 for hot-rolled coil, £51 to £67 for fabricated steelwork, £31 for rebar, £13 for Portland cement, £3.29 for CAN and £2.14 for urea. A new rate is set each quarter.
+
 <figure class="page-photo"><img src="{{ '/assets/photos/customs-declaration.jpg' | relative_url }}" alt="Close-up of a customs declaration label with a barcode" loading="lazy"><figcaption>Where the goods were made, not where you bought them, now decides the carbon charge.</figcaption></figure>
 
 *Status as at 20 November 2026. General information, not legal, tax or customs advice. The summit papers are political statements and a government guide, not law; take advice on your own goods and routes before you act.*

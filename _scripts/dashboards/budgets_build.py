@@ -46,11 +46,11 @@ cards = [
       csv_href(['level', 'mtco2e', 'label'], [list(r) for r in ladder]), 'ni-carbon-budget-ladder', wide=True),
  sector_card(['Agriculture']),
  change_card(['Agriculture']),
- card('What is in law, and what is missing', 'Dated status of the duties under the Climate Change Act (Northern Ireland) 2022, as at 23 November 2026.',
+ card('What is in law, and what is missing', 'Dated status of the duties under the Climate Change Act (Northern Ireland) 2022, as at 23 November 2026 (fourth budget updated 29 December 2026).',
       table(['Item', 'Due', 'Status'], [
         ('First three carbon budgets, 2023–37', 'by 2023 (Act)', 'Set: Assembly approved December 2024'),
         ('2040 emissions target (77%)', 'with the budgets', 'Set: SR 2024/214'),
-        ('Fourth carbon budget, 2038–42', '12 years before 2038 (s.23)', 'Consulted Jul–Nov 2025 at 77%; responses published 13 Feb 2026; regulations not found'),
+        ('Fourth carbon budget, 2038–42', '12 years before 2038 (s.23)', 'Set: SR 2026/202, a 77% cut on 1990, made 24 November 2026'),
         ('Reporting duties on public bodies', '—', 'Made: 40 bodies, SR 2024/93'),
         ('Just Transition Commission', '—', 'Regulations in operation 29 April 2026'),
       ]), ['cca', 'cb4', 'ccc4', 'arms'], wide=True),
