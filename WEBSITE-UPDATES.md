@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.114.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Agriculture, January 2027 (MINOR)
+
+- New issue dated 4 January 2027, 07:00: "Shut the gate: keeping disease off the farm". Web page, screen and print PDFs, chart, share card, `/go/agri-jan/` and `/go/agri-jan-x/`, and the link on the Focus On schedule. It stays hidden from the blog until its date.
+- Figures checked to 29 December 2026. Re-check bird flu, bluetongue, foot and mouth, the Nutrients Action Programme and TB testing just before 4 January.
+- Home-page slide until 18 January 2027.
+
 ### v0.113.0 — 27 December 2026 (pull request, for Robert to merge): Farm Gate Checker, for everyone (MINOR)
 
 - The Farm Gate Checker now says it is for everyone: pet owners, countryside lovers, smallholders, large farms and everyone in between. Two new choices, "Dogs or cats" and "No animals: I walk, visit or live nearby", have their own rules and questions, sourced from nidirect, DAERA, GOV.UK and AFBI (checked 27 December 2026).
