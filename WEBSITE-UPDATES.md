@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.116.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Your Value Chain, January 2027, with three tools (MINOR)
+
+- New issue dated 5 January 2027, 07:00: "Who is asking, what you must answer, and what you may be able to refuse". Web page, screen and print PDFs (14 pages), postcards, `/go/value-chain/` and `/go/value-chain-x/`, a home-page slide until 19 January, and the link on the Focus On schedule. It stays hidden from the blog until its date.
+- Three new browser-only tools: Who's asking? (`/tools/request-sorter.html`), Supplier data sheet (`/tools/supplier-data-sheet.html`) and Cold chain carbon calculator (`/tools/cold-chain-calculator.html`). Their cards on the Tools page and their links to the issue appear from 5 January 07:00 (`from:` in `_data/tools.yml`).
+- The cold chain briefing post switches to its updated text at the same time, with a 13-page PDF (`cold-chain-briefing-2027-01.pdf`). After 5 January the old text in the `{% else %}` half of the post can be deleted.
+- "One data set, many requests" gains a dated note on whether a Northern Ireland supplier can enforce the EU cap, also from 5 January.
+- Re-check just before 5 January: HMRC's draft exemption for EU-origin goods, Ireland's progress on the EU cap, and the Cyber Security and Resilience Bill.
+
 ### v0.115.0 — 29 December 2026 (pull request, for Robert to merge): Terra Firma 06, Mud, and its Young Explorer pack (MINOR)
 
 - New briefing `/terra-firma/mud/`, dated 11 January 2027, 07:00, with 22 figures and screen and print PDFs. It stays off the blog and the Terra Firma list until its date, then needs a deploy that morning.

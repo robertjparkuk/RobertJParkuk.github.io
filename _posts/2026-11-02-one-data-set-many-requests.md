@@ -27,6 +27,10 @@ Both sides of the Irish Sea are cutting reporting duties in the name of competit
 
 *This piece sets out the arguments on each side; the recommendations are the author's. Facts checked to 30 October 2026; rechecked and updated 16 November 2026.*
 
+{%- assign vc_t = site.time | date: '%Y%m%d%H%M' | plus: 0 -%}{%- if vc_t >= 202701050700 -%}{%- assign vc_live = true -%}{%- endif -%}{% if vc_live %}
+*Update, 5 January 2027: whether a Northern Ireland supplier can enforce the EU cap against a customer in the Republic is not settled, because it depends on Irish law still being drafted. [Focus On Your Value Chain](/blog/focus-on-your-value-chain-january-2027/) explains the limits, and [Who's asking?](/tools/request-sorter.html) helps you sort a request.*
+{% endif %}
+
 ## The lifecycle at a glance
 
 <figure class="page-photo"><img src="{{ '/assets/policy-series/reporting-lifecycle.png' | relative_url }}" alt="Diagram: reporting data lifecycle: 8 stages, 3 leaks" loading="lazy"><figcaption>reporting data lifecycle · 8 stages, 3 leaks</figcaption></figure>

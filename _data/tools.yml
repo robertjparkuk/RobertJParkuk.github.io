@@ -2,6 +2,7 @@
 # Each card: title, page, thumb (640x400 JPEG in assets/tools/), summary (keep to about 40 words),
 # cta (the link text), meta (the line readers see: a date where the tool states one, otherwise what kind of tool it is),
 # and optional extra links (title + url), with an optional extra_label in front of them (default "Also").
+# Optional from: YYYYMMDDHHMM (UTC) keeps a card off the page until that time.
 # Add a tool here when its page goes live, and take a new thumbnail at the same time:
 #   python3 _scripts/tools_thumbs.py .   (needs Playwright; serves the repo on port 8765 while it runs)
 
@@ -141,6 +142,39 @@
       thumb: /assets/tools/glass-tools.jpg
       summary: "Three tools in one page: what moves a glass furnace's carbon, what a see-through solar window would really generate at Belfast against roof panels, and where glass has a case, sector by sector. Goes with the Glass after plastic briefing."
       meta: "Calculators and explorer · as at 6 December 2026"
+    - title: "Who's asking? Supplier request sorter"
+      from: 202701050700
+      cta: "Sort a request"
+      page: /tools/request-sorter.html
+      thumb: /assets/tools/request-sorter.jpg
+      summary: "A customer has sent you a sustainability questionnaire. See what is likely to be behind it, which questions you may be able to decline, and get a reply you can copy."
+      meta: "Checker · nothing you type leaves your browser"
+      extra_label: "Read with"
+      extra:
+        - title: "Focus On Your Value Chain"
+          url: /blog/focus-on-your-value-chain-january-2027/
+    - title: "Supplier data sheet"
+      from: 202701050700
+      cta: "Make a data sheet"
+      page: /tools/supplier-data-sheet.html
+      thumb: /assets/tools/supplier-data-sheet.jpg
+      summary: "Turn a year of energy, waste and staff figures into a one-page sheet for every customer who asks, with that customer's share of your emissions worked out."
+      meta: "Calculator · your figures stay in your browser"
+      extra_label: "Read with"
+      extra:
+        - title: "Focus On Your Value Chain"
+          url: /blog/focus-on-your-value-chain-january-2027/
+    - title: "Cold chain carbon calculator"
+      from: 202701050700
+      cta: "Open the calculator"
+      page: /tools/cold-chain-calculator.html
+      thumb: /assets/tools/cold-chain-calculator.jpg
+      summary: "Compare a refrigerant top-up with a year of fridge electricity and chilled lorry journeys, and see which scope each one belongs in."
+      meta: "Calculator · UK Government 2026 factors"
+      extra_label: "Read with"
+      extra:
+        - title: "The cold chain"
+          url: /blog/2026/12/the-cold-chain-energy-carbon-and-cyber-risk/
 
 - group: "CBAM"
   intro: "The EU and UK carbon border charges for Northern Ireland importers and exporters of steel, aluminium, cement, fertiliser and hydrogen, and goods made from them."
