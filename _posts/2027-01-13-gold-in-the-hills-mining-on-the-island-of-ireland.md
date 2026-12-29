@@ -51,6 +51,8 @@ None of the metal would be refined in Northern Ireland. The UK has had no copper
 
 Most gold is never used up. Of the 5,002 tonnes bought worldwide in 2025, only 323 tonnes went into technology, mostly electronics; the rest went into jewellery, bars, coins and central bank vaults, and 28% of supply was recycled ([World Gold Council](https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025)). Copper goes mainly into buildings, electrical goods and vehicles, and tellurium mostly into thin-film solar panels ([USGS, 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf)). In my view the stronger case for this island's metals is copper and the critical by-products, paired with recycling: the UK exports £1.06bn of copper scrap a year because it has no refinery to process it ([BGS](https://nora.nerc.ac.uk/id/eprint/540737/1/OR25050.pdf)).
 
+Try the new [Ore-to-Object Calculator](/tools/ore-to-object.html): pick a gold ring, a coin, a bar or a length of copper cable and see how much rock has to be dug and crushed to make it, and how much becomes waste.
+
 ## When, and for how long
 
 <figure class="learn-figure infographic"><img src="{{ '/assets/briefings/mining/timeline.png' | relative_url }}" alt="Timeline from 2010 to 2070: exploration to 2017, planning application and inquiry to 2028, then decision and any legal challenge, an 18 to 24 month build, mining for 20 to 25 years to the mid-2050s, and one year of closure followed by 15 years of monitoring, to about 2070." loading="lazy"><figcaption>Author's projection. Dates to February 2028 are the Commission's; later bars assume a 2028 decision, no successful legal challenge, and the company's own build and mine-life figures.</figcaption></figure>

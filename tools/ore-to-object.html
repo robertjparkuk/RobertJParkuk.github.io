@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ore-to-Object Calculator: how much rock has to be dug and crushed to make a gold ring, a gold coin or bar, a silver coin or a metre of copper cable, at Curraghinalt's grade or world averages, and what recycling changes. By Robert J. Park.">
+<link rel="icon" type="image/svg+xml" href="/assets/tools-mark.svg">
+<title>Ore-to-Object Calculator</title>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--paper:#fff;--ink:#1A1A1A;--muted:#5F5856;--rule:#DDD6D2;--tint:#F6F4F2;--red:#A61C1C;--red-bg:#FBEDED;--rock:#8A8380;--body:'Source Sans 3','Segoe UI',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#171413;--ink:#F1ECE9;--muted:#B3AAA6;--rule:#3A3332;--tint:#221E1D;--red:#E0484A;--red-bg:#3A1C1E;--rock:#7A7370;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 var(--body);padding:24px max(16px,env(safe-area-inset-left,0px)) 48px}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.brand b{color:var(--red)}
+h1{font:700 clamp(28px,4vw,42px)/1.1 var(--body);margin:0}
+h2{font:700 20px/1.2 var(--body);margin:0 0 8px}
+.lead{color:var(--muted);max-width:780px;margin:6px 0 0}
+.grid{display:grid;grid-template-columns:minmax(280px,1fr) minmax(300px,1.2fr);gap:28px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+fieldset{border:1px solid var(--rule);border-radius:12px;padding:14px 16px;margin:0 0 14px}
+legend{font-weight:700;padding:0 6px}
+label{display:block;margin:6px 0 2px;font-weight:600}
+select,input[type=number]{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:6px 10px;width:100%}
+input[type=range]{width:100%;accent-color:var(--red)}
+.radio label{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:6px 0}
+.hint{font-size:14px;color:var(--muted);margin:2px 0 0}
+.big{font:700 clamp(34px,6vw,54px)/1 var(--body);color:var(--red);margin:4px 0}
+.out{border:1px solid var(--rule);border-radius:12px;padding:18px 20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:14px}
+.stat{background:var(--tint);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:24px;line-height:1.15}
+.stat span{color:var(--muted);font-size:14px}
+svg.scale{width:100%;height:auto;display:block;margin-top:14px}
+.note{background:var(--red-bg);border-left:4px solid var(--red);padding:10px 14px;border-radius:6px}
+a{color:var(--red)}
+footer{border-top:1px solid var(--rule);padding-top:14px;font-size:14px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="brand" href="/" title="Back to the Robert J. Park website"><img src="/assets/brand/mark.svg" width="26" height="26" alt=""> Robert J. <b>Park</b> · Free tools</a>
+<header>
+<h1>Ore-to-Object Calculator</h1>
+<p class="lead">How much rock has to be dug, crushed and left behind as waste to make a ring, a coin, a bar or a length of cable? Pick an object and an ore grade, and see what recycling changes.</p>
+</header>
+
+<div class="grid">
+<form id="f" onsubmit="return false">
+<fieldset>
+<legend>1. The object</legend>
+<label for="obj">Object</label>
+<select id="obj">
+<option value="ring">Gold ring</option>
+<option value="coin">1 oz gold coin (31.1 g, 999.9 fine)</option>
+<option value="kg">1 kg gold bar</option>
+<option value="gd">London Good Delivery bar (about 400 oz)</option>
+<option value="gcustom">Gold: enter grams</option>
+<option value="scoin">1 oz silver coin (31.1 g, 999 fine)</option>
+<option value="cable">Copper cable: 2.5 mm² twin and earth, per metre</option>
+<option value="ccustom">Copper: enter kilograms</option>
+</select>
+<div id="ringbox">
+<label for="rw">Ring weight (grams)</label>
+<input id="rw" type="number" min="0.5" max="50" step="0.1" value="4">
+<label for="ct">Carat</label>
+<select id="ct"><option value="0.375">9 carat (37.5% gold)</option><option value="0.585">14 carat (58.5%)</option><option value="0.75" selected>18 carat (75%)</option><option value="0.916">22 carat (91.6%)</option></select>
+</div>
+<div id="custombox" hidden>
+<label for="cq" id="cqlab">Grams of gold</label>
+<input id="cq" type="number" min="0.001" step="any" value="10">
+</div>
+<div id="cablebox" hidden>
+<label for="cm">Length (metres)</label>
+<input id="cm" type="number" min="1" step="1" value="100">
+<p class="hint">Two 2.5 mm² cores and a 1.5 mm² earth: 6.5 mm² of copper, about 58 g a metre (author's calculation at 8.96 g/cm³).</p>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>2. The ore</legend>
+<label for="grade">Grade</label>
+<select id="grade"></select>
+<p class="hint" id="gradehint"></p>
+<label for="rec">Share of the metal the plant recovers: <span id="recv">100</span>%</label>
+<input id="rec" type="range" min="50" max="100" step="1" value="100">
+<p class="hint">At 100% this counts only the metal in the rock. Real plants recover less, which means more rock per object.</p>
+</fieldset>
+
+<fieldset class="radio">
+<legend>3. Where the metal comes from</legend>
+<label><input type="radio" name="src" value="mined" checked> All newly mined</label>
+<label><input type="radio" name="src" value="avg"> <span id="avglab">The 2025 world average: 28% recycled gold</span></label>
+<label><input type="radio" name="src" value="rec"> All recycled</label>
+</fieldset>
+</form>
+
+<div>
+<div class="out" aria-live="polite">
+<h2 id="otitle">Rock dug and crushed</h2>
+<p class="big" id="ore">–</p>
+<p id="osub"></p>
+<div class="stats">
+<div class="stat"><b id="metal">–</b><span id="metallab">metal in the object</span></div>
+<div class="stat"><b id="ratio">–</b><span>of rock for every gram of metal</span></div>
+<div class="stat"><b id="cube">–</b><span>cube of that rock (at 2.7 t/m³)</span></div>
+<div class="stat"><b id="curr">–</b><span id="currlab">of these from one year at Curraghinalt</span></div>
+</div>
+<svg class="scale" id="scale" viewBox="0 0 600 220" role="img" aria-label="Scale drawing of the rock cube beside a 1.8 metre person"></svg>
+</div>
+<p class="note" id="waste"></p>
+</div>
+</div>
+
+<section>
+<h2>What happens to the rock</h2>
+<p>Almost all of it becomes waste. At Curraghinalt the plan is to grind the ore and float off a metal-rich concentrate for smelting abroad. Tailings mixed with cement would go back underground to fill the mined-out spaces. The rest would be pressed to 15% moisture and stacked on a lined, capped 28 ha landform up to 54 m high. About 70% of the waste rock would also go back underground. Waste rock dug to reach the ore is not counted here, so the true total is higher. Read more in <a href="/assets/briefings/gold-in-the-hills-mining-briefing-2026-12.pdf">Gold in the hills</a>, pages 13 to 16.</p>
+<table>
+<tr><th>Grade option</th><th>Figure</th><th>Source</th></tr>
+<tr><td>Curraghinalt reserve</td><td>6.45 g/t gold</td><td>Last published reserve, February 2022, via Wheaton Precious Metals' SEC filing</td></tr>
+<tr><td>World underground mines</td><td>4.15 g/t gold</td><td>Metals Focus data reported by Kitco, December 2022 (secondary)</td></tr>
+<tr><td>World, all mines</td><td>1.35 g/t gold</td><td>As above</td></tr>
+<tr><td>World open-pit mines</td><td>1.29 g/t gold</td><td>As above</td></tr>
+<tr><td>Curraghinalt silver</td><td>about 6.1 g/t recovered</td><td>Author's calculation: 1.7 Moz of silver from 8.7 Mt of ore (Dalradian)</td></tr>
+<tr><td>Curraghinalt copper</td><td>about 1.7 kg/t recovered</td><td>Author's calculation: 15,000 t of copper from 8.7 Mt of ore (Dalradian)</td></tr>
+<tr><td>Recycled share of gold supply</td><td>28% in 2025</td><td>World Gold Council, Gold Demand Trends full year 2025 (29 January 2026)</td></tr>
+<tr><td>Recycled share of copper supply</td><td>about 30% (United States)</td><td>USGS, Mineral Commodity Summaries 2026</td></tr>
+</table>
+</section>
+
+<footer>
+<p>Company figures are Dalradian's own and are untested until the Planning Appeals Commission reports. One year at Curraghinalt is taken as about 155,000 oz of gold (Dalradian). Rock density of 2.7 t/m³ is a typical value for crystalline rock and is an assumption. A 1 oz coin weighs 31.1 g of fine metal; a Good Delivery bar holds 350 to 430 oz, and 400 oz is used here. Checked 29 December 2026. General information, not investment advice. Runs in your browser; nothing is sent anywhere.</p>
+<p>AI was used as an assistive tool to help research, draft and lay out this tool from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</p>
+<p>Robert J. Park · <a href="/">robertjpark.co.uk</a> · <a href="mailto:robert@robertjpark.co.uk">robert@robertjpark.co.uk</a> · X <a href="https://x.com/RJPConsultingNI">@RJPConsultingNI</a></p>
+</footer>
+</div>
+<script>
+const OZ=31.1035;
+const GRADES={gold:[["curr",6.45,"Curraghinalt reserve, 6.45 g/t","The grade of the last published reserve (February 2022)."],["ug",4.15,"World underground average, 4.15 g/t","Metals Focus via Kitco, December 2022 (secondary)."],["all",1.35,"World average, all mines, 1.35 g/t","Metals Focus via Kitco, December 2022 (secondary)."],["op",1.29,"World open-pit average, 1.29 g/t","Metals Focus via Kitco, December 2022 (secondary)."]],
+silver:[["curr",6.1,"Curraghinalt, about 6.1 g/t recovered","Author's calculation from Dalradian's 1.7 Moz over 8.7 Mt."]],
+copper:[["curr",1700,"Curraghinalt, about 1.7 kg/t recovered","Author's calculation from Dalradian's 15,000 t over 8.7 Mt. Copper is a by-product here."]]};
+const RECYC={gold:[0.28,"The 2025 world average: 28% recycled gold"],silver:[null,""],copper:[0.30,"The US average: about 30% from scrap"]};
+const PER_YEAR={gold:155000*OZ,silver:1.7e6*OZ/22.5,copper:15000e6/22.5};
+const $=id=>document.getElementById(id);
+let metalKind="gold";
+function fmtMass(g){if(g>=1e6){const t=g/1e6;return (t>=100?Math.round(t).toLocaleString("en-GB"):t.toLocaleString("en-GB",{maximumSignificantDigits:3}))+" tonnes"}if(g>=1000)return (g/1000).toLocaleString("en-GB",{maximumSignificantDigits:3})+" kg";return g.toLocaleString("en-GB",{maximumSignificantDigits:3})+" g"}
+function fmtLen(m){return m>=1?m.toLocaleString("en-GB",{maximumSignificantDigits:3})+" m":Math.round(m*100)+" cm"}
+function fmtCount(x){if(x>=1e6)return (x/1e6).toLocaleString("en-GB",{maximumSignificantDigits:3})+" million";if(x>=10)return Math.round(x).toLocaleString("en-GB");return x.toLocaleString("en-GB",{maximumSignificantDigits:2})}
+function setGrades(){const k=metalKind;const sel=$("grade");sel.innerHTML="";GRADES[k].forEach(([id,v,l])=>{const o=document.createElement("option");o.value=v;o.textContent=l;sel.appendChild(o)});
+const r=RECYC[k];const avg=document.querySelector('input[value="avg"]');avg.disabled=r[0]===null;$("avglab").textContent=r[0]===null?"World average (no recycled share used for silver)":r[1];if(r[0]===null&&avg.checked)document.querySelector('input[value="mined"]').checked=true}
+function metalGrams(){const o=$("obj").value;switch(o){case"ring":return(+$("rw").value||0)*(+$("ct").value);case"coin":return OZ*0.9999;case"kg":return 1000;case"gd":return 400*OZ;case"gcustom":return +$("cq").value||0;case"scoin":return OZ*0.999;case"cable":return(+$("cm").value||0)*6.5*8.96;case"ccustom":return(+$("cq").value||0)*1000}}
+function kindOf(o){return o==="scoin"?"silver":(o==="cable"||o==="ccustom")?"copper":"gold"}
+function calc(){const o=$("obj").value;const k=kindOf(o);if(k!==metalKind){metalKind=k;setGrades()}
+$("ringbox").hidden=o!=="ring";$("custombox").hidden=!(o==="gcustom"||o==="ccustom");$("cablebox").hidden=o!=="cable";$("cqlab").textContent=o==="ccustom"?"Kilograms of copper":"Grams of gold";
+const gi=$("grade").selectedIndex;const g=GRADES[k][gi]||GRADES[k][0];$("gradehint").textContent=g[3];
+const rec=+$("rec").value/100;$("recv").textContent=Math.round(rec*100);
+const src=document.querySelector('input[name=src]:checked').value;const share=src==="mined"?1:src==="rec"?0:1-(RECYC[k][0]||0);
+const m=metalGrams();const gpt=g[1];// grams of metal per tonne of ore
+const oreT=share*m/(gpt*rec);const oreG=oreT*1e6;
+$("ore").textContent=oreG<1?"None":fmtMass(oreG);
+$("osub").textContent=src==="rec"?"Recycled metal needs no new ore, though collecting, sorting and refining it still uses energy.":src==="avg"?"Average new ore for metal with the recycled share shown.":"New ore for metal that is all newly mined, before any waste rock dug to reach it.";
+$("metal").textContent=fmtMass(m);$("metallab").textContent=k+" in the object";
+$("ratio").textContent=src==="rec"?"0":fmtMass(1e6/(gpt*rec)*share);
+const vol=oreT/2.7;const edge=Math.cbrt(vol);$("cube").textContent=oreG<1?"–":fmtLen(edge)+" a side";
+$("curr").textContent=fmtCount(PER_YEAR[k]/m);$("currlab").textContent=k==="gold"?"of these from one year's gold at Curraghinalt":"of these from one year's "+k+" at Curraghinalt (life-of-mine total over 22.5 years)";
+$("waste").innerHTML=oreG<1?"<b>No new waste:</b> recycled metal leaves no tailings, which is one reason recycling matters.":`<b>Waste:</b> about ${fmtMass(oreG-m)} of this would be tailings, ${(Math.floor((1-gpt/1e6)*1000)/10).toLocaleString("en-GB")}% or more of the rock. That is before the waste rock dug to reach the ore.`;
+drawScale(edge,oreG<1)}
+function drawScale(edge,none){const s=$("scale");const W=600,H=220,base=200;const maxM=Math.max(edge,1.8)*1.15;const px=(H-40)/maxM;
+let h=`<line x1="20" y1="${base}" x2="${W-20}" y2="${base}" stroke="var(--rule)"/>`;
+const pm=1.8*px;const x0=60;h+=`<g fill="var(--ink)"><circle cx="${x0}" cy="${base-pm+pm*0.07}" r="${pm*0.07}"/><rect x="${x0-pm*0.06}" y="${base-pm*0.86}" width="${pm*0.12}" height="${pm*0.45}" rx="${pm*0.03}"/><rect x="${x0-pm*0.055}" y="${base-pm*0.43}" width="${pm*0.045}" height="${pm*0.43}"/><rect x="${x0+pm*0.01}" y="${base-pm*0.43}" width="${pm*0.045}" height="${pm*0.43}"/></g><text x="${x0}" y="${base+15}" text-anchor="middle" font-size="12" fill="var(--muted)">1.8 m person</text>`;
+if(!none){const e=edge*px;const cx=Math.min(W-40-e/2,x0+80+e/2);h+=`<rect x="${cx-e/2}" y="${base-e}" width="${Math.max(e,1)}" height="${Math.max(e,1)}" fill="var(--rock)" stroke="var(--ink)" stroke-width="1"/><text x="${cx}" y="${base+15}" text-anchor="middle" font-size="12" fill="var(--muted)">rock, ${fmtLen(edge)} cube</text>`}
+s.innerHTML=h}
+document.querySelectorAll("#f select,#f input").forEach(e=>e.addEventListener("input",calc));
+setGrades();calc();
+</script>
+</body>
+</html>
