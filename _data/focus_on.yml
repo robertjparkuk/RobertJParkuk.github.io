@@ -18,7 +18,7 @@
 - {date: 2026-12-23, title: "Timber, Furniture & Forestry", kind: sector, link: /blog/focus-on-timber-furniture-forestry-december-2026/, blurb: "The EU deforestation rules apply in NI from 30 December: who files, and what to ask suppliers."}
 - {date: 2026-12-29, title: "Construction & Building: CBAM on construction products", kind: sector, link: /blog/focus-on-construction-cbam-december-2026/, blurb: "Steel, aluminium and cement in the supply chain from 1 January."}
 - {date: 2027-01-04, title: "Agriculture: January", kind: agriculture, link: /blog/focus-on-agriculture-january-2027/, blurb: "Farm biosecurity: TB, bird flu, bluetongue and BVD, and seven ways to keep disease off the farm."}
-- {date: 2027-01-05, title: "Your Value Chain", kind: cross-cutting, blurb: "What suppliers and customers will ask each other for in 2027, and why."}
+- {date: 2027-01-05, title: "Your Value Chain", kind: cross-cutting, link: /blog/focus-on-your-value-chain-january-2027/, blurb: "What suppliers and customers will ask each other for in 2027, and why."}
 - {date: 2027-01-07, title: "Aerospace & Defence", kind: sector, blurb: "Supply chains, materials and reporting for NI's aerospace and defence firms."}
 - {date: 2027-01-12, title: "Professional & Financial Services", kind: sector, blurb: "Advisers, lenders and insurers: what clients and regulators now expect."}
 - {date: 2027-01-13, title: "Corporate Governance", kind: cross-cutting, blurb: "What boards should see on carbon and environmental risk."}

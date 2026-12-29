@@ -67,6 +67,6 @@ There is room. In Belfast [19.4% of business units stood empty in October](https
 
 Tomorrow, for New Year's Eve: time.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [Beef: a life cycle]({{ '/blog/2026/11/beef-life-cycle-northern-ireland/' | relative_url }}) · [Potatoes, seed, soil and the SPS deal]({{ '/blog/2026/11/potatoes-in-northern-ireland-seed-soil-and-the-sps-deal/' | relative_url }}) · [The cold chain]({{ '/blog/2026/12/the-cold-chain-energy-carbon-and-cyber-risk/' | relative_url }})

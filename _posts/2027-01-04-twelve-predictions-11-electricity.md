@@ -63,6 +63,6 @@ Almost certainly. In normal conditions the grid operator [finds enough power sta
 
 Tomorrow, the last of the twelve: the European Partnership Bill.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [The price of a separate grid]({{ '/blog/2026/11/the-price-of-a-separate-grid/' | relative_url }}) · [Electricity prices since 1986]({{ '/tools/dashboards/electricity-prices.html' | relative_url }}) · [The Irish Sea: nuclear, fish and power]({{ '/blog/2026/11/the-irish-sea-nuclear-fish-and-power/' | relative_url }})

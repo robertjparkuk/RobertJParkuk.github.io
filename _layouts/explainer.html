@@ -12,6 +12,8 @@ layout: default
   {% endif %}
   <div class="prose">
     {{ content }}
+    {% unless content contains 'assistive tool' %}
+    <p class="ai-note"><em>{{ site.ai_statement }}</em></p>{% endunless %}
   </div>
   {% assign others = site.learn | where_exp: "item", "item.url != page.url" | sort: "order" %}
   {% if others.size > 0 %}

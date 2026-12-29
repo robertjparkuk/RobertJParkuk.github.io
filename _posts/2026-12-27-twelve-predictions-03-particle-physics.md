@@ -57,6 +57,6 @@ That helps bidders. On supply contracts over 100,000 Swiss francs, if the lowest
 
 Tomorrow: artificial intelligence.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. Discussion, not procurement or investment advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. Discussion, not procurement or investment advice. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [Interactive periodic table]({{ '/tools/periodic-table.html' | relative_url }}) · [Future technologies map]({{ '/tools/future-technologies.html' | relative_url }})

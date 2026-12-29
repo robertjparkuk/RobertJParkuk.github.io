@@ -74,6 +74,9 @@ exclude:
 # to update the pages that cannot read these switches. Everything else updates on the next build.
 pi_cover: true         # professional indemnity cover bound: Hiscox PL-PSC10004119495/00, £2m PI, from 16 Dec 2026 (switched on in v0.93.4)
 aml_supervised: false  # HMRC anti-money-laundering supervision in place (or confirmed not needed)
+# The AI statement, word for word (Robert, 29 December 2026). The post, Learn, digest and deck
+# layouts add it to any page that does not already carry it.
+ai_statement: "AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed."
 trading_name: "Robert J Park Consultancy"
 address: "4 Mullaghsandall Road, Larne BT40 2LT"
 ico: "ZC306378"   # ICO data protection register, fee paid 20 Nov 2026

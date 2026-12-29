@@ -141,4 +141,4 @@ Checked 1 December 2026.
 - **Blend compositions:** the standard ASHRAE 34 formulations; GWPs worked out from the Regulation's component values as Annex VI requires.
 - The three examples are illustrative, not measured.
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

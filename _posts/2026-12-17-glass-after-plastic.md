@@ -77,4 +77,4 @@ The full briefing also has a full life cycle of glass, the sources, an almanac o
 
 *Photographs in the briefing: Jan Canty, Danny Greenberg and Sue Winston on Unsplash.*
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

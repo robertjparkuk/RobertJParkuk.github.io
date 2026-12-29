@@ -43,4 +43,4 @@ Email [hello@robertjpark.co.uk](mailto:hello@robertjpark.co.uk) for anything: qu
 
 [The full schedule]({{ '/terra-firma/' | relative_url }}) · [Learn]({{ '/learn/' | relative_url }})
 
-*AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

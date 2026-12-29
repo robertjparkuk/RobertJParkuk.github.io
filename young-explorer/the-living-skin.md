@@ -198,4 +198,4 @@ Each activity fits in its own box, so you can photocopy or screenshot just the o
 
 *Prepared by Robert J. Park (robertjpark.co.uk). For education and community use. Not legal or safety advice: follow your school's or group's own risk assessment.*
 
-*Prepared with AI help for layout. For education and community use; follow your school's or group's own risk assessment.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed. For education and community use; follow your school's or group's own risk assessment.*

@@ -6,7 +6,8 @@ description: "Free, private carbon and environmental tools for NI businesses and
 lead: Free, interactive tools for Northern Ireland businesses, councils and anyone working on carbon and environmental compliance. Everything runs in your browser and nothing you type is stored on a server.
 ---
 {%- assign count = 0 -%}
-{%- for g in site.data.tools -%}{%- assign count = count | plus: g.items.size -%}{%- endfor -%}
+{%- assign tnow = site.time | date: '%Y%m%d%H%M' | plus: 0 -%}
+{%- for g in site.data.tools -%}{%- for d in g.items -%}{%- if d.from and d.from > tnow -%}{%- continue -%}{%- endif -%}{%- assign count = count | plus: 1 -%}{%- endfor -%}{%- endfor -%}
 <div class="wrap page">
   <h1 class="page-title">{{ page.title }}</h1>
   <p class="lead">{{ page.lead }}</p>
@@ -16,9 +17,9 @@ lead: Free, interactive tools for Northern Ireland businesses, councils and anyo
   <section class="dash-group" aria-labelledby="tg-{{ forloop.index }}">
     <h2 id="tg-{{ forloop.index }}">{{ g.group }}</h2>
     <p class="dash-intro">{{ g.intro }}</p>
-    {%- assign n = g.items.size | modulo: 3 -%}
+    {%- assign n = 0 -%}{%- for d in g.items -%}{%- if d.from and d.from > tnow -%}{%- continue -%}{%- endif -%}{%- assign n = n | plus: 1 -%}{%- endfor -%}{%- assign n = n | modulo: 3 -%}
     <ul class="dash-grid{% if n != 0 %} dash-grid--2{% endif %}">
-      {%- for d in g.items %}
+      {%- for d in g.items %}{% if d.from and d.from > tnow %}{% continue %}{% endif %}
       <li class="dash-card">
         <a class="dash-thumb" href="{{ d.page | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ d.thumb | relative_url }}" alt="" width="640" height="400" loading="lazy"></a>
         <div class="dash-body">

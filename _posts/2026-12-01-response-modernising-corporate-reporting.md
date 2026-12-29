@@ -42,4 +42,4 @@ So I asked the Department to publish its conclusions, but to commence the energy
 
 If you sell to larger UK or EU customers, the reporting duty may sit with them, but the data request lands with you. Keep one carbon data set, measured once, that will answer SECR, ESOS, a carbon reduction plan and a CBAM request, and keep an eye on the dates above before you rebuild anything. [Talk to me]({{ '/contact/' | relative_url }}) if you want to check where your business stands.
 
-*General information, not legal or tax advice. Regulatory statements are as at 27 November 2026. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*General information, not legal or tax advice. Regulatory statements are as at 27 November 2026. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

@@ -90,4 +90,4 @@ Northern Ireland depends on a sea link to the rest of the UK that is inside the 
 
 A free 30-minute first call is available through the [CBAM Desk]({{ '/cbam-desk/' | relative_url }}).
 
-*Created with assistive technology including AI and re-checked against the official sources listed.*
+*AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*

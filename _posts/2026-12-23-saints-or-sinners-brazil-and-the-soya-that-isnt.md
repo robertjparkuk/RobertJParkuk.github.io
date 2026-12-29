@@ -114,7 +114,7 @@ HMRC overseas trade statistics and regional trade statistics were queried throug
 
 *Corrected 26 December 2026: an earlier version said HMRC assigns regional trade by the importer's address. It goes by where the business's employees are ([HMRC, regional trade methodology](https://www.gov.uk/government/statistics/overseas-trade-statistics-methodologies/regional-trade-in-goods-statistics-methodology)). No figures changed.*
 
-*Photo: from the site's own library. Not legal, tax or customs advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Photo: from the site's own library. Not legal, tax or customs advice. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 ## Sources
 

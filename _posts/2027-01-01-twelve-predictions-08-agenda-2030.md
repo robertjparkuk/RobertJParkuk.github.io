@@ -65,6 +65,6 @@ The Queen's Green Canopy put [more than three million trees](https://www.royal.u
 
 Tomorrow: the building that was designed to move, and won't.
 
-*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Facts as at 24 December 2026. The PDF lists every source, official and secondary, and an almanac of terms. The odds are judgements. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [Roots and branches: the island's native trees]({{ '/blog/2026/12/roots-and-branches-the-islands-native-trees/' | relative_url }}) · [Who cuts the hedge?]({{ '/blog/2026/11/who-cuts-the-hedge-northern-ireland/' | relative_url }}) · [Terra Firma]({{ '/terra-firma/' | relative_url }})

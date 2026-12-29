@@ -48,6 +48,6 @@ I also could not find published regulations setting the penalties for Northern I
 
 The briefing covers the full product list, the country risk levels, what the rules mean for cattle and feed, how Great Britain's proposed regime compares, and where I think the burden falls unfairly.
 
-*Law and guidance as at 21 December 2026. General information, not legal, customs or tax advice. AI was used to lay out this page and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Law and guidance as at 21 December 2026. General information, not legal, customs or tax advice. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 **Read next:** [Focus on Timber, Furniture & Forestry]({{ '/blog/focus-on-timber-furniture-forestry-december-2026/' | relative_url }}) · [Which EU rules apply to me?]({{ '/tools/which-eu-rules-apply.html' | relative_url }})

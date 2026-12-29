@@ -25,6 +25,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.116.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Your Value Chain, January 2027, with three tools (MINOR)
+
+- New issue dated 5 January 2027, 07:00: "Who is asking, what you must answer, and what you may be able to refuse". Web page, screen and print PDFs (14 pages), postcards, `/go/value-chain/` and `/go/value-chain-x/`, a home-page slide until 19 January, and the link on the Focus On schedule. It stays hidden from the blog until its date.
+- Three new browser-only tools: Who's asking? (`/tools/request-sorter.html`), Supplier data sheet (`/tools/supplier-data-sheet.html`) and Cold chain carbon calculator (`/tools/cold-chain-calculator.html`). Their cards on the Tools page and their links to the issue appear from 5 January 07:00 (`from:` in `_data/tools.yml`).
+- The cold chain briefing post switches to its updated text at the same time, with a 13-page PDF (`cold-chain-briefing-2027-01.pdf`). After 5 January the old text in the `{% else %}` half of the post can be deleted.
+- "One data set, many requests" gains a dated note on whether a Northern Ireland supplier can enforce the EU cap, also from 5 January.
+- Re-check just before 5 January: HMRC's draft exemption for EU-origin goods, Ireland's progress on the EU cap, and the Cyber Security and Resilience Bill.
+
 ### v0.115.0 — 29 December 2026 (pull request, for Robert to merge): Terra Firma 06, Mud, and its Young Explorer pack (MINOR)
 
 - New briefing `/terra-firma/mud/`, dated 11 January 2027, 07:00, with 22 figures and screen and print PDFs. It stays off the blog and the Terra Firma list until its date, then needs a deploy that morning.
@@ -32,6 +40,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Short links `/go/mud/` (LinkedIn) and `/go/mud-x/` (X), share cards, and the schedule entry in `_data/terra_firma.yml`.
 - Carries the "assistive tool" AI statement chosen on 29 December 2026.
 - Facts checked to 29 December 2026. Re-check just before 11 January: the DAERA consultations closing 14 and 15 January, the offshore fishing decision and the Landfill Tax change.
+
+### v0.114.1 — 29 December 2026 (pull request, for Robert to merge before 4 January): one AI statement everywhere (PATCH)
+
+- New site-wide rule (Robert, 29 December 2026). Every briefing, series issue, tool and PDF now says, word for word: "AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed." Tool pages say "tool" instead of "document". It replaces the lines of 21 and 26 November 2026.
+- 181 PDFs updated in place: 155 had an earlier line and 26 had none. Page counts, links and all other text are unchanged. Focus on Agriculture for 4 January is included.
+- Web pages: the line is replaced wherever an earlier one stood, and added to the older tools, dashboards, guides, puzzles and Focus On pages that had none. The post, Learn, digest and deck layouts now add it to any page that does not carry it (`ai_statement` in `_config.yml`).
+- `HOW-TO-POST.md`, `HOW-TO-LEARN.md` and the build scripts carry the new line.
+- Not changed: consultation responses, which stay as submitted, and the made-up sample bills and site plans.
 
 ### v0.114.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Agriculture, January 2027 (MINOR)
 

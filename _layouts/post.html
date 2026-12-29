@@ -11,6 +11,8 @@ layout: default
   </p>
   <div class="prose">
     {{ content }}
+    {% unless content contains 'assistive tool' %}
+    <p class="ai-note"><em>{{ site.ai_statement }}</em></p>{% endunless %}
   </div>
   <aside class="post-cta">
     <p><strong>Want to talk this through for your business?</strong>
