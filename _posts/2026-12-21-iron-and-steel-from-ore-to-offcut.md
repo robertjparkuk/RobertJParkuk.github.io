@@ -33,7 +33,7 @@ The UK generates nearly five times the scrap its steelmakers use. The Steel Stra
 
 - **UK CBAM starts on 1 January 2027** on imported iron, steel, aluminium, cement, fertiliser and hydrogen ([Finance Act 2026, Part 5](https://www.legislation.gov.uk/ukpga/2026/11/section/144)).
 - **The UK intends to exempt goods of EU, EEA and Swiss origin** from that date ([DESNZ explainer, 20 November 2026](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer)). HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) on 23 November 2026. It is not law yet. Keep origin evidence: a mill certificate supports origin but does not prove it.
-- **Whether a load from the Republic into NI is a UK CBAM import is a customs question.** HMRC has not published guidance on it.
+- **Whether a load from the Republic into NI is a UK CBAM import is a customs question.** HMRC said on 3 December 2026 that HM Treasury has made no regulations excluding Union goods entering Northern Ireland, and that who the importer is depends on the circumstances of the import (see the [CBAM Desk](/cbam-desk/)).
 - **EU CBAM does not apply to goods produced in NI** ([Commission CBAM Q&A](https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en), Q7.14, updated 15 October 2026). The EU expects to exempt UK goods from 1 January 2028 if the ETS link is in place; that is not law either.
 
 ## Fabricated goods carry more embedded carbon than coil
