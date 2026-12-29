@@ -97,6 +97,15 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Short links `/go/12p/`, `/go/12p-x/` (series), `/go/12p-space/`, `/go/12p-space-x/` (Day 1). Site index updated.
 - Facts checked on 24 December 2026. Secondary sources are labelled in the piece. Not found: any record of the NASA Authorization Act 2026 being signed.
 
+### v0.109.0 — 23 December 2026 (pull request, for Robert to merge): Common Travel Area Journey Checker
+
+*Robert, 23 December 2026 (WORK): "a helpful tool that possibly could be located on the website. Something very simple about how your journey is, what you're taking with you, and what the rules are."*
+
+- New tool `/tools/journey-checker.html` (rules in `assets/js/journey-checker.js`): six places (Great Britain, Northern Ireland, the Republic, Isle of Man, Jersey, Guernsey), who is travelling, and six things to take (pets, horses, used farm machinery, food from animals, fruit and vegetables, plants and seeds). Each answer is marked Fine to go, Arrange first, Not allowed or Ask first, with dated official links. Runs in the browser only.
+- Includes the ETA change of 5 January 2027 (SI 2026/1344).
+- Review by 31 December 2026: the Irish Short Stay Visa Waiver Programme ends that day unless extended. Next: 1 March 2028, when the planned UK-EU food and plant agreement starts.
+- Tools grid card, site index entry and share image.
+
 ### v0.108.0 — 23 December 2026 (pull request, for Robert to merge): Gold in the hills, the mining briefing
 
 *Robert, 15 December 2026 (WORK): asked for a briefing on mining in Northern Ireland and the Republic, with a feature on the Dalradian mine and its neighbour across the border. 23 December 2026: "Lets finish off ... mining".*

@@ -169,6 +169,10 @@
   url: /tools/esg-regime-tracker.html
   description: 'ESG Regime Tracker: carbon and sustainability rules across the UK, Northern Ireland, the EU and beyond, then (2023) and now (2026). By Robert J. Park.'
 - section: Tools
+  title: Common Travel Area Journey Checker
+  url: /tools/journey-checker.html
+  description: Say who is travelling between the UK, Ireland, the Isle of Man and the Channel Islands and what they are taking, and see the rules for people, pets, horses, farm machinery, food and plants.
+- section: Tools
   title: EU Deforestation Checker for Northern Ireland
   url: /tools/eudr-checker.html
   description: Pick a product, how it reaches you and the size of your firm. See whether the EU Deforestation Regulation applies in Northern Ireland, from what date, and what you have to file or keep.
