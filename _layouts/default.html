@@ -16,13 +16,20 @@
   <meta name="theme-color" content="#a61c1c">
   <link rel="stylesheet" href="{{ '/assets/fonts/fonts.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
-</head>
+  {% if page.extra_css %}<link rel="stylesheet" href="{{ page.extra_css | relative_url }}">
+  {% endif %}</head>
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} — home">
         <img src="{{ '/assets/logo-header.png' | relative_url }}" alt="{{ site.title }} — {{ site.tagline }}" width="551" height="119">
       </a>
+      <form class="site-search" role="search" action="{{ '/search/' | relative_url }}" method="get">
+        <label for="site-q" class="sr-only">Search the site</label>
+        <input id="site-q" type="search" name="q" placeholder="Search" autocomplete="off">
+        <button type="submit" aria-label="Search">Search</button>
+        <a class="site-index-link" href="{{ '/site-index/' | relative_url }}">Site index</a>
+      </form>
       <nav class="site-nav" aria-label="Main">
         {% assign p = page.url %}
         <a href="{{ '/' | relative_url }}" {% if p == '/' %}aria-current="page"{% endif %}>Home</a>
@@ -37,12 +44,6 @@
         <a href="{{ '/contact/' | relative_url }}" {% if p contains '/contact' %}aria-current="page"{% endif %}>Contact</a>
         <a class="nav-book" href="{{ '/book/' | relative_url }}" {% if p contains '/book' %}aria-current="page"{% endif %}>Book a free call</a>
       </nav>
-      <form class="site-search" role="search" action="{{ '/search/' | relative_url }}" method="get">
-        <label for="site-q" class="sr-only">Search the site</label>
-        <input id="site-q" type="search" name="q" placeholder="Search" autocomplete="off">
-        <button type="submit" aria-label="Search">Search</button>
-        <a class="site-index-link" href="{{ '/site-index/' | relative_url }}">Site index</a>
-      </form>
     </div>
   </header>
 

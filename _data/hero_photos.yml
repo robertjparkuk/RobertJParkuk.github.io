@@ -1,0 +1,23 @@
+# Home-page hero pictures (v0.118.0). The picture is two half discs, set out like the brand mark:
+# left = larger half, right = smaller half. Each headline slide has a pair.
+# photos: file name in assets/home/ (without .jpg) and the credit to show, if the photo needs one.
+# pairs:  a fixed slide's name, or a post's slug (its file name without the date), then [left, right].
+# A post with no pair here gets the default pair.
+credits:
+  steelworks: "Gérard Griffay, Unsplash"
+pairs:
+  default: [farm, freight]
+  positioning: [causeway, solar-roof]
+  cbam-origin: [steelworks, customs]
+  cbam-started: [steelworks, customs]
+  consultations: [hedge, boardroom]
+  twelve-predictions-01-space: [weather, turbines]
+  saints-or-sinners-brazil-and-the-soya-that-isnt: [farm, containers]
+  where-did-it-grow-eu-deforestation-rules-northern-ireland: [tree, freight]
+  roots-and-branches-the-islands-native-trees: [tree, hedge]
+  iron-and-steel-from-ore-to-offcut: [steelworks, containers]
+  the-business-case-for-asking-a-better-question: [turbines, boardroom]
+  focus-on-agriculture-january-2027: [farm, hedge]
+  focus-on-your-value-chain-january-2027: [freight, food]
+  cardboard-and-paper: [conveyor, tree]
+  gold-in-the-hills-mining-on-the-island-of-ireland: [hedge, causeway]

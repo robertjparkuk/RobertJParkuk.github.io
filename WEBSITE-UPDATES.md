@@ -25,6 +25,16 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.118.0 — 29 December 2026 (pull request, for Robert to merge): new front page (MINOR)
+
+- The headline now has two half-disc photographs set out like the brand mark; they change with each headline. Labelled tabs replace the dots. The five-slide rule, expiry dates, pause button and launch gates are unchanged. Picture pairs: `_data/hero_photos.yml`; pictures: `assets/home/`.
+- New "Which rules reach you?" picker: six kinds of product, UK side and EU side, from `_data/two_regimes.yml`. Its facts come from `/tools/which-eu-rules-apply.html`, `/services/` and the UK CBAM post. **When that tool is updated, check this file and move its date.**
+- New "One meter, three carbon figures" slider, on the Carbon Ready Reckoner's own factors (DESNZ 2026; SEM residual mix 341 g/kWh; Utility Regulator Fuel Mix Disclosure 2024). Update both together.
+- "What I do" becomes "What I can help with", and says paid work has not started while a launch gate is shut (panel comment, 28 December). "Latest thinking" and "Latest from the blog" are now one section. Tools are shown by their own screens; the countdown tile is gone because it ends on 1 January.
+- The CBAM slide that ends on 1 January has a shorter lead with the same facts.
+- Every page: the header is two rows on wide screens (logo and search, then the menu) instead of three.
+- Home-only styles and script: `assets/home.css`, `assets/js/home.js`. Offline cache moved to v3.
+
 ### v0.117.0 — 29 December 2026 (pull request, for Robert to merge before 9 January): Cardboard and paper, with four tools (MINOR)
 
 - New briefing post dated 9 January 2027, 07:30: "Cardboard and paper: where fibre beats plastic, and where it does not", with screen and print PDFs (34 pages), seven figures, a share card, `/go/cardboard/` (LinkedIn) and `/go/cardboard-x/` (X), and a home-page slide until 23 January. It stays off the blog until its date, then needs a deploy that morning.
