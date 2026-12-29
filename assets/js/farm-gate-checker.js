@@ -30,11 +30,20 @@
     slurry: ['DAERA, slurry and farmyard manure', D + 'articles/reducing-risk-slurry-and-farmyard-manure'],
     hub: ['TB Hub (Great Britain), cattle manure', 'https://tbhub.co.uk/preventing-tb-breakdowns/protect-your-herd-from-bovine-tb/minimise-infection-from-cattle-manure/'],
     fmd: ['GOV.UK, foot and mouth disease', 'https://www.gov.uk/guidance/foot-and-mouth-disease'],
-    aid: ['DAERA, avian influenza signs', D + 'articles/avian-influenza-ai']
+    aid: ['DAERA, avian influenza signs', D + 'articles/avian-influenza-ai'],
+    wild: ['DAERA, wild birds and advice to the public', D + 'articles/wild-birds-and-advice-public'],
+    pets: ['GOV.UK, bird flu: how to keep pets safe', 'https://www.gov.uk/guidance/bird-flu-how-to-keep-pets-safe'],
+    code: ['nidirect, countryside code', 'https://www.nidirect.gov.uk/articles/countryside-code'],
+    worry: ['nidirect, dogs that worry livestock', 'https://www.nidirect.gov.uk/articles/dealing-dogs-worry-livestock'],
+    chip: ['nidirect, dog licensing and microchipping', 'https://www.nidirect.gov.uk/articles/dog-licensing-and-microchipping'],
+    neo: ['AFBI, Neospora (2020)', 'https://www.afbini.gov.uk/node/2504']
   };
-  var ANIMALS = [['dairy', 'Dairy cattle'], ['beef', 'Beef or suckler cattle'], ['sheep', 'Sheep'], ['goats', 'Goats'], ['pigs', 'Pigs, pets included'], ['birds', 'Hens or other birds, pets included'], ['horses', 'Horses, ponies or donkeys'], ['camel', 'Llamas, alpacas or deer']];
+  var ANIMALS = [['dairy', 'Dairy cattle'], ['beef', 'Beef or suckler cattle'], ['sheep', 'Sheep'], ['goats', 'Goats'], ['pigs', 'Pigs, pets included'], ['birds', 'Hens or other birds, pets included'], ['horses', 'Horses, ponies or donkeys'], ['camel', 'Llamas, alpacas or deer'], ['pets', 'Dogs or cats'], ['visit', 'No animals: I walk, visit or live nearby']];
   var CATTLE = ['dairy', 'beef'], RUM = ['dairy', 'beef', 'sheep', 'goats', 'camel'];
   var ALL = ANIMALS.map(function (a) { return a[0]; });
+  var FARM = ALL.filter(function (a) { return a !== 'pets' && a !== 'visit'; });
+  /* one-tap examples, so that anyone can have a play */
+  var EXAMPLES = [['A dog walker', ['pets', 'visit']], ['Four hens at the back door', ['birds']], ['A smallholding', ['sheep', 'pigs', 'birds', 'pets']], ['A dairy farm', ['dairy', 'pets']]];
 
   /* who, kind, title, text, source, recheck (optional) */
   var RULES = [
@@ -59,9 +68,18 @@
     [['horses'], 'law', 'From Great Britain to Northern Ireland', 'Export health certificate, microchip and identification document; one CHED-A for each horse; 24 hours’ notice; arrive at Larne or Belfast.', 'eq1', '2027-07-01'],
     [['horses'], 'law', 'From Northern Ireland to Great Britain or Ireland', 'A passport is enough, unless you travel to Great Britain through Dublin or Rosslare, or the horse is going to Ireland for slaughter. Then a health certificate is needed.', 'eq2', '2027-07-01'],
     [['camel'], 'law', 'Individual identification from 5 April 2027', 'Registering the holding and keeping records have been compulsory since 30 September 2026.', 'cam', '2027-04-05'],
-    [ALL, 'law', 'Report what you suspect', 'Ring DAERA on 0300 200 7840, your local DAERA Direct office or your vet. Failing to report a notifiable disease is an offence.', 'fmd'],
+    [FARM, 'law', 'Report what you suspect', 'Ring DAERA on 0300 200 7840, your local DAERA Direct office or your vet. Failing to report a notifiable disease is an offence.', 'fmd'],
     [['dairy', 'beef', 'sheep', 'goats', 'pigs', 'birds', 'camel'], 'law', 'Dead stock', 'On-farm burial is banned, with narrow exceptions. Keep carcases from animals and birds. For cattle over 48 months, contact a TSE sampling site within 24 hours.', 'dead'],
-    [ALL, 'law', 'Keep medicine records for five years', 'Even if the animal has been sold, slaughtered or has died.', 'med']
+    [FARM, 'law', 'Keep medicine records for five years', 'Even if the animal has been sold, slaughtered or has died.', 'med'],
+    [['pets'], 'law', 'Dogs: on a lead where there is livestock', 'On land with livestock, a dog must be on a lead held by the person in charge. If a dog worries sheep, the fine can be up to £1,000.', 'worry', '2027-12-31'],
+    [['pets'], 'law', 'Dogs: licence and microchip', 'Dogs are microchipped at eight weeks and licensed every year. A licence is £12.50, with lower fees for some owners.', 'chip', '2027-04-01'],
+    [['pets'], 'advice', 'Dogs: why picking up matters on farmland', 'Dog mess can carry Neospora, a parasite that can make cows lose their calves. Bagging it and taking it home helps the farmer whose field you are crossing.', 'neo'],
+    [['pets'], 'advice', 'Cats and dogs: keep them away from sick or dead birds', 'Cats and dogs can catch bird flu, though the risk from wild birds is small. Raw poultry or game from outside the pet food trade is best left out of the bowl.', 'pets', '2027-06-01'],
+    [['pets', 'visit'], 'advice', 'Found a dead wild bird?', 'Leave it where it is and don’t touch it. DAERA would like to hear about dead swans, geese, ducks, gulls, waders and birds of prey, through its online tool. A single garden bird does not need reporting.', 'wild', '2027-06-01'],
+    [['visit'], 'advice', 'Gates, crops and fields with animals', 'Close a gate that you found closed, walk round the edge of a crop, and go another way if there are animals in the field.', 'code'],
+    [['visit'], 'law', 'Your sandwich and the pig', 'Tempting, but please don’t share. Feeding pigs meat, or food that has touched it, is illegal because it can carry African swine fever.', 'asf'],
+    [['visit'], 'advice', 'Going from farm to farm?', 'Mud carries disease. Clean boots, and clean wheels if you drive in, are a kindness to the next farm.', 'afbi'],
+    [['visit'], 'advice', 'Seen a farm animal that looks unwell?', 'Tell the farmer if you can. If you can’t find them and you are worried, ring DAERA on 0300 200 7840.', 'fmd']
   ];
 
   var SIGNS = [
@@ -74,22 +92,29 @@
 
   /* point, question, who, weight (3 = legal duty or widest route), cost band, action, source */
   var WALK = [
-    ['1 Gate', 'Visitors and contractors clean and disinfect boots before they go near stock', ALL, 2, '£', 'Put a brush, a hose and approved disinfectant at one entrance, with a sign.', 'afbi'],
-    ['1 Gate', 'Trailers, spreaders and crushes are cleaned before they come in', ALL, 2, '£', 'Tell contractors and hauliers before they set out that kit must arrive clean, and check it at the gate.', 'bd'],
-    ['2 Boundary', 'My stock cannot touch a neighbour’s: a gap of 3 metres, or fields used at different times', RUM.concat('pigs', 'horses'), 3, '£ to £££', 'Agree with your neighbour not to graze the shared boundary at the same time. Plan a double fence for the worst stretch.', 'afbi'],
-    ['3 Isolation', 'New or returning animals stay apart for at least 21 days', ALL, 3, '££', 'Pick a building or paddock at least 3 metres from other stock, with its own boots and bucket.', 'afbi'],
-    ['3 Isolation', 'I ask my vet what to test for before I buy', ALL, 3, '£', 'Ring your vet before the sale. Ask about TB, BVD, Johne’s or whatever fits your stock, and ask the seller for health status.', 'bd'],
-    ['4 Feed and water', 'Feed stores are shut to badgers, rodents, cats and birds', ALL, 2, '£ to ££', 'Close the gaps, fit doors or covers, and clear spills the same day.', 'bd'],
+    ['1 Gate', 'Visitors and contractors clean and disinfect boots before they go near stock', FARM, 2, '£', 'A brush, a hose and approved disinfectant at one entrance, with a friendly sign, is a simple way to start.', 'afbi'],
+    ['1 Gate', 'Trailers, spreaders and crushes are cleaned before they come in', FARM, 2, '£', 'A word with contractors and hauliers before they set out saves an awkward talk at the gate.', 'bd'],
+    ['2 Boundary', 'My stock cannot touch a neighbour’s: a gap of 3 metres, or fields used at different times', RUM.concat('pigs', 'horses'), 3, '£ to £££', 'Have a chat with your neighbour about not grazing the shared boundary at the same time. A double fence on the worst stretch can come later.', 'afbi'],
+    ['3 Isolation', 'New or returning animals stay apart for at least 21 days', FARM, 3, '££', 'Pick a building or paddock at least 3 metres from other stock, with its own boots and bucket.', 'afbi'],
+    ['3 Isolation', 'I ask my vet what to test for before I buy', FARM, 3, '£', 'Ring your vet before the sale. Ask about TB, BVD, Johne’s or whatever fits your stock, and ask the seller for health status.', 'bd'],
+    ['4 Feed and water', 'Feed stores are shut to badgers, rodents, cats and birds', FARM, 2, '£ to ££', 'Close the gaps, fit doors or covers, and clear spills the same day.', 'bd'],
     ['4 Feed and water', 'Troughs and lick buckets are raised out of a badger’s reach and cleaned', CATTLE, 2, '£', 'Raise the lick buckets first. Then the troughs nearest setts and latrines.', 'bd'],
-    ['4 Feed and water', 'No pig on the farm ever gets kitchen scraps or meat', ['pigs'], 4, 'Free', 'Stop now: it is illegal. Tell the whole family and any visitors.', 'asf'],
-    ['5 Hen house', 'Birds are housed or netted away from wild birds', ['birds'], 4, '£ to ££', 'House or net them today: it is the law while the prevention zone lasts.', 'ai'],
+    ['4 Feed and water', 'No pig on the farm ever gets kitchen scraps or meat', ['pigs'], 4, 'Free', 'This one is the law, pet pigs included. Let the family and any visitors know.', 'asf'],
+    ['5 Hen house', 'Birds are housed or netted away from wild birds', ['birds'], 4, '£ to ££', 'Housing or netting them is the law while the prevention zone lasts. A few hens count too.', 'ai'],
     ['5 Hen house', 'Bird feed, water and bedding are under cover, with separate boots for the hen house', ['birds'], 3, '£', 'Move feed and water inside and leave one pair of boots at the door.', 'aiqa'],
     ['6 Wet ground', 'Wet corners are fenced off, and fluke testing and dosing are planned with my vet', ['dairy', 'beef', 'sheep', 'goats'], 1, '£ to ££', 'Fence the wettest corner and book a fluke plan with your vet.', 'fluke'],
     ['6 Wet ground', 'I have asked my vet about bluetongue vaccine for this spring', RUM, 2, '££', 'Ask your vet about bluetongue vaccine before April, when midges become more active.', 'btv'],
-    ['7 Slurry', 'I do not spread slurry or manure from other herds', CATTLE.concat('sheep'), 3, 'Free', 'Stop taking it in. If you have no choice, talk to your vet first.', 'bd'],
+    ['7 Slurry', 'I do not spread slurry or manure from other herds', CATTLE.concat('sheep'), 3, 'Free', 'Do without it if you can. If you can’t, have a word with your vet first.', 'bd'],
     ['7 Slurry', 'Slurry goes on silage or arable ground, or cattle are kept off for as long as possible', CATTLE, 2, 'Free', 'Plan spreading now for the season. Use the date helper below for the intervals.', 'slurry'],
-    ['8 Records', 'Medicine, movement and carcase records are up to date', ALL, 2, 'Free', 'Spend half an hour on the gaps this week. Medicine records must be kept for five years.', 'med']
+    ['8 Records', 'Medicine, movement and carcase records are up to date', FARM, 2, 'Free', 'Set aside half an hour and a cup of tea for the gaps. Medicine records are kept for five years by law.', 'med']
   ];
+  WALK.push(
+    ['Out and about', 'My dog is on a lead wherever there is livestock', ['pets'], 4, 'Free', 'Clip the lead on before the gate. Near livestock it is the law, and it keeps your dog safe too.', 'worry'],
+    ['Out and about', 'I bag my dog’s mess on farmland and take it home', ['pets'], 2, 'Free', 'Keep a few bags in your coat pocket. It helps to protect cows in calf.', 'neo'],
+    ['Out and about', 'My pets stay clear of sick or dead birds', ['pets'], 2, 'Free', 'Keep dogs close near water and shorelines, and tell your vet if a sick pet has been near a dead bird.', 'pets'],
+    ['Out and about', 'I close the gates I found closed and keep to the edge of crops', ['visit'], 2, 'Free', 'A quick look back at the gate is all it takes.', 'code'],
+    ['Out and about', 'My boots are clean when I go from one farm to another', ['visit'], 2, 'Free', 'Keep an old brush and a bottle of water in the car.', 'afbi']
+  );
   var ANSWERS = [['yes', 'In place'], ['part', 'Partly'], ['no', 'Not yet'], ['na', 'Does not apply']];
 
   var $ = function (id) { return document.getElementById(id); };
@@ -130,7 +155,7 @@
     var from = add(due, -28), s = 'Working from a typical 283-day pregnancy, the last 10% begins about ' + show(from) + '. Cattle cannot be transported from then until calving.';
     return [on !== null && on >= from ? 'bad' : 'ok', on !== null && on >= from ? 'She may be too close to calving to travel' : 'Travel: the last 10% of pregnancy', s + ' Ask your vet.'];
   }
-  var api = { parse: parse, add: add, addMonths: addMonths, diff: diff, show: show, tbWindow: tbWindow, travel: travel, RULES: RULES, WALK: WALK, SRC: SRC, SIGNS: SIGNS };
+  var api = { parse: parse, add: add, addMonths: addMonths, diff: diff, show: show, tbWindow: tbWindow, travel: travel, RULES: RULES, WALK: WALK, EXAMPLES: EXAMPLES, ALL: ALL, SRC: SRC, SIGNS: SIGNS };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   /* ---- page ---- */
@@ -138,29 +163,37 @@
   function hits(list, mine) { return list.some(function (x) { return mine.indexOf(x) > -1; }); }
   $('animals').innerHTML = ANIMALS.map(function (a) { return '<label><input type="checkbox" id="a-' + a[0] + '"><span>' + a[1] + '</span></label>'; }).join('');
   $('checked').textContent = CHECKED;
+  $('examples').innerHTML = EXAMPLES.map(function (e, i) { return '<button type="button" class="alt" data-e="' + i + '">' + e[0] + '</button>'; }).join('');
+  $('examples').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var set = EXAMPLES[+b.getAttribute('data-e')][1];
+    ALL.forEach(function (a) { $('a-' + a).checked = set.indexOf(a) > -1; });
+    ans = {}; $('plan').innerHTML = ''; refresh();
+  });
 
   function drawSigns(mine) {
-    $('signs').innerHTML = SIGNS.filter(function (g) { return !mine.length || hits(g[0], mine); }).map(function (g) {
+    var farm = mine.filter(function (a) { return FARM.indexOf(a) > -1; }), all = !farm.length && (!mine.length || mine.indexOf('visit') > -1);
+    $('signs').innerHTML = SIGNS.filter(function (g) { return all || hits(g[0], farm); }).map(function (g) {
       return '<h4>' + g[1] + '</h4><ul class="todo">' + g[2].map(function (s) { return '<li>' + s[0] + '. <b>Could be: ' + s[1].toLowerCase().replace('johne', 'Johne').replace('african', 'African') + '.</b> <span class="small">' + link(s[2]) + '</span></li>'; }).join('') + '</ul>';
-    }).join('') || '<p>No signs list for these animals here. Ring your vet.</p>';
+    }).join('') || '<p>There is no list of signs here for the animals you ticked. Your own vet is the best person to ring.</p>';
   }
   function drawRules(mine) {
-    if (!mine.length) { $('rules').innerHTML = '<p class="hint">Tick at least one animal above.</p>'; $('rulecount').textContent = ''; return; }
+    if (!mine.length) { $('rules').innerHTML = '<p class="hint">Tick anything that fits you, or tap an example, and the rules appear here.</p>'; $('rulecount').textContent = ''; return; }
     var now = today(), set = RULES.filter(function (r) { return hits(r[0], mine); });
     var html = [['law', 'The law'], ['policy', 'DAERA policy'], ['advice', 'Good advice']].map(function (k) {
       var part = set.filter(function (r) { return r[1] === k[0]; });
       return part.length ? '<h3><span class="tag ' + k[0] + '">' + k[1] + '</span></h3><div class="cards">' + part.map(function (r) {
         var old = r[5] && now > parse(r[5]);
-        return '<article class="card' + (old ? ' old' : '') + '"><h4>' + r[2] + '</h4>' + (old ? '<p class="warn"><b>This may have changed.</b> It was checked on ' + CHECKED + '. Check DAERA before you rely on it.</p>' : '') + '<p>' + r[3] + '</p><p class="small">' + link(r[4]) + '</p></article>';
+        return '<article class="card' + (old ? ' old' : '') + '"><h4>' + r[2] + '</h4>' + (old ? '<p class="warn"><b>This may have changed.</b> It was last checked in December 2026. Look at the official page before you rely on it.</p>' : '') + '<p>' + r[3] + '</p><p class="small">' + link(r[4]) + '</p></article>';
       }).join('') + '</div>' : '';
     }).join('');
     $('rules').innerHTML = html;
-    $('rulecount').textContent = set.length + ' entries for your animals.';
+    $('rulecount').textContent = set.length + ' entries for what you ticked.';
   }
   var ans = {};
   function drawWalk(mine) {
     var last = '';
-    $('walk').innerHTML = !mine.length ? '<p class="hint">Tick at least one animal above to start the walk.</p>' : WALK.map(function (w, i) {
+    $('walk').innerHTML = !mine.length ? '<p class="hint">Tick anything that fits you, or tap an example, to start.</p>' : WALK.map(function (w, i) {
       if (!hits(w[2], mine)) return '';
       var h = w[0] !== last ? '<h3>' + w[0].replace(/^\d /, '<span class="num">$&</span>') + '</h3>' : ''; last = w[0];
       return h + '<fieldset class="q"><legend>' + w[1] + '</legend><div class="seg">' + ANSWERS.map(function (a) {
@@ -172,7 +205,7 @@
   function plan() {
     var mine = picked(), qs = WALK.map(function (w, i) { return i; }).filter(function (i) { return hits(WALK[i][2], mine); });
     var left = qs.filter(function (i) { return !ans[i]; });
-    if (left.length === qs.length) { $('plan').innerHTML = '<p class="err">Answer at least one question first.</p>'; $('plan').focus(); return; }
+    if (left.length === qs.length) { $('plan').innerHTML = '<p class="err">Pick an answer to any question above and your list will appear here.</p>'; $('plan').focus(); return; }
     var gaps = qs.filter(function (i) { return ans[i] === 'no' || ans[i] === 'part'; }).sort(function (a, b) {
       return (WALK[b][3] - (ans[b] === 'part' ? .5 : 0)) - (WALK[a][3] - (ans[a] === 'part' ? .5 : 0)) || a - b;
     });
@@ -180,12 +213,12 @@
       var w = WALK[i];
       return '<li><b>' + w[0].replace(/^\d /, '') + '.</b> ' + w[5] + (w[3] === 4 ? ' <span class="tag law">Legal duty</span>' : '') + '<br><span class="small">Rough cost: ' + w[4] + '. ' + link(w[6]) + '</span><span class="sign">Who: ____________ By when: ____________ Done: ☐</span></li>';
     };
-    $('plan').innerHTML = '<div class="verdict' + (gaps.length ? '' : ' no') + '"><h2>' + (gaps.length ? 'Your first ' + (gaps.length === 1 ? 'job' : Math.min(3, gaps.length) + ' jobs') : 'No gaps among the points you answered') + '</h2>' +
-      (gaps.length ? '<ol class="todo">' + gaps.slice(0, 3).map(item).join('') + '</ol>' : '<p>That is not a clean bill of health. Walk it again after the next purchase, and ask your vet to walk it with you.</p>') +
-      (gaps.length > 3 ? '<h3>Then these</h3><ol class="todo" start="4">' + gaps.slice(3).map(item).join('') + '</ol>' : '') +
-      (left.length ? '<p class="warn"><b>' + left.length + (left.length === 1 ? ' question is' : ' questions are') + ' still blank,</b> so there may be gaps this list does not show.</p>' : '') +
-      '<p class="small">Legal duties come first, then the ways in that matter most by my reading of the official guidance. £ means tens of pounds, ££ hundreds, £££ thousands: rough bands, not quotes. This list does not say your farm is safe.</p>' +
-      '<p class="printonly">Farm: ______________________ Vet: ______________________ Date walked: ______________ Initials: ______</p>' +
+    $('plan').innerHTML = '<div class="verdict' + (gaps.length ? '' : ' no') + '"><h2>' + (gaps.length ? (gaps.length === 1 ? 'A good place to start' : (gaps.length === 2 ? 'Two' : 'Three') + ' good places to start') : 'Nothing to add on the points you answered') + '</h2>' +
+      (gaps.length ? '<ol class="todo">' + gaps.slice(0, 3).map(item).join('') + '</ol>' : '<p>That is a good place to be. It isn’t a clean bill of health, so it may be worth another look when something changes, such as new animals arriving.</p>') +
+      (gaps.length > 3 ? '<h3>When you have time</h3><ol class="todo" start="4">' + gaps.slice(3).map(item).join('') + '</ol>' : '') +
+      (left.length ? '<p class="warn"><b>' + left.length + (left.length === 1 ? ' question is' : ' questions are') + ' still blank,</b> so the list may be missing something.</p>' : '') +
+      '<p class="small">Legal duties come first, then the ways in that matter most by my reading of the official guidance. £ means tens of pounds, ££ hundreds, £££ thousands: rough bands, not quotes. It is a list of ideas, not a verdict on you or your farm.</p>' +
+      '<p class="printonly">Place: ______________________ Vet: ______________________ Date: ______________</p>' +
       '<div class="btns noprint"><button type="button" class="alt" id="print">Print this list</button></div></div>';
     $('print').addEventListener('click', function () { window.print(); });
     $('plan').focus();
@@ -205,7 +238,7 @@
   $('animals').addEventListener('change', function () { refresh(); $('plan').innerHTML = ''; });
   $('walk').addEventListener('change', function (e) { if (e.target.name) ans[+e.target.name.slice(1)] = e.target.value; });
   $('go').addEventListener('click', plan);
-  $('again').addEventListener('click', function () { ans = {}; ALL.forEach(function (a) { $('a-' + a).checked = false; }); $('plan').innerHTML = ''; refresh(); $('a-dairy').focus(); });
+  $('again').addEventListener('click', function () { ans = {}; ALL.forEach(function (a) { $('a-' + a).checked = false; }); $('plan').innerHTML = ''; refresh(); $('a-' + ALL[0]).focus(); });
   $('dates').addEventListener('input', dates);
   refresh();
 })();
