@@ -1,0 +1,6 @@
+{%- assign hp = site.data.hero_photos.pairs[include.key] | default: site.data.hero_photos.pairs.default -%}
+{%- assign hl = hp[0] -%}{%- assign hr = hp[1] -%}
+{%- assign cl = site.data.hero_photos.credits[hl] -%}{%- assign cr = site.data.hero_photos.credits[hr] -%}
+{%- capture hc -%}{%- if cl -%}{{ cl }}{%- endif -%}{%- if cl and cr -%}; {% endif -%}{%- if cr -%}{{ cr }}{%- endif -%}{%- endcapture -%}
+data-left="{{ '/assets/home/' | append: hl | append: '.jpg' | relative_url }}" data-right="{{ '/assets/home/' | append: hr | append: '.jpg' | relative_url }}" data-credit="{{ hc }}"
+{%- comment -%}{%- endcomment -%}

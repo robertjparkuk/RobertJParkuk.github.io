@@ -333,3 +333,6 @@ h3 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; }
 .book-fallback { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 .book-fallback textarea { width: 100%; max-width: 32rem; font-family: inherit; font-size: 0.9rem; }
 .book-form .btn-ghost { border: 2px solid var(--ink); margin-top: 0.75rem; }
+
+/* Header in two rows on wide screens: logo and search, then the menu (v0.118.0) */
+@media (min-width: 48rem) { .header-inner .site-nav { width: 100%; align-items: center; } .header-inner .nav-book { margin-left: auto; } }

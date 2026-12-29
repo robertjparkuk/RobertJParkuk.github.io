@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Environment · Carbon · Public Affairs
+extra_css: /assets/home.css
 ---
-<section class="hero">
+<section class="hero home-hero">
   <div class="wrap hero-grid">
     <div class="hero-text">
     <h1 class="sr-only">Robert J. Park: carbon and environmental compliance for manufacturers working across two regimes, Northern Ireland</h1>
@@ -20,14 +21,15 @@ title: Environment · Carbon · Public Affairs
     <div class="hero-rotator" role="region" aria-roledescription="carousel" aria-label="Headlines">
       <div class="hero-slides" id="hero-slides" aria-live="off">
         {%- comment -%} 1. Positioning (fixed). Not a CBAM slide, so no price button. {%- endcomment %}
-        <div class="hero-slide is-active" role="group" aria-roledescription="slide" data-fixed data-until="2027-01-31T23:59:00Z">
+        <div class="hero-slide is-active" role="group" aria-roledescription="slide" data-fixed data-until="2027-01-31T23:59:00Z" data-label="Two regimes" {% include hero-photos.html key="positioning" %}>
           <p class="eyebrow">Independent consultancy · Northern Ireland</p>
           <p class="hero-h">Carbon and environmental compliance for manufacturers working <em>across two regimes</em>.</p>
           <p class="lead">Northern Ireland businesses sit between UK and EU rules. I help small and mid-sized firms make sense of CBAM, CSRD and carbon reporting — and turn the work into something the board can actually use.</p>
           <div class="actions">
             <a class="btn" href="{{ '/book/' | relative_url }}">Book a free 30-minute call</a>
-            <a class="btn btn-ghost" href="{{ '/services/' | relative_url }}">What I do</a>
+            <a class="btn btn-ghost" href="#rules">Which rules reach you?</a>
           </div>
+          <p class="hero-by"><img src="{{ '/assets/robert-park.jpg' | relative_url }}" alt="" width="56" height="56"><span><strong>Robert J. Park</strong><br>You deal with me throughout · Larne</span></p>
         </div>
 {%- comment -%}
   2. Nearest dated matter in the next 30 days. One slide shows at a time:
@@ -37,7 +39,7 @@ title: Environment · Carbon · Public Affairs
 {%- assign s_from = "2026-11-01T00:00:00Z" | date: "%s" | plus: 0 -%}
 {%- assign s_until = "2026-11-27T23:59:00Z" | date: "%s" | plus: 0 -%}
 {%- if now_s >= s_from and now_s < s_until %}
-        <div class="hero-slide" role="group" aria-roledescription="slide" data-from="2026-11-01T00:00:00Z" data-until="2026-11-27T23:59:00Z" hidden>
+        <div class="hero-slide" role="group" aria-roledescription="slide" data-from="2026-11-01T00:00:00Z" data-until="2026-11-27T23:59:00Z" data-label="UK–EU summit" {% include hero-photos.html key="cbam-origin" %} hidden>
           <p class="eyebrow">UK–EU summit · Brussels, 20 November 2026</p>
           <p class="hero-h">The carbon-market deal is agreed. <em>The law changes later.</em></p>
           <p class="lead">On 20 November the UK and EU agreed to link their emissions trading systems, aiming for 1 January 2028. Nothing changed in law on the day. The UK says it intends not to charge UK CBAM on goods of EU origin from 1 January 2027, and HMRC published draft legislation on 23 November. It is not law yet. Until it is enacted, UK CBAM applies to goods imported from that date, so keep your evidence of origin. <a href="{{ '/go/deal/' | relative_url }}">What changes, and when</a>.</p>
@@ -50,10 +52,10 @@ title: Environment · Carbon · Public Affairs
 {%- assign c_from = "2026-11-27T23:59:00Z" | date: "%s" | plus: 0 -%}
 {%- assign c_until = "2027-01-01T00:00:00Z" | date: "%s" | plus: 0 -%}
 {%- if now_s >= c_from and now_s < c_until %}
-        <div class="hero-slide" role="group" aria-roledescription="slide" data-from="2026-11-27T23:59:00Z" data-until="2027-01-01T00:00:00Z" hidden>
+        <div class="hero-slide" role="group" aria-roledescription="slide" data-from="2026-11-27T23:59:00Z" data-until="2027-01-01T00:00:00Z" data-label="1 January" {% include hero-photos.html key="cbam-origin" %} hidden>
           <p class="eyebrow">UK CBAM starts 1 January 2027</p>
           <p class="hero-h">Steel, aluminium or fertiliser from the Republic? <em>Check its origin before 1 January.</em></p>
-          <p class="lead">Whether goods brought into Northern Ireland from the EU count as UK CBAM imports is a customs question that depends on the circumstances (section 144(5)(a) of the Finance Act 2026), so check your load with a customs agent. HMRC said on 3 December that no regulations exclude them. The government said on 20 November that it intends to exempt goods of EU origin from 1 January 2027, and HMRC published draft legislation on 23 November; until that is enacted the charge is the law, and goods that originate elsewhere stay in whatever happens. Find out whether you're the importer, whether you pass the £50,000 test, and roughly what 2027 will cost.</p>
+          <p class="lead">Whether a load from the Republic is a UK CBAM import is a customs question that depends on the circumstances (section 144(5)(a) of the Finance Act 2026), so check yours with a customs agent. The UK intends to exempt goods of EU origin, but that was still draft law on 23 December 2026. Goods that originate elsewhere stay in whatever happens.</p>
           <div class="actions">
             <a class="btn" href="{{ '/cbam-desk/' | relative_url }}">{% if site.aml_supervised and site.pi_cover %}Two-Regime Readiness Review, £2,200{% else %}CBAM Desk: free first call{% endif %}</a>
             <a class="btn btn-ghost" href="{{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}">Is it a CBAM good?</a>
@@ -68,7 +70,7 @@ title: Environment · Carbon · Public Affairs
 {%- assign u_from = "2027-01-01T00:00:00Z" | date: "%s" | plus: 0 -%}
 {%- assign u_until = "2027-01-31T23:59:00Z" | date: "%s" | plus: 0 -%}
 {%- if now_s >= u_from and now_s < u_until %}
-        <div class="hero-slide" role="group" aria-roledescription="slide" data-from="2027-01-01T00:00:00Z" data-until="2027-01-31T23:59:00Z" hidden>
+        <div class="hero-slide" role="group" aria-roledescription="slide" data-from="2027-01-01T00:00:00Z" data-until="2027-01-31T23:59:00Z" data-label="UK CBAM has started" {% include hero-photos.html key="cbam-started" %} hidden>
           <p class="eyebrow">UK CBAM · in force from 1 January 2027</p>
           <p class="hero-h">The carbon border has started. <em>Your 2027 records start today.</em></p>
           <p class="lead">Imports of aluminium, cement, fertiliser, hydrogen, iron and steel goods into the UK, Northern Ireland included, now carry UK CBAM. Nothing is paid until 2028, but this year's imports are the ones that count. The UK intends to exempt goods of EU origin, but that is still draft law, and whether a load from the Republic is a UK CBAM import is a customs question that depends on the circumstances: take customs advice. <a href="{{ '/blog/2027/01/uk-cbam-has-started/' | relative_url }}">What applies now</a>.</p>
@@ -81,7 +83,7 @@ title: Environment · Carbon · Public Affairs
 {%- comment -%} 3. One free tool. Review by the date below. {%- endcomment -%}
 {%- assign t_until = "2027-01-31T23:59:00Z" | date: "%s" | plus: 0 -%}
 {%- if now_s < t_until %}
-        <div class="hero-slide" role="group" aria-roledescription="slide" data-until="2027-01-31T23:59:00Z" hidden>
+        <div class="hero-slide" role="group" aria-roledescription="slide" data-until="2027-01-31T23:59:00Z" data-label="Consultations" {% include hero-photos.html key="consultations" %} hidden>
           <p class="eyebrow">Free · Updated every Friday</p>
           <p class="hero-h">Every Northern Ireland consultation, <em>in one place</em>.</p>
           <p class="lead">Open, upcoming and recently closed consultations from the 11 councils, the nine departments and UK Government where NI is in scope, with closing dates and who publishes their outcomes.</p>
@@ -104,7 +106,7 @@ title: Environment · Carbon · Public Affairs
 {%- if hero_posts >= 2 -%}{%- break -%}{%- endif -%}
 {%- assign hero_posts = hero_posts | plus: 1 -%}
 {%- assign is_cbam = false -%}{%- for t in p.tags -%}{%- assign tl = t | downcase -%}{%- if tl contains "cbam" -%}{%- assign is_cbam = true -%}{%- endif -%}{%- endfor %}
-        <div class="hero-slide" role="group" aria-roledescription="slide" data-until="{{ until_s | date: '%Y-%m-%dT%H:%M:%S%:z' }}" hidden>
+        <div class="hero-slide" role="group" aria-roledescription="slide" data-until="{{ until_s | date: '%Y-%m-%dT%H:%M:%S%:z' }}" data-label="{{ p.hero_label | default: p.hero_eyebrow | default: 'Latest thinking' | split: ' · ' | first | escape }}" {% include hero-photos.html key=p.slug %} hidden>
           <p class="eyebrow">{{ p.hero_eyebrow | default: "Latest thinking · Northern Ireland" }}</p>
           <p class="hero-h">{{ p.hero_title }}</p>
           {%- if p.hero_lead %}
@@ -119,103 +121,130 @@ title: Environment · Carbon · Public Affairs
         </div>
 {%- endfor %}
       </div>
-      <div class="hero-controls" id="hero-controls" hidden>
-        <button type="button" class="hero-pause" id="hero-pause" aria-pressed="false">Pause</button>
-        <span class="hero-dots" id="hero-dots"></span>
+    </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-pair is-on">
+        <span class="art-l"><img src="{{ '/assets/home/causeway.jpg' | relative_url }}" alt="" width="644" height="1040" fetchpriority="high"></span>
+        <span class="art-r"><img src="{{ '/assets/home/solar-roof.jpg' | relative_url }}" alt="" width="644" height="1040"></span>
       </div>
+      <i class="art-rule"></i>
     </div>
-    </div>
-    <figure class="hero-portrait">
-      <img src="{{ '/assets/robert-park.jpg' | relative_url }}" alt="Robert J. Park" width="640" height="640">
-      <figcaption><strong>Robert J. Park</strong><br>Environmental, carbon &amp; public affairs consultant · Larne</figcaption>
-    </figure>
+  </div>
+  <div class="wrap hero-controls" id="hero-controls" hidden>
+    <button type="button" class="hero-pause" id="hero-pause" aria-pressed="false">Pause</button>
+    <div class="hero-dots" id="hero-dots" role="group" aria-label="Choose a headline"></div>
+    <p class="hero-credit" id="hero-credit"></p>
   </div>
 </section>
-<script>
-(function(){
-  var box=document.getElementById('hero-slides'); if(!box) return;
-  var nowMs=Date.now();
-  [].slice.call(box.querySelectorAll('.hero-slide')).forEach(function(s){
-    if(s.hasAttribute('data-fixed')) return;
-    var f=Date.parse(s.getAttribute('data-from')||''), u=Date.parse(s.getAttribute('data-until')||'');
-    if((!isNaN(f) && nowMs<f) || (!isNaN(u) && nowMs>=u)) s.parentNode.removeChild(s);
-  });
-  var slides=[].slice.call(box.querySelectorAll('.hero-slide')); if(slides.length<2) return;
-  var ctr=document.getElementById('hero-controls'), dots=document.getElementById('hero-dots'), pb=document.getElementById('hero-pause');
-  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var i=0, timer=null, paused=reduce, hover=false, DELAY=8000;
-  box.classList.add('is-rotating');
-  slides.forEach(function(s,n){ s.hidden=false; s.setAttribute('aria-label',(n+1)+' of '+slides.length);
-    var b=document.createElement('button'); b.type='button'; b.className='hero-dot'; b.setAttribute('aria-label','Show headline '+(n+1));
-    b.addEventListener('click',function(){ box.setAttribute('aria-live','polite'); show(n); }); dots.appendChild(b); });
-  function show(n){ i=(n+slides.length)%slides.length;
-    slides.forEach(function(s,k){ var on=k===i; s.classList.toggle('is-active',on); s.setAttribute('aria-hidden',on?'false':'true');
-      [].forEach.call(s.querySelectorAll('a,button'),function(a){ a.tabIndex=on?0:-1; }); });
-    [].forEach.call(dots.children,function(d,k){ d.setAttribute('aria-current',k===i?'true':'false'); }); }
-  function tick(){ if(!paused && !hover){ box.setAttribute('aria-live','off'); show(i+1); } }
-  function setPaused(v){ paused=v; pb.setAttribute('aria-pressed',v?'true':'false'); pb.textContent=v?'Play':'Pause'; }
-  pb.addEventListener('click',function(){ setPaused(!paused); });
-  var area=box.parentNode;
-  /* No pause on mouse hover: a pointer resting on the headline made it look stuck. Pause button and keyboard focus still stop it. */
-  area.addEventListener('focusin',function(){ hover=true; }); area.addEventListener('focusout',function(){ hover=false; });
-  ctr.hidden=false; setPaused(paused); show(0); timer=setInterval(tick,DELAY);
-})();
-</script>
 
-{%- assign now_s = site.time | date: "%s" | plus: 0 -%}
-{%- assign latest_shown = 0 -%}
-{%- capture latest_items -%}
-{%- for p in site.posts -%}
-{%- unless p.hero_title -%}{%- continue -%}{%- endunless -%}
-{%- if p.hero_until -%}{%- assign until_s = p.hero_until | date: "%s" | plus: 0 -%}{%- if now_s >= until_s -%}{%- continue -%}{%- endif -%}{%- endif -%}
-{%- if latest_shown >= 3 -%}{%- break -%}{%- endif -%}
-{%- assign latest_shown = latest_shown | plus: 1 %}
-      <li>
-        <p class="meta">{{ p.hero_eyebrow | default: "Thought piece · Northern Ireland" }}</p>
-        <h3><a href="{{ p.link | default: p.url | relative_url }}">{{ p.hero_title }}</a></h3>
-        <p>{{ p.hero_lead }}</p>
-      </li>
-{%- endfor -%}
-{%- endcapture -%}
-{%- if latest_shown > 0 %}
+<section class="section rules-band" id="rules" aria-labelledby="rules-h">
+  <div class="wrap">
+    <h2 id="rules-h">Which rules reach you?</h2>
+    <p class="lead">A Northern Ireland firm answers to UK rules and to some EU ones. Pick what you make or handle, and see both sides.</p>
+    <fieldset class="rules-pick" id="rules-pick" hidden>
+      <legend class="sr-only">What do you make or handle?</legend>
+      {%- for p in site.data.two_regimes.products %}
+      <label><input type="radio" name="rules-p" value="{{ p.id }}"{% if forloop.first %} checked{% endif %}><span>{{ p.label }}</span></label>
+      {%- endfor %}
+    </fieldset>
+    <div class="rules-stage">
+      <img class="rules-mark" src="{{ '/assets/brand/mark-reverse.svg' | relative_url }}" alt="" width="200" height="240" loading="lazy">
+      <div class="rules-panels" id="rules-panels" aria-live="polite">
+      {%- for p in site.data.two_regimes.products %}
+        <article class="rules-panel" data-p="{{ p.id }}">
+          <h3 class="rules-name">{{ p.label }}</h3>
+          <div class="rules-side rules-uk"><h4>UK side</h4>
+            {%- for r in p.uk %}
+            <div class="rule"><strong>{{ r.name }}</strong><em>{{ r.when }}</em><p>{{ r.text }}</p></div>
+            {%- endfor %}
+          </div>
+          <div class="rules-side rules-eu"><h4>EU side</h4>
+            {%- for r in p.eu %}
+            <div class="rule"><strong>{{ r.name }}</strong><em>{{ r.when }}</em><p>{{ r.text }}</p></div>
+            {%- endfor %}
+          </div>
+          <p class="rules-next"><a class="btn" href="{{ p.url | relative_url }}">{{ p.tool }}</a></p>
+        </article>
+      {%- endfor %}
+      </div>
+    </div>
+    <p class="small">A short selection, checked {{ site.data.two_regimes.checked }}. Not legal advice. The <a href="{{ '/tools/which-eu-rules-apply.html' | relative_url }}">full checker</a> asks where your goods go and gives the official source for each rule.</p>
+  </div>
+</section>
+
+{%- comment -%}
+  Latest thinking: the newest piece with hero fields leads, with its share picture; then the newest five other posts.
+{%- endcomment -%}
+{%- assign lead_post = nil -%}
+{%- for p in site.posts -%}{%- if p.hero_title and p.image -%}{%- assign lead_post = p -%}{%- break -%}{%- endif -%}{%- endfor %}
 <section class="section latest-thinking" aria-labelledby="latest-thinking-h">
   <div class="wrap">
     <h2 id="latest-thinking-h">Latest thinking</h2>
-    <ul class="post-list latest-list">{{ latest_items }}
-    </ul>
+    <div class="think-grid">
+      {%- if lead_post %}
+      <article class="think-lead">
+        <a href="{{ lead_post.link | default: lead_post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ lead_post.image | relative_url }}" alt="" width="1200" height="627" loading="lazy"></a>
+        <p class="meta">{{ lead_post.hero_eyebrow | default: "Thought piece · Northern Ireland" }}</p>
+        <h3><a href="{{ lead_post.link | default: lead_post.url | relative_url }}">{{ lead_post.hero_title | strip_html }}</a></h3>
+        <p>{{ lead_post.hero_lead }}</p>
+      </article>
+      {%- endif %}
+      <ul class="post-list latest-list">
+      {%- assign shown = 0 -%}
+      {%- for post in site.posts -%}
+        {%- if post.url == lead_post.url -%}{%- continue -%}{%- endif -%}
+        {%- if shown >= 5 -%}{%- break -%}{%- endif -%}
+        {%- assign shown = shown | plus: 1 %}
+        <li>
+          <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time></p>
+          <h3><a href="{{ post.link | default: post.url | relative_url }}">{{ post.title }}</a></h3>
+        </li>
+      {%- endfor %}
+      </ul>
+    </div>
+    <p><a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">All posts</a></p>
   </div>
 </section>
-{%- endif %}
 
-<section class="section">
+<section class="section svc-band" aria-labelledby="svc-h">
   <div class="wrap">
-    <h2>What I do</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>CBAM &amp; CSRD</h3>
-        <p>Practical support for manufacturers, importers and suppliers caught by the UK and EU carbon border rules and sustainability reporting — what applies to you, what data you need, and who in your supply chain holds it.</p>
-        <p><a href="{{ '/cbam-desk/' | relative_url }}">{% if site.aml_supervised and site.pi_cover %}Fixed prices on the CBAM Desk →{% else %}Free first call on the CBAM Desk →{% endif %}</a></p>
+    <h2 id="svc-h">What I can help with</h2>
+    {% unless site.pi_cover and site.aml_supervised %}<p class="lead">Paid work starts once {% if site.pi_cover %}my anti-money-laundering supervision is in place{% else %}my professional indemnity cover and anti-money-laundering supervision are in place{% endif %}. Until then, the first call is free.</p>{% endunless %}
+    <div class="svc-grid">
+      <div class="svc-list" id="svc-list">
+        <details name="svc" open data-img="{{ '/assets/home/svc-cbam.jpg' | relative_url }}" data-credit="Photo: Gérard Griffay, Unsplash">
+          <summary>CBAM &amp; CSRD</summary>
+          <p>Practical support for manufacturers, importers and suppliers caught by the UK and EU carbon border rules and sustainability reporting: what applies to you, what data you need, and who in your supply chain holds it.</p>
+          <p><a href="{{ '/cbam-desk/' | relative_url }}">{% if site.aml_supervised and site.pi_cover %}Fixed prices on the CBAM Desk{% else %}Free first call on the CBAM Desk{% endif %}</a></p>
+        </details>
+        <details name="svc" data-img="{{ '/assets/home/svc-carbon.jpg' | relative_url }}">
+          <summary>Carbon inventories</summary>
+          <p>A clear, defensible account of your emissions. The real value is the process: it opens new conversations across your value chain and gives your board management information it doesn't currently have.</p>
+          <p><a href="{{ '/services/#carbon-inventories' | relative_url }}">How a carbon inventory works</a></p>
+        </details>
+        <details name="svc" data-img="{{ '/assets/home/svc-esos.jpg' | relative_url }}">
+          <summary>Energy costs &amp; ESOS</summary>
+          <p>ESOS delivered with experienced Lead Assessors, alongside a carbon inventory and a review of your energy contracts, so it's more than a box-ticking exercise.</p>
+          <p><a href="{{ '/services/#energy-costs-and-esos' | relative_url }}">Energy costs and ESOS</a></p>
+        </details>
+        <details name="svc" data-img="{{ '/assets/home/svc-land.jpg' | relative_url }}">
+          <summary>Contaminated land</summary>
+          <p>Advice on land contamination risk and remediation in Northern Ireland, with site testing and clean-up delivered through specialist partner firms.</p>
+          <p><a href="{{ '/services/#land-water-and-waste' | relative_url }}">Land, water and waste</a></p>
+        </details>
+        <details name="svc" data-img="{{ '/assets/home/svc-affairs.jpg' | relative_url }}" data-credit="Photo: Guillaume Périgois, Unsplash">
+          <summary>Public affairs &amp; communications</summary>
+          <p>Public affairs, stakeholder engagement and communications on environmental policy, from consultation responses to briefing elected representatives.</p>
+          <p><a href="{{ '/services/#public-affairs-and-communications' | relative_url }}">Public affairs</a></p>
+        </details>
+        <details name="svc" data-img="{{ '/assets/home/svc-board.jpg' | relative_url }}">
+          <summary>Board-level insight</summary>
+          <p>Turning environmental data into non-financial management information that helps directors make better decisions.</p>
+          <p><a href="{{ '/services/' | relative_url }}">All services, and who delivers them</a></p>
+        </details>
       </div>
-      <div class="card">
-        <h3>Carbon inventories</h3>
-        <p>A clear, defensible account of your emissions. The real value is the process: it opens new conversations across your value chain and gives your board management information it doesn't currently have.</p>
-      </div>
-      <div class="card">
-        <h3>ESOS</h3>
-        <p>ESOS delivered with experienced Lead Assessors, and done properly — alongside a carbon inventory and a review of your energy contracts, so it's more than a box-ticking exercise.</p>
-      </div>
-      <div class="card">
-        <h3>Contaminated land</h3>
-        <p>Advice on land contamination risk and remediation in Northern Ireland, with site testing and clean-up delivered through specialist partner firms.</p>
-      </div>
-      <div class="card">
-        <h3>Public affairs &amp; communications</h3>
-        <p>Public affairs, stakeholder engagement and communications on environmental policy — from consultation responses to briefing elected representatives.</p>
-      </div>
-      <div class="card">
-        <h3>Board-level insight</h3>
-        <p>Turning environmental data into non-financial management information that helps directors make better decisions.</p>
-      </div>
+      <figure class="svc-photo"><img id="svc-img" src="{{ '/assets/home/svc-cbam.jpg' | relative_url }}" alt="" width="1000" height="1000" loading="lazy"><figcaption id="svc-credit">Photo: Gérard Griffay, Unsplash</figcaption></figure>
     </div>
   </div>
 </section>
@@ -237,19 +266,41 @@ title: Environment · Carbon · Public Affairs
   </div>
 </section>
 
-<section class="section tools-band">
+<section class="section tools-band" aria-labelledby="tools-h">
   <div class="wrap">
-    <p class="eyebrow">Free tools</p>
-    <h2>Try it before you talk to anyone</h2>
-    <p class="lead">Interactive tools for Northern Ireland businesses and councils. Everything runs in your browser, and nothing you type is stored on a server. Puzzles, guides and classroom material live on the tools page.</p>
-    <div class="tool-grid">
-        <a class="tool-tile" href="{{ '/tools/carbon-ready-reckoner.html' | relative_url }}"><img src="{{ '/assets/icons/carbon-jigsaw.svg' | relative_url }}" alt="" width="56" height="56" loading="lazy"><span><b>Carbon Ready Reckoner</b>A first estimate of your annual footprint from a year of bills, on the 2026 UK factors, with NI electricity on the all-island grid. New.</span></a>
-        <a class="tool-tile" href="{{ '/tools/uk-cbam-countdown.html' | relative_url }}"><img src="{{ '/assets/tools-mark.svg' | relative_url }}" alt="" width="56" height="56" loading="lazy"><span><b>UK CBAM Countdown</b>Days to 1 January 2027, and what to record</span></a>
-        <a class="tool-tile" href="{{ '/tools/dashboards/cbam-exposure-tracker.html' | relative_url }}"><img src="{{ '/assets/tools-mark.svg' | relative_url }}" alt="" width="56" height="56" loading="lazy"><span><b>CBAM Exposure Tracker</b>Who pays, from when, at what price</span></a>
-        <a class="tool-tile" href="{{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}"><img src="{{ '/assets/tools-mark.svg' | relative_url }}" alt="" width="56" height="56" loading="lazy"><span><b>NI Consultations Monitor</b>Every open consultation, updated Fridays</span></a>
-        <a class="tool-tile" href="{{ '/tools/carbon-jigsaw.html' | relative_url }}"><img src="{{ '/assets/icons/carbon-jigsaw.svg' | relative_url }}" alt="" width="56" height="56" loading="lazy"><span><b>The Carbon Jigsaw</b>A rough footprint from your bills</span></a>
+    <h2 id="tools-h">Try it before you talk to anyone</h2>
+    <p class="lead">Free tools for Northern Ireland businesses and councils. They run in your browser, and nothing you type is stored on a server.</p>
+    <div class="shots">
+      <a class="shot" href="{{ '/tools/carbon-ready-reckoner.html' | relative_url }}"><img src="{{ '/assets/tools/carbon-ready-reckoner.jpg' | relative_url }}" alt="" width="640" height="400" loading="lazy"><b>Carbon Ready Reckoner</b><span>Your annual footprint from a year of bills</span></a>
+      <a class="shot" href="{{ '/cbam-desk/is-it-a-cbam-good/' | relative_url }}"><img src="{{ '/assets/tools/is-it-a-cbam-good.jpg' | relative_url }}" alt="" width="640" height="400" loading="lazy"><b>Is it a CBAM good?</b><span>Check a part before you import it</span></a>
+      <a class="shot" href="{{ '/tools/which-eu-rules-apply.html' | relative_url }}"><img src="{{ '/assets/tools/which-eu-rules-apply.jpg' | relative_url }}" alt="" width="640" height="400" loading="lazy"><b>Which EU rules apply to me?</b><span>Three questions, with official sources</span></a>
+      <a class="shot" href="{{ '/tools/dashboards/ni-consultations-monitor.html' | relative_url }}"><img src="{{ '/assets/dashboards/ni-consultations-monitor.jpg' | relative_url }}" alt="" width="640" height="400" loading="lazy"><b>NI Consultations Monitor</b><span>Every open consultation, updated Fridays</span></a>
+      <a class="shot" href="{{ '/tools/eudr-checker.html' | relative_url }}"><img src="{{ '/assets/tools/eudr-checker.jpg' | relative_url }}" alt="" width="640" height="400" loading="lazy"><b>EU Deforestation Checker</b><span>Your product, your role, your start date</span></a>
+      <a class="shot" href="{{ '/tools/dashboards/cost-watch.html' | relative_url }}"><img src="{{ '/assets/dashboards/cost-watch.jpg' | relative_url }}" alt="" width="640" height="400" loading="lazy"><b>Cost Watch</b><span>Electricity, gas, carbon and currency, refreshed nightly</span></a>
     </div>
     <p><a class="btn" href="{{ '/tools/' | relative_url }}">All tools, guides and puzzles</a></p>
+  </div>
+</section>
+
+<section class="section section-alt esg-band" aria-labelledby="esg-h">
+  <div class="wrap esg-grid">
+    <div>
+      <h2 id="esg-h">One meter, three carbon figures</h2>
+      <p>Move the slider to your yearly electricity use. Any of these three answers can end up in a carbon report, and they can be a long way apart.</p>
+      <p>That's why I'm sceptical of ESG as it's usually sold: much of it is reporting for its own sake. Working out your footprint properly forces conversations with suppliers, customers and your own teams that rarely happen otherwise, and those conversations are where the commercial value is.</p>
+      <blockquote class="quote">The report is the by-product. The understanding you build along the way is the point.</blockquote>
+      <p class="hero-by"><img src="{{ '/assets/robert-park.jpg' | relative_url }}" alt="Robert J. Park" width="72" height="72" loading="lazy"><span>Background in chemistry and materials research, sustainability consulting since 2018, and two decades of communications and public affairs. <a href="{{ '/about/' | relative_url }}">More about me</a></span></p>
+    </div>
+    <div class="meter" id="meter">
+      <label for="kwh">Electricity used in a year</label>
+      <output for="kwh" id="kwh-out" class="meter-kwh">200,000 kWh</output>
+      <input type="range" id="kwh" min="10000" max="500000" step="10000" value="200000" aria-valuetext="200,000 kilowatt hours">
+      <div class="meter-row"><span>UK average factor<small>The standard stand-in, as none is published for Northern Ireland</small></span><b data-f="130.96">26.2 t</b><i><i style="width:15.4%"></i></i></div>
+      <div class="meter-row meter-hot"><span>All-island residual mix<small>If you can't show what your supplier's mix is</small></span><b data-f="341">68.2 t</b><i><i style="width:40%"></i></i></div>
+      <div class="meter-row"><span>A supplier declaring a zero-carbon mix<small>Same wires, same power stations</small></span><b data-f="0">0 t</b><i><i style="width:0%"></i></i></div>
+      <p class="small">Tonnes a year. UK average: DESNZ 2026 factors, CO₂e, generation only. Residual mix 341 g/kWh: SEM Committee, SEM-25-060. Zero-carbon mixes: Utility Regulator, Fuel Mix Disclosure 2024. The last two count CO₂ only, for 2024.</p>
+      <p><a class="btn" href="{{ '/tools/carbon-ready-reckoner.html' | relative_url }}">Estimate your whole footprint</a></p>
+    </div>
   </div>
 </section>
 
@@ -349,35 +400,4 @@ title: Environment · Carbon · Public Affairs
 </section>
 {%- endif %}
 
-<section class="section section-alt">
-  <div class="wrap split">
-    <div>
-      <h2>A different take on ESG</h2>
-      <p>Much of what's sold as ESG is reporting for its own sake. I'm more interested in the process behind it. Working out your carbon footprint forces conversations with suppliers, customers and your own teams that rarely happen otherwise — and those conversations are where the commercial value is.</p>
-      <p>I bring a background in chemistry and materials research, sustainability consulting since 2018, and two decades of communications and public affairs work.</p>
-      <p><a href="{{ '/about/' | relative_url }}">More about me →</a></p>
-    </div>
-    <blockquote class="quote">The report is the by-product. The understanding you build along the way is the point.</blockquote>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <h2>Latest from the blog</h2>
-    {% if site.posts.size > 0 %}
-    <ul class="post-list">
-      {% for post in site.posts limit:3 %}
-      <li>
-        <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time></p>
-        <h3><a href="{{ post.link | default: post.url | relative_url }}">{{ post.title }}</a></h3>
-        <p>{{ post.excerpt | strip_html | truncatewords: 32 }}</p>
-      </li>
-      {% endfor %}
-    </ul>
-    <p><a href="{{ '/blog/' | relative_url }}">All posts →</a></p>
-    {% else %}
-    <p>Posts coming soon.</p>
-    {% endif %}
-  </div>
-</section>
-
+<script src="{{ '/assets/js/home.js' | relative_url }}" defer></script>

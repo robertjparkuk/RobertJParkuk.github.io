@@ -1,0 +1,104 @@
+# "Which rules reach you?" on the home page (v0.118.0).
+# Taken from /tools/which-eu-rules-apply.html, /services/ and /blog/2027/01/uk-cbam-has-started/.
+# When that tool's data changes, check these lines too and move the date.
+checked: "25 December 2026"
+products:
+  - id: steel
+    label: "Steel and aluminium"
+    uk:
+      - name: "UK CBAM"
+        when: "From 1 January 2027"
+        text: "A carbon charge on imports into the UK, Northern Ireland included, once they pass £50,000 in 12 months. The UK intends to exempt goods of EU origin, but that is still draft law."
+      - name: "UK Emissions Trading Scheme"
+        when: "Since 2021"
+        text: "Covers large industrial sites here. Only our electricity generators are in the EU scheme."
+    eu:
+      - name: "EU CBAM"
+        when: "Not charged on goods made here"
+        text: "The European Commission says so in its Q&A of 15 October 2026. EU customers may still ask you for data."
+      - name: "Construction Products Regulation"
+        when: "Since 8 January 2026"
+        text: "Applies in Northern Ireland if what you make goes into buildings."
+    tool: "Is it a CBAM good?"
+    url: /cbam-desk/is-it-a-cbam-good/
+  - id: food
+    label: "Food and drink"
+    uk:
+      - name: "‘Not for EU’ labels"
+        when: "Now"
+        text: "On food sent from Great Britain to shops here. Keep labelling until the UK–EU agri-food agreement applies, which is aimed at 1 March 2028."
+      - name: "Packaging producer responsibility"
+        when: "Now"
+        text: "UK-wide. What you report, and what you pay, depends on the packaging you put on the market."
+    eu:
+      - name: "Deforestation Regulation"
+        when: "From 30 December 2026"
+        text: "Cattle, soya, cocoa, coffee and palm oil. Large and medium firms first; most micro and small firms from 30 June 2027."
+      - name: "Packaging Regulation"
+        when: "Since 12 August 2026"
+        text: "Design, recyclability and labelling, phased in to 2030 and 2040."
+    tool: "EU Deforestation Checker"
+    url: /tools/eudr-checker.html
+  - id: timber
+    label: "Timber, paper and furniture"
+    uk:
+      - name: "A British deforestation rule"
+        when: "Proposed 23 June 2026"
+        text: "Defra proposes a regime for Great Britain aligned with the EU one. British firms sending these goods here must already meet the EU rule."
+      - name: "Packaging producer responsibility"
+        when: "Now"
+        text: "UK-wide, for the packaging around what you sell."
+    eu:
+      - name: "Deforestation Regulation"
+        when: "From 30 December 2026"
+        text: "Wood products already under the EU Timber Regulation are in from the first day, whatever your size."
+      - name: "General Product Safety Regulation"
+        when: "Since 13 December 2024"
+        text: "For anything sold to the public, online sales included."
+    tool: "EU Deforestation Checker"
+    url: /tools/eudr-checker.html
+  - id: machinery
+    label: "Machinery"
+    uk:
+      - name: "CE marking still accepted"
+        when: "Now"
+        text: "Great Britain continues to recognise CE marking for machinery, so EU-compliant machines can be sold there."
+    eu:
+      - name: "Machinery Regulation"
+        when: "From 20 January 2027"
+        text: "Replaces the 2006 Directive. For makers, importers and dealers, farm and construction machinery included."
+      - name: "Ecodesign Regulation"
+        when: "In force since 18 July 2024"
+        text: "Rules for each product group follow one at a time."
+    tool: "Which EU rules apply to me?"
+    url: /tools/which-eu-rules-apply.html
+  - id: chemicals
+    label: "Chemicals and paints"
+    uk:
+      - name: "UK REACH"
+        when: "Now, in Great Britain"
+        text: "A British firm can’t hold an EU registration itself: it needs a representative in the EU or Northern Ireland."
+      - name: "Chemical labelling"
+        when: "Law to follow"
+        text: "The Health and Safety Executive plans to change the British rules so that one label works across the UK."
+    eu:
+      - name: "EU REACH"
+        when: "Now, in Northern Ireland"
+        text: "Makers, importers and users of chemicals here follow the EU version."
+      - name: "New label format"
+        when: "Postponed to 1 January 2028"
+        text: "New rules on labels, advertising and online sales."
+    tool: "Safety Data Sheet Checker"
+    url: /tools/sds-checker.html
+  - id: cooling
+    label: "Fridges and heat pumps"
+    uk:
+      - name: "Separate refrigerant quotas"
+        when: "Gap widens 1 January 2027"
+        text: "Great Britain and Northern Ireland have different quotas. British suppliers to Northern Ireland must meet the EU bans."
+    eu:
+      - name: "F-gas Regulation"
+        when: "Since 11 March 2024"
+        text: "Product bans and quota cuts, phased in to 2050. For anyone selling, installing or running the kit."
+    tool: "F-gas checker"
+    url: /tools/fgas-checker.html
