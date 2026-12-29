@@ -32,6 +32,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - Evidence as at 29 December 2026. Before 16 January, re-check the UK CBAM exemption for EU-origin goods, which was still a draft clause.
 - Home-page slide until 30 January 2027.
 
+### v0.115.0 — 29 December 2026 (pull request, for Robert to merge): Terra Firma 06, Mud, and its Young Explorer pack (MINOR)
+
+- New briefing `/terra-firma/mud/`, dated 11 January 2027, 07:00, with 22 figures and screen and print PDFs. It stays off the blog and the Terra Firma list until its date, then needs a deploy that morning.
+- New schools pack `/young-explorer/mud/`, twelve activities, screen and print PDFs. The pack page, PDFs and short links open by direct address once merged; the Young Explorer list shows the pack from 11 January.
+- Short links `/go/mud/` (LinkedIn) and `/go/mud-x/` (X), share cards, and the schedule entry in `_data/terra_firma.yml`.
+- Carries the "assistive tool" AI statement chosen on 29 December 2026.
+- Facts checked to 29 December 2026. Re-check just before 11 January: the DAERA consultations closing 14 and 15 January, the offshore fishing decision and the Landfill Tax change.
+
 ### v0.114.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Agriculture, January 2027 (MINOR)
 
 - New issue dated 4 January 2027, 07:00: "Shut the gate: keeping disease off the farm". Web page, screen and print PDFs, chart, share card, `/go/agri-jan/` and `/go/agri-jan-x/`, and the link on the Focus On schedule. It stays hidden from the blog until its date.

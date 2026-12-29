@@ -68,7 +68,11 @@ issues:
     date: 2027-01-11
     title: Mud
     summary: Mudflats, estuaries, silt and dredging, from Larne Lough to Belfast Lough.
-    status: planned
+    status: published
+    url: /terra-firma/mud/
+    pdf: /assets/terra-firma/2027-01-terra-firma-06-mud.pdf
+    young_explorer_url: /young-explorer/mud/
+    young_explorer_pdf: /assets/terra-firma/2027-01-young-explorer-06-mud.pdf
   - no: "07"
     date: 2027-01-25
     title: Loughs, Fens and Wetlands

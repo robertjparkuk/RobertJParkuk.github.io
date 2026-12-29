@@ -30,6 +30,7 @@ KICKERS = [
     ("assets/consultations/", "Consultation response"),
     ("assets/focus-on-", "Focus On"),
     ("assets/terra-firma/2026-12-young-explorer", "Young Explorer"),
+    ("assets/terra-firma/2027-01-young-explorer", "Young Explorer"),
     ("assets/terra-firma/", "Terra Firma"),
     ("assets/briefings/elements/", "Element briefing"),
     ("assets/beef/", "Life cycle"), ("assets/pork/", "Life cycle"), ("assets/poultry/", "Life cycle"),

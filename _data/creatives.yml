@@ -504,3 +504,21 @@
     1200x627: /assets/creatives/2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree/card-1200x627.jpg
     1080x1080: /assets/creatives/2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree/card-1080x1080.jpg
     1080x1350: /assets/creatives/2026-12-young-explorer-05-woods-hedges-and-the-christmas-tree/card-1080x1350.jpg
+- slug: 2027-01-terra-firma-06-mud
+  title: Terra Firma — Mud
+  kicker: Terra Firma
+  pdf: /assets/terra-firma/2027-01-terra-firma-06-mud.pdf
+  post: _posts/2027-01-11-terra-firma-mud.md
+  cards:
+    1200x627: /assets/creatives/2027-01-terra-firma-06-mud/card-1200x627.jpg
+    1080x1080: /assets/creatives/2027-01-terra-firma-06-mud/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2027-01-terra-firma-06-mud/card-1080x1350.jpg
+- slug: 2027-01-young-explorer-06-mud
+  title: Young Explorer — Mud
+  kicker: Young Explorer
+  pdf: /assets/terra-firma/2027-01-young-explorer-06-mud.pdf
+  post: young-explorer/mud.md
+  cards:
+    1200x627: /assets/creatives/2027-01-young-explorer-06-mud/card-1200x627.jpg
+    1080x1080: /assets/creatives/2027-01-young-explorer-06-mud/card-1080x1080.jpg
+    1080x1350: /assets/creatives/2027-01-young-explorer-06-mud/card-1080x1350.jpg
