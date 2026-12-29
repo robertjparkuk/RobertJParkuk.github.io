@@ -100,6 +100,6 @@ Every official forecast rises. Data centres use about 1.5% of the world's electr
 - Three demand scenarios for NI and nine predictions, each marked with a confidence level and labelled as the author's view.
 - Questions for councils and NI parties to ask before the first large application is decided, an almanac and full sources.
 
-*Statuses checked 25 December 2026, after two review panels. Forecasts and predictions are the author's and are labelled as such. Figures from companies about their own sites are their own. General information, not legal, planning or tax advice. AI was used to lay out this document and to generate leads from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
+*Statuses checked 25 December 2026, after two review panels. Forecasts and predictions are the author's and are labelled as such. Figures from companies about their own sites are their own. General information, not legal, planning or tax advice. AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.*
 
 *Need a hand? Book a free first call: [robert@robertjpark.co.uk](mailto:robert@robertjpark.co.uk) or 07450 349480.*
