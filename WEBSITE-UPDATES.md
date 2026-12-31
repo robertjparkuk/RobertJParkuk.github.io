@@ -47,6 +47,14 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 - New page `/tools/cardboard-tools.html`: film or sleeve calculator, fibre explorer, box footprint and timeline. Its card on the Tools page appears from 9 January 07:30 (`from:` in `_data/tools.yml`). The page and PDFs open by direct address once merged.
 - Evidence as at 29 December 2026. Re-check just before 9 January: the Commission's guidelines consultation on multipack film (closes 14 January) and the EU deforestation rules, which apply from 30 December 2026.
 
+### v0.116.1 — 29 December 2026 (pull request, for Robert to merge before 13 January): mining briefing after a second two-panel review, and the Ore-to-Object Calculator (PATCH)
+
+- Robert, 29 Dec: "Do a full 2-panel review of these publications ... include in there the use of the mined materials and what happens from the waste from the mine, or indeed the mine itself when it's exhausted."
+- Briefing now 26 pages (screen and print PDFs replaced). New pages: What the metal becomes; After the mine: waste, water and closure; What old mines become.
+- Corrected: post-closure monitoring is 15 years, not five (Dalradian statement of case, October 2024), bond cited at £20m; timeline now runs to 2070; contents table and page references fixed.
+- Post: two new sections and two new infographics (gold uses, waste flow); timeline image replaced; description and /go/mining links say 26 pages. Island Minerals Map: Curraghinalt status adds the closure plan.
+- New tool on Robert's choice (29 Dec): Ore-to-Object Calculator (`/tools/ore-to-object.html`). It shows the rock and tailings behind a gold ring, coin, 1 kg or Good Delivery bar, a silver coin or copper cable, at Curraghinalt's grade or world averages, with recycled shares. Listed under Maps and trackers and linked from the mining post.
+
 ### v0.116.0 — 29 December 2026 (pull request, for Robert to merge): Focus on Your Value Chain, January 2027, with three tools (MINOR)
 
 - New issue dated 5 January 2027, 07:00: "Who is asking, what you must answer, and what you may be able to refuse". Web page, screen and print PDFs (14 pages), postcards, `/go/value-chain/` and `/go/value-chain-x/`, a home-page slide until 19 January, and the link on the Focus On schedule. It stays hidden from the blog until its date.
