@@ -24,7 +24,7 @@ image: /assets/og-image.jpg
   </div>
   <div class="card">
     <h3><a href="{{ '/tools/uk-cbam-countdown.html' | relative_url }}">UK CBAM Countdown</a></h3>
-    <p>Days to 1 January 2027 and what to start recording from that day.</p>
+    <p>In force since 1 January 2027: the dates that follow and what to record.</p>
   </div>
   <div class="card">
     <h3><a href="{{ '/cbam-desk/checklist/' | relative_url }}">CBAM data checklist</a></h3>
@@ -52,7 +52,7 @@ More tools, dashboards and puzzles are on the [Tools]({{ '/tools/' | relative_ur
 
 ## Where the rules stand (24 November 2026)
 
-- **UK CBAM** starts on 1 January 2027 for aluminium, cement, fertiliser, hydrogen, and iron and steel. The registration threshold is £50,000 of CBAM goods. The first return and payment, for 2027, are due by 31 May 2028 ([HMRC policy summary, updated 23 November 2026](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary)).
+- **UK CBAM** started on 1 January 2027 for aluminium, cement, fertiliser, hydrogen, and iron and steel. The registration threshold is £50,000 of CBAM goods. The first return and payment, for 2027, are due by 31 May 2028 ([HMRC policy summary, updated 17 December 2026](https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary)).
 - **Goods of EU, EEA or Swiss origin.** The UK intends to exempt eligible goods from 1 January 2027. HMRC published [draft legislation](https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam) on 23 November 2026 and expects it to become law after that date, with retrospective effect. It is not law yet. Keep your CBAM records and your evidence of origin.
 - **EU CBAM** has applied to imports into the EU since 1 January 2026. The EU exemption for UK goods is expected from 1 January 2028 and needs its own EU legal act.
 - **Two regimes, still moving.** These tools are updated as the legal texts that follow the UK–EU summit of 20 November 2026 are published. Each page carries the date it was last checked.
