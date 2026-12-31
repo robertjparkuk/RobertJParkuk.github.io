@@ -60,6 +60,10 @@ jobs:
           pip install --quiet openpyxl
           python3 _scripts/costwatch/fetch_costwatch.py --out data/costwatch/costwatch.json
 
+      - name: Hold back the files of unpublished pieces until their dates
+        continue-on-error: true
+        run: python3 _scripts/early_files/hold.py --apply
+
       - name: Refresh the list of tools, dashboards and puzzles for the Site Index and search
         continue-on-error: true
         run: python3 _scripts/site_index/build.py

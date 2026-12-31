@@ -25,6 +25,13 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.119.0 — 31 December 2026 (pull request, for Robert to decide): early PDFs wait for their dates (MINOR)
+
+- Jekyll hides a future-dated post but publishes its PDFs at once. The deploy workflow now runs `_scripts/early_files/hold.py` before the build, which leaves those PDFs out until the post is due. The first build after the date publishes both together. Nothing is removed from the repo.
+- `_data/early_holds.json` lists anything else to hold. It holds the Young Explorer Mud pack (page and PDFs) until 11 January 2027.
+- A PDF that a public page already links to is never held. If the step fails, the site still deploys, as before.
+- To see what is held today, run `python3 _scripts/early_files/hold.py`. It changes nothing.
+
 ### v0.118.1 — 1 January 2027 (pull request, for Robert to merge on or after 1 January): UK CBAM wording now it has started (PATCH)
 
 - "UK CBAM starts" now reads "started" on the CBAM Desk, the app page, the UK CBAM Countdown, four other tools and three dashboards. Advice to act "before January" is reworded.
