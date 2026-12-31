@@ -29,6 +29,7 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 - Jekyll hides a future-dated post but publishes its PDFs at once. The deploy workflow now runs `_scripts/early_files/hold.py` before the build, which leaves those PDFs out until the post is due. The first build after the date publishes both together. Nothing is removed from the repo.
 - `_data/early_holds.json` lists anything else to hold. It holds the Young Explorer Mud pack (page and PDFs) until 11 January 2027.
+- Mining, in its own commit so it can be dropped: the Gold in the hills PDFs, the Ore-to-Object Calculator and its card wait until 13 January 2027, 06:30. The Island Minerals Map stays up without its links to the PDF until then.
 - A PDF that a public page already links to is never held. If the step fails, the site still deploys, as before.
 - To see what is held today, run `python3 _scripts/early_files/hold.py`. It changes nothing.
 

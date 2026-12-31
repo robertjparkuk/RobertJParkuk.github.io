@@ -125,7 +125,7 @@ const cb={in:"CBAM good",out:"Not a CBAM good",na:"Not applicable"};
 function show(id){sel=id;const s=SITES.find(x=>x.id===id);if(!s)return;
 panel.innerHTML=`<h3>${esc(s.name)}</h3><p class="who">${esc(s.who)} · ${esc(s.county)} · ${s.j==="NI"?"Northern Ireland":s.j==="IE"?"Ireland":"Both sides of the border"}</p>
 <dl><dt>Minerals</dt><dd>${esc(s.minerals)}</dd><dt>Status</dt><dd>${esc(s.status)}</dd><dt>CBAM</dt><dd><span class="tag ${s.cbam}">${cb[s.cbam]}</span><br>${esc(s.cbamnote)}</dd>
-<dt>Read</dt><dd>${s.links.map(([t,u])=>`<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</dd></dl>`;draw()}
+${s.links.length?`<dt>Read</dt><dd>${s.links.map(([t,u])=>`<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</dd>`:""}</dl>`;draw()}
 function draw(){dots.innerHTML="";list.innerHTML="";
 SITES.filter(vis).forEach(s=>{const c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("cx",s.x);c.setAttribute("cy",s.y);c.setAttribute("r",s.kind==="critical"||s.kind==="ground"?8:7);c.setAttribute("fill",COL[s.kind]);c.setAttribute("class","dot"+(s.id===sel?" sel":""));c.setAttribute("tabindex","0");c.setAttribute("role","button");c.setAttribute("aria-label",s.name);
 const t=document.createElementNS("http://www.w3.org/2000/svg","title");t.textContent=s.name;c.appendChild(t);c.onclick=()=>show(s.id);c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();show(s.id)}};dots.appendChild(c);

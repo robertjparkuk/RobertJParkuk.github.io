@@ -7,5 +7,17 @@
       "assets/terra-firma/2027-01-young-explorer-06-mud.pdf",
       "assets/terra-firma/2027-01-young-explorer-06-mud-print.pdf"
     ]
+  },
+  {
+    "note": "Gold in the hills: the briefing and the Ore-to-Object Calculator wait for the post. The card in _data/tools.yml has the same date.",
+    "until": "2027-01-13T06:30Z",
+    "files": [
+      "tools/ore-to-object.html",
+      "assets/briefings/gold-in-the-hills-mining-briefing-2026-12.pdf",
+      "assets/briefings/gold-in-the-hills-mining-briefing-2026-12-print.pdf"
+    ],
+    "unlink": [
+      "tools/island-minerals-map.html"
+    ]
   }
 ]
