@@ -220,6 +220,12 @@
       thumb: /assets/tools/island-minerals-map.jpg
       summary: "Mines, quarries, cement works, prospects, critical minerals areas and storage sites across Northern Ireland and Ireland. Each shows its minerals, its status and whether its product is a CBAM good."
       meta: "Map · statuses checked 26 December 2026"
+    - title: "Ore-to-Object Calculator"
+      cta: "Open the Ore-to-Object Calculator"
+      page: /tools/ore-to-object.html
+      thumb: /assets/tools/ore-to-object.jpg
+      summary: "How much rock has to be dug and crushed to make a gold ring, a coin, a bar or a length of copper cable, at Curraghinalt's grade or world averages, how much of it becomes waste, and what recycling changes."
+      meta: "Calculator · checked 29 December 2026"
     - title: "The interactive periodic table"
       cta: "Open the periodic table"
       page: /tools/periodic-table.html
