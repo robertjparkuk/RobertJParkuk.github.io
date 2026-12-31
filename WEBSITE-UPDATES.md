@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.118.1 — 1 January 2027 (pull request, for Robert to merge on or after 1 January): UK CBAM wording now it has started (PATCH)
+
+- "UK CBAM starts" now reads "started" on the CBAM Desk, the app page, the UK CBAM Countdown, four other tools and three dashboards. Advice to act "before January" is reworded.
+- The countdown page lists the live January to March 2027 rates as published on 17 December 2026. Its UK dates were rechecked against GOV.UK on 31 December 2026; the EU dates keep their 11 November check date.
+- The EU, EEA and Swiss exemption was still draft legislation on GOV.UK on 31 December 2026, so the wording stays "intends to". Dated posts and issues are unchanged.
+
 ### v0.118.0 — 29 December 2026 (pull request, for Robert to merge): new front page (MINOR)
 
 - The headline now has two half-disc photographs set out like the brand mark; they change with each headline. Labelled tabs replace the dots. The five-slide rule, expiry dates, pause button and launch gates are unchanged. Picture pairs: `_data/hero_photos.yml`; pictures: `assets/home/`.
