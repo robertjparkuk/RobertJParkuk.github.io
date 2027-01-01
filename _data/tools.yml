@@ -221,6 +221,7 @@
       summary: "Mines, quarries, cement works, prospects, critical minerals areas and storage sites across Northern Ireland and Ireland. Each shows its minerals, its status and whether its product is a CBAM good."
       meta: "Map · statuses checked 26 December 2026"
     - title: "Ore-to-Object Calculator"
+      from: 202701130630
       cta: "Open the Ore-to-Object Calculator"
       page: /tools/ore-to-object.html
       thumb: /assets/tools/ore-to-object.jpg
