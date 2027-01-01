@@ -25,6 +25,11 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.120.0 — 1 January 2027 (pull request, for Robert to merge before 20 January): Did it fly? Airfreight fruit and vegetables (MINOR)
+
+- New briefing post dated 20 January 2027, 07:30, with screen and print PDFs (10 pages), four figures, a share card, `/go/airfreight/` (LinkedIn) and `/go/airfreight-x/` (X), and a home-page slide until 3 February. It stays off the blog until its date, then needs a deploy that morning. The v0.119.0 hold step keeps the PDFs off the site until then.
+- Evidence as at 1 January 2027. Re-check just before 20 January: Belfast International's point-of-entry status, the Retail Movement Scheme product list, and the EU aviation proposal of 17 July 2026.
+
 ### v0.119.0 — 31 December 2026 (pull request, for Robert to decide): early PDFs wait for their dates (MINOR)
 
 - Jekyll hides a future-dated post but publishes its PDFs at once. The deploy workflow now runs `_scripts/early_files/hold.py` before the build, which leaves those PDFs out until the post is due. The first build after the date publishes both together. Nothing is removed from the repo.
