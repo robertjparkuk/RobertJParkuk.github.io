@@ -71,8 +71,8 @@
   "body": "Department for Communities",
   "body_short": "DfC",
   "title": "Consultation on Proposals for the Review of Private Sector Home Improvement Grants",
-  "status": "open",
-  "status_label": "Open",
+  "status": "closed_awaiting_response",
+  "status_label": "Closed – awaiting response",
   "opened": "2026-10-13",
   "closes": "2026-12-28",
   "response_published": "",
@@ -85,7 +85,7 @@
   "relevance_note": "Housing quality; not public realm.",
   "ni_extent": "",
   "devolution_note": "",
-  "notes": ""
+  "notes": "Marked closed on 2027-01-01 by date."
  },
  {
   "id": "C005",
@@ -8607,8 +8607,8 @@
   "body": "Department of Health",
   "body_short": "DoH",
   "title": "Consultation on the Disclosure of Information Held in Adoption Records to Support the Operation of the Truth Recovery Redress Scheme",
-  "status": "open",
-  "status_label": "Open",
+  "status": "closed_awaiting_response",
+  "status_label": "Closed – awaiting response",
   "opened": "2026-11-03",
   "closes": "2026-12-31",
   "response_published": "",
@@ -8621,7 +8621,7 @@
   "relevance_note": "Not a public realm matter.",
   "ni_extent": "NI only",
   "devolution_note": "Transferred.",
-  "notes": "Closes 31 Dec 2026."
+  "notes": "Closes 31 Dec 2026. Marked closed on 2027-01-01 by date."
  },
  {
   "id": "C394",
@@ -8695,8 +8695,8 @@
   "body": "Department of Justice",
   "body_short": "DoJ",
   "title": "Consultation on the Reform of the Civil Legal Services (Financial) Regulations",
-  "status": "open",
-  "status_label": "Open",
+  "status": "closed_awaiting_response",
+  "status_label": "Closed – awaiting response",
   "opened": "2026-10-26",
   "closes": "2026-12-31",
   "response_published": "",
@@ -8709,7 +8709,7 @@
   "relevance_note": "Not a public realm matter, though legal aid scope bears on access to judicial review of planning and environmental decisions.",
   "ni_extent": "NI only",
   "devolution_note": "Transferred.",
-  "notes": "Published 26 Oct 2026 on the Executive listing; closing date not found from here."
+  "notes": "Published 26 Oct 2026 on the Executive listing; closing date not found from here. Marked closed on 2027-01-01 by date."
  },
  {
   "id": "C398",
@@ -9443,8 +9443,8 @@
   "body": "Antrim and Newtownabbey Borough Council",
   "body_short": "Antrim & Newtownabbey",
   "title": "Borough Life Survey",
-  "status": "open",
-  "status_label": "Open",
+  "status": "closed_awaiting_response",
+  "status_label": "Closed – awaiting response",
   "opened": "",
   "closes": "2026-12-31",
   "response_published": "",
@@ -9457,7 +9457,7 @@
   "relevance_note": "General survey likely to cover local environment, streets and parks; scope not confirmed.",
   "ni_extent": "",
   "devolution_note": "",
-  "notes": "Added 13 Nov 2026. Closing date from the council Open Consultations list; survey page not opened."
+  "notes": "Added 13 Nov 2026. Closing date from the council Open Consultations list; survey page not opened. Marked closed on 2027-01-01 by date."
  },
  {
   "id": "C433",
@@ -9465,8 +9465,8 @@
   "body": "Antrim and Newtownabbey Borough Council",
   "body_short": "Antrim & Newtownabbey",
   "title": "Digital Customer Service Experience Survey",
-  "status": "open",
-  "status_label": "Open",
+  "status": "closed_awaiting_response",
+  "status_label": "Closed – awaiting response",
   "opened": "",
   "closes": "2026-12-31",
   "response_published": "",
@@ -9479,7 +9479,7 @@
   "relevance_note": "Not public realm.",
   "ni_extent": "",
   "devolution_note": "",
-  "notes": "Added 13 Nov 2026. Closing date from the council Open Consultations list; survey page not opened."
+  "notes": "Added 13 Nov 2026. Closing date from the council Open Consultations list; survey page not opened. Marked closed on 2027-01-01 by date."
  },
  {
   "id": "C434",
@@ -9927,21 +9927,21 @@
   "body": "Derry City and Strabane District Council",
   "body_short": "Derry & Strabane",
   "title": "LDP Plan Strategy Revision: Draft Revised Policy HOU 13 (Houses in Multiple Occupation), Evidence Base and Integrated Assessments",
-  "status": "upcoming",
-  "status_label": "Upcoming",
-  "opened": "",
-  "closes": "",
+  "status": "open",
+  "status_label": "Open",
+  "opened": "2026-12-01",
+  "closes": "2027-01-26",
   "response_published": "",
   "relevance": "medium",
-  "verified": "no",
-  "url": "https://www.derrystrabane.com/subsites/ldp/latest-news",
+  "verified": "yes",
+  "url": "https://www.derrystrabane.com/subsites/ldp/ldp-plan-strategy-revision",
   "response_url": "",
-  "summary": "The next stage after the HOU 13 Preferred Options Paper (C068): the Planning Committee was due to consider the draft revised policy on 19 November 2026, after which it is to go to public consultation.",
+  "summary": "Consultation on a draft revised Policy HOU 13 on houses in multiple occupation, a revision to the Local Development Plan Strategy, with its evidence base and integrated assessments (sustainability appraisal, habitats regulations, equality and rural needs). It follows the Preferred Options Paper (C068).",
   "topics": "Local Development Plan; housing; HMOs; planning policy",
   "relevance_note": "A statutory planning policy change on houses in multiple occupation in residential areas.",
   "ni_extent": "Derry City and Strabane district only.",
   "devolution_note": "",
-  "notes": "No dates yet; the council's LDP latest-news page (checked 20 November 2026) says the documents go to consultation after the 19 November Planning Committee."
+  "notes": "Dates confirmed on the council’s LDP Plan Strategy Revision page, checked 1 January 2027: open from Tuesday 1 December 2026, closes Tuesday 26 January 2027. Responses by email to ldp@derrystrabane.com or by post."
  },
  {
   "id": "C455",
@@ -10315,7 +10315,7 @@
   "relevance_note": "Directly concerns new active-travel infrastructure and the street environment along a main road corridor.",
   "ni_extent": "Applies in Northern Ireland only, to the Ards and North Down Borough Council area.",
   "devolution_note": "Greenways are delivered by councils under planning powers devolved to NI councils since 2015, with DfI as roads authority for the A21.",
-  "notes": "Proposal of Application Notice submitted 6 November 2026. Online survey from 26 November 2026; presentation boards on display from 4 December 2026; both close 22 January 2027. Dates confirmed on ardsandnorthdown.gov.uk, checked 4 December 2026. Survey hosted at https://engage.ardsandnorthdown.gov.uk/outdoor-and-countryside-recreation/a21-comber-greenway (that page could not be opened in this check)."
+  "notes": "Proposal of Application Notice submitted 6 November 2026. Online survey from 26 November 2026; presentation boards on display from 4 December 2026; both close 22 January 2027. Dates confirmed on ardsandnorthdown.gov.uk, checked 4 December 2026. Survey hosted at https://engage.ardsandnorthdown.gov.uk/outdoor-and-countryside-recreation/a21-comber-greenway (that page could not be opened in this check). Rechecked 1 January 2027: the survey page text says it closes 22 January 2027 but its date field shows 8 February 2027; 22 January is kept as the stated date."
  },
  {
   "id": "C472",
@@ -10517,14 +10517,14 @@
  },
  {
   "level": "NI Executive",
-  "status": "open",
-  "status_label": "Open",
+  "status": "closed_awaiting_response",
+  "status_label": "Closed – awaiting response",
   "response_published": "",
   "verified": "yes",
   "response_url": "",
   "ni_extent": "Several NI towns.",
   "devolution_note": "Transferred matter",
-  "notes": "Added 25 Dec 2026. Page says closes 31 Dec 2026, 5pm, but also says objections within 22 days of the notice (notice dated about 2 Dec), so the earlier date may govern.",
+  "notes": "Added 25 Dec 2026. Page says closes 31 Dec 2026, 5pm, but also says objections within 22 days of the notice (notice dated about 2 Dec), so the earlier date may govern. Marked closed on 2027-01-01 by date.",
   "id": "C481",
   "body": "Department for Infrastructure",
   "body_short": "DfI",
@@ -10624,5 +10624,71 @@
   "summary": "The council seeks views on naming the public square at the Portavogie War Memorial.",
   "topics": "public realm; place names",
   "relevance_note": "Naming of a public space; no physical change proposed."
+ },
+ {
+  "id": "C486",
+  "level": "NI Executive",
+  "body": "Department of Agriculture, Environment and Rural Affairs",
+  "body_short": "DAERA",
+  "title": "Charging Scheme Consultation for NIEA – Radiation fees and charges",
+  "status": "open",
+  "status_label": "Open",
+  "opened": "2026-12-17",
+  "closes": "2027-02-11",
+  "response_published": "",
+  "relevance": "low",
+  "verified": "yes",
+  "url": "https://consultations2.nidirect.gov.uk/daera/charging-scheme-consultation-for-niea-rad-fees/",
+  "response_url": "",
+  "summary": "NIEA proposes a revised charging scheme for fees under the Radioactive Substances Act 1993, charging for some application types for the first time and revising charges to reflect regulatory effort and a new cost method.",
+  "topics": "environmental regulation; radioactive substances; fees and charges; NIEA",
+  "relevance_note": "Regulatory fees for holders of radioactive substances permits; little direct bearing on the public realm.",
+  "ni_extent": "Northern Ireland only (NIEA is the NI regulator).",
+  "devolution_note": "Transferred matter",
+  "notes": "Added 1 Jan 2027. Dates from the NI Citizen Space page, checked 1 January 2027. Changes subject to Ministerial approval."
+ },
+ {
+  "id": "C487",
+  "level": "NI Executive",
+  "body": "Department for Infrastructure",
+  "body_short": "DfI",
+  "title": "The Kenbane Crescent, Ballymena (Abandonment) Order (Northern Ireland) 2027",
+  "status": "open",
+  "status_label": "Open",
+  "opened": "2026-12-22",
+  "closes": "",
+  "response_published": "",
+  "relevance": "high",
+  "verified": "no",
+  "url": "https://www.infrastructure-ni.gov.uk/consultations/kenbane-crescent-ballymena-abandonment-order-northern-ireland-2027",
+  "response_url": "",
+  "summary": "DfI proposes an order to abandon (stop being responsible for) a length of public road at Kenbane Crescent, Ballymena.",
+  "topics": "roads; abandonment order; Ballymena; public realm",
+  "relevance_note": "An abandonment order takes land out of the public road network, so it changes what is public street.",
+  "ni_extent": "Ballymena, Northern Ireland.",
+  "devolution_note": "Transferred matter",
+  "notes": "Added 1 Jan 2027. Publication date (22 December 2026) from the NI Executive consultations list; the DfI page could not be opened in this check, so the closing date and the exact extent of road affected are not yet confirmed. DfI abandonment orders usually allow about 28 days for objections."
+ },
+ {
+  "id": "C488",
+  "level": "NI Executive",
+  "body": "Department for the Economy",
+  "body_short": "DfE",
+  "title": "Consultation on potential Biomass fuel quality and maintenance requirements for the Closure of The NI Non-Domestic RHI Scheme",
+  "status": "open",
+  "status_label": "Open",
+  "opened": "2026-12-17",
+  "closes": "",
+  "response_published": "",
+  "relevance": "low",
+  "verified": "no",
+  "url": "https://www.economy-ni.gov.uk/consultations/consultation-potential-biomass-fuel-quality-and-maintenance-requirements-closure-ni-non-domestic-rhi-scheme",
+  "response_url": "",
+  "summary": "DfE seeks views on biomass fuel quality and boiler maintenance requirements that might apply as the Northern Ireland Non-Domestic Renewable Heat Incentive scheme closes.",
+  "topics": "energy; renewable heat; RHI; biomass; air quality",
+  "relevance_note": "Relevant to businesses still running RHI biomass boilers and to air quality; not about the public realm.",
+  "ni_extent": "Northern Ireland only.",
+  "devolution_note": "Transferred matter",
+  "notes": "Added 1 Jan 2027. Publication date (17 December 2026) from the NI Executive consultations list; the DfE page could not be opened in this check, so the closing date is not yet confirmed and the summary is based on the title."
  }
 ]

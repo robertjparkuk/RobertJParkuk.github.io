@@ -25,6 +25,12 @@ Each release gets a branch named after it (e.g. `v0.2.0-tools`), merged into `ma
 
 ## Changelog
 
+### v0.120.1 — 1 January 2027 (pull request, for Robert to merge): NI Consultations Monitor weekly refresh of 1 January (PATCH)
+
+- `data/dashboards/ni-consultations/consultations.json`: 3 consultations added (C486–C488; 486 in all): DfI Kenbane Crescent, Ballymena (Abandonment) Order 2027 (high; published 22 Dec 2026, closing date unconfirmed); NIEA radiation fees and charges scheme (closes 11 Feb 2027); DfE biomass fuel quality and maintenance requirements for the closure of the NI Non-Domestic RHI Scheme (published 17 Dec 2026, closing date unconfirmed). C454 Derry and Strabane draft revised Policy HOU 13 (HMOs) moved from upcoming to open (1 Dec 2026 to 26 Jan 2027, verified). 6 rolled to closed – awaiting response by closing date (C004, C393, C397, C432, C433, C481). No new responses found in 9 checks. C471 note records a conflict on the survey page (22 Jan in text, 8 Feb in date field).
+- `_scripts/dashboards/consultations_build.py`: AS_AT set to 1 January 2027 and a CHANGES line added; page and CSV rebuilt (68 open, 18 closing in the next 14 days, 6 open with high relevance).
+- Not checked: the DfI, DfE and most other department pages, GOV.UK/Defra/MHCLG lists and 10 response checks on gov.uk and NI department sites could not be opened by the run; Belfast's Your Say page gave no content; NI Citizen Space open pages 3 to 5 unread.
+
 ### v0.120.0 — 1 January 2027 (pull request, for Robert to merge before 20 January): Did it fly? Airfreight fruit and vegetables (MINOR)
 
 - New briefing post dated 20 January 2027, 07:30, with screen and print PDFs (10 pages), four figures, a share card, `/go/airfreight/` (LinkedIn) and `/go/airfreight-x/` (X), and a home-page slide until 3 February. It stays off the blog until its date, then needs a deploy that morning. The v0.119.0 hold step keeps the PDFs off the site until then.

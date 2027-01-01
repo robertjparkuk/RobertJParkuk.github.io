@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, 'build.py'), encoding='utf-8').read()
 exec(src[:src.index('\nD = {}')])  # helpers (esc, tile, csv_href) and CSS only
 
-AS_AT = '25 December 2026'
+AS_AT = '1 January 2027'
 WINDOW_FROM = '22 April 2025'
 TODAY = dt.datetime.strptime(AS_AT, '%d %B %Y')
 DATA = os.path.join(ROOT, 'data', 'dashboards', 'ni-consultations')
@@ -23,6 +23,7 @@ rows = json.load(open(os.path.join(DATA, 'consultations.json'), encoding='utf-8'
 access = json.load(open(os.path.join(DATA, 'council_access.json'), encoding='utf-8'))
 
 CHANGES = [  # newest first: date, what changed
+    ('1 Jan 2027', 'Weekly refresh: 3 added (486 in all): NIEA’s radiation fees and charges scheme, DfI’s Kenbane Crescent, Ballymena abandonment order and DfE’s biomass requirements for the closure of the Non-Domestic RHI Scheme (the last two with closing dates still to be confirmed); Derry and Strabane’s draft revised HMO policy HOU 13 now open until 26 January; 6 rolled to closed, including DfC’s private sector home improvement review and Antrim and Newtownabbey’s Borough Life Survey. No new responses found. Several department and GOV.UK pages could not be opened.'),
     ('25 Dec 2026', 'Weekly refresh: 7 added (483 in all), including DAERA’s draft fourth River Basin Management Plan 2028–2033 (open until 21 June 2027), DfI’s e-scooter call for evidence, a new disabled persons’ parking order, the Irish Language Commissioner’s draft standards and two Ards and North Down naming consultations; 14 rolled to closed, including DfI’s review of permitted development rights for mobile masts, DfC’s Grosvenor Road and Sandy Row public realm scheme, Lisburn and Castlereagh’s pitches strategy and Browns Bay; responses recorded for DfE’s heat networks regulation, DAERA’s water environment protection proposals and NICCAP3. Several council pages could not be opened.'),
     ('18 Dec 2026', 'Weekly refresh: 15 rolled to closed by date (476 in all), including Derry and Strabane’s Central Riverfront project and Strabane Canal Basin public realm consultations, DfI’s Quay Street car park abandonment in Lisburn and DfI’s loading bay and Derry parking orders. For the second week running no consultations were added and no responses checked, because the run could not open any consultation pages; the next refresh will catch up.'),
     ('11 Dec 2026', 'Weekly refresh: 12 rolled to closed by date (476 in all), including Armagh, Banbridge and Craigavon’s draft Local Development Plan Strategy, DfI’s Sailortown pedestrian and cycling scheme and Belfast’s draft playing pitches strategy. No consultations were added and no responses checked this week, because the run could not open any consultation pages; the next refresh will catch up.'),
