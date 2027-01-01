@@ -4,7 +4,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, 'build.py'), encoding='utf-8').read()
 exec(src[:src.index('\nD = {}')])  # helpers and CSS only
 
-AS_AT = '25 December 2026'
+AS_AT = '1 January 2027'
 NIA = 'https://www.niassembly.gov.uk/assembly-business/brexit-and-beyond/eu-law-scrutiny-tracker/'
 
 def cell(c):
@@ -145,8 +145,6 @@ CONS = [
 
 # 5. Coming up -------------------------------------------------------------------------
 NEXT = [  # date, jurisdiction, what
- ('30 Dec 2026', 'NI', 'EU deforestation rules apply to large and medium firms, and to wood products from all firms'),
- ('1 Jan 2027', 'UK', 'UK CBAM starts, covering the whole UK including NI'),
  ('20 Jan 2027', 'NI', 'EU Machinery Regulation applies'),
  ('18 Feb 2027', 'NI', 'Battery passport, QR code and removability rules'),
  ('30 Jun 2027', 'GB', 'Temporary zero rate of VAT on household electricity ends (extended from 31 March by Budget 2026)'),
@@ -157,6 +155,7 @@ NEXT = [  # date, jurisdiction, what
 ]
 
 CHANGES = [  # newest first: date, what changed
+ ('1 Jan 2027', 'Weekly check. No consultation on the list has closed. Removed two passed dates from Coming up (EU deforestation rules for large and medium firms, 30 December 2026; UK CBAM start, 1 January 2027). The countdown tiles now count down to the EU Machinery Regulation (20 January 2027), the battery passport rules (18 February 2027) and the deforestation rules for micro and small firms (30 June 2027). "As at" date updated.'),
  ('25 Dec 2026', 'Changes from the December quarterly review: added the later deforestation-rule products (30 December 2027) to the law table and Coming up; what the agri-food agreement would mean for "Not for EU" labels, GB authorisations and health marks; and the proposed EU-wide PFAS restriction as an item to watch in the REACH row.'),
  ('25 Dec 2026', 'Reviewed changes: added the Assembly scrutiny committee\'s 10 December reports on two defence-related EU acts (2026/2382 and 2026/2383) to the Brake table, and updated the consultations note to match. Added three European Commission calls for evidence: Environmental Footprint methods (closes 11 January 2027), guidelines on the 2030 single-use packaging restrictions (closes 14 January 2027) and the European Heatwave Plan (closes 27 January 2027).'),
  ('25 Dec 2026', 'Weekly check. No consultation on the list closed this week and no date in Coming up has passed, so both and the countdown tiles are unchanged. "As at" date updated.'),
@@ -244,11 +243,11 @@ def page_eu(tiles, cards):
 <section class="k-card" id="glossary"><dl class="k-glos">{''.join(f'<dt>{esc(a)}</dt><dd>{esc(b)}</dd>' for a, b in GLOSSARY)}</dl><p class="k-src">Sources: <a href="https://www.niassembly.gov.uk/assembly-business/committees/2022-2027/windsor-framework-democratic-scrutiny-committee/useful-resources/the-stormont-brake/" rel="noopener">The Stormont Brake (NI Assembly)</a>; <a href="https://www.economy-ni.gov.uk/articles/uk-internal-market-scheme" rel="noopener">UK Internal Market Scheme (Department for the Economy)</a>; <a href="https://www.gov.uk/government/publications/retail-movement-scheme-how-the-scheme-will-work/retail-movement-scheme-how-the-scheme-will-work" rel="noopener">Retail Movement Scheme (GOV.UK)</a>; <a href="https://irish-presidency.consilium.europa.eu/en/" rel="noopener">Irish Presidency of the Council of the EU</a>.</p></section>
 <section class="k-cta"><p><strong>Caught between the two rulebooks?</strong></p><p>I help Northern Ireland businesses work out which rules apply to what they make and where it goes, respond to consultations, and build a compliance register from pages like this one. <a href="/contact/">Get in touch</a> or see <a href="/services/">what I do</a>.</p></section>
 <h2 class="k-h2">About this page</h2>
-<section class="k-card"><p class="k-note">A dated snapshot, checked on 25 December 2026 against the NI Assembly's EU law scrutiny tracker and Brexit and Beyond newsletters, GOV.UK, DAERA, the Council of the EU, the European Commission and gov.ie. "Not in the annexes" rows are my reading of the Windsor Framework annexes, not legal advice. Every link is to an official source except where a row says "as reported by"; the NI Assembly's Brexit and Beyond newsletter is used where a GOV.UK page could not be opened. Commission close dates are usually midnight Brussels time; check the consultation page before you rely on one. Nothing on this page is fetched or sent, and every table can be downloaded as CSV.</p></section>
+<section class="k-card"><p class="k-note">A dated snapshot, checked on 1 January 2027 against the NI Assembly's EU law scrutiny tracker and Brexit and Beyond newsletters, GOV.UK, DAERA, the Council of the EU, the European Commission and gov.ie. "Not in the annexes" rows are my reading of the Windsor Framework annexes, not legal advice. Every link is to an official source except where a row says "as reported by"; the NI Assembly's Brexit and Beyond newsletter is used where a GOV.UK page could not be opened. Commission close dates are usually midnight Brussels time; check the consultation page before you rely on one. Nothing on this page is fetched or sent, and every table can be downloaded as CSV.</p></section>
 <p class="k-foot">More dashboards: <a href="/dashboards/">all dashboards</a>. Related: <a href="/tools/which-eu-rules-apply.html">Which EU rules apply to me?</a> · <a href="/tools/dashboards/cbam-exposure-tracker.html">CBAM Exposure Tracker</a>.</p>
 </div>
 </main>
-<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Checked on {AS_AT}. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></footer>
+<footer class="site-foot">Robert J. Park · Environment · Carbon · Public Affairs · Northern Ireland. Checked on {AS_AT}. <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a><p class="ai-note" style="margin:.6em 0 0">AI was used as an assistive tool to help research, draft and lay out this document from the consultant's research, knowledge and questioning; figures were checked against the official sources listed.</p></footer>
 {FILTER_JS}
 </body>
 </html>
@@ -259,9 +258,9 @@ _asat = _dt.datetime.strptime(AS_AT, '%d %B %Y')
 _days = lambda d: (_dt.datetime.strptime(d, '%d %b %Y') - _asat).days
 _open_ni = sum(1 for c in CONS if plain(c[3]).split(':')[0] in ('Yes', 'Partly', 'Likely'))
 tiles = [
- tile('Days to the deforestation rules', str(_days('30 Dec 2026')), '30 Dec 2026: large and medium firms, and all wood products', 'k-bad'),
- tile('Days to the EU Machinery Regulation', str(_days('20 Jan 2027')), '20 Jan 2027: new EU machinery rules apply in NI'),
- tile('Days to UK CBAM', str(_days('1 Jan 2027')), '1 Jan 2027: UK carbon border levy starts, covering NI too'),
+ tile('Days to the EU Machinery Regulation', str(_days('20 Jan 2027')), '20 Jan 2027: new EU machinery rules apply in NI', 'k-bad'),
+ tile('Days to the battery passport rules', str(_days('18 Feb 2027')), '18 Feb 2027: QR code, passport and removability rules in NI'),
+ tile('Days to deforestation rules for small firms', str(_days('30 Jun 2027')), '30 Jun 2027: EU deforestation rules reach micro and small firms'),
  tile('Consultations you can act on', f'{_open_ni} of {len(CONS)}', 'Open now, where the EU law applies in NI'),
 ]
 c1 = ['EU law', 'Topic', 'Who it affects', 'Applies in NI?', 'Key dates for NI', 'Assembly scrutiny or Brake']
@@ -276,7 +275,7 @@ cards = [
  lcard('Often assumed, but not applying in NI', 'These are not in the Windsor Framework annexes, though NI firms can still be caught through EU customers.', ltable(c2, NOT_NI, tag_col=1), c2, NOT_NI, 'eu-law-not-applying-in-ni', 'Sources: House of Commons Library; NI Human Rights Commission; Windsor Framework annexes.'),
  lcard('Stormont Brake and new EU acts', 'Every Brake case, every Joint Committee decision adding a new EU act under Article 13(4), and the main oversight events, oldest first.', ltable(c3, BRAKE), c3, BRAKE, 'stormont-brake-and-new-acts', 'Sources: NI Assembly; GOV.UK; Council of the EU.'),
  lcard('How NI rules reach Great Britain', 'Four kinds of effect: GB firms must meet EU rules to sell into NI; GB rules are moved towards the EU to keep goods flowing; the UK and EU agree to align in a field; or GB and NI run two regimes and firms carry both.', ltable(c4, GB, tag_col=1), c4, GB, 'gb-effects-of-windsor-framework', 'Sources: NI Assembly Brexit and Beyond; GOV.UK; HSE; Welsh Government; Council of the EU; European Commission; NI Business Info. <a href="https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam" rel="noopener">HMRC draft legislation on the CBAM exemption for EU, EEA and Swiss-origin goods</a> (23 Nov 2026); <a href="https://bills.parliament.uk/bills/4337" rel="noopener">European Partnership Bill</a> (UK Parliament); <a href="https://www.gov.uk/government/publications/food-standards-agency-december-2026-board-meeting/programme-update-uk-eu-sps-agreement-december-2026" rel="noopener">Food Standards Agency board paper on the SPS agreement</a> (Dec 2026).'),
- lcard('Open consultations: European Commission, Ireland and UK CBAM', 'Open on 25 December 2026, soonest first. "Yes" means the EU law in question applies in NI, so NI businesses have a direct stake. The UK CBAM consultation is UK law, which covers NI.', ltable(c5, CONS, tag_col=3), c5, CONS, 'open-consultations-eu-ireland', 'Sources: European Commission Have your say; gov.ie; CRU; Uisce Éireann; GOV.UK. The NI Assembly scrutiny committee\'s calls for views on two defence-related EU acts, (EU) 2026/2382 and (EU) 2026/2383, have closed; it reported on both on 10 December (<a href="https://www.niassembly.gov.uk/assembly-business/brexit-beyond-newsletters/issue-235--14-december-2026/" rel="noopener">Brexit and Beyond, 14 Dec</a>). The EU ETS and Market Stability Reserve review closed on 3 November.'),
+ lcard('Open consultations: European Commission, Ireland and UK CBAM', 'Open on 1 January 2027, soonest first. "Yes" means the EU law in question applies in NI, so NI businesses have a direct stake. The UK CBAM consultation is UK law, which covers NI.', ltable(c5, CONS, tag_col=3), c5, CONS, 'open-consultations-eu-ireland', 'Sources: European Commission Have your say; gov.ie; CRU; Uisce Éireann; GOV.UK. The NI Assembly scrutiny committee\'s calls for views on two defence-related EU acts, (EU) 2026/2382 and (EU) 2026/2383, have closed; it reported on both on 10 December (<a href="https://www.niassembly.gov.uk/assembly-business/brexit-beyond-newsletters/issue-235--14-december-2026/" rel="noopener">Brexit and Beyond, 14 Dec</a>). The EU ETS and Market Stability Reserve review closed on 3 November.'),
 ]
 out = page_eu(tiles, cards)
 open(os.path.join(ROOT, 'tools/dashboards/eu-law-windsor-framework.html'), 'w', encoding='utf-8').write(out)
