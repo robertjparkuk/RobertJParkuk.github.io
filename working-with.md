@@ -24,10 +24,11 @@ lead: You deal with one person from first call to final report. Where a job need
 
 You contract with me. I engage the specialists as my subcontractors and manage them for you, so you have one proposal and one engagement letter. Each specialist is named in the proposal before any work starts.
 
-There are two exceptions, and the proposal says which applies before you sign:
+There are three exceptions, and the proposal says which applies before you sign:
 
 - **Multi-party.** Where a partner agreement or your own contract requires it, the specialist contracts with you directly, alongside me.
 - **Subcontractor.** On a larger job led by another firm, I work as that firm's subcontractor.
+- **Legal work.** I don't give legal advice, and a solicitor is never my subcontractor. If a job needs one, you choose and instruct the solicitor directly, with their own engagement letter and their own invoice. I can work alongside them on the environmental, carbon or policy side.
 
 ## The specialists I bring in
 
