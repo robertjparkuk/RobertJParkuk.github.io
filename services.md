@@ -19,7 +19,7 @@ You deal with me throughout. Some services I deliver alone; for others I lead th
 | [PFAS](#pfas-forever-chemicals) | Led by me, with technical support on operations |
 | [Public affairs and communications](#public-affairs-and-communications) | Me alone |
 
-"Led by me" means I am your client manager and project lead from start to finish. You contract with me, and I engage the specialists as my subcontractors; the proposal names each one before work starts. See [who I work with]({{ '/working-with/' | relative_url }}).
+"Led by me" means I am your client manager and project lead from start to finish. You contract with me, and I engage the specialists as my subcontractors; the proposal names each one before work starts. Legal work is separate: you would instruct a solicitor directly. See [who I work with]({{ '/working-with/' | relative_url }}).
 {% unless site.pi_cover and site.aml_supervised %}
 > **Opening shortly.** {% if site.pi_cover %}My professional indemnity and public liability insurance is in place. Paid work starts once my anti-money-laundering supervision is in place.{% else %}Paid work starts once my professional indemnity cover and anti-money-laundering supervision are in place.{% endif %} Until then, [book a free first call]({{ '/book/' | relative_url }}) to talk through what you need.
 {% endunless %}
